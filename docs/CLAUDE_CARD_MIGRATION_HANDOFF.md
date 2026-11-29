@@ -34,7 +34,7 @@ EM-01 is the design and interaction standard. Do not reintroduce the earlier "Ar
 For every migrated card, retain this sequence and hierarchy:
 
 1. Course bar: original card title and unit.
-2. Tombstone: medium, work title, date, location, and artist visible immediately.
+2. Tombstone: medium, work title, date, location, and artist visible immediately. The medium line also carries the single-period timeline at its right end (period name, start year, bar with a gold marker at the work's year, end year); see DESIGN_RULES.md, "Period timeline."
 3. **Words to Know**: existing card vocabulary, placed between the tombstone and the main image.
 4. The card's existing local primary image and a compact **Zoom image** control.
 5. Three feature cards, A–C:

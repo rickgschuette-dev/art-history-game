@@ -474,3 +474,12 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 /* Case Review card numbers in live-link blue; closed cases keep white on navy */
 .tcases a,.tcases a:visited{color:#0000ee}
 .tcases a.dn,.tcases a.dn:visited{color:#fff}
+
+/* Period timeline on the work-type line (right end), every case card */
+.be-tombstone .be-tl-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem 1.5rem;flex-wrap:wrap}
+.be-tombstone .be-tl{display:flex;align-items:center;gap:.55rem;font-family:Inter,system-ui,sans-serif;font-size:.72rem;white-space:nowrap}
+.be-tombstone .be-tl .be-tl-name{font-size:.72rem;color:#183348;margin-right:.2rem}
+.be-tombstone .be-tl .be-tl-bar{position:relative;display:inline-block;width:260px;height:8px;margin:0 7px;border-radius:5px;background:#e7dfcf;border:1px solid #c9bda4}
+.be-tombstone .be-tl .be-tl-mark{position:absolute;top:50%;width:11px;height:11px;background:#c9962e;border:2px solid #fff;transform:translate(-50%,-50%) rotate(45deg);box-shadow:0 0 0 1px #c9962e}
+.be-tombstone .be-tl .be-tl-lbl{position:absolute;bottom:11px;transform:translateX(-50%);font-size:.68rem;color:#8a5a12;white-space:nowrap}
+.be-tombstone .be-tl .be-tl-lbl.l{transform:none}.be-tombstone .be-tl .be-tl-lbl.r{transform:translateX(-100%)}

@@ -109,6 +109,8 @@ Stored in `localStorage` under the review id as `{seen, text, shown}`.
 ### Shape
 `id, kind, wide, title, object, playable, crumb, work, date, location, artist, headline, alt, enlarge, image, imageNote, detail{image,alt,caption,credit}, detail2, size, intro, context, clues[3]{id,label,def}, steps[2], closing, bonus, guide, sourceNums, credit`
 
+Optional `tl:{year,label}` overrides the period-timeline marker when the card's `date` cannot be read or falls outside the period (`year:null` shows the label with no marker). Otherwise the timeline is built from `date` automatically; check new cards with the timeline in view.
+
 Zones live separately as `XXnn.zones={clueId:[{x0,y0,x1,y1}|{cx,cy,rx,ry}]}`, in **percentages of the photo**. Clue ids and zone keys must match exactly — a mismatch breaks the card silently.
 
 ### Rules
