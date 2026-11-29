@@ -1,0 +1,123 @@
+{
+  "id": "NR-01",
+  "status": "approved",
+  "title": "A Temple Front in Paris",
+  "kind": "Architecture",
+  "work": "The Panthéon (Church of Sainte-Geneviève)",
+  "date": "1757–1790 C.E.",
+  "location": "Paris, France",
+  "artist": "Jacques-Germain Soufflot",
+  "scene": "A large stone building in Paris has a columned entrance and a dome.",
+  "context": [
+    {
+      "term": "Neoclassicism",
+      "def": "An artistic movement inspired by the art and ideas of ancient Greece and Rome."
+    },
+    {
+      "term": "Corinthian order",
+      "def": "A classical style of architecture whose columns have capitals decorated with acanthus leaves."
+    },
+    {
+      "term": "Greek cross plan",
+      "def": "A building plan shaped like a cross with four arms of equal length."
+    }
+  ],
+  "clues": [
+    {
+      "id": "entrance",
+      "label": "What do you notice about the entrance columns?",
+      "zones": [
+        {
+          "x0": 7,
+          "y0": 31,
+          "x1": 46,
+          "y1": 86
+        }
+      ]
+    },
+    {
+      "id": "dome-columns",
+      "label": "How do the columns around the dome relate to those at the entrance?",
+      "zones": [
+        {
+          "x0": 45,
+          "y0": 26,
+          "x1": 67,
+          "y1": 52
+        }
+      ]
+    },
+    {
+      "id": "walls",
+      "label": "How do the stone walls compare with the entrance?",
+      "zones": [
+        {
+          "x0": 46,
+          "y0": 52,
+          "x1": 86,
+          "y1": 86
+        }
+      ]
+    }
+  ],
+  "story": {
+    "subhead": "A church that became a monument",
+    "title": "A Temple for Paris",
+    "text": [
+      "In 1744, King Louis XV fell seriously ill and vowed that, if he recovered, he would rebuild the church of Sainte-Geneviève, the patron saint of Paris. He chose Jacques-Germain Soufflot as architect. Work began in the 1750s; Soufflot died in 1780, and others continued the project.",
+      "Soufflot drew on ancient Greek and Roman architecture while seeking the lightness of Gothic building. The columned entrance recalls an ancient temple, while the building’s plan forms a Greek cross. The interior photograph shows rows of columns and the space beneath the dome.",
+      "In 1791, during the French Revolution, the building became the Panthéon, a place to honor distinguished people of the nation. Its role changed again over time. The sculpted figures above the entrance and the inscription were added after Soufflot’s lifetime; the inscription means “To great men, the grateful homeland.”"
+    ],
+    "closing": "Review Wren’s St. Paul’s Cathedral, finished about fifty years before Soufflot began. What similarities and differences do you notice, and how does each entrance shape your impression of the building?",
+    "closingRefs": [
+      {
+        "link": "Wren’s St. Paul’s Cathedral",
+        "id": "BA-17"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "main.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_de_Paris_in_July_2022_(2).jpg",
+      "author": "Maksim Sokolov (maxergon.com)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized."
+    },
+    {
+      "file": "detail-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pantheon_wider_centered.jpg",
+      "author": "Jean-Pierre Lavoie (Jplavoie)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Resized.",
+      "caption": "Detail: a panoramic view of the interior."
+    },
+    {
+      "file": "detail-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Paris,_Panth%C3%A9on_--_2014_--_1676.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized.",
+      "caption": "Detail: the sculpted front and inscription."
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Montagne Sainte-Geneviève",
+        "lat": 48.8462,
+        "lon": 2.3464
+      }
+    ],
+    "map": "map.svg",
+    "text": "The Panthéon was built on the Montagne Sainte-Geneviève in Paris, where it still stands."
+  },
+  "sources": [
+    "https://www.paris-pantheon.fr/en/discover/history-of-the-pantheon",
+    "https://www.paris-pantheon.fr/en/discover/the-model-of-rondelet"
+  ]
+}

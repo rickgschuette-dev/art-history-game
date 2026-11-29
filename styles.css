@@ -466,6 +466,7 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 /* Live links to earlier works inside closing questions */
 .be-closing a.closing-ref,.be-closing a.closing-ref:visited{color:#0000ee;text-decoration:underline;text-underline-offset:2px}
 .be-closing a.closing-ref:hover,.be-closing a.closing-ref:focus-visible{color:#0000b0;text-decoration-thickness:2px}
+.be-synthesis .be-closing-title{font:700 1rem/1.4 Inter,Arial,sans-serif;letter-spacing:normal;text-transform:none;color:#1c1e21;margin:1.1rem 0 .3rem}.be-synthesis .be-closing p{font-size:1rem;line-height:1.6;margin:0 0 1rem}
 
 /* Third "Back to Case Card" button, left end of the Magnifier row, only on cards opened from a Story-box link */
 .be-magnifier-row .be-mag-back{margin-right:auto;display:inline-block;background:#b3261e;border:1px solid #b3261e;color:#fff;font:600 .95rem/1.2 Inter,system-ui,sans-serif;padding:.5rem 1rem;border-radius:8px;text-decoration:none}
