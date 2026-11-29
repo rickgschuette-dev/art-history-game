@@ -56,6 +56,28 @@
   document.head.appendChild(style);
   shell.style.setProperty('--primer-card-art', 'url("' + image.src.replace(/"/g, '\\"') + '")');
 
+  // Story links carry the originating case so students can return to its unlocked Story.
+  var fromCard = new URLSearchParams(location.search).get('fromCard');
+  if (fromCard && /^[A-Z]{2}-\d{2}$/.test(fromCard)) {
+    var backStyle = document.createElement('style');
+    backStyle.textContent = 'body>main .primer-story-return{display:inline-flex;align-items:center;justify-content:center;background:#b3261e;border:1px solid #b3261e;border-radius:8px;color:#fff;font:600 1rem/1.2 Inter,Arial,sans-serif;padding:.7rem 1rem;text-decoration:none}body>main .primer-story-return:hover,body>main .primer-story-return:focus-visible{background:#8f1e17;border-color:#8f1e17;color:#fff}body>main .primer-story-bottom{margin-top:1.5rem}body>main .primer-story-bottom .primer-story-return{display:flex;width:100%}';
+    document.head.appendChild(backStyle);
+    function returnLink() {
+      var a = document.createElement('a');
+      a.className = 'primer-story-return';
+      a.href = '../../index.html#/card/' + encodeURIComponent(fromCard) + '/story';
+      a.textContent = '← Back to Card';
+      return a;
+    }
+    main.insertBefore(returnLink(), main.firstChild);
+    var bottom = document.createElement('div');
+    bottom.className = 'primer-story-bottom';
+    bottom.appendChild(returnLink());
+    var normalNav = main.querySelector('.nav');
+    if (normalNav) normalNav.replaceWith(bottom);
+    else main.appendChild(bottom);
+  }
+
   var directSections = Array.prototype.slice.call(main.children).filter(function (child) {
     return child.tagName === 'SECTION';
   });
