@@ -1,0 +1,14 @@
+const fs=require('fs');
+const p='C:/Users/Owner/.codex/visualizations/2026/11/28/01a22302-2914-7392-891c-29e7527cdf34/ba23-mockup.html';
+let s=fs.readFileSync(p,'utf8');
+const b64=i=>fs.readFileSync('C:/GitHub Active Projects/art-history-game/_incoming/ba23-new-small-'+i+'.jpg').toString('base64');
+const details=/<div class="details">.*?<\/div><\/div><div class="workspace">/s;
+if(!details.test(s))throw Error('Details missing');
+s=s.replace(details,()=>`<div class="details"><figure><img src="data:image/jpeg;base64,${b64(0)}" alt="A crystal chandelier below the decorated ceiling of the Hall of Mirrors."><figcaption>Detail: a chandelier and the decorated ceiling.</figcaption></figure><figure><img src="data:image/jpeg;base64,${b64(1)}" alt="Chandeliers and mirrored arches beneath the hall’s painted ceiling."><figcaption>Detail: chandeliers, mirrored arches and ceiling paintings.</figcaption></figure></div></div><div class="workspace">`);
+const old='The detail is from William Orpen’s later painting of the 1919 signing of the Treaty of Versailles, which took place in this hall.';
+if(!s.includes(old))throw Error('Old story missing');
+s=s.replace(old,'Crystal chandeliers hang beneath the painted ceiling, adding to the glittering effect of the gallery.');
+const script='root.querySelector(".repeat-detail").src=root.querySelector(".orpen-detail").src;';
+if(!s.includes(script))throw Error('Old detail script missing');
+s=s.replace(script,'');
+fs.writeFileSync(p,s);
