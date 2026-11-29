@@ -470,3 +470,7 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 /* Third "Back to Case Card" button, left end of the Magnifier row, only on cards opened from a Story-box link */
 .be-magnifier-row .be-mag-back{margin-right:auto;display:inline-block;background:#b3261e;border:1px solid #b3261e;color:#fff;font:600 .95rem/1.2 Inter,system-ui,sans-serif;padding:.5rem 1rem;border-radius:8px;text-decoration:none}
 .be-magnifier-row .be-mag-back:hover,.be-magnifier-row .be-mag-back:focus-visible{background:#8f1e17;border-color:#8f1e17;color:#fff}
+
+/* Case Review card numbers in live-link blue; closed cases keep white on navy */
+.tcases a,.tcases a:visited{color:#0000ee}
+.tcases a.dn,.tcases a.dn:visited{color:#fff}
