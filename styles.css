@@ -487,3 +487,6 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 /* Place of Origin map, third panel in More Notes (cards with an origin field) */
 .be-layer img.be-map{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #ddd3bf;margin:.6rem 0 .7rem}
 .be-layer .be-map-note{font-size:.78rem;color:#7a746a;margin-top:.4rem}
+
+/* Sentence-check and other recording messages: shown as a small red box beside the button */
+.be-step-foot small.be-error,.be-reflection-foot small.be-error{flex:1 1 260px;display:block;background:#fdecea;border:1px solid #e6a39c;border-radius:8px;padding:.45rem .65rem;color:#8f1e17;font-weight:600;line-height:1.35}

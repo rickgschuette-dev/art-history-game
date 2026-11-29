@@ -24,6 +24,7 @@ var EM01={id:"EM-01",kind:"Sculpture",title:"Carved to Match",object:"The Four T
  closing:"Do these four look like four different people, or like one shape repeated?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Blocky forms, identical figures and incised patterns are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Constantinople", "sub": "today Istanbul, Türkiye", "lat": 41.0098, "lon": 28.9573}],map:"public/maps/EM-01.svg",text:"The four figures once stood in Constantinople (today Istanbul), where a missing piece of their base was found in the 1960s. Crusaders carried them to Venice in 1204."},
  sourceNums:[1],
  credit:{url:"https://commons.wikimedia.org/wiki/File:The-tetrarchs.jpg",author:"Wooofer",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 EM01.backward={
@@ -54,6 +55,7 @@ var EM02={id:"EM-02",kind:"Mosaic",wide:true,title:"Floating in Gold",object:"Ap
  closing:"Does Christ seem to sit in a real place, or somewhere outside of time?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Gold light, forward-facing figures and bodies that seem to float are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Ravenna", "sub": "Basilica of San Vitale", "lat": 44.4205, "lon": 12.1965}],map:"public/maps/EM-02.svg",text:"The mosaic was made for the apse of San Vitale in Ravenna, Italy, where it remains today."},
  sourceNums:[2,3],
  credit:{url:"https://commons.wikimedia.org/wiki/File:Apse_mosaic_-_Basilica_of_San_Vitale_(Ravenna).jpg",author:"Petar Milo\u0161evi\u0107",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 var EM03={id:"EM-03",kind:"Architecture",wide:true,title:"Old Stone, New Wall",object:"Arch of Constantine",playable:true,
@@ -73,6 +75,7 @@ var EM03={id:"EM-03",kind:"Architecture",wide:true,title:"Old Stone, New Wall",o
  closing:"Why might builders reuse older carvings on a brand-new monument?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Rows of matching figures, blocky bodies and two styles on one wall are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "beside the Colosseum", "lat": 41.8898, "lon": 12.4906}],map:"public/maps/EM-03.svg",text:"The arch was built in Rome in 315 C.E., beside the Colosseum, where it still stands."},
  sourceNums:[4,5],
  credit:{url:"https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_-_102.jpg",author:"bradhostetler",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"}};
 var EM04={id:"EM-04",kind:"Architecture",wide:true,title:"Drawn From Evidence",object:"Old St. Peter's Basilica",playable:true,
@@ -92,6 +95,7 @@ var EM04={id:"EM-04",kind:"Architecture",wide:true,title:"Drawn From Evidence",o
  closing:"A reconstruction is an argument, not a photograph. Which part of this drawing would you most want to see evidence for?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. An open atrium, a transept arm and steps to the doors are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "Vatican Hill", "lat": 41.9022, "lon": 12.4539}],map:"public/maps/EM-04.svg",text:"Old Saint Peter’s stood on the Vatican Hill in Rome from about 330 C.E. until it was torn down in the 1500s to make way for the present church."},
  sourceNums:[6,7],
  credit:{word:"Drawing",url:"https://commons.wikimedia.org/wiki/File:Monuments_of_the_early_church_(1901)_(14596792999).jpg",author:"Internet Archive Book Images (from Walter Lowrie, Monuments of the Early Church, 1901)",license:"No known copyright restrictions",licenseUrl:"https://www.flickr.com/commons/usage/"}};
 var EM07={id:"EM-07",kind:"Memorial marker",title:"Vines Carved in Stone",object:"Bewcastle Cross",playable:true,
@@ -111,6 +115,7 @@ var EM07={id:"EM-07",kind:"Memorial marker",title:"Vines Carved in Stone",object
  closing:"What might vines and endless knots have said to people who visited this memorial?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Knotwork, vines with creatures and stacked panels are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Bewcastle", "sub": "Cumbria, England", "lat": 55.0634, "lon": -2.683}],map:"public/maps/EM-07.svg",text:"The cross was carved for the churchyard at Bewcastle, in northern England, where it still stands."},
  sourceNums:[8,9],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Bewcastle_cross_south_perspective_view.jpg",author:"Doug Sim",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 var EM08={id:"EM-08",kind:"Stained glass",title:"Pieces of a Face",object:"The Lorscher Kopf",playable:true,
@@ -130,6 +135,7 @@ var EM08={id:"EM-08",kind:"Stained glass",title:"Pieces of a Face",object:"The L
  closing:"Why might an artist give a holy figure eyes this large and steady?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A steady stare, hair drawn in lines and strips of lead are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Lorsch", "sub": "Lorsch Abbey, Germany", "lat": 49.6539, "lon": 8.5683}],map:"public/maps/EM-08.svg",text:"This fragment of glass was found at Lorsch Abbey, in western Germany, and was probably made for a window there. It is now in Darmstadt."},
  sourceNums:[10],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Lorscher_Kopf.JPG",author:"Fotoabteilung-HLMD (Hessisches Landesmuseum Darmstadt)",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 var EM10={id:"EM-10",kind:"Stone coffin",wide:true,title:"Ten Stories, Two Rows",object:"Sarcophagus of Junius Bassus",playable:true,
@@ -149,6 +155,7 @@ var EM10={id:"EM-10",kind:"Stone coffin",wide:true,title:"Ten Stories, Two Rows"
  closing:"Why might a family carve stories, and not only a name, on a coffin?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Scenes in boxes, deep carving and robes in folds are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "Vatican Hill", "lat": 41.9022, "lon": 12.4539}],map:"public/maps/EM-10.svg",text:"The coffin was carved in Rome in 359 C.E. It was found in 1597 beneath Old Saint Peter’s Basilica, where it had been buried."},
  sourceNums:[13,14,15],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Tesoro_di_san_pietro,_sarcofago_di_giunio_basso.JPG",author:"Sailko",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 var EM11={id:"EM-11",kind:"Architecture",wide:true,title:"Plain Outside, Bright Inside",object:"Santa Sabina",playable:true,
@@ -169,6 +176,7 @@ var EM11={id:"EM-11",kind:"Architecture",wide:true,title:"Plain Outside, Bright 
  closing:"Why might builders place windows high up, where light can pour down into the room?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A tall middle with low sides, windows up high and a curved end are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "Aventine Hill", "lat": 41.8845, "lon": 12.4797}],map:"public/maps/EM-11.svg",text:"Santa Sabina was built between 422 and 432 C.E. on the Aventine Hill in Rome, where it still stands."},
  sourceNums:[16,17],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Rom,_Basilika_Santa_Sabina,_Au%C3%9Fenansicht.jpg",author:"Dnalor 01",license:"CC BY-SA 3.0 Austria",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/at/"}};
 var EM12={id:"EM-12",kind:"Architecture",wide:true,title:"A Dome That Floats",object:"Hagia Sophia",playable:true,
@@ -189,6 +197,7 @@ var EM12={id:"EM-12",kind:"Architecture",wide:true,title:"A Dome That Floats",ob
  closing:"Why might a builder want a huge roof to look as if it floats?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A dome, a ring of windows and half-domes are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Constantinople", "sub": "today Istanbul, Türkiye", "lat": 41.0086, "lon": 28.9802}],map:"public/maps/EM-12.svg",text:"Hagia Sophia was built from 532 to 537 C.E. in Constantinople, today Istanbul, where it still stands."},
  sourceNums:[18,19,20,173,192],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Istanbul_Hagia_Sophia_IMG_7406_1800.jpg",author:"Alexxx1979",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 var EM13={id:"EM-13",kind:"Manuscript painting",wide:true,title:"Words Above, Story Below",object:"Vienna Genesis",playable:true,
@@ -209,6 +218,7 @@ var EM13={id:"EM-13",kind:"Manuscript painting",wide:true,title:"Words Above, St
  closing:"Why might a painter show the same person more than once on a single page?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Rows of figures, one person shown twice and words above the picture are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Eastern Mediterranean", "sub": "exact place unknown", "lat": 35.6, "lon": 33.6}],region:true,map:"public/maps/EM-13.svg",text:"The book was made somewhere in the eastern Mediterranean in the first half of the 6th century; the exact place is unknown. It is now in Vienna, Austria."},
  sourceNums:[21,22,23],
  credit:{word:"Image",url:"https://commons.wikimedia.org/wiki/File:Miniatuur_van_Jozef_en_zijn_broers.jpg",author:"Emmelinebq",license:"CC0 1.0 (public domain dedication)",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}};
 var EM09={id:"EM-09",kind:"Wall painting",wide:true,title:"Facing Forward",object:"Niche from the Monastery of Apa Apollo at Bawit",playable:true,
@@ -228,6 +238,7 @@ var EM09={id:"EM-09",kind:"Wall painting",wide:true,title:"Facing Forward",objec
  closing:"Do the apostles look like portraits of different people, or like one figure painted many times?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Matching figures, steady stares and dark outlines are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Bawit", "sub": "Monastery of Apa Apollo, Egypt", "lat": 27.433, "lon": 30.79}],map:"public/maps/EM-09.svg",text:"The niche was painted for the Monastery of Apa Apollo at Bawit, in Egypt’s Nile Valley. It is now in the Coptic Museum in Cairo."},
  sourceNums:[11,12],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Mural_from_Apa_Apollo_in_Bawit_-_Detail.jpg",author:"Votpuske",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 window.DECKS=[
@@ -249,6 +260,7 @@ var BA01={id:'BA-01',kind:'Oil painting',title:'A Quiet Moment in a Dutch Kitche
  backward:{scale:{measurement:'Height: 45.5 cm / 17.9 in. Width: 41 cm / 16.1 in.',setting:'The painting is in the Rijksmuseum in Amsterdam.'},material:{text:'Vermeer painted the scene in oil on canvas.'},detailCaption:'Technique detail: bread, vessels and the fine stream of milk.',detail2Caption:'Technique detail: the bread bin and bucket.',synthesis:{subhead:'A quiet moment',title:'Everyday Life, Carefully Seen',text:['Around 1660, Johannes Vermeer painted a working woman pouring milk in a bright room. He made an ordinary task the center of the picture, inviting us to notice the thin stream, the rough bread, and the light falling across the room.','Look closely at the detail images. The fine network of cracks is called craquelure. These cracks are part of the painting’s surface and can develop as paint layers age; they are not a pattern Vermeer painted on the bread.']}},
  imageNote:"A kitchen maid stands at a table by a window, carefully pouring milk from a jug into a bowl.",
  closing:"Think back to the holy figures in earlier decks. Why might Vermeer give a whole painting to a kitchen maid pouring milk?",
+ origin:{points:[{"label": "Delft", "sub": "Dutch Republic", "lat": 52.0116, "lon": 4.3571}],map:"public/maps/BA-01.svg",text:"Vermeer painted The Milkmaid in his home city of Delft, in the Dutch Republic. It is now in Amsterdam."},
  sourceNums:[257,258],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Vermeer_The_Milkmaid_1660_ca.jpg',author:'Johannes Vermeer',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].span='circa 1600 C.E. – 1750 C.E.';
 window.DECKS[3].cards[0]=BA01;
@@ -265,6 +277,7 @@ var BA02={id:'BA-02',kind:'Oil painting',title:'A Portrait Full of Confidence',o
  imageNote:"A well-dressed young man in a wide black hat poses with one hand on his hip and looks straight out at us.",
  closing:"Review the calm, still faces of Renaissance portraits such as the Mona Lisa. What makes this sitter seem livelier and more confident?",
  closingRefs:[{link:"Mona Lisa",id:"RE-11"}],
+ origin:{points:[{"label": "Haarlem", "sub": "Dutch Republic", "lat": 52.3874, "lon": 4.6462}],map:"public/maps/BA-02.svg",text:"Frans Hals painted this portrait in Haarlem, in the Dutch Republic, where he worked all his life. It is now in London."},
  sourceNums:[259],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Cavalier_soldier_Hals-1624x.jpg',author:'Frans Hals',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[1]=BA02;
 var BA03={id:'BA-03',kind:'Marble sculpture',title:'A Figure Caught in Action',object:'David',playable:true,
@@ -278,6 +291,7 @@ var BA03={id:'BA-03',kind:'Marble sculpture',title:'A Figure Caught in Action',o
  imageNote:"The young hero David twists back with his sling, about to hurl a stone at the giant Goliath, who is not shown.",
  closing:"Review Michelangelo’s David, who waits calmly before the fight. Why might Bernini choose the moment of action instead?",
  closingRefs:[{link:"Michelangelo’s David",id:"RE-23"}],
+ origin:{points:[{"label": "Rome", "sub": "for Cardinal Borghese", "lat": 41.9142, "lon": 12.4922}],map:"public/maps/BA-03.svg",text:"Bernini carved David in Rome for Cardinal Scipione Borghese, for the villa where it still stands, now the Galleria Borghese."},
  sourceNums:[260,261],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Bernini%27s_David.jpg',author:'photographer not identified; source: galleriaborghese.it',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}};
 window.DECKS[3].cards[2]=BA03;
 var BA04={id:'BA-04',kind:'Oil painting',title:'The Artist at Work',object:'Self-Portrait',playable:true,
@@ -289,6 +303,7 @@ var BA04={id:'BA-04',kind:'Oil painting',title:'The Artist at Work',object:'Self
  backward:{scale:{measurement:'Height: 74.6 cm / 29.4 in. Width: 65 cm / 25.6 in.',setting:'The painting is in the National Gallery of Art in Washington, D.C.'},material:{text:'Leyster painted the self-portrait in oil on canvas.'},detailCaption:'Technique detail: the laughing musician.',synthesis:{subhead:'The artist at work',title:'A Painter Introduces Herself',text:['Around 1630, Judith Leyster painted herself turning toward us with a brush in her hand. She presents herself at work, smiling beside a painting of a violin player.','Leyster was a professional artist in the Dutch Republic, where relatively few women worked as professional painters. The musician displays her skill at depicting lively expression, while the palette and brushes show the tools of her trade.']}},
  imageNote:"A woman painter turns from her easel to look at us, brush in hand, beside her painting of a laughing violinist.",
  closing:"Why might a painter show herself turned away from her work to meet our eyes, instead of bent quietly over the easel?",
+ origin:{points:[{"label": "Haarlem", "sub": "Dutch Republic", "lat": 52.3874, "lon": 4.6462}],map:"public/maps/BA-04.svg",text:"Judith Leyster painted this self-portrait in Haarlem, in the Dutch Republic, where she worked. It is now in Washington, D.C."},
  sourceNums:[262],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Self-portrait_by_Judith_Leyster.jpg',author:'Judith Leyster',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels wide.'}};
 window.DECKS[3].cards[3]=BA04;
 var BA05={id:'BA-05',kind:'Oil painting',title:'A Windmill Under a Vast Sky',object:'The Windmill at Wijk bij Duurstede',playable:true,
@@ -300,6 +315,7 @@ var BA05={id:'BA-05',kind:'Oil painting',title:'A Windmill Under a Vast Sky',obj
  backward:{scale:{measurement:'Height: 83 cm / 32.7 in. Width: 101 cm / 39.8 in.',setting:'The painting is in the Rijksmuseum in Amsterdam.'},material:{text:'Ruisdael painted the landscape in oil on canvas.'},detailCaption:'Detail: the sailboat and shoreline along the river.',synthesis:{subhead:'A Dutch landscape',title:'A Windmill, Water and Sky',text:['Jacob van Ruisdael painted this view of Wijk bij Duurstede around 1668–1670. The windmill rises above the low shoreline as clouds sweep across the sky and a sailboat moves on the River Lek.','Art historians often study buildings and cityscapes in the background as clues to the place a painting depicts. Here, the distant buildings help identify Wijk bij Duurstede. Ruisdael arranged land, water and sky around the windmill. Compare the small figures and boat with the mill and the expanse of clouds: how does their scale shape your sense of the scene?']}},
  imageNote:"A tall windmill stands at the edge of a wide river under a huge, cloudy sky, with a sailboat nearby.",
  closing:"Ruisdael gives most of the canvas to sky. How does placing the horizon so low change the way the windmill looks to you?",
+ origin:{points:[{"label": "Amsterdam", "sub": "where Ruisdael painted", "lat": 52.3676, "lon": 4.9041, "side": "left"}, {"label": "Wijk bij Duurstede", "sub": "the view shown", "lat": 51.9747, "lon": 5.341, "side": "right"}],map:"public/maps/BA-05.svg",text:"Ruisdael painted this view in Amsterdam, where he lived. It shows the town of Wijk bij Duurstede, on a river about 60 km to the southeast."},
  sourceNums:[263],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:The_Windmill_at_Wijk_bij_Duurstede_1670_Ruisdael.jpg',author:'Jacob van Ruisdael',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels wide.'}};
 window.DECKS[3].cards[4]=BA05;
 var BA06={id:'BA-06',kind:'Architecture',title:'A Monumental Entrance',object:'Façade of St. Peter’s Basilica',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Façade of St. Peter’s Basilica',date:'1607–1614 C.E.',location:'Vatican City',artist:'Carlo Maderno',headline:'Look closely at the façade',
@@ -312,6 +328,7 @@ var BA06={id:'BA-06',kind:'Architecture',title:'A Monumental Entrance',object:'F
  imageNote:"The wide stone front of St. Peter’s Basilica, which faces St. Peter’s Square in Vatican City.",
  closing:"Review the calm, even arches of Brunelleschi’s hospital in Florence. How does Maderno’s façade make a different first impression on someone arriving?",
  closingRefs:[{link:"Brunelleschi’s hospital",id:"RE-03"}],
+ origin:{points:[{"label": "Rome", "sub": "Saint Peter’s Basilica, Vatican", "lat": 41.9022, "lon": 12.4539}],map:"public/maps/BA-06.svg",text:"Carlo Maderno built this façade for Saint Peter’s Basilica in the Vatican, in Rome, where it still stands."},
  sourceNums:[264],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Vatican_City_(VA),_Petersdom_--_2013_--_4352.jpg',author:'Dietmar Rabich',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels wide.'}};
 window.DECKS[3].cards[5]=BA06;
 var BA07={id:'BA-07',kind:'Oil painting',title:'Flowers in the Light',object:'Still-Life with Flowers',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Still-Life with Flowers',date:'date unknown',location:'Hallwyl Museum, Stockholm',artist:'Rachel Ruysch',headline:'Look closely at the flowers',
@@ -321,6 +338,7 @@ var BA07={id:'BA-07',kind:'Oil painting',title:'Flowers in the Light',object:'St
  backward:{scale:{measurement:'Height: 75 cm / 29.5 in. Width: 58.5 cm / 23 in.',setting:'The painting is in the Hallwyl Museum, Stockholm.'},material:{text:'Ruysch painted the still life in oil on canvas.'},detailCaption:'Detail: flowers and leaves against the dark background.',synthesis:{subhead:'Flowers in the light',title:'A Bouquet Emerging from Darkness',text:['Rachel Ruysch built a lively still life from flowers, leaves and stems against a dark background. Her close attention to shape and texture invites us to look at each bloom as well as the arrangement as a whole.','The light appears to come from one direction, catching petals and leaves while their other sides fall into shadow. This contrast gives the flowers a sense of volume and helps them stand out from the darkness.']}},
  imageNote:"A crowded bouquet of garden flowers, leaves and curling stems, painted close up.",
  closing:"Why might a painter set bright flowers against darkness instead of a room or a garden? Think about where your eye goes first.",
+ origin:{points:[{"label": "Amsterdam", "sub": "where Ruysch worked", "lat": 52.3676, "lon": 4.9041}],map:"public/maps/BA-07.svg",text:"Rachel Ruysch worked in Amsterdam for most of her long career. Because this painting is undated, where she painted it is not certain. It is now in Stockholm."},
  sourceNums:[265],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Rachel_Ruysch_-_Still-Life_with_Flowers_-_Google_Art_Project.jpg',author:'Rachel Ruysch',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[6]=BA07;
 var BA08={id:'BA-08',kind:'Oil painting',title:'A Story Beyond the Kitchen',object:'Christ in the House of Martha and Mary',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Christ in the House of Martha and Mary',date:'probably 1618 C.E.',location:'National Gallery, London',artist:'Diego Velázquez',headline:'Look closely at the painting',
@@ -330,6 +348,7 @@ var BA08={id:'BA-08',kind:'Oil painting',title:'A Story Beyond the Kitchen',obje
  backward:{scale:{measurement:'Height: 60 cm / 23.6 in. Width: 103.5 cm / 40.7 in.',setting:'The painting is in the National Gallery, London.'},material:{text:'Velázquez painted the work in oil on canvas.'},detailCaption:'Detail: the two women in the kitchen.',detail2Caption:'Detail: fish on the kitchen table.',synthesis:{subhead:'A kitchen and a biblical story',title:'Two Scenes, One Painting',text:['Velázquez painted this kitchen scene early in his career in Seville. The women and the carefully observed food and utensils belong to a type of Spanish painting called a bodegón.','In the smaller scene at the back, Jesus visits the sisters Martha and Mary. Velázquez brings the ancient biblical story together with a kitchen familiar to people of his own time. This mixing of different times can be called anachronism. The background scene has been interpreted as a view through an opening, a mirror, or a painting on the wall. How it relates to the women in the kitchen remains open to interpretation.']}},
  imageNote:"Two women prepare food in a kitchen. In a smaller scene behind them, Jesus visits the sisters Martha and Mary.",
  closing:"Velázquez puts a Bible story in the background and an everyday kitchen in front. Why might a painter turn the usual order around?",
+ origin:{points:[{"label": "Seville", "sub": "southern Spain", "lat": 37.3891, "lon": -5.9845}],map:"public/maps/BA-08.svg",text:"Velázquez painted this kitchen scene early in his career in Seville, in southern Spain. It is now in London."},
  sourceNums:[301],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_008.jpg',author:'Diego Velázquez',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized.'}};
 window.DECKS[3].cards[7]=BA08;
 var BA09={id:'BA-09',kind:'Marble sculpture',title:'A Quiet Image of a Martyr',object:'Saint Cecilia',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Saint Cecilia',date:'1600 C.E.',location:'Santa Cecilia in Trastevere, Rome',artist:'Stefano Maderno',headline:'Look closely at the sculpture',
@@ -339,6 +358,7 @@ var BA09={id:'BA-09',kind:'Marble sculpture',title:'A Quiet Image of a Martyr',o
  backward:{scale:{measurement:'A marble figure at the high altar.',setting:'The sculpture is in Santa Cecilia in Trastevere, Rome.'},material:{text:'Maderno carved the figure in marble.'},detailCaption:'Detail: the hands and folds of marble drapery.',synthesis:{subhead:'A martyr remembered',title:'A Figure Remembered in Stone',text:['Stefano Maderno carved Saint Cecilia for the church of Santa Cecilia in Trastevere, where the early Christian martyr was honored. In 1599, people opened a tomb beneath the church and reported finding a remarkably preserved body believed to be Cecilia’s. Cardinal Paolo Emilio Sfondrato commissioned the sculpture soon afterward.','Maderno shows the saint lying on her side, her face turned away and her hands extended. The folds of her clothing and the quiet pose give the marble figure a natural presence, inviting close attention rather than showing a dramatic struggle.']}},
  imageNote:"The body of an early Christian martyr, Saint Cecilia, lies on her side in white marble, as if at rest.",
  closing:"Think back to the stiff, front-facing saints of the Early Medieval deck. Why might Maderno show this martyr lying still, as if found just as she was?",
+ origin:{points:[{"label": "Rome", "sub": "Santa Cecilia in Trastevere", "lat": 41.8875, "lon": 12.4757}],map:"public/maps/BA-09.svg",text:"Stefano Maderno carved this statue for the church of Santa Cecilia in Trastevere, in Rome, where it remains."},
  sourceNums:[267,268],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Stefano_Maderno_-_Martyrdom_of_Saint_Cecilia_-_Church_of_St._Cecilia_-_Rome.jpg',author:'Jacek Durski',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels wide.'}};
 window.DECKS[3].cards[8]=BA09;
 var BA10={id:'BA-10',kind:'Oil painting',title:'A King in the Countryside',object:'Charles I at the Hunt',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Charles I at the Hunt',date:'about 1635 C.E.',location:'Musée du Louvre, Paris',artist:'Anthony van Dyck',headline:'Look closely at the portrait',
@@ -348,6 +368,7 @@ var BA10={id:'BA-10',kind:'Oil painting',title:'A King in the Countryside',objec
  backward:{scale:{measurement:'Height: 266 cm / 104.7 in. Width: 207 cm / 81.5 in.',setting:'The portrait is in the Musée du Louvre, Paris.'},material:{text:'Van Dyck painted this portrait in oil on canvas.'},detailCaption:'Detail: the attendants, whose identities are not securely known.',detail2Caption:'Detail: the softly rendered distant landscape.',synthesis:{subhead:'A royal portrait',title:'A King at Ease?',text:['Anthony van Dyck painted King Charles I outdoors in riding clothes, accompanied by a horse and two attendants. The dark tree and foliage frame the scene as a repoussoir. Although he wears no crown, the king’s confident stance and fine clothing present him as a person of rank. The attendants have not been securely identified.','The distant landscape becomes paler and softer than the foreground. This effect, called atmospheric perspective, suggests distance and recalls the hazy landscapes Leonardo da Vinci painted.']}},
  imageNote:"King Charles I of England stands outdoors in riding clothes, with his horse and two attendants behind him.",
  closing:"Charles wears no crown. How does Van Dyck still show that this man is a king? Point to the choices in his pose and setting.",
+ origin:{points:[{"label": "London", "sub": "court of Charles I", "lat": 51.5072, "lon": -0.1276}],map:"public/maps/BA-10.svg",text:"Van Dyck painted this portrait in England, where he was court painter to King Charles I. It is now in the Louvre in Paris."},
  sourceNums:[269,270,271],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Van_Dyck_Charles_I_1635.jpg',author:'Anthony van Dyck',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}};
 window.DECKS[3].cards[9]=BA10;
 var BA11={id:'BA-11',kind:'Oil painting',title:'A Sudden Light',object:'The Conversion of Saint Paul',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Conversion of Saint Paul',date:'about 1601 C.E.',location:'Santa Maria del Popolo, Rome',artist:'Caravaggio',headline:'Look closely at the painting',
@@ -358,6 +379,7 @@ var BA11={id:'BA-11',kind:'Oil painting',title:'A Sudden Light',object:'The Conv
  imageNote:"Saul has been thrown from his horse onto the ground, arms raised, while a groom steadies the horse above him.",
  closing:"Review the clear, even daylight in Raphael’s School of Athens. Why might Caravaggio bury most of this scene in darkness?",
  closingRefs:[{link:"Raphael’s School of Athens",id:"RE-10"}],
+ origin:{points:[{"label": "Rome", "sub": "Santa Maria del Popolo", "lat": 41.9115, "lon": 12.4764}],map:"public/maps/BA-11.svg",text:"Caravaggio painted this canvas for the Cerasi Chapel in the church of Santa Maria del Popolo in Rome, where it remains."},
  sourceNums:[272,273],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Caravaggio-The_Conversion_on_the_Way_to_Damascus.jpg',author:'Caravaggio',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[10]=BA11;
 var BA12={id:'BA-12',kind:'Oil painting',title:'The King in Full Splendor',object:'Portrait of Louis XIV',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Portrait of Louis XIV',date:'1701 C.E.',location:'Musée du Louvre, Paris',artist:'Hyacinthe Rigaud',headline:'Look closely at the portrait',
@@ -368,6 +390,7 @@ var BA12={id:'BA-12',kind:'Oil painting',title:'The King in Full Splendor',objec
  imageNote:"King Louis XIV of France stands in his coronation robes, surrounded by the signs of royal power.",
  closing:"Review Van Dyck’s Charles I, painted outdoors with no crown. Why might Louis XIV want such a different kind of portrait?",
  closingRefs:[{link:"Van Dyck’s Charles I",id:"BA-10"}],
+ origin:{points:[{"label": "Paris", "sub": "French royal court", "lat": 48.8566, "lon": 2.3522}],map:"public/maps/BA-12.svg",text:"Hyacinthe Rigaud, who worked in Paris, painted this portrait of Louis XIV for the French royal court. It is now in the Louvre."},
  sourceNums:[274],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg',author:'Hyacinthe Rigaud',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[11]=BA12;
 var BA13={id:'BA-13',kind:'Oil painting',title:'Raising the Cross',object:'The Elevation of the Cross',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Elevation of the Cross',date:'1610–1611 C.E.',location:'Cathedral of Our Lady, Antwerp',artist:'Peter Paul Rubens',headline:'Look closely at the altarpiece',
@@ -377,6 +400,7 @@ var BA13={id:'BA-13',kind:'Oil painting',title:'Raising the Cross',object:'The E
  backward:{scale:{measurement:'A large three-panel altarpiece.',setting:'The work is now in the Cathedral of Our Lady, Antwerp.'},material:{text:'Rubens painted the triptych in oil on wood panels.'},detailCaption:'Detail: a woman and child in the left panel.',detail2Caption:'Detail: Christ and the figures raising the cross.',synthesis:{subhead:'A scene in motion',title:'A Dramatic Altarpiece',text:['Peter Paul Rubens painted this large altarpiece around 1610–1611 for Antwerp’s church of St. Walburga. It is now in the Cathedral of Our Lady. The work is a triptych: three panels unfold one scene across a broad surface.','In the center, men strain together to raise the cross bearing Christ. Its strong diagonal and their twisting bodies create a sense of movement and effort. In the side panels, mourners and soldiers respond to the event, drawing the viewer into its physical and emotional drama.']}},
  imageNote:"Men strain to lift the cross with Christ’s body on it, while mourners watch from the left panel and soldiers from the right.",
  closing:"Why might Rubens catch the cross halfway up, at its hardest moment, instead of standing upright and still?",
+ origin:{points:[{"label": "Antwerp", "sub": "Saint Walburga’s church", "lat": 51.2226, "lon": 4.3997}],map:"public/maps/BA-13.svg",text:"Rubens painted this altarpiece in Antwerp for the church of Saint Walburga. It is now in Antwerp’s Cathedral of Our Lady."},
  sourceNums:[275],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Rubens_-_The_Raising_of_the_Cross.jpg',author:'Peter Paul Rubens',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}};
 window.DECKS[3].cards[12]=BA13;
 var BA14={id:'BA-14',kind:'Fountain',title:'Four Rivers in Stone and Water',object:'Fountain of the Four Rivers',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Fountain of the Four Rivers',date:'completed 1651 C.E.',location:'Piazza Navona, Rome',artist:'Gian Lorenzo Bernini and collaborators',headline:'Look closely at the fountain',
@@ -386,6 +410,7 @@ var BA14={id:'BA-14',kind:'Fountain',title:'Four Rivers in Stone and Water',obje
  backward:{scale:{measurement:'A monumental public fountain in a city square.',setting:'The fountain stands in Piazza Navona, Rome.'},material:{text:'The fountain combines marble figures, travertine, a granite obelisk and flowing water.'},detailCaption:'Detail: the Ganges, carved by Claude Poussin.',detail2Caption:'Detail: the Río de la Plata, carved by Francesco Baratta.',synthesis:{subhead:'A fountain in the city',title:'Four Rivers in Piazza Navona',text:['Gian Lorenzo Bernini designed this fountain for Piazza Navona under Pope Innocent X; it was completed in 1651. A rocky structure supports an ancient obelisk while water flows around sculpted figures and animals.','Four monumental figures personify the Danube, Ganges, Nile and Río de la Plata, representing Europe, Asia, Africa and the Americas in the fountain’s design. Collaborating sculptors carved the river figures. The details show the Ganges and the Río de la Plata from closer viewpoints.']}},
  imageNote:"A large fountain in a Roman square, with stone figures on a rocky base that holds up a tall ancient obelisk.",
  closing:"Bernini combined carved figures, rough rock and real moving water in one work. Why might a sculptor want real water to be part of the sculpture?",
+ origin:{points:[{"label": "Rome", "sub": "Piazza Navona", "lat": 41.8992, "lon": 12.4731}],map:"public/maps/BA-14.svg",text:"Bernini designed the fountain for Piazza Navona in Rome, where it still stands."},
  sourceNums:[276],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Fontana_dei_Quattro_Fiumi_2019_02.jpg',author:'Nicholas Gemini',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels wide.'}};
 window.DECKS[3].cards[13]=BA14;
 var BA15={id:'BA-15',kind:'Oil painting',title:'A Moment by Lamplight',object:'The Magdalen with the Smoking Flame',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Magdalen with the Smoking Flame',date:'about 1635–1637 C.E.',location:'Los Angeles County Museum of Art',artist:'Georges de La Tour',headline:'Look closely at the painting',
@@ -396,6 +421,7 @@ var BA15={id:'BA-15',kind:'Oil painting',title:'A Moment by Lamplight',object:'T
  imageNote:"Mary Magdalene, a follower of Jesus in the Bible, sits alone by a small lamp at night, her chin resting on her hand.",
  closing:"Review Caravaggio’s Conversion of Saint Paul, full of sudden action. Why might La Tour use one small, steady flame for this quiet scene instead?",
  closingRefs:[{link:"Caravaggio’s Conversion of Saint Paul",id:"BA-11"}],
+ origin:{points:[{"label": "Lunéville", "sub": "Duchy of Lorraine", "lat": 48.5894, "lon": 6.4964}],map:"public/maps/BA-15.svg",text:"Georges de La Tour worked in Lunéville, in the Duchy of Lorraine, in today’s eastern France. This painting is now in Los Angeles."},
  sourceNums:[277,278],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_The_Magdalen_with_the_Smoking_Flame_-_Google_Art_Project.jpg',author:'Georges de La Tour',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[14]=BA15;
 var BA16={id:'BA-16',kind:'Oil painting',title:'Mary in a Heavenly Light',object:'The Immaculate Conception, La Niña',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Immaculate Conception, La Niña',date:'about 1668–1669 C.E.',location:'Museum of Fine Arts of Seville',artist:'Bartolomé Esteban Murillo',headline:'Look closely at the painting',
@@ -405,6 +431,7 @@ var BA16={id:'BA-16',kind:'Oil painting',title:'Mary in a Heavenly Light',object
  backward:{scale:{measurement:'A large oil painting.',setting:'The painting is in the Museum of Fine Arts of Seville.'},material:{text:'Murillo painted the image in oil on canvas.'},detailCaption:'Detail: angels gathered beneath Mary.',synthesis:{subhead:'A heavenly vision',title:'Mary Surrounded by Light',text:['Bartolomé Esteban Murillo painted many images of the Immaculate Conception, a subject especially important in seventeenth-century Spain. The Catholic belief concerns Mary’s own conception, holding that she was free from original sin.','Here Mary looks upward with her hands crossed over her chest, surrounded by warm light, clouds and small angels. A crescent moon curves beneath her. The detail shows the angels gathered below her.']}},
  imageNote:"Mary, shown as a young girl, floats among clouds with her hands crossed, looking upward, as small angels gather below.",
  closing:"Murillo shows Mary floating with no ground, building or landscape around her. Why might a painter leave out every sign of the earthly world here?",
+ origin:{points:[{"label": "Seville", "sub": "southern Spain", "lat": 37.3891, "lon": -5.9845}],map:"public/maps/BA-16.svg",text:"Murillo painted this Immaculate Conception in Seville, in southern Spain, where it remains, in the city’s Museum of Fine Arts."},
  sourceNums:[279],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Inmaculada_Concepci%C3%B3n,_la_Ni%C3%B1a_(Bartolom%C3%A9_Esteban_Murillo).jpg',author:'José Luis Filpo Cabana',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[15]=BA16;
 var BA17={id:'BA-17',kind:'Architecture',title:'A Cathedral Rebuilt',object:'St. Paul’s Cathedral',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'St. Paul’s Cathedral',date:'1675–1711 C.E.',location:'London, England',artist:'Sir Christopher Wren',headline:'Look closely at the cathedral',
@@ -415,6 +442,7 @@ var BA17={id:'BA-17',kind:'Architecture',title:'A Cathedral Rebuilt',object:'St.
  imageNote:"The curved south porch of St. Paul’s Cathedral in London, with the great dome rising behind it.",
  closing:"Review Bramante’s round Tempietto in Rome. What does Wren’s curved porch borrow from it, and what does it add?",
  closingRefs:[{link:"Bramante’s round Tempietto",id:"RE-07"}],
+ origin:{points:[{"label": "London", "sub": "City of London", "lat": 51.5138, "lon": -0.0984}],map:"public/maps/BA-17.svg",text:"Wren’s cathedral was built in the City of London between 1675 and 1711, where it still stands."},
  sourceNums:[280],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:London_-_Cannon_Street_-_St_Paul%27s_Cathedral_1697_by_Sir_Christopher_Wren_-_Panorama_View_02.jpg',author:'Txllxt TxllxT',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels wide.'}};
 window.DECKS[3].cards[16]=BA17;
 var BA18={id:'BA-18',kind:'Oil painting',title:'Painting Takes a Human Form',object:'Self-Portrait as the Allegory of Painting (La Pittura)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Self-Portrait as the Allegory of Painting (La Pittura)',date:'about 1638–1639 C.E.',location:'Royal Collection',artist:'Artemisia Gentileschi',headline:'Look closely at the painting',
@@ -424,6 +452,7 @@ var BA18={id:'BA-18',kind:'Oil painting',title:'Painting Takes a Human Form',obj
  backward:{scale:{measurement:'An oil painting in the Royal Collection.',setting:'The painting belongs to the Royal Collection.'},material:{text:'Gentileschi painted the self-portrait in oil on canvas.'},detailCaption:'Detail: the green sleeve and its sharply defined folds.',synthesis:{subhead:'The artist at work',title:'An Artist Becomes Painting',text:['Artemisia Gentileschi painted herself at work as La Pittura, the personification of Painting. Her brush, palette and gold chain connect the living artist with an idea often represented as a woman.','In the detail, the green sleeve catches light along sharp, angular folds, giving the fabric a crisp, almost stiff appearance. Compare it with the softer, flowing drapery in some Renaissance works you have studied: artists in both periods made varied choices about how cloth could shape a figure.']}},
  imageNote:"The artist Artemisia Gentileschi leans toward her canvas, brush raised, painting herself as the figure of Painting.",
  closing:"Most allegories of Painting show an imagined woman. Why might Gentileschi put her own working body in that role?",
+ origin:{points:[{"label": "London", "sub": "court of Charles I", "lat": 51.5072, "lon": -0.1276}],map:"public/maps/BA-18.svg",text:"Artemisia Gentileschi painted this self-portrait during her stay in London, at the court of King Charles I. It is still in the British Royal Collection."},
  sourceNums:[281],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_(Rome_1593-Naples_1652)_-_Self-Portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_RCIN_405551_-_Royal_Collection.jpg',author:'Artemisia Gentileschi',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[17]=BA18;
 var BA19={id:'BA-19',kind:'Gilded bronze',title:'A Canopy Above the Altar',object:'Baldacchino',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Baldacchino',date:'1624–1635 C.E.',location:'St. Peter’s Basilica, Vatican City',artist:'Gian Lorenzo Bernini and collaborators',headline:'Look closely at the baldacchino',
@@ -433,6 +462,7 @@ clues:[{id:"columns",label:"The four columns",def:"Think back to the straight co
 backward:{scale:{measurement:'Almost 29 meters (about 95 feet) tall.',setting:'St. Peter’s Basilica, Vatican City.'},material:{text:'The baldacchino is made of gilded bronze.'},detailCaption:'Detail: a winged figure on the canopy.',detail2Caption:'Detail: the decorated underside of the canopy.',synthesis:{subhead:'A monumental canopy',title:'A Canopy in Bronze',text:['Gian Lorenzo Bernini designed this monumental baldacchino for Pope Urban VIII to mark the high altar of St. Peter’s Basilica, above the traditional site of Saint Peter’s tomb. Made with collaborators between 1624 and 1635, it rises almost 29 meters—about 95 feet.','Four spiraling bronze columns support a canopy whose hanging edges resemble fabric, even though they are cast in metal. The twisted columns recall earlier marble columns once placed around Peter’s tomb. Gilded details and figures catch the light within the immense church. At the top, a cross crowns an orb representing the world, a symbol of the reach of Christianity throughout the world.']}},
 imageNote:"A giant bronze canopy stands over the main altar inside St. Peter’s Basilica, held up by four columns.",
  closing:"Why might Bernini make a bronze canopy so tall and twisting, inside an already vast church, to mark one altar?",
+ origin:{points:[{"label": "Rome", "sub": "Saint Peter’s Basilica, Vatican", "lat": 41.9022, "lon": 12.4539}],map:"public/maps/BA-19.svg",text:"Bernini made the bronze canopy for the high altar of Saint Peter’s Basilica, in Rome, where it stands."},
  sourceNums:[282],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Baldaquin_Bernin_Saint-Pierre_Vatican.jpg',author:'Jebulon',license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',changes:'Resized.'}};
 window.DECKS[3].cards[18]=BA19;
 var BA20={id:'BA-20',kind:'Oil painting',title:'A Company on the Move',object:'The Night Watch',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Night Watch',date:'1642 C.E.',location:'Rijksmuseum, Amsterdam',artist:'Rembrandt van Rijn',headline:'Look closely at the painting',
@@ -442,6 +472,7 @@ clues:[{id:"hand",label:"The captain’s outstretched hand",def:"The hand of the
 backward:{scale:{measurement:'A monumental group portrait.',setting:'Rijksmuseum, Amsterdam.'},material:{text:'Rembrandt painted the work in oil on canvas.'},detailCaption:'Detail: the lieutenant’s costume and the captain’s gesture.',detail2Caption:'Detail: the illuminated girl and the chicken at her waist.',synthesis:{subhead:'A civic guard in action',title:'A Group Portrait in Motion',text:['Rembrandt painted this group portrait for an Amsterdam civic guard hall. Captain Frans Banninck Cocq, dressed in black with a red sash, gestures as he directs Lieutenant Willem van Ruytenburch to lead the company forward.','Rather than arranging the guardsmen in a still row, Rembrandt shows them gathering and moving. Light picks out the captain’s hand, the lieutenant’s pale costume, and a young girl in the background. The girl served as the company’s symbolic mascot; the chicken’s claws at her waist refer to the guardsmen’s emblem. Throughout the painting, Rembrandt employed a painting technique called impasto, building up paint to create texture and catch light.']}},
 imageNote:"A company of Amsterdam city guards gathers to march out, led by their captain in black and his lieutenant in pale clothing.",
  closing:"Think back to the calm, balanced groups in Renaissance paintings. Why might Rembrandt show a group portrait as a crowd in motion instead of a neat row?",
+ origin:{points:[{"label": "Amsterdam", "sub": "civic guard hall", "lat": 52.368, "lon": 4.8975}],map:"public/maps/BA-20.svg",text:"Rembrandt painted this group portrait for the hall of a civic guard company in Amsterdam. It is still in Amsterdam, in the Rijksmuseum."},
  sourceNums:[283,284],credit:{word:'Image',url:'https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg',author:'Rembrandt van Rijn; Rijksmuseum',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized.'}};
 window.DECKS[3].cards[19]=BA20;
 var BA21={id:'BA-21',kind:'Architecture',title:'A Baroque Abbey',object:'Melk Abbey',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Melk Abbey',date:'begun 1702 C.E.',location:'Melk, Austria',artist:'Jakob Prandtauer and collaborators',headline:'Look closely at the abbey',
@@ -452,6 +483,7 @@ backward:{scale:{measurement:'A monumental monastery complex.',setting:'Melk, Au
 imageNote:"A courtyard front of Melk Abbey, a monastery high above the Danube River in Austria.",
  closing:"Review the plain, even front of Brunelleschi’s hospital. How does Melk’s façade use repeated parts to feel grander?",
  closingRefs:[{link:"Brunelleschi’s hospital",id:"RE-03"}],
+ origin:{points:[{"label": "Melk", "sub": "on the Danube, Austria", "lat": 48.2276, "lon": 15.3304}],map:"public/maps/BA-21.svg",text:"The abbey was rebuilt from 1702 on a rock above the Danube at Melk, in Austria, where it still stands."},
  sourceNums:[285],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:20231227.Stift_Melk.-027.jpg',author:'Bybbisch94',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',changes:'Resized.'}};
 window.DECKS[3].cards[20]=BA21;
 var BA22={id:'BA-22',kind:'Ceiling fresco',title:'A Ceiling Opens to the Heavens',object:'The Triumph of Divine Providence',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Triumph of Divine Providence',date:'1632–1639 C.E.',location:'Palazzo Barberini, Rome',artist:'Pietro da Cortona',headline:'Look closely at the ceiling',
@@ -461,6 +493,7 @@ clues:[{id:"bees",label:"The three bees",def:"The three large bees inside a wrea
 backward:{scale:{measurement:'A monumental ceiling fresco.',setting:'Palazzo Barberini, Rome.'},material:{text:'Painted as a fresco on the ceiling.'},detailCaption:'Detail: Divine Providence and surrounding figures.',detail2Caption:'Detail 2: the same supplied view of Divine Providence.',synthesis:{subhead:'Power on the ceiling',title:'An Open Sky Above the Palace',text:['Pietro da Cortona painted this vast ceiling for the great hall of Palazzo Barberini in Rome. Completed in 1639, it celebrates Divine Providence and the power of the Barberini family, whose members included Pope Urban VIII.','The three bees are the Barberini family emblem. Figures, clouds and painted architecture appear to extend beyond the ceiling, creating an illusion of open space. The detail brings the central figure of Divine Providence and the surrounding figures closer to view.']}},
 imageNote:"Looking straight up at a palace ceiling in Rome, where figures and clouds seem to float in an open sky above the room.",
  closing:"Why might a powerful family want visitors to look up and feel that the ceiling had opened to the sky?",
+ origin:{points:[{"label": "Rome", "sub": "Palazzo Barberini", "lat": 41.9035, "lon": 12.4904}],map:"public/maps/BA-22.svg",text:"Pietro da Cortona painted this ceiling in the great hall of the Palazzo Barberini in Rome, where it remains."},
  sourceNums:[286,287],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Palazzo_Barberini_(Rome),_pietro_da_cortona_ceiling.JPG',author:'Sailko',license:'CC BY 2.5',licenseUrl:'https://creativecommons.org/licenses/by/2.5/',changes:'Resized.'}};
 window.DECKS[3].cards[21]=BA22;
 var BA23={id:'BA-23',kind:'Architecture',title:'A Hall of Reflections',object:'Hall of Mirrors',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Hall of Mirrors',date:'1678–1684 C.E.',location:'Palace of Versailles, France',artist:'Jules Hardouin-Mansart, architect; Charles Le Brun, ceiling decoration',headline:'Look closely at the hall',
@@ -471,6 +504,7 @@ backward:{scale:{measurement:'A gallery approximately 73 meters long.',setting:'
 imageNote:"A long, glittering hall in the Palace of Versailles, with mirrors on one wall facing tall windows on the other.",
  closing:"Review Sainte-Chapelle, where walls turned into colored glass. What does this hall use mirrors and light to celebrate instead?",
  closingRefs:[{link:"Sainte-Chapelle",id:"LM-09"}],
+ origin:{points:[{"label": "Versailles", "sub": "near Paris", "lat": 48.8049, "lon": 2.1204}],map:"public/maps/BA-23.svg",text:"The Hall of Mirrors was built for Louis XIV in the palace at Versailles, near Paris, where it still stands."},
  sourceNums:[288],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg',author:'Myrabella / Wikimedia Commons',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',changes:'Resized; original retouched for lens distortion and removal of two people.'}};
 window.DECKS[3].cards[22]=BA23;
 var BA24={id:'BA-24',kind:'Oil painting',title:'A Journey to the Island of Love',object:'Pilgrimage to the Isle of Cythera',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Pilgrimage to the Isle of Cythera',date:'1717 C.E.',location:'Musée du Louvre, Paris',artist:'Jean-Antoine Watteau',headline:'Look closely at the painting',
@@ -481,6 +515,7 @@ backward:{scale:{measurement:'An oil painting in the Louvre.',setting:'Musée du
 imageNote:"Elegantly dressed couples gather on a hillside by the water, on a journey to Cythera, an island of love.",
  closing:"Review Rubens’s straining men raising the cross. Why might Watteau’s scene feel so different in mood, weight and color?",
  closingRefs:[{link:"Rubens’s straining men raising the cross",id:"BA-13"}],
+ origin:{points:[{"label": "Paris", "sub": "French Royal Academy", "lat": 48.8566, "lon": 2.3522}],map:"public/maps/BA-24.svg",text:"Watteau painted this picture in Paris for the French Royal Academy. It is now in the Louvre, also in Paris."},
  sourceNums:[289,290],credit:{word:'Image',url:'https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg',author:'Jean-Antoine Watteau; C2RMF',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized; source image retouched.'}};
 window.DECKS[3].cards[23]=BA24;
 var BA25={id:'BA-25',kind:'Oil painting',title:'A Moment at Breakfast',object:'The Breakfast (Le Déjeuner)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Breakfast (Le Déjeuner)',date:'1739 C.E.',location:'Musée du Louvre, Paris',artist:'François Boucher',headline:'Look closely at the painting',
@@ -491,6 +526,7 @@ backward:{scale:{measurement:'An oil painting in the Louvre.',setting:'Musée du
 imageNote:"A household shares breakfast in a fashionable room, where a standing figure serves coffee and a child plays with a doll.",
  closing:"Review Vermeer’s milkmaid in her plain kitchen. What does Boucher’s breakfast room tell you about who these people are and how they wanted to live?",
  closingRefs:[{link:"Vermeer’s milkmaid",id:"BA-01"}],
+ origin:{points:[{"label": "Paris", "sub": "", "lat": 48.8566, "lon": 2.3522}],map:"public/maps/BA-25.svg",text:"Boucher painted this scene in Paris in 1739. It is now in the Louvre, also in Paris."},
  sourceNums:[291,292],credit:{word:'Image',url:'https://commons.wikimedia.org/wiki/File:Painting_of_a_family_at_breakfast_by_Fran%C3%A7ois_Boucher.jpg',author:'François Boucher',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Cropped source image, resized.'}};
 window.DECKS[3].cards[24]=BA25;
 var BA26={id:'BA-26',kind:'Architecture and interior decoration',title:'A Room of Silver and Light',object:'Hall of Mirrors, Amalienburg',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Hall of Mirrors, Amalienburg',date:'1734–1739 C.E.',location:'Nymphenburg Park, Munich, Germany',artist:'François de Cuvilliés the Elder and collaborators',headline:'Look closely at the room',
@@ -501,6 +537,7 @@ backward:{scale:{measurement:'A circular room in a hunting lodge.',setting:'Nymp
 imageNote:"A round room in a small hunting lodge near Munich, lined with mirrors and covered in silver ornament on pale blue walls.",
  closing:"Review the Hall of Mirrors at Versailles. How does this small, round room create a lighter, more playful effect?",
  closingRefs:[{link:"Hall of Mirrors at Versailles",id:"BA-23"}],
+ origin:{points:[{"label": "Munich", "sub": "Nymphenburg Park", "lat": 48.1563, "lon": 11.4983}],map:"public/maps/BA-26.svg",text:"The lodge was built in Nymphenburg Park, at Munich in Bavaria, where it still stands."},
  sourceNums:[293,294],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Schlosspark_Nymphenburg_Amalienburg_(37254951744).jpg',author:'Fred Romero',license:'CC BY 2.0',licenseUrl:'https://creativecommons.org/licenses/by/2.0/',changes:'Resized.'}};
 window.DECKS[3].cards[25]=BA26;
 var BA27={id:'BA-27',kind:'Architecture',title:'A Church Built from a Vow',object:'Karlskirche (Church of St. Charles Borromeo)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Karlskirche (Church of St. Charles Borromeo)',date:'1716–1737 C.E.',location:'Vienna, Austria',artist:'Johann Bernhard Fischer von Erlach and Joseph Emanuel Fischer von Erlach',headline:'Look closely at the church',
@@ -510,6 +547,7 @@ clues:[{id:"columns",label:"The twin columns",def:"The two freestanding columns 
 backward:{scale:{measurement:'A monumental church in Vienna.',setting:'Vienna, Austria.'},material:{text:'A Baroque church with carved stone decoration.'},detailCaption:'Detail: a column with carved scenes and its lantern.',detail2Caption:'Detail 2: the same supplied view of the column.',synthesis:{subhead:'A vow after the plague',title:'A Church for Saint Charles',text:['During a plague in Vienna in 1713, Emperor Charles VI vowed to build a church dedicated to Saint Charles Borromeo if the epidemic ended. Johann Bernhard Fischer von Erlach designed Karlskirche; after his death, his son Joseph Emanuel continued the work. The church was consecrated in 1737.','The entrance combines a classical temple-like porch with a dome and two monumental columns. Spiraling bands of carved scenes on the columns tell stories from the life of Saint Charles Borromeo. The columns recall ancient Roman monuments such as Trajan’s Column.']}},
 imageNote:"A domed church in Vienna, with a temple-like porch at the center and two tall columns standing on either side.",
  closing:"Fischer von Erlach joined a temple porch, a dome and two giant columns in one front. Why might a church built from a vow combine so many different forms?",
+ origin:{points:[{"label": "Vienna", "sub": "Austria", "lat": 48.1982, "lon": 16.3718}],map:"public/maps/BA-27.svg",text:"The Karlskirche was built in Vienna between 1716 and 1737, where it still stands."},
  sourceNums:[295],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Karlskirche_(Vienna,_Austria).jpg',author:'Rizka',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized.'}};
 window.DECKS[3].cards[26]=BA27;
 var BA28={id:'BA-28',kind:'Sculpture',title:'A Vision in Marble',object:'Ecstasy of Saint Teresa',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Ecstasy of Saint Teresa',date:'1647–1652 C.E.',location:'Cornaro Chapel, Santa Maria della Vittoria, Rome',artist:'Gian Lorenzo Bernini',headline:'Look closely at the sculpture',
@@ -520,6 +558,7 @@ backward:{scale:{measurement:'A marble sculpture group in the Cornaro Chapel.',s
 imageNote:"Saint Teresa lies back on a cloud, eyes half-closed, as an angel stands over her holding an arrow, with golden rays above.",
  closing:"Review Maderno’s Saint Cecilia, lying perfectly still. Why might Bernini use light, rays and churning drapery to make this saint’s experience feel like a scene on a stage?",
  closingRefs:[{link:"Maderno’s Saint Cecilia",id:"BA-09"}],
+ origin:{points:[{"label": "Rome", "sub": "Santa Maria della Vittoria", "lat": 41.9047, "lon": 12.4945}],map:"public/maps/BA-28.svg",text:"Bernini made this sculpture for the Cornaro Chapel in the church of Santa Maria della Vittoria in Rome, where it remains."},
  sourceNums:[296,297],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Bernini_-_Santa_Teresa_em_extase.jpg',author:'Sailko',license:'CC BY 2.5',licenseUrl:'https://creativecommons.org/licenses/by/2.5/',changes:'Resized.'}};
 window.DECKS[3].cards[27]=BA28;
 var BA29={id:'BA-29',kind:'Architecture',title:'A Church That Curves',object:'San Carlo alle Quattro Fontane',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'San Carlo alle Quattro Fontane',date:'begun 1638 C.E.',location:'Rome, Italy',artist:'Francesco Borromini',headline:'Look closely at the church',
@@ -530,6 +569,7 @@ backward:{scale:{measurement:'A small church and adjoining convent.',setting:'Ro
 imageNote:"The front of a small church on a street corner in Rome, with columns and statues.",
  closing:"Review the flat, calm front of Brunelleschi’s hospital. Why might Borromini want a stone wall to look as if it moves?",
  closingRefs:[{link:"Brunelleschi’s hospital",id:"RE-03"}],
+ origin:{points:[{"label": "Rome", "sub": "near the Quirinal", "lat": 41.9015, "lon": 12.4901}],map:"public/maps/BA-29.svg",text:"Borromini designed this church for the Trinitarian order in Rome, where it still stands."},
  sourceNums:[298],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg',author:'Architas',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized.'}};
 window.DECKS[3].cards[28]=BA29;
 var BA30={id:'BA-30',kind:'Oil painting',title:'A Mystery in Arcadia',object:'Et in Arcadia Ego (The Arcadian Shepherds)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Et in Arcadia Ego (The Arcadian Shepherds)',date:'about 1638 C.E.',location:'Musée du Louvre, Paris',artist:'Nicolas Poussin',headline:'Look closely at the painting',
@@ -540,6 +580,7 @@ backward:{scale:{measurement:'An oil painting in the Louvre.',setting:'Musée du
 imageNote:"Three shepherds and a woman gather around a stone tomb in a peaceful countryside, studying the words carved on it.",
  closing:"Review Watteau’s carefree travelers to the island of love. Why might Poussin set a tomb in the middle of a peaceful, happy land?",
  closingRefs:[{link:"Watteau’s carefree travelers",id:"BA-24"}],
+ origin:{points:[{"label": "Rome", "sub": "where Poussin worked", "lat": 41.9028, "lon": 12.4964}],map:"public/maps/BA-30.svg",text:"Nicolas Poussin, a French painter who spent most of his career in Rome, painted this picture there. It is now in the Louvre in Paris."},
  sourceNums:[299,300],credit:{word:'Image',url:'https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg',author:'Nicolas Poussin',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized.'}};
 window.DECKS[3].cards[29]=BA30;
 var EM14={id:"EM-14",kind:"Ivory carving",title:"Looking Back to Rome",object:"Back cover of the Lorsch Gospels",playable:true,
@@ -559,6 +600,7 @@ var EM14={id:"EM-14",kind:"Ivory carving",title:"Looking Back to Rome",object:"B
  closing:"Why might carvers in Charlemagne\u2019s time copy the look of much older Roman ivories?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Heavy robe folds, plaques in a frame and figures under arches are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Aachen", "sub": "Charlemagne’s court", "lat": 50.7747, "lon": 6.0839}],map:"public/maps/EM-14.svg",text:"The ivory cover was carved about 810 C.E. by artists at Charlemagne’s court, probably at Aachen. It is now in Vatican City."},
  sourceNums:[24,25,27],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Ivory_back_cover_-_Codex_Aureus_of_Lorsch_(c._778-820)_Vatican_Library.jpg",author:"Carolingian court school (photograph from Bibliotheca Laureshamensis digital)",license:"Public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 var EM05={id:"EM-05",kind:"Icon painting",title:"Face to Face",object:"Saint Peter icon",playable:true,
@@ -578,6 +620,7 @@ var EM05={id:"EM-05",kind:"Icon painting",title:"Face to Face",object:"Saint Pet
  closing:"How does the painter make a flat panel feel like a living person who is looking back at you?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A gold nimbus, a direct stare and small round portraits are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Mount Sinai", "sub": "Saint Catherine’s Monastery, Egypt", "lat": 28.5559, "lon": 33.976}],map:"public/maps/EM-05.svg",text:"This icon has been kept at Saint Catherine’s Monastery on Mount Sinai, in Egypt, for about 1,400 years. Some scholars think it was painted in Constantinople and sent there."},
  sourceNums:[29,30,31],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Saint_Peter-Sinai_(6th_Century).jpg",author:"Unknown artist (photograph by Michel Bakni)",license:"Public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 var EM06={id:"EM-06",kind:"Manuscript page",title:"Letters as Pictures",object:"Lindisfarne Gospels, Matthew page",playable:true,
@@ -597,6 +640,7 @@ var EM06={id:"EM-06",kind:"Manuscript page",title:"Letters as Pictures",object:"
  closing:"Why might the maker have decorated the first words of the Gospel more richly than anything else on the page?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Giant letters, interlace knots and red dotted outlines are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Lindisfarne", "sub": "island off northeast England", "lat": 55.669, "lon": -1.8007}],map:"public/maps/EM-06.svg",text:"The book was made on Lindisfarne, a small island off the northeast coast of England, about 700 C.E. It is now in London."},
  sourceNums:[32,33,172],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg",author:"Eadfrith of Lindisfarne (presumed); image from the British Library",license:"Public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 var EM15={id:"EM-15",kind:"Metalwork",title:"Patterns in Wire",object:"Ardagh Chalice (copy)",playable:true,
@@ -616,6 +660,7 @@ var EM15={id:"EM-15",kind:"Metalwork",title:"Patterns in Wire",object:"Ardagh Ch
  closing:"Why might the maker have left most of the cup plain and put the richest decoration in a few bands?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Woven wire bands, colored studs and smooth silver beside rich decoration are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Ardagh", "sub": "County Limerick, Ireland", "lat": 52.495, "lon": -9.068}],map:"public/maps/EM-15.svg",text:"The original chalice was made in Ireland about 750 C.E. and found in 1868 at Ardagh, in County Limerick. It is now in Dublin; the cup shown is a copy."},
  sourceNums:[34,35,36],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:The_Ardagh_Chalice_MET_tem07658s2.jpg",author:"The Metropolitan Museum of Art (Rogers Fund, 1906)",license:"CC0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}};
 /* Target zones, in percent of the photo (x, y from the top left). Ellipses use cx, cy, rx, ry; boxes use x0, y0, x1, y1. */
@@ -651,6 +696,7 @@ var EM16={id:"EM-16",kind:"Manuscript page",title:"Hidden in the Swirls",object:
  closing:"Why might the makers have hidden tiny faces and animals inside the pattern, where a reader might take a long time to find them?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Giant letters, swirling spirals and hidden creatures are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Iona", "sub": "island off western Scotland", "lat": 56.3346, "lon": -6.392}, {"label": "Kells", "sub": "Ireland", "lat": 53.7262, "lon": -6.8795}],map:"public/maps/EM-16.svg",text:"The book was made about 800 C.E. by monks on Iona, off the west coast of Scotland, or at Kells, in Ireland. It is now in Dublin."},
  sourceNums:[37,38,39],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:KellsFol034rChiRhoMonogram.jpg",author:"Unknown Irish or Scottish monks; photographic reproduction",license:"Public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 EM16.zones={
@@ -675,6 +721,7 @@ var EM17={id:"EM-17",kind:"Manuscript page",title:"A Writer in a Hurry",object:"
  closing:"Why might the artist have drawn Matthew in a rush of restless lines, instead of the calm, smooth poses of ancient Roman art?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Streaky lines, writing tools and a landscape behind the figure are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Hautvillers", "sub": "near Reims, France", "lat": 49.0797, "lon": 3.9442}],map:"public/maps/EM-17.svg",text:"The book was made at the abbey of Hautvillers, near Reims in France, for Archbishop Ebbo. It is now in Épernay, nearby."},
  sourceNums:[40,41,42],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Saint_Matthew2.jpg",author:"Unknown artist; photograph by Giraudon / Art Resource, NY",license:"Public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 EM17.zones={
@@ -699,6 +746,7 @@ var EM18={id:"EM-18",kind:"Pottery lid",title:"A Thinker in Clay",object:"Spong 
  closing:"Why might the maker have shaped the lid as a person holding their head in their hands, instead of a plain cover?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A gesture of both hands at the head, a plain face and incised lines are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Spong Hill", "sub": "Norfolk, England", "lat": 52.716, "lon": 0.928}],map:"public/maps/EM-18.svg",text:"The figure was made in eastern England and found in an Anglo-Saxon cemetery at Spong Hill, in Norfolk."},
  sourceNums:[43,44,169],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Spong_Man.JPG",author:"Geni",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 EM18.zones={
@@ -723,6 +771,7 @@ var EM19={id:"EM-19",kind:"Tableware",title:"Emperor on the Dinner Table",object
  closing:"Why might a potter put a scene of an emperor on a cup used at an ordinary table?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A charioteer, a team of four horses and a leaf pattern are features a detective can carry to the next case.",
+ origin:{points:[{"label": "North Africa", "sub": "probably today’s Tunisia", "lat": 35.7, "lon": 10.0}],region:true,map:"public/maps/EM-19.svg",text:"A potter in Roman North Africa, probably in today’s Tunisia, made this cup. It was found far away, at the Roman town of Roselle in Italy."},
  sourceNums:[45,46,47],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Coppa_in_terra_sigillata_africana_con_imperatore_su_quadriga,_375-430_dc_ca,_da_foro_romano_di_roselle.JPG",author:"Sailko",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0/"}};
 EM19.zones={
@@ -748,6 +797,7 @@ var EM20={id:"EM-20",kind:"Burial artifact",title:"Red Stones in Gold",object:"S
  closing:"Why might a craftsman have put so much gold and stone into the lid of a small purse?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Red stone inlay, birds of prey and a figure between beasts are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Sutton Hoo", "sub": "Suffolk, England", "lat": 52.089, "lon": 1.338}],map:"public/maps/EM-20.svg",text:"The purse lid was buried in a ship grave at Sutton Hoo, in Suffolk, England, around 625 C.E."},
  sourceNums:[48,49],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Sutton_hoo_(1).JPG",author:"Jononmac46",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 EM20.zones={
@@ -773,6 +823,7 @@ var EM21={id:"EM-21",kind:"Architecture",wide:false,title:"Layers in Stone",obje
  closing:"Why might builders have used red brick and pale stone in alternating stripes instead of plain stone?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A striped arch, a framing band and carved panels are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Córdoba", "sub": "southern Spain", "lat": 37.8789, "lon": -4.7794}],map:"public/maps/EM-21.svg",text:"The doorway belongs to the Great Mosque of Córdoba, in southern Spain, begun about 785 C.E. It stands where it was built."},
  sourceNums:[50,51,52],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Puerta_de_San_Esteban_(Mezquita_de_C%C3%B3rdoba,_Espa%C3%B1a).jpg",author:"Jos\u00e9 Luis Filpo",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"}};
 EM21.zones={
@@ -798,6 +849,7 @@ var EM22={id:"EM-22",kind:"Ship burial",wide:true,title:"A Ship in the Ground",o
  closing:"Why might people have chosen to bury a whole ship along with two women and their belongings?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A spiral curl, a carved prow and overlapping planks are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Oseberg", "sub": "near the Oslofjord, Norway", "lat": 59.3046, "lon": 10.4246}],map:"public/maps/EM-22.svg",text:"The ship was built about 820 and buried in 834 in a mound at Oseberg, near the Oslofjord in Norway. It is now in Oslo."},
  sourceNums:[53,54,76],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Osebergskipet_2016.jpg",author:"Petter Ulleland",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 EM22.zones={
@@ -822,6 +874,7 @@ var EM23={id:"EM-23",kind:"Casket",wide:true,title:"A Box of Whale Bone",object:
  closing:"Why might the carver have placed a story from Germanic legend and a story from the Bible side by side on the same box?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A smith's scene, three kings and a border of runes are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Northumbria", "sub": "northern England", "lat": 54.95, "lon": -1.6}],region:true,map:"public/maps/EM-23.svg",text:"The casket was carved in the Anglo-Saxon kingdom of Northumbria, in northern England, in the early 8th century. It later turned up at Auzon, in France."},
  sourceNums:[55],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Franks_casket_03.jpg",author:"Michel wal",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 EM23.zones={
@@ -847,6 +900,7 @@ var EM24={id:"EM-24",kind:"Architecture",wide:true,title:"A Dome Above a Rock",o
  closing:"Why might builders have covered the inside of a building with glittering mosaics of jewels and plants, but shown no people or animals?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A crowning dome, tiled arches and stone paneling are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Jerusalem", "sub": "", "lat": 31.778, "lon": 35.2354}],map:"public/maps/EM-24.svg",text:"The shrine was completed in Jerusalem in 691 or 692 C.E., where it still stands."},
  sourceNums:[56,57,170],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock,_Jerusalem_(16197850416).jpg",author:"yeowatzup",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"}};
 EM24.zones={
@@ -872,6 +926,7 @@ var EM25={id:"EM-25",kind:"Wall painting",wide:true,title:"A Painted Wall of Sai
  closing:"Why might painters have shown saints in a long row, all facing forward, instead of in a lively scene?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A seated Christ, a row of saints and a painted curtain are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "Roman Forum", "lat": 41.8915, "lon": 12.486}],map:"public/maps/EM-25.svg",text:"The paintings cover a wall of Santa Maria Antiqua, a church in the Roman Forum, where they remain today."},
  sourceNums:[58,59],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:03_Santa_Maria_Antiqua_Mural.jpg",author:"NateBergin",license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by/4.0/"}};
 EM25.zones={
@@ -896,6 +951,7 @@ var EM26={id:"EM-26",kind:"Icon painting",wide:false,title:"One Face, Two Sides"
  closing:"Why might the painter have made the two sides of the face a little different, instead of perfectly matching?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A face with two different sides, a raised hand and a jeweled book are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Mount Sinai", "sub": "Saint Catherine’s Monastery, Egypt", "lat": 28.5559, "lon": 33.976}],map:"public/maps/EM-26.svg",text:"This icon has been kept at Saint Catherine’s Monastery on Mount Sinai, in Egypt, for about 1,400 years. Some scholars think it was painted in Constantinople and sent there."},
  sourceNums:[30,31,60,61],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Jesus_Christ_3.jpg",author:"JoeyEspo984",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 EM26.zones={
@@ -923,6 +979,7 @@ var EM27={id:"EM-27",kind:"Architecture",wide:true,title:"Rounded Core, Pointed 
  closing:"Why might a ruler choose to build a church whose shape and columns recall faraway Ravenna and Rome?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A domed roof, rounded arches and pointed windows are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Aachen", "sub": "western Germany", "lat": 50.7747, "lon": 6.0839}],map:"public/maps/EM-27.svg",text:"Charlemagne built the chapel beside his palace at Aachen, in today’s western Germany, where it still stands."},
  sourceNums:[65,66],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Aachen_Cathedral_And_Palatine_Chapel,_Germany.jpg",author:"Jim Linwood",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"}};
 EM27.zones={
@@ -947,6 +1004,7 @@ var EM28={id:"EM-28",kind:"Architecture",wide:false,title:"A Hall Built for a Ki
  closing:"The upper floor has open arches and windows on all sides, but the lower floor has almost none. Why might a builder put the grandest room above, in the light?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. An open arcade, buttresses and an outside stairway are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Oviedo", "sub": "Asturias, Spain", "lat": 43.3786, "lon": -5.867}],map:"public/maps/EM-28.svg",text:"The hall was built between 842 and 850 C.E. on Mount Naranco, above Oviedo in northern Spain, where it still stands."},
  sourceNums:[67,68],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Maria_de_Naranco_2-501.jpg",author:"Emilio Rubio Villanueva (edited by MenkinAlRire)",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 EM28.zones={
@@ -971,6 +1029,7 @@ var EM29={id:"EM-29",kind:"Fresco wall painting",wide:true,title:"A Family on th
  closing:"The painter has not shown the road, the sky or the distance, only the figures and a few buildings. What do you think the painter wanted you to notice first?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A nimbus, a rounded arch and a lead rope are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Müstair", "sub": "Monastery of Saint John, Switzerland", "lat": 46.6293, "lon": 10.4479}],map:"public/maps/EM-29.svg",text:"The fresco was painted about 800 C.E. in the monastery church of Saint John at Müstair, in the Alps of eastern Switzerland, where it remains."},
  sourceNums:[70,71,72,171,194],
  credit:{word:"Scan",url:"https://commons.wikimedia.org/wiki/File:Meister_von_M%C3%BCstair_003.jpg",author:"James Steakley (scan of a book plate; painter unknown)",license:"Public domain (flat reproduction of a 9th-century painting)",licenseUrl:"https://commons.wikimedia.org/wiki/File:Meister_von_M%C3%BCstair_003.jpg"}};
 EM29.zones={
@@ -996,6 +1055,7 @@ var EM30={id:"EM-30",kind:"Architecture",wide:true,title:"Plain Outside, Starry 
  closing:"The outside is plain brick, but the inside glitters with mosaic. Why might a builder keep the outside simple and save the richest decoration for inside?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Blind arches, gable ends and a square tower are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Ravenna", "sub": "northeastern Italy", "lat": 44.421, "lon": 12.1966}],map:"public/maps/EM-30.svg",text:"The mausoleum was built about 425 C.E. in Ravenna, in northeastern Italy, where it still stands."},
  sourceNums:[73,74,75],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Mausoleum_of_Galla_Placidia_in_Ravenna.JPG",author:"Petar Milo\u0161evi\u0107",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 EM30.zones={
@@ -1138,6 +1198,7 @@ var LM01={id:"LM-01",kind:"Architecture",wide:true,title:"A Square of Miracles",
  closing:"The walls would stand just as firmly without stripes, diamonds or rows of arches. Why might the builders have added them?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Rows of arches, striped marble and diamond shapes are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Pisa", "sub": "Piazza del Duomo", "lat": 43.723, "lon": 10.3966}],map:"public/maps/LM-01.svg",text:"The cathedral and tower were built in Pisa, a trading city near the coast of Tuscany, where they still stand."},
  sourceNums:[79,80,81,82],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Cathedral_and_Bell_Tower,_Square_of_Miracles,_Pisa_(29409772904).jpg",author:"Ray in Manila",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"}};
 LM01.zones={
@@ -1161,6 +1222,7 @@ var LM02={id:"LM-02",kind:"Embroidery",wide:true,title:"Stitched in Wool",object
  closing:"Every figure is outlined and filled with flat color, and strips of animals frame the story above and below. What does this way of making a picture do well when the story runs along a band about 70 meters long?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Outlined shapes, border bands and a ring pattern are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Canterbury", "sub": "probably made here, England", "lat": 51.2798, "lon": 1.0828}],map:"public/maps/LM-02.svg",text:"The embroidery was probably made in England, perhaps at Canterbury, for Bishop Odo of Bayeux. It has been kept at Bayeux, in Normandy, for centuries."},
  sourceNums:[83,151],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_4.jpg",author:"Gabriel Seah",license:"Public domain",licenseUrl:""}};
 LM02.zones={
@@ -1184,6 +1246,7 @@ var LM03={id:"LM-03",kind:"Mosaic",wide:true,title:"Gold All Around",object:"Chr
  closing:"The makers could have shown a sky, a landscape or a room behind Christ. Why might they have chosen a wall of gold instead?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A gold background, folds drawn as lines and a nimbus with a cross are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Monreale", "sub": "near Palermo, Sicily", "lat": 38.082, "lon": 13.2925}],map:"public/maps/LM-03.svg",text:"The mosaic covers the apse of Monreale Cathedral, above Palermo in Sicily, where it remains."},
  sourceNums:[84,85,86,152],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Christ_Pantocrator_-_Cathedral_of_Monreale_-_Italy_2015.JPG",author:"Jos\u00e9 Luiz Bernardes Ribeiro",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM03.zones={
@@ -1207,6 +1270,7 @@ var LM04={id:"LM-04",kind:"Architecture",wide:true,title:"Towers of Arches",obje
  closing:"Round arches and pointed shapes appear on the same building. What might that tell you about how it was built?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Rows of round arches, tall square towers and pointed shapes are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Durham", "sub": "northeast England", "lat": 54.7733, "lon": -1.5762}],map:"public/maps/LM-04.svg",text:"The cathedral was begun in 1093 at Durham, in northeast England, where it still stands."},
  sourceNums:[87,88,89,153],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Durham_MMB_02_Cathedral.jpg",author:"mattbuck",license:"CC BY-SA 2.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/2.0/"}};
 LM04.zones={
@@ -1231,6 +1295,7 @@ var LM05={id:"LM-05",kind:"Relief sculpture",wide:true,title:"Framed in Stone",o
  closing:"Gabriel leans toward Mary, and Mary raises a hand. How does their way of standing help tell the story, compared with figures who stand stiff and square?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Rings of arch stones, figures framed by columns and bodies that lean and turn are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Conques", "sub": "southern France", "lat": 44.5994, "lon": 2.3977}],map:"public/maps/LM-05.svg",text:"The relief was carved for the abbey church of Sainte-Foy at Conques, in southern France, where it remains."},
  sourceNums:[90,91],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Conques_-_Abbatiale_Sainte-Foy_10.jpg",author:"Christophe.Finot",license:"CC BY-SA 2.5",licenseUrl:"https://creativecommons.org/licenses/by-sa/2.5/"}};
 LM05.zones={
@@ -1255,6 +1320,7 @@ var LM06={id:"LM-06",kind:"Wall painting",title:"Drawn in Bold Lines",object:"Ch
  closing:"Christ is drawn much larger than the figures around him and sits alone inside the biggest oval. Why might the painter have shown the figures at such different sizes?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Thick dark outlines, frames made of colored rings and dots and patterned bands are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Taüll", "sub": "Sant Climent church, Catalonia", "lat": 42.5177, "lon": 0.8458}],map:"public/maps/LM-06.svg",text:"The apse was painted for the village church of Sant Climent at Taüll, in the Pyrenees of Catalonia. The painting was moved to a museum in Barcelona in the 1900s."},
  sourceNums:[92,93,193],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:(Barcelona)_Frescos_of_Sant_Climent_de_Ta%C3%BCll.jpg",author:"Didier Descouens",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM06.zones={
@@ -1278,6 +1344,7 @@ var LM07={id:"LM-07",kind:"Manuscript painting",wide:true,title:"Outside the Fra
  closing:"The diners sit behind the table, but the dishes look as if they are seen from above. Why might the artist have drawn the table top this way?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A dark panel with a border, people at everyday work and a curling vine with leaves are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Lincolnshire", "sub": "Irnham, England", "lat": 52.82, "lon": -0.47}],map:"public/maps/LM-07.svg",text:"The book was made for Sir Geoffrey Luttrell, whose manor was at Irnham in Lincolnshire, England. It is now in London."},
  sourceNums:[94,95],
  credit:{word:"Image",url:"https://commons.wikimedia.org/wiki/File:Dining_room_scene_from_the_Luttrell_Psalter_(detail).jpg",author:"Unknown artists (Luttrell Psalter, British Library Add MS 42130); cropped by Chiswick Chap",license:"Public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM07.zones={
@@ -1302,6 +1369,7 @@ var LM08={id:"LM-08",kind:"Architecture",title:"Points, Circles and Rows",object
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Pointed arches, a rose window and a row of statues are features a detective can carry to the next case.",
  closingRefs:[{link:"Durham",id:"LM-04"}],
+ origin:{points:[{"label": "Paris", "sub": "Île de la Cité", "lat": 48.853, "lon": 2.3499}],map:"public/maps/LM-08.svg",text:"The cathedral was begun in 1163 on an island in the Seine at Paris, where it still stands."},
  sourceNums:[96,154],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_de_Paris_-_12.jpg",author:"Carlos Delgado",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 LM08.zones={
@@ -1326,6 +1394,7 @@ var LM09={id:"LM-09",kind:"Architecture and stained glass",wide:true,title:"Wall
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Tall windows, red and blue glass and slender columns are features a detective can carry to the next case.",
  closingRefs:[{link:"Durham Cathedral",id:"LM-04"}],
+ origin:{points:[{"label": "Paris", "sub": "Île de la Cité", "lat": 48.8554, "lon": 2.345}],map:"public/maps/LM-09.svg",text:"The chapel was built for King Louis IX inside the royal palace at Paris, where it still stands."},
  sourceNums:[98,99,155],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:2017-07-29_France,_Paris_DSC_2711_DxO_2.jpg", "author": "Laurens R. Krol", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}};
 LM09.zones={
@@ -1350,6 +1419,7 @@ var LM10={id:"LM-10",kind:"Sculpture",wide:true,title:"Cloth, Curls and Turns",o
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Hanging folds, shifting bodies and gentle faces are features a detective can carry to the next case.",
  closingRefs:[{link:"Conques",id:"LM-05"}],
+ origin:{points:[{"label": "Reims", "sub": "northeast France", "lat": 49.2535, "lon": 4.0341}],map:"public/maps/LM-10.svg",text:"The statues were carved for the west front of Reims Cathedral, in northeast France, where French kings were crowned."},
  sourceNums:[100,156],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:2016_statues_nde_la_fa%C3%A7ade_de_la_cath%C3%A9drales_de_Reims,_soleil_couchant.jpg", "author": "Philippe Alès", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM10.zones={
@@ -1374,6 +1444,7 @@ var LM11={id:"LM-11",kind:"Sculpture",wide:true,title:"Crowds in Marble",object:
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Crowded panels, arches on columns and Roman-style faces are features a detective can carry to the next case.",
  closingRefs:[{link:"Reims",id:"LM-10"}],
+ origin:{points:[{"label": "Pisa", "sub": "Baptistery", "lat": 43.7233, "lon": 10.3941}],map:"public/maps/LM-11.svg",text:"Nicola Pisano made the pulpit in 1260 for the Baptistery of Pisa, where it still stands."},
  sourceNums:[101,157],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Pisa_Battistero_di_San_Giovanni_Interno_Pulpito_3.jpg", "author": "Zairon", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}};
 LM11.zones={
@@ -1398,6 +1469,7 @@ var LM12={id:"LM-12",kind:"Panel painting",title:"Gold, Rows and Patterns",objec
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A gold background, figures stacked in rows and a patterned throne are features a detective can carry to the next case.",
  closingRefs:[{link:"Pisa pulpit",id:"LM-11"}],
+ origin:{points:[{"label": "Florence", "sub": "Santa Trinita church", "lat": 43.7699, "lon": 11.2506}],map:"public/maps/LM-12.svg",text:"Cimabue painted this altarpiece for the church of Santa Trinita in Florence. It is now in the Uffizi, in the same city."},
  sourceNums:[102,103],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Cimabue_Trinita_Madonna.jpg", "author": "Cimabue (painter); reproduction image from Wikimedia Commons", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM12.zones={
@@ -1422,6 +1494,7 @@ var LM13={id:"LM-13",kind:"Fresco wall painting",wide:true,title:"Leans, Slopes 
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Leaning bodies, a slanting rock and crying angels are features a detective can carry to the next case.",
  closingRefs:[{link:"Cimabue’s throne painting",id:"LM-12"}],
+ origin:{points:[{"label": "Padua", "sub": "Arena Chapel", "lat": 45.4116, "lon": 11.8796}],map:"public/maps/LM-13.svg",text:"Giotto painted this scene on a wall of the Arena Chapel in Padua, in northern Italy, where it remains."},
  sourceNums:[104,158,159],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg", "author": "Giotto di Bondone (painter); reproduction image from the Web Gallery of Art", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM13.zones={
@@ -1447,6 +1520,7 @@ var LM14={id:"LM-14",kind:"Fresco wall painting",wide:true,title:"Dances, Shops 
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Dancing in the street, shops and builders at work, and tall city buildings are features a detective can carry to the next case.",
  closingRefs:[{link:"Giotto’s fresco",id:"LM-13"}],
+ origin:{points:[{"label": "Siena", "sub": "Palazzo Pubblico", "lat": 43.3184, "lon": 11.3316}],map:"public/maps/LM-14.svg",text:"Ambrogio Lorenzetti painted this wall in the town hall of Siena, in Tuscany, where it remains."},
  sourceNums:[105,106,140],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Lorenzetti,_Ambrogio._Effeti_del_buon_governo_in_citt%C3%A0.jpg", "author": "Ambrogio Lorenzetti (painter); digitally retouched reproduction image on Wikimedia Commons", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM14.zones={
@@ -1472,6 +1546,7 @@ var LM15={id:"LM-15",kind:"Enamel on metal",wide:true,title:"Tiny Scenes in Blue
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Gold lines, small framed scenes and a strong blue are features a detective can carry to the next case.",
  closingRefs:[{link:"Sainte-Chapelle",id:"LM-09"}],
+ origin:{points:[{"label": "Klosterneuburg", "sub": "near Vienna, Austria", "lat": 48.3053, "lon": 16.3253}],map:"public/maps/LM-15.svg",text:"Nicholas of Verdun made the enamels for the abbey of Klosterneuburg, near Vienna, where they remain."},
  sourceNums:[107,108,141],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Verdun_Altar_(Stift_Klosterneuburg)_2015-07-25-005.jpg", "author": "Hans A. Rosbach", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}};
 LM15.zones={
@@ -1496,6 +1571,7 @@ var LM16={id:"LM-16",kind:"Panel painting",wide:true,title:"Blue Angels and Stam
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Stamped gold leaf, angels in blue and patterned robes with badges are features a detective can carry to the next case.",
  closingRefs:[{link:"Cimabue’s throne painting",id:"LM-12"}],
+ origin:{points:[{"label": "London", "sub": "court of King Richard II", "lat": 51.5072, "lon": -0.1276}],map:"public/maps/LM-16.svg",text:"The diptych was made for King Richard II of England, probably for use at his court. Whether its painter was English or French is unknown. It is now in London."},
  sourceNums:[109,142],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Anonimo_inglese_o_francese,_dittico_wilton,_1395-99_ca._01.jpg", "author": "Sailko", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"}};
 LM16.zones={
@@ -1520,6 +1596,7 @@ var LM17={id:"LM-17",kind:"Wood sculpture",wide:true,title:"Weight, Stillness an
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A sagging body, closed eyes and simple carved shapes are features a detective can carry to the next case.",
  closingRefs:[{link:"Giotto’s Lamentation",id:"LM-13"}],
+ origin:{points:[{"label": "Cologne", "sub": "Cologne Cathedral, Germany", "lat": 50.9413, "lon": 6.9583}],map:"public/maps/LM-17.svg",text:"The crucifix was made for Archbishop Gero of Cologne, in Germany, and still hangs in Cologne Cathedral."},
  sourceNums:[110,111],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_-_Dom_in_-_Gerokreuz_02_ies.jpg", "author": "Frank Vincentz", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}};
 LM17.zones={
@@ -1544,6 +1621,7 @@ var LM18={id:"LM-18",kind:"Stone relief",wide:true,title:"Long Bodies, an Almond
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Stretched bodies, an almond frame around the main figure and figures in bands are features a detective can carry to the next case.",
  closingRefs:[{link:"Taüll painting",id:"LM-06"}],
+ origin:{points:[{"label": "Autun", "sub": "Burgundy, France", "lat": 46.9452, "lon": 4.299}],map:"public/maps/LM-18.svg",text:"The tympanum was carved above the main door of the cathedral at Autun, in Burgundy, France, where it remains."},
  sourceNums:[112,113,160,161],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Portail_principal_-_01.jpg", "author": "Benjamin Smith", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM18.zones={
@@ -1568,6 +1646,7 @@ var LM19={id:"LM-19",kind:"Polychrome (painted) statue",title:"A Face, a Collar 
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. An individual face, a natural gesture and a painted crown are features a detective can carry to the next case.",
  closingRefs:[{link:"Autun",id:"LM-18"}],
+ origin:{points:[{"label": "Naumburg", "sub": "eastern Germany", "lat": 51.1546, "lon": 11.8037}],map:"public/maps/LM-19.svg",text:"The statue was carved for the west choir of Naumburg Cathedral, in eastern Germany, where it still stands."},
  sourceNums:[114,115,162,163],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Naumburg_2013-08-04j.jpg", "author": "Rabe!", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM19.zones={
@@ -1592,6 +1671,7 @@ var LM20={id:"LM-20",kind:"Fresco wall painting",wide:true,title:"Story Bands, E
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Bands of story, earth colors and long figures are features a detective can carry to the next case.",
  closingRefs:[{link:"Christ at Taüll",id:"LM-06"}],
+ origin:{points:[{"label": "Saint-Savin", "sub": "abbey church, western France", "lat": 46.5647, "lon": 0.8655}],map:"public/maps/LM-20.svg",text:"The vault was painted for the abbey church of Saint-Savin-sur-Gartempe, in western France, where it remains."},
  sourceNums:[116,117,164],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Saint-Savin-120-Mittelschiff-Deckenfresken-2008-gje.jpg", "author": "Gerd Eichmann", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM20.zones={
@@ -1616,6 +1696,7 @@ var LM21={id:"LM-21",kind:"Architecture",title:"Pointed Arches, Stone Ribs and H
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Pointed arches, stone ribs and high windows are features a detective can carry to the next case.",
  closingRefs:[{link:"Durham Cathedral",id:"LM-04"}],
+ origin:{points:[{"label": "Chartres", "sub": "northern France", "lat": 48.4477, "lon": 1.4877}],map:"public/maps/LM-21.svg",text:"The nave was rebuilt after a fire of 1194 at Chartres, a pilgrimage town southwest of Paris, where it still stands."},
  sourceNums:[118,119,143],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Chartres_Notre-Dame_Interior_018_2856.jpg", "author": "Ludvig14", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM21.zones={
@@ -1640,6 +1721,7 @@ var LM22={id:"LM-22",kind:"Architecture",title:"Stretched Arches, Thin Piers and
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Doubled supports, stretched arches and a band of small arches are features a detective can carry to the next case.",
  closingRefs:[{link:"Chartres",id:"LM-21"}],
+ origin:{points:[{"label": "Beauvais", "sub": "northern France", "lat": 49.4325, "lon": 2.0817}],map:"public/maps/LM-22.svg",text:"The choir was begun in 1225 at Beauvais, north of Paris, where it still stands."},
  sourceNums:[120,121,144],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Beauvais_Cath%C3%A9drale_Saint-Pierre_Innen_Chor_3.jpg", "author": "Zairon", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM22.zones={
@@ -1664,6 +1746,7 @@ var LM23={id:"LM-23",kind:"Timber architecture",wide:true,title:"Stacked Roofs, 
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Stacked roofs, dragon heads and upright boards are features a detective can carry to the next case.",
  closingRefs:[{link:"Durham",id:"LM-04"},{link:"Chartres",id:"LM-21"}],
+ origin:{points:[{"label": "Borgund", "sub": "Lærdal valley, Norway", "lat": 61.0476, "lon": 7.8123}],map:"public/maps/LM-23.svg",text:"The church was built about 1180 in the Lærdal valley of western Norway, where it still stands."},
  sourceNums:[122,123,145],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Borgund_stavkyrkje_2022c.jpg", "author": "Tulipasylvestris", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM23.zones={
@@ -1689,6 +1772,7 @@ var LM24={id:"LM-24",kind:"Architecture",wide:true,title:"Open Arches, a Lacy Wa
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Open arches, a lacy walkway and a patterned wall are features a detective can carry to the next case.",
  closingRefs:[{link:"Durham",id:"LM-04"},{link:"Chartres",id:"LM-21"}],
+ origin:{points:[{"label": "Venice", "sub": "Doge’s Palace", "lat": 45.4337, "lon": 12.3404}],map:"public/maps/LM-24.svg",text:"The palace front was begun about 1340 facing the lagoon at Venice, where it still stands."},
  sourceNums:[124,125,146],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Doge%27s_Palace_from_Molo,_Venice_-_Venezia_300_77.jpg", "author": "FrDr", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM24.zones={
@@ -1713,6 +1797,7 @@ var LM25={id:"LM-25",kind:"Ivory carving",title:"A Graceful Sway",object:"Virgin
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A tilted belt, cloth falling across the body and a leaning line are features a detective can carry to the next case.",
  closingRefs:[{link:"Gero Cross",id:"LM-17"},{link:"Reims statues",id:"LM-10"}],
+ origin:{points:[{"label": "Paris", "sub": "Sainte-Chapelle treasury", "lat": 48.8554, "lon": 2.345}],map:"public/maps/LM-25.svg",text:"The ivory was carved in Paris for the treasury of the Sainte-Chapelle, the royal chapel. It is now in the Louvre, also in Paris."},
  sourceNums:[126,127],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Louvre_Virgen_Sainte_Chapelle.JPG", "author": "Miguel Hermoso Cuesta", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM25.zones={
@@ -1738,6 +1823,7 @@ var LM26={id:"LM-26",kind:"Tomb effigy",wide:true,title:"A Young Face, an Open B
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A young face, an open book and long folds of cloth are features a detective can carry to the next case.",
  closingRefs:[{link:"Uta of Naumburg",id:"LM-19"}],
+ origin:{points:[{"label": "Fontevraud", "sub": "Anjou, France", "lat": 47.181, "lon": 0.0512}],map:"public/maps/LM-26.svg",text:"The effigy was carved for Eleanor of Aquitaine’s tomb at Fontevraud Abbey, in the Loire valley of France, where it remains."},
  sourceNums:[128,129,147],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Gisant_de_l%27Abbaye_de_Fontevraud_DSC_1778.jpg", "author": "GuyFrancis", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}};
 LM26.zones={
@@ -1761,6 +1847,7 @@ var LM27={id:"LM-27",kind:"Stone sculpture",title:"A Crown, a Carved Harness and
  closing:"Scholars have proposed several riders, from Saint Stephen of Hungary to a Hohenstaufen king, and none is proven. What evidence would you need to settle it?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A crown, a carved harness and a perch on the wall are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Bamberg", "sub": "Bavaria, Germany", "lat": 49.8907, "lon": 10.8822}],map:"public/maps/LM-27.svg",text:"The rider was carved for Bamberg Cathedral, in Bavaria, Germany, where it remains."},
  sourceNums:[130,131,165,166],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:2020-07-03_07-05_Franken_102_Bamberg,_Dom,_Bamberger_Reiter_(50126573137).jpg", "author": "Allie Caulfield", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"}};
 LM27.zones={
@@ -1786,6 +1873,7 @@ var LM28={id:"LM-28",kind:"Panel painting",wide:true,title:"Raised Gold Words, a
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Raised gold words, an olive branch and a figure drawing back are features a detective can carry to the next case.",
  closingRefs:[{link:"Giotto’s Lamentation",id:"LM-13"}],
+ origin:{points:[{"label": "Siena", "sub": "Siena Cathedral", "lat": 43.3177, "lon": 11.3289}],map:"public/maps/LM-28.svg",text:"Simone Martini and Lippo Memmi painted this altarpiece for Siena Cathedral in 1333. It is now in the Uffizi in Florence."},
  sourceNums:[132,133,148],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg", "author": "Gleb Simonov", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"}};
 LM28.zones={
@@ -1810,6 +1898,7 @@ var LM29={id:"LM-29",kind:"Tapestry",wide:true,title:"A Giant Reader, Two Rows o
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A giant reader, two rows of scenes and backgrounds that switch are features a detective can carry to the next case.",
  closingRefs:[{link:"Bayeux Tapestry",id:"LM-02"}],
+ origin:{points:[{"label": "Paris", "sub": "weavers’ workshops", "lat": 48.8566, "lon": 2.3522}],map:"public/maps/LM-29.svg",text:"Weavers in Paris made the tapestry for Louis I of Anjou between 1377 and 1382. It is now at the castle of Angers, in western France."},
  sourceNums:[134,135,149],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:France-001407_-_Apocalypse_Tapestry_(15369796881).jpg", "author": "Dennis G. Jarvis", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"}};
 LM29.zones={
@@ -1834,6 +1923,7 @@ var LM30={id:"LM-30",kind:"Panel painting",title:"A Face Built in Shadow, Heavy 
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A face built in shadow, heavy hands and a working desk are the last features in the Late Medieval file.",
  closingRefs:[{link:"Christ at Taüll",id:"LM-06"}],
+ origin:{points:[{"label": "Karlštejn", "sub": "castle near Prague, Bohemia", "lat": 49.9394, "lon": 14.1882}],map:"public/maps/LM-30.svg",text:"Master Theodoric painted this panel for a chapel at Karlštejn Castle, near Prague in Bohemia. It is now in Prague."},
  sourceNums:[136,137,150],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Meister_Theoderich_von_Prag_002.jpg", "author": "The Yorck Project", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM30.zones={
@@ -1925,6 +2015,7 @@ var RE01={id:"RE-01",kind:"Gilt bronze relief",title:"A Contest That Opened a Ne
  closing:"Why might a young sculptor keep the old Gothic frame but fill it with figures in the style of ancient Rome?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A four-lobed Gothic frame, the drama of Abraham and the angel, and figures in the Classical style are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Baptistery doors contest", "lat": 43.7731, "lon": 11.2549}],map:"public/maps/RE-01.svg",text:"Ghiberti made this panel in Florence for the 1401 contest to design new bronze doors for the city’s Baptistery. It is now in the Bargello Museum."},
  sourceNums:[],
  credit:{word:"Photo",url:"",author:"Lorenzo Ghiberti",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE01.zones={
@@ -1950,6 +2041,7 @@ var RE02={id:"RE-02",kind:"Marble statue",title:"A Knight Who Stands Like a Real
  closing:"Why might a sculptor want a stone knight to look relaxed and alert, as if he could move, and not stiff and still?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A contrapposto stance, soft drapery and a watchful face are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Orsanmichele church", "lat": 43.7707, "lon": 11.2549}],map:"public/maps/RE-02.svg",text:"Donatello carved Saint George in Florence for an outdoor niche of the Orsanmichele church. It is now in the Bargello Museum, in the same city."},
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:St._Georg,_Donatello,_1416-17,_Bargello_Florenz-03.jpg",author:"Rufus46",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 RE02.zones={
@@ -1975,6 +2067,7 @@ var RE03={id:"RE-03",kind:"Architecture",wide:true,title:"Arches in a Calm, Even
  closing:"Why might a builder want a place for abandoned children to feel calm and orderly, and not grand and towering?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. An arcade, slender columns and measured proportion are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Piazza Santissima Annunziata", "lat": 43.7765, "lon": 11.2607}],map:"public/maps/RE-03.svg",text:"Brunelleschi’s hospital was begun in 1419 in Florence, where it still stands."},
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Ospedale_degli_Innocenti_Florenz.jpg",author:"Ricardalovesmonuments",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/",changes:"Cropped."}};
 RE03.zones={
@@ -2000,6 +2093,7 @@ var RE04={id:"RE-04",kind:"Oil painting",title:"A Room Full of Tiny Things",obje
  closing:"Why might a painter spend so much care on a chandelier, a pair of shoes and a small dog?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Symbolic objects, oil-paint textures and soft window light are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Bruges", "sub": "Flanders, today Belgium", "lat": 51.2093, "lon": 3.2247}],map:"public/maps/RE-04.svg",text:"Jan van Eyck painted this portrait in Bruges, a trading city in Flanders, in 1434. It is now in London."},
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",author:"Jan van Eyck (National Gallery Photographic Department)",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE04.zones={
@@ -2026,6 +2120,7 @@ var RE05={id:"RE-05",kind:"Marble sculpture",title:"Two Figures That Make One Tr
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A triangle composition, polished marble and deep drapery are features a detective can carry to the next case.",
  closingRefs:[{link:"Lamentation",id:"LM-13"}],
+ origin:{points:[{"label": "Rome", "sub": "Old Saint Peter’s Basilica", "lat": 41.9022, "lon": 12.4539}],map:"public/maps/RE-05.svg",text:"Michelangelo carved the Pietà in Rome for a chapel at Old Saint Peter’s Basilica. It is now in the new Saint Peter’s on the same site."},
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Michelangelo_Pieta_ret_w.jpg",author:"Stanislav Traykov (retouched version)",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 RE05.zones={
@@ -2052,6 +2147,7 @@ var RE06={id:"RE-06",kind:"Panel painting",title:"A Garden Where the Lines Dance
  closing:"Why might a painter arrange figures in a row across a garden, drawing each one in long, flowing lines, rather than crowd them close together?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Flowing lines, a flowering grove and a row of mythic figures are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "a Medici family house", "lat": 43.771, "lon": 11.255}],map:"public/maps/RE-06.svg",text:"Botticelli painted Primavera in Florence for a young cousin of Lorenzo de’ Medici. It is now in the Uffizi, in the same city."},
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg",author:"Sandro Botticelli (photograph by Google Art Project)",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE06.zones={
@@ -2078,6 +2174,7 @@ var RE07={id:"RE-07",kind:"Architecture",title:"A Building Worked Out Like a Puz
  closing:"Why might a builder work out every part to answer to the others, so that nothing could be added or removed, rather than let the building grow piece by piece?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Narrowing tiers, a ringed form and a ring of Doric columns are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "San Pietro in Montorio", "lat": 41.8885, "lon": 12.4662}],map:"public/maps/RE-07.svg",text:"Bramante began the Tempietto in 1502 in a courtyard on the Janiculum Hill in Rome, where it still stands."},
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Tempietto_del_Bramante_Vorderseite.jpg",author:"Peter1936F",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 RE07.zones={
@@ -2104,6 +2201,7 @@ var RE08={id:"RE-08",kind:"Fresco wall painting",title:"A Wall That Opens Into a
  closing:"Why might a painter want a flat wall to feel like a deep chapel the viewer could step into?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Shrinking coffers, painted architecture and kneeling donors are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Santa Maria Novella", "lat": 43.7745, "lon": 11.2494}],map:"public/maps/RE-08.svg",text:"Masaccio painted this wall in the church of Santa Maria Novella in Florence, where it remains."},
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Masaccio_-_Trinity_-_Santa_Maria_Novella.jpg",author:"Oursana (as assumed on Commons)",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE08.zones={
@@ -2130,6 +2228,7 @@ var RE09={id:"RE-09",kind:"Oil painting",title:"A Winter World Seen From Above",
  closing:"Why might a painter choose a high viewpoint that shows a whole village at work, rather than a close view of only the hunters?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A tilted hillside, blue distance and villagers at every distance are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Antwerp", "sub": "home of Niclaes Jongelinck", "lat": 51.2194, "lon": 4.4025}],map:"public/maps/RE-09.svg",text:"Bruegel painted this panel as one of a set of six for the Antwerp home of the merchant Niclaes Jongelinck. It is now in Vienna."},
  sourceNums:[],
  credit:{word:"Image",url:"https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_-_opt.jpg",author:"Pieter Bruegel the Elder (retouched image)",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE09.zones={
@@ -2156,6 +2255,7 @@ var RE10={id:"RE-10",kind:"Fresco wall painting",title:"A Grand Hall Full of Thi
  closing:"Why might a painter gather so many different thinkers into one grand hall, rather than paint each one alone?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A receding classical hall, groups of philosophers and a single vanishing point are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "Vatican Palace", "lat": 41.9038, "lon": 12.4561}],map:"public/maps/RE-10.svg",text:"Raphael painted this wall in Pope Julius II’s library in the Vatican Palace, in Rome, where it remains."},
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:The_School_of_Athens_by_Raphael_in_the_Apostolic_Palace.jpg",author:"Bradley Weber",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"}};
 RE10.zones={
@@ -2182,6 +2282,7 @@ var RE11={id:"RE-11",kind:"Oil painting",title:"A Smile With No Hard Edges",obje
  closing:"Why might a painter leave the edges soft and the smile hard to pin down, rather than draw every feature in a clear line?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A three-quarter pose, sfumato edges and a hazy landscape are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "where Leonardo began it", "lat": 43.7696, "lon": 11.2558}],map:"public/maps/RE-11.svg",text:"Leonardo began this portrait in Florence about 1503 and carried it with him for years, to Rome and finally to France. It is now in the Louvre in Paris."},
  sourceNums:[],
  credit:{word:"Image",url:"https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Mona_Lisa_(Louvre,_Paris).jpg",author:"Leonardo da Vinci (photographic reproduction)",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE11.zones={
@@ -2208,6 +2309,7 @@ var RE12={id:"RE-12",kind:"Architecture",wide:true,title:"A Dome That Could Not 
  closing:"Why might a builder borrow a brick pattern from ancient Rome to solve a problem no one else of his day could solve?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. An octagonal drum, round oculi and a herringbone brick dome are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Florence Cathedral", "lat": 43.7731, "lon": 11.256}],map:"public/maps/RE-12.svg",text:"Brunelleschi built the dome on Florence Cathedral between 1420 and 1436, where it still rises over the city."},
  sourceNums:[],
  credit:{word:"Photo",url:"",author:"Stefano Vigorelli",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 RE12.zones={
@@ -2233,6 +2335,7 @@ var RE13={id:"RE-13",kind:"Gilt bronze relief",wide:true,title:"Twenty-Seven Yea
  closing:"Why might a sculptor want a bronze panel to look like a painting that opens into real depth, rather than a flat picture in gold?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Receding Classical arches, shrinking distant figures and a Bible story are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Baptistery", "lat": 43.7731, "lon": 11.2549}],map:"public/maps/RE-13.svg",text:"Ghiberti made these doors for the east side of the Baptistery in Florence. The originals are now in the cathedral museum nearby."},
  sourceNums:[],
  credit:{word:"Photo",url:"",author:"Sailko",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0/"}};
 RE13.zones={
@@ -2258,6 +2361,7 @@ var RE14={id:"RE-14",kind:"Fresco wall painting",wide:true,title:"A Story Told T
  closing:"Why might a painter dress Bible figures like ancient Romans, rather than in the clothes of his own day or earlier church art?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Classical dress, weighted figures and golden halos are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Brancacci Chapel", "lat": 43.768, "lon": 11.2437}],map:"public/maps/RE-14.svg",text:"Masaccio painted this scene on a wall of the Brancacci Chapel in Florence, where it remains."},
  sourceNums:[],
  credit:{word:"Photo",url:"",author:"Web Gallery of Art",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE14.zones={
@@ -2284,6 +2388,7 @@ var RE15={id:"RE-15",kind:"Bronze sculpture",title:"The First Nude Since Antiqui
  closing:"Why might a private family like the Medici have been willing to display a nude bronze statue that no church or public square would accept?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Contrapposto, laurel-crowned hat and hand on the hip are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Medici Palace", "lat": 43.7752, "lon": 11.2559}],map:"public/maps/RE-15.svg",text:"Donatello cast this David in Florence for the courtyard of the Medici Palace. It is now in the Bargello Museum, in the same city."},
  sourceNums:[],
  credit:{word:"Photo",url:"",author:"Miguel Hermoso Cuesta",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/",changes:"Cropped from the original to show the figure from the waist up."}};
 RE15.zones={
@@ -2310,7 +2415,7 @@ var RE16={id:"RE-16",kind:"Fresco wall painting",wide:true,title:"An Angel at th
  closing:"Why would Fra Angelico — a Dominican friar — have painted this scene at the top of the stairs his fellow monks used every day?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Three Classical arches, the hortus conclusus and the Annunciation are features a detective can carry to the next case.",
- origin:{label:"Florence",sub:"Convent of San Marco",lat:43.7785,lon:11.2591,map:"public/maps/RE-16.svg",text:"Fra Angelico painted this fresco on a wall of the Convent of San Marco in Florence, where it remains today."},
+ origin:{points:[{"label": "Florence", "sub": "Convent of San Marco", "lat": 43.7785, "lon": 11.2591}],map:"public/maps/RE-16.svg",text:"Fra Angelico painted this fresco on a wall of the Convent of San Marco in Florence, where it remains today."},
  sourceNums:[],
  credit:{word:"Photo",url:"",author:"Fra Angelico",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE16.zones={
@@ -2337,6 +2442,7 @@ var RE17={id:"RE-17",kind:"Oil painting",wide:true,title:"A Painted Sculpture of
  closing:"Why did Van der Weyden set his mourners against a flat gold wall instead of a real landscape or room?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Lamentation, Gold ground and Mirroring curves are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Leuven", "sub": "crossbowmen’s chapel, near Brussels", "lat": 50.8798, "lon": 4.7005}],map:"public/maps/RE-17.svg",text:"Rogier van der Weyden painted this altarpiece for the chapel of the crossbowmen’s guild in Leuven (Louvain), near Brussels. It is now in the Prado in Madrid."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Rogier van der Weyden","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE17.zones={
@@ -2361,6 +2467,7 @@ var RE18={id:"RE-18",kind:"Woodcut print",title:"Four Horsemen at the End of Day
  closing:"Why did Dürer send his four horsemen charging from the upper right down toward the viewer rather than lining them up calmly across the picture?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. The riders, The angel and The trampled are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Nuremberg", "sub": "Dürer’s workshop", "lat": 49.4521, "lon": 11.0767}],map:"public/maps/RE-18.svg",text:"Dürer cut and printed this woodcut in his workshop in Nuremberg, in southern Germany."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Albrecht Dürer","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE18.zones={
@@ -2385,6 +2492,7 @@ var RE19={id:"RE-19",kind:"Fresco wall painting",wide:true,title:"Lines That Lea
  closing:"How does the setting of a vast empty plaza change the way you read the small central event of handing over the keys?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Vanishing point, Orthogonals and Symmetry are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "Sistine Chapel, Vatican", "lat": 41.9029, "lon": 12.4545}],map:"public/maps/RE-19.svg",text:"Perugino painted this scene on a wall of the Sistine Chapel in the Vatican, in Rome, where it remains."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Pietro Perugino","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE19.zones={
@@ -2410,6 +2518,7 @@ var RE20={id:"RE-20",kind:"Tempera painting",wide:true,title:"A Goddess Blown to
  closing:"What makes this painting feel ancient and new at the same time?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Venus on the shell, Zephyr blowing and The attendant are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "", "lat": 43.771, "lon": 11.255}],map:"public/maps/RE-20.svg",text:"Botticelli painted this canvas in Florence, probably for a member of the Medici family. It is now in the Uffizi, in the same city."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Sandro Botticelli","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE20.zones={
@@ -2435,6 +2544,7 @@ var RE21={id:"RE-21",kind:"Tempera painting",title:"A Body That Reaches Toward Y
  closing:"Why would Mantegna put Christ’s feet, and not his head, nearest to the viewer?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Foreshortening, Lamentation and Anointing slab are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Mantua", "sub": "northern Italy", "lat": 45.1564, "lon": 10.7914}],map:"public/maps/RE-21.svg",text:"Mantegna painted this picture in Mantua, in northern Italy, where he was court painter; it was found in his workshop after his death. It is now in Milan."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Andrea Mantegna","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE21.zones={
@@ -2460,6 +2570,7 @@ var RE22={id:"RE-22",kind:"Tempera mural",wide:true,title:"A Room Where the Line
  closing:"Why would Leonardo make Christ’s head the exact point where every line in the room converges?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Christ at center, Four groups of three and Vanishing point are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Milan", "sub": "Santa Maria delle Grazie", "lat": 45.4659, "lon": 9.1709}],map:"public/maps/RE-22.svg",text:"Leonardo painted the Last Supper on the dining-hall wall of the convent of Santa Maria delle Grazie in Milan, where it remains."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Leonardo da Vinci","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE22.zones={
@@ -2485,6 +2596,7 @@ var RE23={id:"RE-23",kind:"Marble sculpture",title:"The Giant Who Shows His Nerv
  closing:"Michelangelo carved David at the moment before the fight with Goliath, not after. How does that choice change what the figure stands for?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. The tensed face, The oversized hand and The sling are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Florence", "sub": "Florence Cathedral workshop", "lat": 43.7731, "lon": 11.256}],map:"public/maps/RE-23.svg",text:"Michelangelo carved David in Florence between 1501 and 1504. It stood in the main square for centuries and is now in the city’s Accademia Gallery."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Michelangelo","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE23.zones={
@@ -2510,6 +2622,7 @@ var RE24={id:"RE-24",kind:"Fresco wall painting",wide:true,title:"Fingers That N
  closing:"Why do you think Michelangelo left a gap of five centimeters between the two fingers, when he could have let them touch?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. The fingertips’ gap, Adam reclining and God carried are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Rome", "sub": "Sistine Chapel, Vatican", "lat": 41.9029, "lon": 12.4545}],map:"public/maps/RE-24.svg",text:"Michelangelo painted this scene on the ceiling of the Sistine Chapel in the Vatican, in Rome, where it remains."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Michelangelo","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE24.zones={
@@ -2535,6 +2648,7 @@ var RE25={id:"RE-25",kind:"Oil painting",title:"Mary Rising in Red",object:"Assu
  closing:"What is Titian doing with color that none of the Florentine painters you have met would have done?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Closed composition, Venetian color and Mary rising are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Venice", "sub": "Santa Maria Gloriosa dei Frari", "lat": 45.437, "lon": 12.3263}],map:"public/maps/RE-25.svg",text:"Titian painted this altarpiece for the Frari church in Venice, where it still stands over the main altar."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Titian","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE25.zones={
@@ -2561,6 +2675,7 @@ var RE26={id:"RE-26",kind:"Oil painting",title:"A Deposition That Floats",object
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Figura serpentinata, Acid palette and Elongated bodies are features a detective can carry to the next case.",
  closingRefs:[{link:"Titian’s Assumption",id:"RE-25"}],
+ origin:{points:[{"label": "Florence", "sub": "Santa Felicita", "lat": 43.7665, "lon": 11.2525}],map:"public/maps/RE-26.svg",text:"Pontormo painted this altarpiece for the Capponi Chapel in the church of Santa Felicita in Florence, where it still hangs."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Jacopo da Pontormo","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE26.zones={
@@ -2586,6 +2701,7 @@ var RE27={id:"RE-27",kind:"Oil painting",title:"Mary With a Neck Like a Swan",ob
  closing:"Mannerist painters knew the High Renaissance ideals — they chose to bend them. Why would an artist bend ideals he already knew how to follow?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Grazia, Elongation and Oversized infant are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Parma", "sub": "northern Italy", "lat": 44.8015, "lon": 10.3279}],map:"public/maps/RE-27.svg",text:"Parmigianino painted this altarpiece in Parma, in northern Italy, for a private chapel. It is now in the Uffizi in Florence."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Parmigianino","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE27.zones={
@@ -2612,6 +2728,7 @@ var RE28={id:"RE-28",kind:"Architecture",title:"A Villa with Four Faces",object:
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Portico, Dome and Pediment are features a detective can carry to the next case.",
  closingRefs:[{link:"Bramante’s Tempietto",id:"RE-07"}],
+ origin:{points:[{"label": "Vicenza", "sub": "Veneto, Italy", "lat": 45.5317, "lon": 11.5602}],map:"public/maps/RE-28.svg",text:"Palladio designed the villa for a hilltop just outside Vicenza, in northern Italy, where it still stands."},
  sourceNums:[],
  credit:{"word":"Photo","url":"https://commons.wikimedia.org/wiki/File:Villa_Rotonda_side(2).jpg","author":"Hans A. Rosbach","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}};
 RE28.zones={
@@ -2637,6 +2754,7 @@ var RE29={id:"RE-29",kind:"Oil painting",title:"The Painter as Gentleman",object
  closing:"Dürer paints himself like an Italian gentleman, not a working German craftsman. What do you think he was claiming?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Self-portrait, Alpine landscape and Inscription are features a detective can carry to the next case.",
+ origin:{points:[{"label": "Nuremberg", "sub": "southern Germany", "lat": 49.4521, "lon": 11.0767}],map:"public/maps/RE-29.svg",text:"Dürer painted this self-portrait in Nuremberg, in southern Germany, in 1498. It is now in the Prado in Madrid."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Albrecht Dürer","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE29.zones={
@@ -2662,6 +2780,7 @@ var RE30={id:"RE-30",kind:"Oil painting",wide:true,title:"A Portrait That Hides 
  closing:"Holbein painted the two ambassadors with every instrument of human knowledge between them — and then painted a stretched skull across the floor. What did he want the viewer to think, standing in front of this?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. The ambassadors, Still life and Anamorphic skull are features a detective can carry to the next case.",
+ origin:{points:[{"label": "London", "sub": "court of Henry VIII", "lat": 51.5072, "lon": -0.1276}],map:"public/maps/RE-30.svg",text:"Holbein painted this double portrait in London in 1533, while the French ambassador was at the court of Henry VIII. It is still in London."},
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Hans Holbein the Younger","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE30.zones={
@@ -2919,6 +3038,7 @@ var RE31={id:'RE-31',kind:'Architecture',title:'A Church for a New Mission',work
  context:[{term:'Counter-Reformation',pron:'',def:'Catholic reform and response to the Protestant Reformation.'},{term:'Jesuits',pron:'',def:'Members of the Society of Jesus, a Catholic religious order.'},{term:'Pilaster',pron:'',def:'A shallow, rectangular column-like feature attached to a wall.'}],
  clues:[{id:"altar",label:"Altar",def:"The main altar at the far end of the church, where the broad central space leads."},{id:"pilasters",label:"Pilaster columns",def:"The flat, column-like shapes set against the walls, running along both sides."},{id:"chapel",label:"Side chapel",def:"One of the smaller rooms opening off the side of the main space."}],zones:{altar:[{x0:60,y0:57,x1:77,y1:84}],pilasters:[{x0:14,y0:15,x1:33,y1:87},{x0:36,y0:20,x1:47,y1:85},{x0:86,y0:10,x1:98,y1:85}],chapel:[{x0:0,y0:20,x1:14,y1:85}]},imageNote:"The inside of a large church in Rome, looking down a broad central space toward the main altar.",
  closing:"Think back to the long, aisled churches of earlier decks. Why might the Jesuits build one broad, open space that draws every eye to the altar?",
+ origin:{points:[{"label": "Rome", "sub": "Church of Il Gesù", "lat": 41.896, "lon": 12.4799}],map:"public/maps/RE-31.svg",text:"Il Gesù was begun in 1568 in the center of Rome as the main church of the Jesuits, and it still stands there."},
  sourceNums:[250,252],
  backward:{scale:{measurement:'Il Gesù is a large church designed around a broad central nave.',setting:'It stands in Rome and is the mother church of the Society of Jesus.'},material:{text:'The church combines masonry, architectural ornament and later painted decoration.'},detail2Caption:'The Madonna della Strada chapel inside the church.',synthesis:{subhead:'How can a church guide a congregation’s attention?',title:'Il Gesù and Catholic Reform',text:['The Jesuits established Il Gesù as their mother church in Rome. Construction began in 1568, after the Council of Trent, during a period of Catholic reform and response to the Protestant Reformation.','The broad nave and side chapels direct attention toward the altar while providing spaces for devotion. Compare the church’s arrangement with the earlier basilicas in your case files.','The pilasters along the walls draw on classical architectural forms, connecting this church to earlier Renaissance design.','The interior has changed over time. The elaborate ceiling fresco was painted by Giovanni Battista Gaulli in 1672–1685, well after the sixteenth-century church was built.']}}};
 var RE32={id:'RE-32',kind:'Oil painting',title:'A Moment for Reflection',work:'The Lamentation',date:'1593 C.E.',location:'The Metropolitan Museum of Art, New York',artist:'Scipione Pulzone',playable:true,crumb:'Renaissance Period, circa 1400 C.E. – 1600 C.E.',image:'public/images/artworks/RE-Pulzone-Lamentation.jpg',alt:'A group of mourners surrounds the body of Christ. Mary in blue clasps her hands; another mourner leans near his feet while a man supports his upper body.',
@@ -2928,6 +3048,7 @@ var RE32={id:'RE-32',kind:'Oil painting',title:'A Moment for Reflection',work:'T
  clues:[{id:"landscape",label:"Distant landscape",def:"The hills and sky seen far behind the mourners, at the top of the painting."},{id:"body",label:"Christ’s body",def:"The pale body of Christ lying across the lower part of the picture."},{id:"mourners",label:"Mourners",def:"The grieving figures gathered close around Christ on both sides."}],zones:{landscape:[{x0:27,y0:16,x1:71,y1:40}],body:[{x0:17,y0:51,x1:94,y1:96}],mourners:[{x0:0,y0:25,x1:32,y1:68},{x0:62,y0:32,x1:99,y1:65}]},imageNote:"Mourners gather around the body of Christ after he has been taken down from the cross.",
  closing:"Review Giotto’s Lamentation, crowded with grief. Why might Pulzone keep his figures so calm and clear, for worshippers to study at an altar?",
  closingRefs:[{link:"Giotto’s Lamentation",id:"LM-13"}],
+ origin:{points:[{"label": "Rome", "sub": "Church of Il Gesù", "lat": 41.896, "lon": 12.4799}],map:"public/maps/RE-32.svg",text:"Pulzone painted this altarpiece for a chapel in the Jesuit church of Il Gesù in Rome. It is now in New York."},
  sourceNums:[251,252],
  backward:{scale:{measurement:'The painting measures approximately 290 by 173 centimeters.',setting:'Made for a chapel in Il Gesù, Rome; now at the Metropolitan Museum of Art in New York.'},material:{text:'Pulzone painted the altarpiece in oil on canvas.'},synthesis:{subhead:'How can a painting invite contemplation?',title:'Pulzone’s Lamentation',text:['Scipione Pulzone made this altarpiece for the Passion chapel in the Jesuit church of Il Gesù. The painting’s clear figures and details invite sustained contemplation of Christ’s death.','During the Catholic Reformation, religious images remained important to devotion. The Council of Trent reaffirmed their value while addressing how sacred images should be used.','The landscape recedes behind the mourners. As you encounter later works, including Neoclassical paintings, compare how artists use distant landscapes to create a sense of space.','Compare Pulzone’s mourners with the figures in the earlier lamentations you studied. How do their gestures and expressions shape your response?']}}};
 var RE33={id:'RE-33',kind:'Oil painting',title:'A Banquet Under Scrutiny',work:'Feast in the House of Levi',date:'1573 C.E.',location:'Gallerie dell’Accademia, Venice',artist:'Paolo Veronese',playable:true,crumb:'Renaissance Period, circa 1400 C.E. – 1600 C.E.',image:'public/images/artworks/RE-Veronese-Levi.jpg',alt:'A very wide banquet scene beneath three great arches. Groups of figures, servants and animals fill the foreground and gather around a long table.',
@@ -2938,6 +3059,7 @@ var RE33={id:'RE-33',kind:'Oil painting',title:'A Banquet Under Scrutiny',work:'
  clues:[{id:"arches",label:"Arches",def:"The three great arches that frame the banquet like a stage set."},{id:"table",label:"Banquet table",def:"The long table where the main guests sit, running across the middle."},{id:"figures",label:"Foreground figures",def:"The servants, guests and animals crowded along the front edge of the scene."}],zones:{arches:[{x0:7,y0:0,x1:94,y1:42}],table:[{x0:38,y0:68,x1:63,y1:95}],figures:[{x0:3,y0:55,x1:97,y1:99}]},imageNote:"A great feast fills a hall of arches, with Christ at the center of a long, crowded table.",
  closing:"Review Leonardo’s Last Supper, with Christ at its still center. Why might church officials have worried about a sacred meal this crowded and busy?",
  closingRefs:[{link:"Leonardo’s Last Supper",id:"RE-22"}],
+ origin:{points:[{"label": "Venice", "sub": "Santi Giovanni e Paolo", "lat": 45.44, "lon": 12.342}],map:"public/maps/RE-33.svg",text:"Veronese painted this banquet for the dining hall of the monastery of Santi Giovanni e Paolo in Venice. It is now in the Accademia Gallery, also in Venice."},
  sourceNums:[253,254],
  backward:{scale:{measurement:'The canvas is approximately 5.6 meters high and 13 meters wide.',setting:'Made for a Dominican monastery refectory in Venice; now in the Gallerie dell’Accademia.'},material:{text:'Veronese painted the large work in oil on canvas.'},synthesis:{subhead:'Who decides what belongs in a religious scene?',title:'Veronese and the Inquisition',text:['Veronese painted this vast banquet for a monastery dining room. In 1573, the Venetian Inquisition questioned him about figures included in what he described as a Last Supper.','During the Counter-Reformation, religious authorities debated the appropriate treatment of sacred subjects. The surviving questioning records reveal a discussion about artistic choice and decorum.','The painting came to be known as Feast in the House of Levi, another biblical meal. Compare its crowded setting with Leonardo’s Last Supper and consider how each artist arranges the figures.']}}};
 window.DECKS[2].cards.push(RE31,RE32,RE33);
@@ -2953,6 +3075,7 @@ var RE34={id:'RE-34',kind:'Fresco',title:'A Judgment Under Debate',work:'The Las
  clues:[{id:"christ",label:"Christ",def:"The central figure of Christ, raising his arm above the crowd around him."},{id:"rising",label:"Rising figures",def:"The figures at the lower left lifting from the earth toward the sky."},{id:"descending",label:"Descending figures",def:"The figures at the lower right sinking or dragged downward away from Christ."}],zones:{christ:[{x0:42,y0:30,x1:57,y1:49}],rising:[{x0:5,y0:55,x1:43,y1:86}],descending:[{x0:57,y0:55,x1:95,y1:88}]},imageNote:"At the end of time, Christ judges all people: some rise toward heaven while others fall.",
  closing:"Review the Last Judgment carved over the doorway at Autun. How does Michelangelo’s version feel different?",
  closingRefs:[{link:"Autun",id:"LM-18"}],
+ origin:{points:[{"label": "Rome", "sub": "Sistine Chapel, Vatican", "lat": 41.9029, "lon": 12.4545}],map:"public/maps/RE-34.svg",text:"Michelangelo painted the Last Judgment on the altar wall of the Sistine Chapel in the Vatican, in Rome, where it remains."},
  sourceNums:[255,256,252],
  backward:{scale:{measurement:'The fresco covers the altar wall of the Sistine Chapel.',setting:'It is in the Sistine Chapel in Vatican City.'},material:{text:'Michelangelo painted the scene in fresco on plaster.'},synthesis:{subhead:'Who decides what is appropriate in a sacred image?',title:'Michelangelo’s Last Judgment',text:['Michelangelo painted the Last Judgment on the Sistine Chapel’s altar wall from 1536 to 1541. Christ appears at the center as the dead rise and others descend.','The fresco was completed before the Council of Trent began in 1545, but controversy over its nude figures arose soon after it was unveiled. During the Catholic Reformation, questions about how sacred subjects should be represented gained renewed attention.','In 1564, Church authorities decided that some figures should be covered. Daniele da Volterra painted draperies over some bodies; other coverings were added later. These changes are an example of censorship applied to an existing work.','Compare this debate with the questions asked of Veronese about his Feast in the House of Levi. How might artists and religious authorities have understood the purpose of sacred art differently?']}}};
 window.DECKS[2].cards.push(RE34);
