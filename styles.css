@@ -483,3 +483,7 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 .be-tombstone .be-tl .be-tl-mark{position:absolute;top:50%;width:11px;height:11px;background:#c9962e;border:2px solid #fff;transform:translate(-50%,-50%) rotate(45deg);box-shadow:0 0 0 1px #c9962e}
 .be-tombstone .be-tl .be-tl-lbl{position:absolute;bottom:11px;transform:translateX(-50%);font-size:.68rem;color:#8a5a12;white-space:nowrap}
 .be-tombstone .be-tl .be-tl-lbl.l{transform:none}.be-tombstone .be-tl .be-tl-lbl.r{transform:translateX(-100%)}
+
+/* Place of Origin map, third panel in More Notes (cards with an origin field) */
+.be-layer img.be-map{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #ddd3bf;margin:.6rem 0 .7rem}
+.be-layer .be-map-note{font-size:.78rem;color:#7a746a;margin-top:.4rem}

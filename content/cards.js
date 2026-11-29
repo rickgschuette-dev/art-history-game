@@ -2310,6 +2310,7 @@ var RE16={id:"RE-16",kind:"Fresco wall painting",wide:true,title:"An Angel at th
  closing:"Why would Fra Angelico — a Dominican friar — have painted this scene at the top of the stairs his fellow monks used every day?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Three Classical arches, the hortus conclusus and the Annunciation are features a detective can carry to the next case.",
+ origin:{label:"Florence",sub:"Convent of San Marco",lat:43.7785,lon:11.2591,map:"public/maps/RE-16.svg",text:"Fra Angelico painted this fresco on a wall of the Convent of San Marco in Florence, where it remains today."},
  sourceNums:[],
  credit:{word:"Photo",url:"",author:"Fra Angelico",license:"public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE16.zones={
