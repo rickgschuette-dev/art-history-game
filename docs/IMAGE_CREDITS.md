@@ -1597,3 +1597,152 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - Main image: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (17), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(17).jpg), CC BY 2.0. Resized to 1,600 px wide.
 - Detail 1: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (19), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(19).jpg), CC BY 2.0. Resized to 1,600 px wide.
 - Detail 2: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (2), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(2).jpg), CC BY 2.0. Resized to 1,600 px wide.
+# BA-01 The Milkmaid
+
+- Main: [Vermeer The Milkmaid 1660 ca.jpg](https://commons.wikimedia.org/wiki/File:Vermeer_The_Milkmaid_1660_ca.jpg), Johannes Vermeer, public domain. Resized to 1600 pixels high.
+- Detail 1: [The Milkmaid (detail), WGA24629](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Milkmaid_(detail)_-_WGA24629.jpg), Johannes Vermeer, via Web Gallery of Art, public domain. Unmodified.
+- Detail 2: [Bread bin and bucket detail](https://commons.wikimedia.org/wiki/File:Vermeer_La_Laitere_detail_huche_et_seau.JPG), Johannes Vermeer, public domain. Unmodified.
+
+# BA-02 The Laughing Cavalier
+
+- Main: [Cavalier soldier Hals-1624x](https://commons.wikimedia.org/wiki/File:Cavalier_soldier_Hals-1624x.jpg), Frans Hals, public domain. Resized to 1600 pixels high.
+- Detail 1: [Embroidered sleeve](https://commons.wikimedia.org/wiki/File:Der_lachende_Kavalier_(Frans_Hals)-WUS03390.jpg), Wuselig, CC0 1.0. Unmodified.
+- Detail 2: [Face and collar](https://commons.wikimedia.org/wiki/File:Frans_hals,_il_cavaliere_sorridente,_02.JPG), Sailko, CC BY-SA 3.0. Unmodified.
+
+# BA-03 David
+
+- Main: [Bernini's David](https://commons.wikimedia.org/wiki/File:Bernini%27s_David.jpg), photographer not identified; source: galleriaborghese.it, CC BY-SA 4.0. Unmodified; original is 303 × 480 pixels.
+- Detail 1: [David's face](https://commons.wikimedia.org/wiki/File:Museo_borghese,_sala_del_sole,_g.l._bernini,_david,_1623-24,_18_autoritratto.JPG), Sailko, CC BY 3.0. Unmodified.
+- Detail 2: [Armor and leg](https://commons.wikimedia.org/wiki/File:Museo_borghese,_sala_del_sole,_g.l._bernini,_david,_1623-24,_15.jpg), Francesco Bini, CC BY-SA 4.0. Unmodified.
+
+# BA-04 Self-Portrait
+
+- Main: [Self-portrait by Judith Leyster](https://commons.wikimedia.org/wiki/File:Self-portrait_by_Judith_Leyster.jpg), Judith Leyster, public domain. Resized to 1600 pixels wide.
+- Detail: [Musician detail](https://commons.wikimedia.org/wiki/File:Self-portrait_by_Judith_Leyster_(detail).jpg), Judith Leyster, public domain. Resized to 1600 pixels wide.
+
+# BA-05 The Windmill at Wijk bij Duurstede
+
+- Main and detail: [The Windmill at Wijk bij Duurstede](https://commons.wikimedia.org/wiki/File:The_Windmill_at_Wijk_bij_Duurstede_1670_Ruisdael.jpg), Jacob van Ruisdael, public domain. Main resized to 1600 pixels wide; detail displays a crop of the resized image.
+
+# BA-06 St. Peter’s façade
+
+- [Main façade](https://commons.wikimedia.org/wiki/File:Vatican_City_(VA),_Petersdom_--_2013_--_4352.jpg) and [upper façade detail](https://commons.wikimedia.org/wiki/File:Vatican_City_(VA),_Petersplatz_--_2013_--_3850.jpg): Dietmar Rabich, CC BY-SA 4.0. Each resized to 1600 pixels wide.
+- [Comparison, Palazzo Pallavicini Rospigliosi](https://commons.wikimedia.org/wiki/File:Palazzo_pallavicini_rospigliosi,_wall_decoration_(54072172).jpg): Anthony Majanlahti, CC BY 2.0. Resized to 1600 pixels wide.
+
+# BA-07 Still-Life with Flowers
+
+- Main and user-provided cropped detail: [Still-Life with Flowers](https://commons.wikimedia.org/wiki/File:Rachel_Ruysch_-_Still-Life_with_Flowers_-_Google_Art_Project.jpg), Rachel Ruysch, public domain. Main resized to 1600 pixels high.
+
+# BA-08 Agnus Dei
+
+- Main and user-provided cropped detail: [Agnus Dei](https://commons.wikimedia.org/wiki/File:Agnus_Dei_Zurbar%C3%A1n.jpg), photograph by ScoutDeRiaumont, CC BY-SA 4.0. Main resized to 1600 pixels wide.
+
+# BA-09 Saint Cecilia
+
+- [Main sculpture](https://commons.wikimedia.org/wiki/File:Stefano_Maderno_-_Martyrdom_of_Saint_Cecilia_-_Church_of_St._Cecilia_-_Rome.jpg): Jacek Durski, CC BY-SA 4.0. Resized to 1600 pixels wide.
+- [Hands detail](https://commons.wikimedia.org/wiki/File:Santa_Cecilia_in_Trastevere_dettaglio.jpg): Maderno (Commons user Mari27454), CC BY-SA 3.0. Resized to 1600 pixels wide.
+
+# BA-10 Charles I at the Hunt
+
+- [Main](https://commons.wikimedia.org/wiki/File:Van_Dyck_Charles_I_1635.jpg), [attendants](https://commons.wikimedia.org/wiki/File:Charles_I_at_the_hunt_-_detail_02.jpg), and [landscape](https://commons.wikimedia.org/wiki/File:Charles_I_at_the_hunt_-_detail_03.jpg): Anthony van Dyck, public domain. Details resized for display.
+
+# BA-11 The Conversion of Saint Paul
+
+- [Main](https://commons.wikimedia.org/wiki/File:Caravaggio-The_Conversion_on_the_Way_to_Damascus.jpg): Caravaggio, public domain. Resized to 1600 pixels high.
+- [Horse and groom](https://commons.wikimedia.org/wiki/File:La_conversi%C3%B3n_de_san_pablo_-_caballo_y_hombre.jpg): Mariam C. Ayala, CC BY-SA 4.0.
+- Groom’s face: user-provided cropped detail of the main painting.
+
+# BA-12 Portrait of Louis XIV
+
+- [Main](https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg), Hyacinthe Rigaud, public domain. Resized to 1600 pixels high.
+- [Face detail](https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France_(3x4_cropped).jpg), Hyacinthe Rigaud, public domain.
+- [Modello comparison](https://commons.wikimedia.org/wiki/File:Hyacinthe_Rigaud,_Modello_for_the_Portrait_of_Louis_XIV_in_Royal_Ceremonial_Robes_02.jpg), Thomas1313, CC BY-SA 4.0. Resized to 1600 pixels wide.
+
+# BA-13 The Elevation of the Cross
+
+- [Main](https://commons.wikimedia.org/wiki/File:Rubens_-_The_Raising_of_the_Cross.jpg): Peter Paul Rubens, public domain.
+- [Woman and child detail](https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_De_kruisoprichting4.JPG): Ophelia2, public domain.
+- Center-panel detail: user-provided crop of the painting.
+
+# BA-14 Fountain of the Four Rivers
+
+- [Main](https://commons.wikimedia.org/wiki/File:Fontana_dei_Quattro_Fiumi_2019_02.jpg), [Ganges detail](https://commons.wikimedia.org/wiki/File:Fontana_dei_Quattro_Fiumi_2019_04.jpg), and [Río de la Plata detail](https://commons.wikimedia.org/wiki/File:Fontana_dei_Quattro_Fiumi_2019_06.jpg): Nicholas Gemini, CC BY-SA 4.0. Main resized to 1600 pixels wide; details resized to 1600 pixels high.
+
+# BA-15 The Magdalen with the Smoking Flame
+
+- [Main](https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_The_Magdalen_with_the_Smoking_Flame_-_Google_Art_Project.jpg) and [lamp detail](https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_008.jpg): Georges de La Tour, public domain. Resized to 1600 pixels high.
+- Skull detail: user-provided crop of the painting.
+
+# BA-16 The Immaculate Conception, La Niña
+
+- [Main](https://commons.wikimedia.org/wiki/File:Inmaculada_Concepci%C3%B3n,_la_Ni%C3%B1a_(Bartolom%C3%A9_Esteban_Murillo).jpg) and [angels detail](https://commons.wikimedia.org/wiki/File:Angelitos,_Inmaculada_Concepci%C3%B3n_(Bartolom%C3%A9_Esteban_Murillo).jpg): José Luis Filpo Cabana, CC BY-SA 4.0. Main resized to 1600 pixels high; detail resized to 1600 pixels wide.
+
+# BA-17 St. Paul’s Cathedral
+
+- [Main](https://commons.wikimedia.org/wiki/File:London_-_Cannon_Street_-_St_Paul%27s_Cathedral_1697_by_Sir_Christopher_Wren_-_Panorama_View_02.jpg), [portico detail](https://commons.wikimedia.org/wiki/File:London_-_Cannon_Street_-_St_Paul%27s_Cathedral_1697_by_Sir_Christopher_Wren_-_View_North_%26_Up.jpg), and [staircase detail](https://commons.wikimedia.org/wiki/File:London_-_St_Paul%27s_Cathedral_1697_by_Sir_Christopher_Wren_-_View_Up_along_the_Spiral_Staircase_in_the_South_Tower.jpg): Txllxt TxllxT, CC BY-SA 4.0. Each resized to 1600 pixels wide.
+
+# BA-18 Self-Portrait as the Allegory of Painting
+
+- [Main](https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_(Rome_1593-Naples_1652)_-_Self-Portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_RCIN_405551_-_Royal_Collection.jpg): Artemisia Gentileschi, public domain. Resized to 1600 pixels high.
+- Sleeve detail: user-provided crop of the painting.
+
+
+# BA-19 Baldacchino
+
+- [Main](https://commons.wikimedia.org/wiki/File:Baldaquin_Bernin_Saint-Pierre_Vatican.jpg): Jebulon, CC0 1.0; resized.
+- [Winged figure](https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Baldachin.jpg): Wilfredor, CC0 1.0; resized.
+- [Underside](https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica,_St._Peter%27s_Baldachin_(Bronze_Canopy_over_the_High_Altar),_1623-1634_(48466613112).jpg): Gary Todd, public domain; resized.
+
+# BA-20 The Night Watch
+
+- [Main](https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg), [lieutenant detail](https://commons.wikimedia.org/wiki/File:Night_Watch_detail_5.jpg), [girl detail](https://commons.wikimedia.org/wiki/File:Night_Watch_detail_4.jpg): Rembrandt van Rijn; Rijksmuseum; public domain. Images resized.
+
+# BA-21 Melk Abbey
+
+- [Main and both detail views](https://commons.wikimedia.org/wiki/File:20231227.Stift_Melk.-027.jpg): Bybbisch94, CC BY 4.0; resized.
+
+# BA-22 The Triumph of Divine Providence
+
+- [Main](https://commons.wikimedia.org/wiki/File:Palazzo_Barberini_(Rome),_pietro_da_cortona_ceiling.JPG): Sailko, CC BY 2.5; resized.
+- [Both detail views](https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Allegory_of_Divine_Providence_and_Barberini_Power_(detail)_-_WGA17684.jpg): Pietro da Cortona, Web Gallery of Art, public domain; resized.
+
+# BA-23 Hall of Mirrors
+
+- [Main](https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg): Myrabella / Wikimedia Commons, CC BY-SA 3.0; resized. Original retouched for lens distortion and removal of two people.
+- [Chandelier](https://commons.wikimedia.org/wiki/File:Hall_of_Mirrors,_Palace_of_Versailles_chandelier.JPG): © BrokenSphere / Wikimedia Commons, CC BY-SA 3.0; resized.
+- [Ceiling and chandeliers](https://commons.wikimedia.org/wiki/File:Palace_of_Versailles_Hall_of_Mirrors_(27739948843).jpg): Gary Todd, CC0 1.0; resized.
+
+# BA-24 Pilgrimage to the Isle of Cythera
+
+- [Main](https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg): Jean-Antoine Watteau; C2RMF, public domain; resized from retouched source.
+- [Couples detail](https://commons.wikimedia.org/wiki/File:Antoine_Watteau_040.jpg) and [winged figures detail](https://commons.wikimedia.org/wiki/File:Antoine_Watteau_041.jpg): Jean-Antoine Watteau, public domain; resized.
+
+# BA-25 The Breakfast
+
+- [Main](https://commons.wikimedia.org/wiki/File:Painting_of_a_family_at_breakfast_by_Fran%C3%A7ois_Boucher.jpg) and [detail](https://commons.wikimedia.org/wiki/File:Boucher_-_Das_Fr%C3%BChst%C3%BCck_-_1739.jpeg): François Boucher, public domain; resized from cropped source images.
+
+# BA-26 Hall of Mirrors, Amalienburg
+
+- [Main](https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Schlosspark_Nymphenburg_Amalienburg_(37254951744).jpg), [ceiling detail](https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Schlosspark_Nymphenburg_Amalienburg_(37911220046).jpg), [other interior](https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Schlosspark_Nymphenburg_Amalienburg_(37254954804).jpg): Fred Romero, CC BY 2.0; resized.
+
+# BA-27 Karlskirche
+
+- [Main](https://commons.wikimedia.org/wiki/File:Karlskirche_(Vienna,_Austria).jpg): Rizka, CC BY-SA 4.0; resized.
+- [Both detail views](https://commons.wikimedia.org/wiki/File:Wien_-_Argentinierstra%C3%9Fe_-_View_North_on_Karlskirche_1716-37_by_Johann_Bernhard_Fischer_von_Erlach_II.jpg): Txllxt TxllxT, CC BY-SA 4.0; resized.
+
+# BA-28 Ecstasy of Saint Teresa
+
+- [Main](https://commons.wikimedia.org/wiki/File:Bernini_-_Santa_Teresa_em_extase.jpg): Sailko, CC BY 2.5; resized.
+- [Teresa detail](https://commons.wikimedia.org/wiki/File:%C3%89xtasis_de_Santa_Teresa,_Gian_Lorenzo_Bernini,_Roma,_Italia,_2019_02.jpg) and [angel detail](https://commons.wikimedia.org/wiki/File:%C3%89xtasis_de_Santa_Teresa,_Gian_Lorenzo_Bernini,_Roma,_Italia,_2019_16.jpg): Benjamín Núñez González, CC BY-SA 4.0; resized.
+
+# BA-29 San Carlo alle Quattro Fontane
+
+- [Main](https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg): Architas, CC BY-SA 4.0; resized.
+- [Church front](https://commons.wikimedia.org/wiki/File:Borromini,_Francesco_-_San_Carlo_alle_Quatro_Fontane_Rome.JPG): Oursana, CC0 1.0; resized.
+- [Cloister](https://commons.wikimedia.org/wiki/File:Borromini_San_Carlo_alle_Quatro_Fontane_Courtyard.jpg): NateBergin, CC BY 4.0; resized.
+
+# BA-30 Et in Arcadia Ego
+
+- [Main](https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg): Nicolas Poussin, public domain; resized.
+- [Inscription detail](https://commons.wikimedia.org/wiki/File:Nicolas_poussin,_i_pastori_in_arcadia_(et_in_arcadia_ego),_1638-40_ca._03.jpg): Sailko, CC BY 3.0; resized.
+- [Woman detail](https://commons.wikimedia.org/wiki/File:Et_in_arcadia_ego_icon_for_wikiportal.png): Witcher of Izalith, CC BY-SA 4.0; circular crop in source.

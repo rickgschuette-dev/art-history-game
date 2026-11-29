@@ -14,4 +14,7 @@ Introduce these terms when a suitable artwork and a clear example make them usef
 - **Di sotto in sù:** Revisit in a later deck with a ceiling painting designed to be seen from below.
 - **Genre painting:** Revisit in a later deck with a clear scene of everyday life, especially in the Dutch Baroque.
 
+- **Drapery:** Do not use again in Words to Know; it has been covered across the decks.
+- **Fresco:** Do not use again in Words to Know; it has been covered across the decks.
+
 The ongoing vocabulary review also includes pastiche, the gaze, liminality, and abjection; assess them one at a time before adding them.
