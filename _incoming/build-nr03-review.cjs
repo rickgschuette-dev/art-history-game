@@ -10,9 +10,9 @@ const swaps=[
  ['<strong>Quadriga</strong> <em>(KWOD-rih-guh)</em><br>A chariot drawn by four horses side by side.','<strong>Coffered ceiling</strong><br>A ceiling divided into a pattern of recessed panels.'],
  ['<strong>Doric order</strong><br>A classical architectural style known for columns with simple capitals.','<strong>Rotunda</strong><br>A circular room or building, often covered by a dome.'],
  ['<strong>Triglyph</strong> <em>(TRY-glif)</em><br>A decorative block with vertical grooves in a Doric frieze.','<strong>Ionic order</strong><br>A classical architectural style whose columns have capitals with spiral-shaped ornaments.'],
- ['A &nbsp; What do you notice about the columns?','A &nbsp; How are the columns arranged across the building?'],
- ['B &nbsp; How are the passages arranged across the gate?','B &nbsp; How do the steps lead visitors toward the building?'],
- ['C &nbsp; What do you notice about the sculpture above the gate?','C &nbsp; What do you notice about the shape of the building behind the columns?'],
+ ['A &nbsp; The columns','A &nbsp; The colonnade'],
+ ['B &nbsp; The passageways','B &nbsp; The broad staircase'],
+ ['C &nbsp; The quadriga','C &nbsp; The sculptures beside the staircase'],
  ['A GATEWAY THROUGH HISTORY','A HOME FOR ANCIENT ART'],
  ['An Ancient Idea, a New Gateway','An Ancient Design for a New Museum'],
  ['Sandstone architecture. The Brandenburg Gate stands in Berlin, Germany.','Architecture. The Altes Museum stands in Berlin, Germany.'],
@@ -30,6 +30,7 @@ s=s.replace(main,()=>'<img class="main" src="data:image/jpeg;base64,'+b64(0)+'" 
 const details=/<div class="details">.*?<\/div><\/div><div class="workspace">/s;
 if(!details.test(s))throw Error('Details missing');
 s=s.replace(details,()=>'<div class="details"><figure><img src="data:image/jpeg;base64,'+b64(1)+'" alt="The coffered ceiling of the museum portico, seen between the wall and columns."><figcaption>Detail 1: the ceiling above the portico.</figcaption></figure><figure><img src="data:image/jpeg;base64,'+b64(2)+'" alt="The circular rotunda with sculptures and part of its coffered dome."><figcaption>Detail 2: the museum’s rotunda.</figcaption></figure></div></div><div class="workspace">');
-s=s.replace('[[15,85,50,85],[20,82,50,85],[40,60,10,33]]','[[12,86,41,69],[33,69,67,80],[20,80,33,69]]');
+s=s.replace('[[15,85,50,85],[20,82,50,85],[40,60,10,33]]','[[12,86,41,69],[33,69,67,80],[33,39,51,68]]');
+s=s.replace('if(x<z[0]||x>z[1]||y<z[2]||y>z[3])return;','if(active===2? !((x>=33&&x<=39||x>=62&&x<=69)&&y>=51&&y<=68) : (x<z[0]||x>z[1]||y<z[2]||y>z[3]))return;');
 s=s.replace('</style>','\n#ba-two .closing-heading{font:700 1rem/1.4 Arial,sans-serif;color:#1c1e21;margin:1.1rem 0 .3rem}\n</style>');
 const out=dir+'nr03-altes-museum-mockup.html';fs.writeFileSync(out,s);fs.writeFileSync('_incoming/nr03-review-current.html',s);console.log('NR-03 preview bytes:',Buffer.byteLength(s));
