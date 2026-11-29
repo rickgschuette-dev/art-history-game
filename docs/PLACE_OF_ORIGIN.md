@@ -128,3 +128,4 @@ Where each work was made or first set up (shown on the map in More Notes), with 
 | BA-28 | Rome (Santa Maria della Vittoria) | high |  |
 | BA-29 | Rome (near the Quirinal) | high |  |
 | BA-30 | Rome (where Poussin worked) | high |  |
+| NR-01 | Paris (Montagne Sainte-Geneviève) | high |  |

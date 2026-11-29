@@ -246,6 +246,7 @@ window.DECKS=[
 {id:"late-medieval",intro:"public/intro/late-medieval.html",title:"Late Medieval",span:"circa 900 C.E. \u2013 1400 C.E.",cards:placeholders('LM')},
 {id:"renaissance",intro:"public/intro/renaissance.html",title:"Renaissance",span:"",cards:placeholders('RE')},
 {id:"baroque",title:"Baroque",span:"",cards:placeholders('BA')},
+{id:"neoclassical-romantic",title:"Neoclassical/Romantic",span:"circa 1750 C.E. \u2013 1870 C.E.",cards:placeholders('NR')},
 {id:"modern",title:"Modern",span:"",cards:placeholders('MO')}
 ];
 var BA01={id:'BA-01',kind:'Oil painting',title:'A Quiet Moment in a Dutch Kitchen',object:'The Milkmaid',playable:true,
@@ -3126,3 +3127,42 @@ window.DECKS[3].vocab=[
   comparison:{heading:'Compare the approaches',items:[{id:'BA-30',label:'Linear: Poussin, Et in Arcadia Ego',note:'Look at the clearly defined figures and their edges.'},{id:'BA-02',label:'Painterly: Hals, The Laughing Cavalier',note:'Look at the visible brushwork and varied edges in the clothing.'}]},
   recognize:{prompt:'For 3 bonus points, which description best fits a painterly approach?',points:3,correct:1,options:[{label:'Forms defined mainly by crisp outlines'},{label:'Visible brushwork and varied edges'},{label:'A building supported by columns'}]}}
 ];
+var NR01={id:'NR-01',kind:'Architecture',title:'A Temple Front in Paris',object:'Panthéon',playable:true,
+ crumb:'Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.',work:'The Panthéon (Church of Sainte-Geneviève)',date:'1757–1790 C.E.',location:'Paris, France',artist:'Jacques-Germain Soufflot',headline:'Look closely at the building',
+ alt:'A large pale stone building seen from one front corner. A deep porch of tall columns with leafy tops holds up a carved triangle. Behind it, a square body with smooth, nearly windowless walls rises to a tall dome ringed by columns and topped by a small lantern, against a blue sky.',
+ image:'public/images/artworks/Soufflot-Pantheon-NR0.jpg',
+ detail:{image:'public/images/artworks/Soufflot-Pantheon-NR1.jpg',alt:'A black-and-white floor plan of the church seen from above, shaped like a plus sign with four equal arms, rows of columns inside, a large circle at the center and the columned porch at the bottom.',caption:'Detail: a floor plan of the church, seen from above, with the porch at the bottom.',
+  credit:{word:'Detail drawing',url:'https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_de_Paris,_Les_architectes_%C3%A9l%C3%A8ves_de_l%E2%80%99Ecole_des_beaux-arts,_1793-1907,_page_406.jpg',author:'Julien Guadet, after Jacques-Germain Soufflot, in Les architectes élèves de l’École des beaux-arts, 1793–1907 (Paris, 1907), page 406',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Shown at original size.'}},
+ detail2:{image:'public/images/artworks/Soufflot-Pantheon-NR2.jpg',alt:'A close view of the carved triangle over the porch, crowded with figures around a central standing woman, with a line of large carved letters beneath it and the leafy tops of columns below.',caption:'Detail: the carved triangle over the porch and the words cut beneath it. The carving was added in the 1830s.',
+  credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Paris,_Panth%C3%A9on_--_2014_--_1676.jpg',author:'Dietmar Rabich',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels wide.'}},
+ intro:'King Louis XV vowed to rebuild the church of Sainte-Geneviève, patron saint of Paris, and chose Jacques-Germain Soufflot as its architect.',
+ context:[
+  {term:'Neoclassical',pron:'',def:'A style of art and architecture, beginning in the mid-1700s, that revived the clear forms and calm order of ancient Greek and Roman art.'},
+  {term:'Portico',pron:'',def:'A roofed entrance porch supported by columns.'},
+  {term:'Drum',pron:'',def:'A round or many-sided wall that supports a dome.'}
+ ],
+ clues:[
+  {id:'portico',label:'The portico',def:'The deep porch across the front, where rows of tall columns carry a carved triangle.'},
+  {id:'drum',label:'Columns around the drum',def:'The ring of columns wrapped around the drum, echoing the columns of the porch far below.'},
+  {id:'walls',label:'Blank walls',def:'The long stretches of smooth stone wall between the porch and the dome, with almost no windows.'}
+ ],
+ backward:{
+  scale:{measurement:'About 110 m (361 ft) long and 82 m (269 ft) wide, with the dome rising about 83 m (272 ft) — roughly as long as an American football field, end zone to end zone.',
+   setting:'The church stands at the top of the Montagne Sainte-Geneviève, a hill on the Left Bank of the Seine in Paris, on the site of the old abbey church it replaced. The carving in the triangle over the porch was added in the 1830s, and the lower windows were filled in after 1791.'},
+  material:{text:'Cut stone. Behind the classical columns, Soufflot used lighter stone vaults and hidden supports borrowed from Gothic building, so the inside could feel open and bright.'},
+  detailCaption:'Detail: a floor plan of the church, seen from above, with the porch at the bottom.',
+  detail2Caption:'Detail: the carved triangle over the porch and the words cut beneath it. The carving was added in the 1830s.',
+  synthesis:{subhead:'A church that became a monument',title:'A Temple for Paris',text:[
+   'In 1744, King Louis XV fell gravely ill and vowed that, if he recovered, he would rebuild the old abbey church of Sainte-Geneviève, the patron saint of Paris. He chose the architect Jacques-Germain Soufflot, and building began about 1757. Soufflot died in 1780, and the dome was finished in 1790.',
+   'Soufflot wanted to join the purity of ancient Greek and Roman architecture with the lightness of Gothic building. The front borrows the columned porch of an ancient temple, and the plan forms a Greek cross: four arms of equal length meeting under the dome. Inside, rows of slender columns stood in a bright hall lit by many windows.',
+   'The building was finished just as the French Revolution began. In 1791 the new government turned the church into a resting place for the nation’s great men and renamed it the Panthéon. Workers filled in the lower windows, turning the outer walls into blank stone and darkening the inside. The words cut above the columns read “To great men, the grateful homeland.”'
+  ]}
+ },
+ imageNote:'The Panthéon’s columned porch and dome, seen from one front corner.',
+ closing:'Review Wren’s St. Paul’s Cathedral, finished about fifty years before Soufflot began. Why might Soufflot crown his church with a dome like Wren’s, yet give it the front of an ancient temple?',
+ closingRefs:[{link:'Wren’s St. Paul’s Cathedral',id:'BA-17'}],
+ origin:{points:[{label:'Paris',sub:'Montagne Sainte-Geneviève',lat:48.8462,lon:2.3464}],map:'public/maps/NR-01.svg',text:'Soufflot’s church was built in Paris, on the Montagne Sainte-Geneviève, where it still stands.'},
+ sourceNums:[303,304,305,306,307],
+ credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG',author:'Moonik',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',changes:'Resized to 1600 pixels wide.'}};
+NR01.zones={"portico": [{"x0": 5, "y0": 30, "x1": 50, "y1": 92}, {"x0": 47, "y0": 39, "x1": 60, "y1": 92}, {"x0": 60, "y0": 50, "x1": 64, "y1": 92}], "drum": [{"x0": 50, "y0": 28, "x1": 74, "y1": 39}, {"x0": 60, "y0": 39, "x1": 74, "y1": 50}, {"x0": 64, "y0": 50, "x1": 74, "y1": 54}], "walls": [{"x0": 64, "y0": 54, "x1": 95, "y1": 92}]};
+window.DECKS[4].cards[0]=NR01;

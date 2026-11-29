@@ -1759,3 +1759,10 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - [Main image](https://commons.wikimedia.org/wiki/File:Baroque_Rubens_Assumption-of-Virgin-3.png), Peter Paul Rubens, public domain.
 - [Detail 1](https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Assumption_of_the_Virgin_(detail)_-_WGA20223.jpg), Peter Paul Rubens, public domain.
 - [Detail 2](https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Assumption_of_the_Virgin_(detail)_-_WGA20222.jpg), Peter Paul Rubens, public domain.
+
+# NR-01 Panthéon
+
+- [Main](https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG): Moonik, CC BY-SA 3.0; resized to 1600 pixels wide.
+- [Floor plan](https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_de_Paris,_Les_architectes_%C3%A9l%C3%A8ves_de_l%E2%80%99Ecole_des_beaux-arts,_1793-1907,_page_406.jpg): Julien Guadet, after Jacques-Germain Soufflot, in Les architectes élèves de l’École des beaux-arts, 1793–1907 (Paris, 1907), page 406; public domain; original size.
+- [Pediment detail](https://commons.wikimedia.org/wiki/File:Paris,_Panth%C3%A9on_--_2014_--_1676.jpg): Dietmar Rabich, CC BY-SA 4.0; resized to 1600 pixels wide. The photographer asks that credits also give the file title and name Wikimedia Commons; the card credit gives his name, the licence and a link to his file page (open for Rick's decision).
+- Date note: the card's 1757–1790 follows Encyclopaedia Britannica (begun about 1757); the Canadian Centre for Architecture gives 1756 for the start of construction, and other references give 1758.

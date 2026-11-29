@@ -309,5 +309,10 @@ window.SOURCES=[
 {"n":299,"type":"Museum collection","cite":"“Les Bergers d’Arcadie.” Musée du Louvre.","url":"https://collections.louvre.fr/ark:/53355/cl010062528"},
 {"n":300,"type":"Art history education","cite":"“Nicolas Poussin, Et in Arcadia Ego.” Smarthistory.","url":"https://smarthistory.org/nicolas-poussin-et-in-arcadia-ego/"},
 {"n":301,"type":"Museum collection","cite":"“Kitchen Scene with Christ in the House of Martha and Mary.” National Gallery, London.","url":"https://www.nationalgallery.org.uk/paintings/diego-velazquez-christ-in-the-house-of-martha-and-mary"},
-{"n":302,"type":"Cathedral collection","cite":"“The Assumption of the Virgin Mary.” Cathedral of Our Lady, Antwerp.","url":"https://www.dekathedraal.be/en/rubens-virgin-mary"}
+{"n":302,"type":"Cathedral collection","cite":"“The Assumption of the Virgin Mary.” Cathedral of Our Lady, Antwerp.","url":"https://www.dekathedraal.be/en/rubens-virgin-mary"},
+{"n":303,"type":"Encyclopedia","cite":"“Panthéon.” Encyclopaedia Britannica.","url":"https://www.britannica.com/topic/Pantheon-building-Paris-France"},
+{"n":304,"type":"Art history education","cite":"“Jacques-Germain Soufflot, The Panthéon (Church of Ste-Geneviève), Paris.” Smarthistory.","url":"https://smarthistory.org/?p=7510"},
+{"n":305,"type":"Architecture archive","cite":"“The Political Life of a Building.” Canadian Centre for Architecture.","url":"https://www.cca.qc.ca/en/issues/9/let-us-assure-you/32749/the-political-life-of-a-building"},
+{"n":306,"type":"Library resource","cite":"“Le Panthéon de Paris, France.” Bibliothèque nationale de France, Passerelles.","url":"https://passerelles.essentiels.bnf.fr/fr/audio/432e682b-a7d1-435e-b2f5-480a4a5e5ec6-pantheon-paris-france"},
+{"n":307,"type":"Encyclopedia","cite":"“Christopher Wren: Legacy.” Encyclopaedia Britannica.","url":"https://www.britannica.com/biography/Christopher-Wren/Legacy"}
 ];
