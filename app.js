@@ -2,6 +2,11 @@
 var app=document.getElementById('app'),KEY='ahg.v1';
 var raw=JSON.parse(localStorage.getItem(KEY)||'{}');
 var store={cards:raw.cards||{}};
+// Preserve work on the former BA-08 while giving the replacement a fresh record.
+var formerBA08=store.cards['BA-08'];
+if(formerBA08&&formerBA08.observations&&(formerBA08.observations.wool||formerBA08.observations.legs||formerBA08.observations.face)){
+ store.cards['BA-08:agnus-dei']=formerBA08;delete store.cards['BA-08'];localStorage.setItem(KEY,JSON.stringify(store));
+}
 var CFG={saveDraft:false};
 var S={miss:{},finds:[],queue:[],cur:{x:50,y:50},msg:'',done:false,id:null,backJump:null};
 var JUMP=null,adjustCardInset=null;
@@ -282,6 +287,7 @@ function observationCard(id,f){
   app.innerHTML='<div class="be-coursebar"><div><strong class="be-card-title">'+esc(c.title)+'</strong><span>'+esc(b.unit)+'</span></div><span>'+esc(f.deck.title)+' progress: '+f.deck.cards.filter(done).length+' / '+f.deck.cards.length+' works examined</span></div><div class="be-card"><section class="be-visual"><div class="be-tombstone"><span>'+esc(c.kind).toUpperCase()+'</span><strong>'+esc(c.work)+'; '+esc(c.date)+'; '+esc(c.location)+'; '+esc(c.artist)+'</strong></div>'+wordBox+'<div class="be-magnifier-row">'+beMagnifierControl(magnify)+'</div><div class="be-stage" id="be-stage"><img src="'+esc(c.image)+'" alt="'+esc(c.alt)+'">'+pins+'<span class="be-lens" aria-hidden="true"></span></div><p id="be-message" class="be-message">'+esc(message)+'</p></section><section class="be-workspace">'+features+reflection+story+nav+'<button type="button" class="be-reset" id="be-reset">Reset this card</button><footer class="be-credit">'+credit(c.credit,'Photo')+(detail.credit?credit(detail.credit,'Detail photo'):'')+'</footer></section></div>';
   var numberLabel=document.createElement('span');numberLabel.className='card-sequence';numberLabel.textContent=cardNumber(f.deck,c);app.querySelector('.be-coursebar > div').prepend(numberLabel);
   var visual=app.querySelector('.be-visual'),grid=app.querySelector('.be-card');
+  if(c.id==='BA-08')grid.classList.add('ba08-compact');
   if(c.id==='LM-14'||c.id==='RE-14')grid.style.gridTemplateColumns='minmax(0, 1.8fr) minmax(0, 1fr)';
   var tombstone=visual.querySelector('.be-tombstone'),wordSection=visual.querySelector('.be-words');
   grid.before(tombstone);if(wordSection)grid.before(wordSection);

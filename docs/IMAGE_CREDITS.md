@@ -1633,9 +1633,11 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 
 - Main and user-provided cropped detail: [Still-Life with Flowers](https://commons.wikimedia.org/wiki/File:Rachel_Ruysch_-_Still-Life_with_Flowers_-_Google_Art_Project.jpg), Rachel Ruysch, public domain. Main resized to 1600 pixels high.
 
-# BA-08 Agnus Dei
+# BA-08 Christ in the House of Martha and Mary
 
-- Main and user-provided cropped detail: [Agnus Dei](https://commons.wikimedia.org/wiki/File:Agnus_Dei_Zurbar%C3%A1n.jpg), photograph by ScoutDeRiaumont, CC BY-SA 4.0. Main resized to 1600 pixels wide.
+- Main: [Diego Velázquez 008](https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_008.jpg), public domain, resized.
+- Detail 1: [Kitchen scene detail](https://commons.wikimedia.org/wiki/File:Diego_velazquez,_scena_di_cucina_con_cristo_in_casa_di_marta_e_maria,_1618_ca._02.jpg), photograph by Sailko, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), resized.
+- Detail 2: [Fish detail](https://commons.wikimedia.org/wiki/File:Martha_and_Mary_detail_of_fish.jpg), public domain.
 
 # BA-09 Saint Cecilia
 

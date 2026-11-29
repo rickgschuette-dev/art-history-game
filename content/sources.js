@@ -307,5 +307,6 @@ window.SOURCES=[
 {"n":297,"type":"Art history research","cite":"Genevieve Warwick, Bernini: Art as Theatre. Yale University Press.","url":"https://www.pure.ed.ac.uk/ws/portalfiles/portal/23448333/YUP_Warwick_2.pdf"},
 {"n":298,"type":"Art history education","cite":"“Francesco Borromini, San Carlo alle Quattro Fontane.” Smarthistory.","url":"https://smarthistory.org/borromini-san-carlo-alle-quattro-fontane/"},
 {"n":299,"type":"Museum collection","cite":"“Les Bergers d’Arcadie.” Musée du Louvre.","url":"https://collections.louvre.fr/ark:/53355/cl010062528"},
-{"n":300,"type":"Art history education","cite":"“Nicolas Poussin, Et in Arcadia Ego.” Smarthistory.","url":"https://smarthistory.org/nicolas-poussin-et-in-arcadia-ego/"}
+{"n":300,"type":"Art history education","cite":"“Nicolas Poussin, Et in Arcadia Ego.” Smarthistory.","url":"https://smarthistory.org/nicolas-poussin-et-in-arcadia-ego/"},
+{"n":301,"type":"Museum collection","cite":"“Kitchen Scene with Christ in the House of Martha and Mary.” National Gallery, London.","url":"https://www.nationalgallery.org.uk/paintings/diego-velazquez-christ-in-the-house-of-martha-and-mary"}
 ];

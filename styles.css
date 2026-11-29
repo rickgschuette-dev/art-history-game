@@ -267,6 +267,11 @@ body[data-view="card"] main:has(.be-card) > .be-words{margin-top:1rem}
 .be-locate{margin-top:.4rem}
 .be-step textarea{display:block;box-sizing:border-box;width:100%;min-height:6rem;margin-top:.75rem;padding:.6rem;border:2px solid #8c7d70;border-radius:7px;background:#fff;color:#1c1e21;font:.82rem/1.45 Inter,sans-serif;resize:vertical}
 .be-step-foot{justify-content:flex-start;flex-wrap:wrap}
+.ba08-compact .be-step{padding:.6rem .75rem}
+.ba08-compact .be-workspace{gap:.5rem}
+.ba08-compact .be-step h2{margin:.1rem 0 .25rem}
+.ba08-compact .be-step textarea{min-height:3rem;height:3rem;margin-top:.4rem;padding:.4rem}
+.ba08-compact .be-feature-instruction{margin:0 0 .4rem}
 @media(max-width:900px) and (min-width:641px){.be-card{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.be-visual{position:static}}
 @media(max-width:640px){.be-card{grid-template-columns:1fr}.be-visual{position:static}.be-column-detail{width:65%}}
 
