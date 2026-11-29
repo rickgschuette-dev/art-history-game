@@ -264,6 +264,7 @@ var BA02={id:'BA-02',kind:'Oil painting',title:'A Portrait Full of Confidence',o
  backward:{scale:{measurement:'Height: 83 cm / 32.7 in. Width: 67.3 cm / 26.5 in.',setting:'The portrait is in the Wallace Collection in London.'},material:{text:'Hals painted the portrait in oil on canvas.'},detailCaption:'Technique detail: the painted embroidery and lace.',detail2Caption:'Technique detail: the sitter’s expression and lace collar.',synthesis:{subhead:'A lively likeness',title:'Who Was the Laughing Cavalier?',text:['Frans Hals painted this portrait in 1624. An inscription tells us that the sitter was 26, but his name is unknown. The familiar title came later: despite it, the man is not actually laughing.','His tilted head, direct gaze and hand set at his hip give the portrait a lively, confident presence. Look closely at the sleeve and collar: Hals used varied brushwork to suggest intricate embroidery, delicate lace and the sheen of fabric. His clothing tells us that the sitter wanted to be seen in splendid dress.']}},
  imageNote:"A well-dressed young man in a wide black hat poses with one hand on his hip and looks straight out at us.",
  closing:"Think back to the calm, still faces of Renaissance portraits such as the Mona Lisa. What makes this sitter seem livelier and more confident?",
+ closingRefs:[{after:"Mona Lisa",id:"RE-11"}],
  sourceNums:[259],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Cavalier_soldier_Hals-1624x.jpg',author:'Frans Hals',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[1]=BA02;
 var BA03={id:'BA-03',kind:'Marble sculpture',title:'A Figure Caught in Action',object:'David',playable:true,
@@ -276,6 +277,7 @@ var BA03={id:'BA-03',kind:'Marble sculpture',title:'A Figure Caught in Action',o
  backward:{scale:{measurement:'A nearly life-size marble figure.',setting:'The sculpture is in the Galleria Borghese in Rome.'},material:{text:'Bernini carved the sculpture in white marble.'},detailCaption:'Technique detail: David’s concentrated expression.',detail2Caption:'Technique detail: the carved armor and David’s leg.',synthesis:{subhead:'A moment of action',title:'David Takes Aim',text:['Gian Lorenzo Bernini carved David in 1623–1624 for Cardinal Scipione Borghese. The biblical hero twists his body and prepares to hurl a stone at the giant Goliath, who stands outside the sculpture’s space.','David’s tense face and coiled pose make the moment feel charged with action. At his feet lies armor he set aside. Contemporary accounts say Bernini used his own features for David’s face.']}},
  imageNote:"The young hero David twists back with his sling, about to hurl a stone at the giant Goliath, who is not shown.",
  closing:"Think back to Michelangelo’s David, who waits calmly before the fight. Why might Bernini choose the moment of action instead?",
+ closingRefs:[{after:"Michelangelo’s David",id:"RE-23"}],
  sourceNums:[260,261],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Bernini%27s_David.jpg',author:'photographer not identified; source: galleriaborghese.it',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}};
 window.DECKS[3].cards[2]=BA03;
 var BA04={id:'BA-04',kind:'Oil painting',title:'The Artist at Work',object:'Self-Portrait',playable:true,
@@ -309,6 +311,7 @@ var BA06={id:'BA-06',kind:'Architecture',title:'A Monumental Entrance',object:'F
  backward:{scale:{measurement:'A monumental façade facing St. Peter’s Square.',setting:'The façade is at St. Peter’s Basilica in Vatican City.'},material:{text:'Maderno’s façade uses stone columns, pilasters and architectural ornament.'},detailCaption:'Detail: the upper façade, clock and statues.',detail2Caption:'Comparison: a blind window at Palazzo Pallavicini Rospigliosi, a separate building associated with Maderno.',synthesis:{subhead:'A monumental entrance',title:'A Grand Front for St. Peter’s',text:['Carlo Maderno designed the façade of St. Peter’s Basilica, working on it from 1607 to 1614 under Pope Paul V. Its broad front gives the great church a monumental entrance facing St. Peter’s Square.','Tall columns and pilasters rise across the façade, while a triangular pediment marks its center. Statues line the top. The second image shows a wall decoration at Palazzo Pallavicini Rospigliosi, a separate building associated with Maderno; compare its framed form with the details of the basilica.']}},
  imageNote:"The wide stone front of St. Peter’s Basilica, which faces St. Peter’s Square in Vatican City.",
  closing:"Think back to the calm, even arches of Brunelleschi’s hospital in Florence. How does Maderno’s façade make a different first impression on someone arriving?",
+ closingRefs:[{after:"Brunelleschi’s hospital in Florence",id:"RE-03"}],
  sourceNums:[264],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Vatican_City_(VA),_Petersdom_--_2013_--_4352.jpg',author:'Dietmar Rabich',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels wide.'}};
 window.DECKS[3].cards[5]=BA06;
 var BA07={id:'BA-07',kind:'Oil painting',title:'Flowers in the Light',object:'Still-Life with Flowers',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Still-Life with Flowers',date:'date unknown',location:'Hallwyl Museum, Stockholm',artist:'Rachel Ruysch',headline:'Look closely at the flowers',
@@ -354,6 +357,7 @@ var BA11={id:'BA-11',kind:'Oil painting',title:'A Sudden Light',object:'The Conv
  backward:{scale:{measurement:'Height: 230 cm / 90.6 in. Width: 175 cm / 68.9 in.',setting:'The painting is in the Cerasi Chapel, Santa Maria del Popolo, Rome.'},material:{text:'Caravaggio painted the scene in oil on canvas.'},detailCaption:'Detail: the horse and groom.',detail2Caption:'Detail: the groom’s face.',synthesis:{subhead:'A moment of conversion',title:'An Extraordinary Moment, Made Human',text:['Caravaggio painted Paul’s conversion for the Cerasi Chapel around 1601. According to the biblical story, Saul was traveling to Damascus when a light from heaven and the voice of Jesus transformed his life; he became the apostle Paul. Caravaggio shows him on the ground with his arms raised beneath a great horse.','Light picks out Paul, the horse and the groom against deep darkness. Caravaggio often painted from posed models, including ordinary working people, and gave sacred figures unidealized, human features. In other works he included worn clothing and dirty feet. The groom here has an individual, weathered face; the identity of his model is not known.']}},
  imageNote:"Saul has been thrown from his horse onto the ground, arms raised, while a groom steadies the horse above him.",
  closing:"Think back to the clear, even daylight in Raphael’s School of Athens. Why might Caravaggio bury most of this scene in darkness?",
+ closingRefs:[{after:"Raphael’s School of Athens",id:"RE-10"}],
  sourceNums:[272,273],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Caravaggio-The_Conversion_on_the_Way_to_Damascus.jpg',author:'Caravaggio',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[10]=BA11;
 var BA12={id:'BA-12',kind:'Oil painting',title:'The King in Full Splendor',object:'Portrait of Louis XIV',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Portrait of Louis XIV',date:'1701 C.E.',location:'Musée du Louvre, Paris',artist:'Hyacinthe Rigaud',headline:'Look closely at the portrait',
@@ -363,6 +367,7 @@ var BA12={id:'BA-12',kind:'Oil painting',title:'The King in Full Splendor',objec
  backward:{scale:{measurement:'Height: 277 cm / 109 in. Width: 194 cm / 76.4 in.',setting:'The portrait is in the Musée du Louvre, Paris.'},material:{text:'Rigaud painted the portrait in oil on canvas.'},detailCaption:'Detail: Louis XIV’s face and lace collar.',detail2Caption:'Comparison: detail of a related smaller modello.',synthesis:{subhead:'A royal image',title:'Dressed to Rule',text:['Hyacinthe Rigaud painted Louis XIV in 1701 in a portrait that presents the French king with the symbols and splendor of royal power. The fleur-de-lis on the blue mantle, the crown, the scepter and the sword all contribute to the image of a ruler.','Rich fabrics, a grand setting and Louis’s poised stance make the portrait both a likeness and a statement of authority. The first detail brings us closer to the king’s face and lace collar. The second image shows a detail of a separate smaller modello related to the full-length composition.']}},
  imageNote:"King Louis XIV of France stands in his coronation robes, surrounded by the signs of royal power.",
  closing:"Think back to Van Dyck’s Charles I, painted outdoors with no crown. Why might Louis XIV want such a different kind of portrait?",
+ closingRefs:[{after:"Van Dyck’s Charles I",id:"BA-10"}],
  sourceNums:[274],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg',author:'Hyacinthe Rigaud',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[11]=BA12;
 var BA13={id:'BA-13',kind:'Oil painting',title:'Raising the Cross',object:'The Elevation of the Cross',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Elevation of the Cross',date:'1610–1611 C.E.',location:'Cathedral of Our Lady, Antwerp',artist:'Peter Paul Rubens',headline:'Look closely at the altarpiece',
@@ -390,6 +395,7 @@ var BA15={id:'BA-15',kind:'Oil painting',title:'A Moment by Lamplight',object:'T
  backward:{scale:{measurement:'An oil painting in the Los Angeles County Museum of Art.',setting:'The painting is in Los Angeles.'},material:{text:'La Tour painted the scene in oil on canvas.'},detailCaption:'Detail: the smoking flame and books.',detail2Caption:'Detail: the skull in Magdalene’s lap.',synthesis:{subhead:'A quiet moment',title:'A Light for Reflection',text:['Georges de La Tour painted Mary Magdalene in a quiet moment of reflection. She rests her head on one hand and holds a skull, while a small flame lights her face, sleeve and the objects beside her.','The skull can serve as a memento mori—a reminder of life’s passing. The books and the stillness of her pose invite contemplation. The concentrated light and deep shadows give the scene a hushed intensity.']}},
  imageNote:"Mary Magdalene, a follower of Jesus in the Bible, sits alone by a small lamp at night, her chin resting on her hand.",
  closing:"Think back to Caravaggio’s Conversion of Saint Paul, full of sudden action. Why might La Tour use one small, steady flame for this quiet scene instead?",
+ closingRefs:[{after:"Caravaggio’s Conversion of Saint Paul",id:"BA-11"}],
  sourceNums:[277,278],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_The_Magdalen_with_the_Smoking_Flame_-_Google_Art_Project.jpg',author:'Georges de La Tour',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[14]=BA15;
 var BA16={id:'BA-16',kind:'Oil painting',title:'Mary in a Heavenly Light',object:'The Immaculate Conception, La Niña',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Immaculate Conception, La Niña',date:'about 1668–1669 C.E.',location:'Museum of Fine Arts of Seville',artist:'Bartolomé Esteban Murillo',headline:'Look closely at the painting',
@@ -408,6 +414,7 @@ var BA17={id:'BA-17',kind:'Architecture',title:'A Cathedral Rebuilt',object:'St.
  backward:{scale:{measurement:'A monumental cathedral in London.',setting:'St. Paul’s Cathedral stands in London, England.'},material:{text:'Wren’s cathedral is built in stone.'},detailCaption:'Detail: the south portico seen from below.',detail2Caption:'Detail: the spiral staircase inside the south-west tower.',synthesis:{subhead:'A city rebuilt',title:'A New St. Paul’s',text:['After the Great Fire of London destroyed the old St. Paul’s in 1666, Sir Christopher Wren designed a new cathedral. Construction began in 1675 and continued into the early eighteenth century.','The south transept entrance in this view has a curved portico with tall columns; the dome rises behind it. The staircase detail shows another side of the building: a stone stair curving upward inside the south-west tower.']}},
  imageNote:"The curved south porch of St. Paul’s Cathedral in London, with the great dome rising behind it.",
  closing:"Think back to Bramante’s round Tempietto in Rome. What does Wren’s curved porch borrow from it, and what does it add?",
+ closingRefs:[{after:"Bramante’s round Tempietto",id:"RE-07"}],
  sourceNums:[280],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:London_-_Cannon_Street_-_St_Paul%27s_Cathedral_1697_by_Sir_Christopher_Wren_-_Panorama_View_02.jpg',author:'Txllxt TxllxT',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels wide.'}};
 window.DECKS[3].cards[16]=BA17;
 var BA18={id:'BA-18',kind:'Oil painting',title:'Painting Takes a Human Form',object:'Self-Portrait as the Allegory of Painting (La Pittura)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Self-Portrait as the Allegory of Painting (La Pittura)',date:'about 1638–1639 C.E.',location:'Royal Collection',artist:'Artemisia Gentileschi',headline:'Look closely at the painting',
@@ -444,6 +451,7 @@ clues:[{id:"entrance",label:"The central entrance",def:"The arched doorway at th
 backward:{scale:{measurement:'A monumental monastery complex.',setting:'Melk, Austria.'},material:{text:'A Baroque monastery complex.'},detailCaption:'Detail 1: the supplied photograph of the abbey façade.',detail2Caption:'Detail 2: the supplied photograph of the abbey façade.',synthesis:{subhead:'A monastery rebuilt',title:'A Grand Baroque Abbey',text:['Melk Abbey is a Benedictine monastery overlooking the Danube in Austria. In 1702 Abbot Berthold Dietmayr began a major rebuilding of the abbey and its church to plans by architect Jakob Prandtauer. Other artists and builders contributed to the grand Baroque complex.','In this courtyard façade, the central entrance is framed by tall pilasters and crowned by a triangular pediment. Repeated windows and a balustrade organize the long exterior, while sculpture and decorative details enrich its appearance.']}},
 imageNote:"A courtyard front of Melk Abbey, a monastery high above the Danube River in Austria.",
  closing:"Think back to the plain, even front of Brunelleschi’s hospital. How does Melk’s façade use repeated parts to feel grander?",
+ closingRefs:[{after:"Brunelleschi’s hospital",id:"RE-03"}],
  sourceNums:[285],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:20231227.Stift_Melk.-027.jpg',author:'Bybbisch94',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',changes:'Resized.'}};
 window.DECKS[3].cards[20]=BA21;
 var BA22={id:'BA-22',kind:'Ceiling fresco',title:'A Ceiling Opens to the Heavens',object:'The Triumph of Divine Providence',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Triumph of Divine Providence',date:'1632–1639 C.E.',location:'Palazzo Barberini, Rome',artist:'Pietro da Cortona',headline:'Look closely at the ceiling',
@@ -462,6 +470,7 @@ clues:[{id:"mirrors",label:"The arched mirrors",def:"The tall arched panels of m
 backward:{scale:{measurement:'A gallery approximately 73 meters long.',setting:'Palace of Versailles, France.'},material:{text:'A richly decorated architectural interior.'},detailCaption:'Detail: a chandelier and the decorated ceiling.',detail2Caption:'Detail: chandeliers, mirrored arches and ceiling paintings.',synthesis:{subhead:'A royal gallery',title:'Reflections of Royal Power',text:['Built for Louis XIV between 1678 and 1684, the Hall of Mirrors was designed by architect Jules Hardouin-Mansart. Charles Le Brun’s ceiling paintings celebrate the king and his reign.','Seventeen mirrored arches face the windows overlooking the gardens. Their 357 mirror panels reflected light and displayed the achievements of French mirror makers. Crystal chandeliers hang beneath the painted ceiling, adding to the glittering effect of the gallery.']}},
 imageNote:"A long, glittering hall in the Palace of Versailles, with mirrors on one wall facing tall windows on the other.",
  closing:"Think back to Sainte-Chapelle, where walls turned into colored glass. What does this hall use mirrors and light to celebrate instead?",
+ closingRefs:[{after:"Sainte-Chapelle",id:"LM-09"}],
  sourceNums:[288],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg',author:'Myrabella / Wikimedia Commons',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',changes:'Resized; original retouched for lens distortion and removal of two people.'}};
 window.DECKS[3].cards[22]=BA23;
 var BA24={id:'BA-24',kind:'Oil painting',title:'A Journey to the Island of Love',object:'Pilgrimage to the Isle of Cythera',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Pilgrimage to the Isle of Cythera',date:'1717 C.E.',location:'Musée du Louvre, Paris',artist:'Jean-Antoine Watteau',headline:'Look closely at the painting',
@@ -471,6 +480,7 @@ clues:[{id:"couples",label:"The couples",def:"Pairs of elegantly dressed men and
 backward:{scale:{measurement:'An oil painting in the Louvre.',setting:'Musée du Louvre, Paris.'},material:{text:'Watteau painted the work in oil on canvas.'},detailCaption:'Detail: couples on the hillside.',detail2Caption:'Detail: a couple and winged figures.',synthesis:{subhead:'An island of love',title:'A Journey to Cythera',text:['Watteau presented this painting to the French Royal Academy in 1717. The Academy recognized the subject with a new category, fête galante, for scenes of elegantly dressed people at leisure. Watteau became an important early artist of the Rococo style.','Cythera was associated with Venus, the goddess of love, whose flower-covered statue appears at the right. Winged figures accompany the couples in the landscape. The painting leaves room for interpretation: are the travelers arriving on the island or preparing to leave?']}},
 imageNote:"Elegantly dressed couples gather on a hillside by the water, on a journey to Cythera, an island of love.",
  closing:"Think back to Rubens’s straining men raising the cross. Why might Watteau’s scene feel so different in mood, weight and color?",
+ closingRefs:[{after:"Rubens’s straining men raising the cross",id:"BA-13"}],
  sourceNums:[289,290],credit:{word:'Image',url:'https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg',author:'Jean-Antoine Watteau; C2RMF',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized; source image retouched.'}};
 window.DECKS[3].cards[23]=BA24;
 var BA25={id:'BA-25',kind:'Oil painting',title:'A Moment at Breakfast',object:'The Breakfast (Le Déjeuner)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Breakfast (Le Déjeuner)',date:'1739 C.E.',location:'Musée du Louvre, Paris',artist:'François Boucher',headline:'Look closely at the painting',
@@ -480,6 +490,7 @@ clues:[{id:"pot",label:"The coffee pot",def:"The shiny metal pot held up by the 
 backward:{scale:{measurement:'An oil painting in the Louvre.',setting:'Musée du Louvre, Paris.'},material:{text:'Boucher painted the work in oil on canvas.'},detailCaption:'Detail: the breakfast table and figures.',synthesis:{subhead:'A private moment',title:'Breakfast in a Rococo Interior',text:['François Boucher painted this scene of a household taking breakfast in 1739. The people gather in a richly furnished room, while a child plays nearby. Art historians have interpreted the painting as a genre scene rather than a certain portrait of Boucher’s own family.','The curved furniture and delicate details evoke the fashionable Rococo interior. Small decorative objects also reflect the period’s interest in Asian art and design. Coffee, served from the pot, was a fashionable imported drink in eighteenth-century France.']}},
 imageNote:"A household shares breakfast in a fashionable room, where a standing figure serves coffee and a child plays with a doll.",
  closing:"Think back to Vermeer’s milkmaid in her plain kitchen. What does Boucher’s breakfast room tell you about who these people are and how they wanted to live?",
+ closingRefs:[{after:"Vermeer’s milkmaid",id:"BA-01"}],
  sourceNums:[291,292],credit:{word:'Image',url:'https://commons.wikimedia.org/wiki/File:Painting_of_a_family_at_breakfast_by_Fran%C3%A7ois_Boucher.jpg',author:'François Boucher',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Cropped source image, resized.'}};
 window.DECKS[3].cards[24]=BA25;
 var BA26={id:'BA-26',kind:'Architecture and interior decoration',title:'A Room of Silver and Light',object:'Hall of Mirrors, Amalienburg',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Hall of Mirrors, Amalienburg',date:'1734–1739 C.E.',location:'Nymphenburg Park, Munich, Germany',artist:'François de Cuvilliés the Elder and collaborators',headline:'Look closely at the room',
@@ -489,6 +500,7 @@ clues:[{id:"mirrors",label:"The tall mirrors",def:"The tall mirrors set between 
 backward:{scale:{measurement:'A circular room in a hunting lodge.',setting:'Nymphenburg Park, Munich.'},material:{text:'The room includes stucco and carved decorative work.'},detailCaption:'Detail: figures and natural forms in the ceiling decoration.',detail2Caption:'Another interior at Amalienburg: chandelier and ceiling ornament.',synthesis:{subhead:'A Rococo pavilion',title:'A Room That Reflects the Garden',text:['Amalienburg was built as a hunting lodge in Nymphenburg Park for Maria Amalia and Charles Albert of Bavaria. François de Cuvilliés designed its architecture and decoration, working with craftspeople including stucco artist Johann Baptist Zimmermann.','In the circular Hall of Mirrors, tall mirrors reflect the windows, garden, and delicate silver-colored ornament. Branches, figures, and curling forms spread across pale blue walls and the ceiling. Together they create the light, playful effect associated with Rococo interiors. The second detail shows another interior in the pavilion.']}},
 imageNote:"A round room in a small hunting lodge near Munich, lined with mirrors and covered in silver ornament on pale blue walls.",
  closing:"Think back to the Hall of Mirrors at Versailles. How does this small, round room create a lighter, more playful effect?",
+ closingRefs:[{after:"Hall of Mirrors at Versailles",id:"BA-23"}],
  sourceNums:[293,294],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Schlosspark_Nymphenburg_Amalienburg_(37254951744).jpg',author:'Fred Romero',license:'CC BY 2.0',licenseUrl:'https://creativecommons.org/licenses/by/2.0/',changes:'Resized.'}};
 window.DECKS[3].cards[25]=BA26;
 var BA27={id:'BA-27',kind:'Architecture',title:'A Church Built from a Vow',object:'Karlskirche (Church of St. Charles Borromeo)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Karlskirche (Church of St. Charles Borromeo)',date:'1716–1737 C.E.',location:'Vienna, Austria',artist:'Johann Bernhard Fischer von Erlach and Joseph Emanuel Fischer von Erlach',headline:'Look closely at the church',
@@ -507,6 +519,7 @@ clues:[{id:"expression",label:"Teresa’s expression",def:"Teresa’s upturned f
 backward:{scale:{measurement:'A marble sculpture group in the Cornaro Chapel.',setting:'Santa Maria della Vittoria, Rome.'},material:{text:'Bernini carved the figures in marble; golden rays stand behind them.'},detailCaption:'Detail: Teresa’s expression and carved drapery.',detail2Caption:'Detail: the angel’s hand and arrow.',synthesis:{subhead:'A vision staged in stone',title:'A Spiritual Experience in Marble',text:['Bernini created this sculpture for the Cornaro Chapel in Rome. It represents a spiritual experience described by Saint Teresa of Ávila, in which an angel pierced her heart with a fiery arrow of divine love.','Teresa’s expression and the deeply carved folds of her robe convey the intensity of the moment. Bernini used undercutting to make the folds project and cast deep shadows. Behind the figures, golden rays and light from a concealed window help turn the chapel into a dramatic setting that brings sculpture and architecture together.']}},
 imageNote:"Saint Teresa lies back on a cloud, eyes half-closed, as an angel stands over her holding an arrow, with golden rays above.",
  closing:"Think back to Maderno’s Saint Cecilia, lying perfectly still. Why might Bernini use light, rays and churning drapery to make this saint’s experience feel like a scene on a stage?",
+ closingRefs:[{after:"Maderno’s Saint Cecilia",id:"BA-09"}],
  sourceNums:[296,297],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Bernini_-_Santa_Teresa_em_extase.jpg',author:'Sailko',license:'CC BY 2.5',licenseUrl:'https://creativecommons.org/licenses/by/2.5/',changes:'Resized.'}};
 window.DECKS[3].cards[27]=BA28;
 var BA29={id:'BA-29',kind:'Architecture',title:'A Church That Curves',object:'San Carlo alle Quattro Fontane',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'San Carlo alle Quattro Fontane',date:'begun 1638 C.E.',location:'Rome, Italy',artist:'Francesco Borromini',headline:'Look closely at the church',
@@ -516,6 +529,7 @@ clues:[{id:"concave",label:"The side sections",def:"Do the sections on either si
 backward:{scale:{measurement:'A small church and adjoining convent.',setting:'Rome, Italy.'},material:{text:'The church front has sculpted stone architectural decoration.'},detailCaption:'Detail: statues and columns on the church front.',detail2Caption:'Detail: the cloister courtyard and covered walkways.',synthesis:{subhead:'Architecture in motion',title:'Curves in Stone',text:['Francesco Borromini designed this small church and adjoining convent for the Trinitarian religious order in Rome. Work on the church began in 1638, and it was consecrated in 1646. The front was built later and remained unfinished when Borromini died in 1667.','Its front moves inward and outward in a sequence of concave and convex curves, creating a sense of motion in stone. The detail of the cloister shows another part of the complex: a small courtyard surrounded by covered walkways.']}},
 imageNote:"The front of a small church on a street corner in Rome, with columns and statues.",
  closing:"Think back to the flat, calm front of Brunelleschi’s hospital. Why might Borromini want a stone wall to look as if it moves?",
+ closingRefs:[{after:"Brunelleschi’s hospital",id:"RE-03"}],
  sourceNums:[298],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg',author:'Architas',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized.'}};
 window.DECKS[3].cards[28]=BA29;
 var BA30={id:'BA-30',kind:'Oil painting',title:'A Mystery in Arcadia',object:'Et in Arcadia Ego (The Arcadian Shepherds)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Et in Arcadia Ego (The Arcadian Shepherds)',date:'about 1638 C.E.',location:'Musée du Louvre, Paris',artist:'Nicolas Poussin',headline:'Look closely at the painting',
@@ -525,6 +539,7 @@ clues:[{id:"inscription",label:"The inscription on the tomb",def:"The Latin word
 backward:{scale:{measurement:'An oil painting in the Louvre.',setting:'Musée du Louvre, Paris.'},material:{text:'Poussin painted the work in oil on canvas.'},detailCaption:'Detail: the shepherds and the inscription.',detail2Caption:'Detail: the standing woman’s face.',synthesis:{subhead:'A landscape and a riddle',title:'Even in Arcadia',text:['Poussin shows shepherds gathered around a tomb in Arcadia, an imagined land of peaceful country life. Their gestures draw attention to the Latin inscription: “Et in Arcadia ego,” literally “And in Arcadia I.”','The incomplete phrase invites interpretation. One common reading imagines Death speaking: even in an idyllic place, life ends. The balanced arrangement and clearly defined figures reflect Poussin’s interest in the art of ancient Greece and Rome. Poussin’s linear approach gives the figures clear outlines and defined forms. Compare it with the more painterly brushwork in Hals’s The Laughing Cavalier, where visible strokes help suggest fabric and texture.']}},
 imageNote:"Three shepherds and a woman gather around a stone tomb in a peaceful countryside, studying the words carved on it.",
  closing:"Think back to Watteau’s carefree travelers to the island of love. Why might Poussin set a tomb in the middle of a peaceful, happy land?",
+ closingRefs:[{after:"Watteau’s carefree travelers to the island of love",id:"BA-24"}],
  sourceNums:[299,300],credit:{word:'Image',url:'https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg',author:'Nicolas Poussin',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized.'}};
 window.DECKS[3].cards[29]=BA30;
 var EM14={id:"EM-14",kind:"Ivory carving",title:"Looking Back to Rome",object:"Back cover of the Lorsch Gospels",playable:true,
@@ -1286,6 +1301,7 @@ var LM08={id:"LM-08",kind:"Architecture",title:"Points, Circles and Rows",object
  closing:"Think back to the round arches at Durham. Look at the doorways, the windows and the openings in the towers here: how many times can you find a pointed top, and why might the builders have repeated it?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Pointed arches, a rose window and a row of statues are features a detective can carry to the next case.",
+ closingRefs:[{after:"Durham",id:"LM-04"}],
  sourceNums:[96,154],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_de_Paris_-_12.jpg",author:"Carlos Delgado",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 LM08.zones={
@@ -1309,6 +1325,7 @@ var LM09={id:"LM-09",kind:"Architecture and stained glass",wide:true,title:"Wall
  closing:"Think back to the thick stone walls of Durham Cathedral. What has taken the place of the wall in this room, and how does that change the height and the light?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Tall windows, red and blue glass and slender columns are features a detective can carry to the next case.",
+ closingRefs:[{after:"Durham Cathedral",id:"LM-04"}],
  sourceNums:[98,99,155],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:2017-07-29_France,_Paris_DSC_2711_DxO_2.jpg", "author": "Laurens R. Krol", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}};
 LM09.zones={
@@ -1332,6 +1349,7 @@ var LM10={id:"LM-10",kind:"Sculpture",wide:true,title:"Cloth, Curls and Turns",o
  closing:"Think back to the carved figures at Conques. What do these figures do with their bodies and their cloth that is different?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Hanging folds, shifting bodies and gentle faces are features a detective can carry to the next case.",
+ closingRefs:[{after:"Conques",id:"LM-05"}],
  sourceNums:[100,156],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:2016_statues_nde_la_fa%C3%A7ade_de_la_cath%C3%A9drales_de_Reims,_soleil_couchant.jpg", "author": "Philippe Alès", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM10.zones={
@@ -1355,6 +1373,7 @@ var LM11={id:"LM-11",kind:"Sculpture",wide:true,title:"Crowds in Marble",object:
  closing:"Think back to the single figures at Reims. What changes when many figures share one flat space?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Crowded panels, arches on columns and Roman-style faces are features a detective can carry to the next case.",
+ closingRefs:[{after:"Reims",id:"LM-10"}],
  sourceNums:[101,157],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Pisa_Battistero_di_San_Giovanni_Interno_Pulpito_3.jpg", "author": "Zairon", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}};
 LM11.zones={
@@ -1378,6 +1397,7 @@ var LM12={id:"LM-12",kind:"Panel painting",title:"Gold, Rows and Patterns",objec
  closing:"Think back to the crowded panels of the Pisa pulpit. How does each artist fill a flat space with figures?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A gold background, figures stacked in rows and a patterned throne are features a detective can carry to the next case.",
+ closingRefs:[{after:"Pisa pulpit",id:"LM-11"}],
  sourceNums:[102,103],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Cimabue_Trinita_Madonna.jpg", "author": "Cimabue (painter); reproduction image from Wikimedia Commons", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM12.zones={
@@ -1401,6 +1421,7 @@ var LM13={id:"LM-13",kind:"Fresco wall painting",wide:true,title:"Leans, Slopes 
  closing:"Think back to the angels on Cimabue\u2019s throne painting. How does each painter show feeling through bodies and poses?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Leaning bodies, a slanting rock and crying angels are features a detective can carry to the next case.",
+ closingRefs:[{after:"Cimabue’s throne painting",id:"LM-12"}],
  sourceNums:[104,158,159],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg", "author": "Giotto di Bondone (painter); reproduction image from the Web Gallery of Art", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM13.zones={
@@ -1425,6 +1446,7 @@ var LM14={id:"LM-14",kind:"Fresco wall painting",wide:true,title:"Dances, Shops 
  closing:"Giotto’s fresco shows one sacred moment, while this one shows many ordinary moments at once. How does the painter keep so many scenes from getting lost?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Dancing in the street, shops and builders at work, and tall city buildings are features a detective can carry to the next case.",
+ closingRefs:[{after:"Giotto’s fresco",id:"LM-13"}],
  sourceNums:[105,106,140],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Lorenzetti,_Ambrogio._Effeti_del_buon_governo_in_citt%C3%A0.jpg", "author": "Ambrogio Lorenzetti (painter); digitally retouched reproduction image on Wikimedia Commons", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM14.zones={
@@ -1449,6 +1471,7 @@ var LM15={id:"LM-15",kind:"Enamel on metal",wide:true,title:"Tiny Scenes in Blue
  closing:"Think back to the stained glass at the Sainte-Chapelle. How do thin lines of metal help each artist build a picture out of colored glass?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Gold lines, small framed scenes and a strong blue are features a detective can carry to the next case.",
+ closingRefs:[{after:"Sainte-Chapelle",id:"LM-09"}],
  sourceNums:[107,108,141],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Verdun_Altar_(Stift_Klosterneuburg)_2015-07-25-005.jpg", "author": "Hans A. Rosbach", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}};
 LM15.zones={
@@ -1472,6 +1495,7 @@ var LM16={id:"LM-16",kind:"Panel painting",wide:true,title:"Blue Angels and Stam
  closing:"Think back to Cimabue\u2019s throne painting, made about a century earlier. What has stayed the same, and what has changed?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Stamped gold leaf, angels in blue and patterned robes with badges are features a detective can carry to the next case.",
+ closingRefs:[{after:"Cimabue’s throne painting",id:"LM-12"}],
  sourceNums:[109,142],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Anonimo_inglese_o_francese,_dittico_wilton,_1395-99_ca._01.jpg", "author": "Sailko", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"}};
 LM16.zones={
@@ -1495,6 +1519,7 @@ var LM17={id:"LM-17",kind:"Wood sculpture",wide:true,title:"Weight, Stillness an
  closing:"Think back to the mourners in Giotto\u2019s Lamentation, made more than three centuries later. How does each artist show weight and feeling in a body?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A sagging body, closed eyes and simple carved shapes are features a detective can carry to the next case.",
+ closingRefs:[{after:"Giotto’s Lamentation",id:"LM-13"}],
  sourceNums:[110,111],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_-_Dom_in_-_Gerokreuz_02_ies.jpg", "author": "Frank Vincentz", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}};
 LM17.zones={
@@ -1518,6 +1543,7 @@ var LM18={id:"LM-18",kind:"Stone relief",wide:true,title:"Long Bodies, an Almond
  closing:"Think back to the almond frame around Christ in the Ta\u00fcll painting. How does each artist, one in paint and one in stone, show that this figure matters most?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Stretched bodies, an almond frame around the main figure and figures in bands are features a detective can carry to the next case.",
+ closingRefs:[{after:"Taüll painting",id:"LM-06"}],
  sourceNums:[112,113,160,161],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Portail_principal_-_01.jpg", "author": "Benjamin Smith", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM18.zones={
@@ -1541,6 +1567,7 @@ var LM19={id:"LM-19",kind:"Polychrome (painted) statue",title:"A Face, a Collar 
  closing:"Think back to the stretched figures at Autun, made more than a century earlier. How does each artist make a figure look like a particular person, or not?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. An individual face, a natural gesture and a painted crown are features a detective can carry to the next case.",
+ closingRefs:[{after:"Autun",id:"LM-18"}],
  sourceNums:[114,115,162,163],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Naumburg_2013-08-04j.jpg", "author": "Rabe!", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM19.zones={
@@ -1564,6 +1591,7 @@ var LM20={id:"LM-20",kind:"Fresco wall painting",wide:true,title:"Story Bands, E
  closing:"Think back to the single large Christ at Ta\u00fcll. How does each painter organize a wall or ceiling to guide your eye?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Bands of story, earth colors and long figures are features a detective can carry to the next case.",
+ closingRefs:[{after:"Taüll",id:"LM-06"}],
  sourceNums:[116,117,164],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Saint-Savin-120-Mittelschiff-Deckenfresken-2008-gje.jpg", "author": "Gerd Eichmann", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM20.zones={
@@ -1587,6 +1615,7 @@ var LM21={id:"LM-21",kind:"Architecture",title:"Pointed Arches, Stone Ribs and H
  closing:"Think back to Durham Cathedral, where the weight is carried by thick walls. Here the weight runs down the ribs and the columns. What happens to a wall once it no longer has to hold everything up?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Pointed arches, stone ribs and high windows are features a detective can carry to the next case.",
+ closingRefs:[{after:"Durham Cathedral",id:"LM-04"}],
  sourceNums:[118,119,143],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Chartres_Notre-Dame_Interior_018_2856.jpg", "author": "Ludvig14", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM21.zones={
@@ -1610,6 +1639,7 @@ var LM22={id:"LM-22",kind:"Architecture",title:"Stretched Arches, Thin Piers and
  closing:"Think back to Chartres. Both cathedrals use the same ideas, but Beauvais pushes them further than the stone could bear. When the builders added the extra piers, what did they gain, and what did they give up?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Doubled supports, stretched arches and a band of small arches are features a detective can carry to the next case.",
+ closingRefs:[{after:"Chartres",id:"LM-21"}],
  sourceNums:[120,121,144],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Beauvais_Cath%C3%A9drale_Saint-Pierre_Innen_Chor_3.jpg", "author": "Zairon", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM22.zones={
@@ -1633,6 +1663,7 @@ var LM23={id:"LM-23",kind:"Timber architecture",wide:true,title:"Stacked Roofs, 
  closing:"Think back to Durham and Chartres. All three buildings had to hold up a roof and keep out the weather. What did timber let these builders do that stone did not?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Stacked roofs, dragon heads and upright boards are features a detective can carry to the next case.",
+ closingRefs:[{after:"Durham",id:"LM-04"},{after:"Chartres",id:"LM-21"}],
  sourceNums:[122,123,145],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Borgund_stavkyrkje_2022c.jpg", "author": "Tulipasylvestris", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM23.zones={
@@ -1657,6 +1688,7 @@ var LM24={id:"LM-24",kind:"Architecture",wide:true,title:"Open Arches, a Lacy Wa
  closing:"Think back to Durham and Chartres, churches built to carry weight down to the ground. This is a government building, and it puts its heaviest-looking wall on top. What might the builders have wanted people to feel as they walked underneath?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Open arches, a lacy walkway and a patterned wall are features a detective can carry to the next case.",
+ closingRefs:[{after:"Durham",id:"LM-04"},{after:"Chartres",id:"LM-21"}],
  sourceNums:[124,125,146],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Doge%27s_Palace_from_Molo,_Venice_-_Venezia_300_77.jpg", "author": "FrDr", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM24.zones={
@@ -1680,6 +1712,7 @@ var LM25={id:"LM-25",kind:"Ivory carving",title:"A Graceful Sway",object:"Virgin
  closing:"Think back to the Gero Cross and the Reims statues. This statue was cut from a single curved tusk, and the Louvre says the figure keeps that curve. Which came first: the carver\u2019s idea of how a body should stand, or the shape of the material?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A tilted belt, cloth falling across the body and a leaning line are features a detective can carry to the next case.",
+ closingRefs:[{after:"Gero Cross",id:"LM-17"},{after:"Reims statues",id:"LM-10"}],
  sourceNums:[126,127],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Louvre_Virgen_Sainte_Chapelle.JPG", "author": "Miguel Hermoso Cuesta", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM25.zones={
@@ -1704,6 +1737,7 @@ var LM26={id:"LM-26",kind:"Tomb effigy",wide:true,title:"A Young Face, an Open B
  closing:"Think back to Uta of Naumburg and set her face beside Eleanor\u2019s. Eleanor chose how she would be seen for the rest of time. Why a book?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A young face, an open book and long folds of cloth are features a detective can carry to the next case.",
+ closingRefs:[{after:"Uta of Naumburg",id:"LM-19"}],
  sourceNums:[128,129,147],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Gisant_de_l%27Abbaye_de_Fontevraud_DSC_1778.jpg", "author": "GuyFrancis", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}};
 LM26.zones={
@@ -1751,6 +1785,7 @@ var LM28={id:"LM-28",kind:"Panel painting",wide:true,title:"Raised Gold Words, a
  closing:"Think back to Giotto\u2019s Lamentation, painted nearly thirty years earlier. Giotto gives his figures weight and real ground to stand on; Simone gives his a marble floor and a sky of solid gold. Which would a person kneeling at this altar in 1333 have found more convincing, and why?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Raised gold words, an olive branch and a figure drawing back are features a detective can carry to the next case.",
+ closingRefs:[{after:"Giotto’s Lamentation",id:"LM-13"}],
  sourceNums:[132,133,148],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg", "author": "Gleb Simonov", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"}};
 LM28.zones={
@@ -1774,6 +1809,7 @@ var LM29={id:"LM-29",kind:"Tapestry",wide:true,title:"A Giant Reader, Two Rows o
  closing:"Think back to the Bayeux Tapestry. Its pictures were stitched onto cloth that had already been woven; here the pictures are the cloth, built thread by thread on the loom. Which method do you think would be harder to correct after a mistake?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A giant reader, two rows of scenes and backgrounds that switch are features a detective can carry to the next case.",
+ closingRefs:[{after:"Bayeux Tapestry",id:"LM-02"}],
  sourceNums:[134,135,149],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:France-001407_-_Apocalypse_Tapestry_(15369796881).jpg", "author": "Dennis G. Jarvis", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"}};
 LM29.zones={
@@ -1797,6 +1833,7 @@ var LM30={id:"LM-30",kind:"Panel painting",title:"A Face Built in Shadow, Heavy 
  closing:"Think back to the Christ at Ta\u00fcll, painted more than two hundred years earlier. That one is built from lines: a dark outline with flat color inside. This one is built from shadow, and the outlines have nearly disappeared. This is the last case in the file. What has changed between the first case and this one?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A face built in shadow, heavy hands and a working desk are the last features in the Late Medieval file.",
+ closingRefs:[{after:"Christ at Taüll",id:"LM-06"}],
  sourceNums:[136,137,150],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Meister_Theoderich_von_Prag_002.jpg", "author": "The Yorck Project", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}};
 LM30.zones={
@@ -1988,6 +2025,7 @@ var RE05={id:"RE-05",kind:"Marble sculpture",title:"Two Figures That Make One Tr
  closing:"Why might a sculptor want two figures to fit inside one calm triangle, rather than spread them out around the body as Giotto did in the Lamentation?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A triangle composition, polished marble and deep drapery are features a detective can carry to the next case.",
+ closingRefs:[{after:"the Lamentation",id:"LM-13"}],
  sourceNums:[],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Michelangelo_Pieta_ret_w.jpg",author:"Stanislav Traykov (retouched version)",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}};
 RE05.zones={
@@ -2521,6 +2559,7 @@ var RE26={id:"RE-26",kind:"Oil painting",title:"A Deposition That Floats",object
  closing:"Compare this painting to Titian’s Assumption from only a few years earlier. How is Pontormo pulling against the ideals Titian worked within?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Figura serpentinata, Acid palette and Elongated bodies are features a detective can carry to the next case.",
+ closingRefs:[{after:"Titian’s Assumption",id:"RE-25"}],
  sourceNums:[],
  credit:{"word":"Photo","url":"","author":"Jacopo da Pontormo","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/"}};
 RE26.zones={
@@ -2571,6 +2610,7 @@ var RE28={id:"RE-28",kind:"Architecture",title:"A Villa with Four Faces",object:
  closing:"Think back to Bramante’s Tempietto. What has Palladio done with the central plan that Bramante did not?",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Portico, Dome and Pediment are features a detective can carry to the next case.",
+ closingRefs:[{after:"Bramante’s Tempietto",id:"RE-07"}],
  sourceNums:[],
  credit:{"word":"Photo","url":"https://commons.wikimedia.org/wiki/File:Villa_Rotonda_side(2).jpg","author":"Hans A. Rosbach","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}};
 RE28.zones={
@@ -2886,6 +2926,7 @@ var RE32={id:'RE-32',kind:'Oil painting',title:'A Moment for Reflection',work:'T
  context:[{term:'Devotion',pron:'',def:'Religious dedication expressed through worship, prayer, or contemplation.'},{term:'Altarpiece',pron:'',def:'An artwork placed on or behind an altar.'},{term:'Catholic Reformation',pron:'',def:'A movement to renew and reform the Catholic Church in the sixteenth century.'}],
  clues:[{id:"landscape",label:"Distant landscape",def:"The hills and sky seen far behind the mourners, at the top of the painting."},{id:"body",label:"Christ’s body",def:"The pale body of Christ lying across the lower part of the picture."},{id:"mourners",label:"Mourners",def:"The grieving figures gathered close around Christ on both sides."}],zones:{landscape:[{x0:27,y0:16,x1:71,y1:40}],body:[{x0:17,y0:51,x1:94,y1:96}],mourners:[{x0:0,y0:25,x1:32,y1:68},{x0:62,y0:32,x1:99,y1:65}]},imageNote:"Mourners gather around the body of Christ after he has been taken down from the cross.",
  closing:"Think back to Giotto’s Lamentation, crowded with grief. Why might Pulzone keep his figures so calm and clear, for worshippers to study at an altar?",
+ closingRefs:[{after:"Giotto’s Lamentation",id:"LM-13"}],
  sourceNums:[251,252],
  backward:{scale:{measurement:'The painting measures approximately 290 by 173 centimeters.',setting:'Made for a chapel in Il Gesù, Rome; now at the Metropolitan Museum of Art in New York.'},material:{text:'Pulzone painted the altarpiece in oil on canvas.'},synthesis:{subhead:'How can a painting invite contemplation?',title:'Pulzone’s Lamentation',text:['Scipione Pulzone made this altarpiece for the Passion chapel in the Jesuit church of Il Gesù. The painting’s clear figures and details invite sustained contemplation of Christ’s death.','During the Catholic Reformation, religious images remained important to devotion. The Council of Trent reaffirmed their value while addressing how sacred images should be used.','The landscape recedes behind the mourners. As you encounter later works, including Neoclassical paintings, compare how artists use distant landscapes to create a sense of space.','Compare Pulzone’s mourners with the figures in the earlier lamentations you studied. How do their gestures and expressions shape your response?']}}};
 var RE33={id:'RE-33',kind:'Oil painting',title:'A Banquet Under Scrutiny',work:'Feast in the House of Levi',date:'1573 C.E.',location:'Gallerie dell’Accademia, Venice',artist:'Paolo Veronese',playable:true,crumb:'Renaissance Period, circa 1400 C.E. – 1600 C.E.',image:'public/images/artworks/RE-Veronese-Levi.jpg',alt:'A very wide banquet scene beneath three great arches. Groups of figures, servants and animals fill the foreground and gather around a long table.',
@@ -2895,6 +2936,7 @@ var RE33={id:'RE-33',kind:'Oil painting',title:'A Banquet Under Scrutiny',work:'
  context:[{term:'Inquisition',pron:'',def:'A church tribunal that investigated suspected religious offenses.'},{term:'Decorum',pron:'',def:'Behavior or presentation considered appropriate to a subject or setting.'},{term:'Refectory',pron:'',def:'A dining room in a monastery or religious community.'}],
  clues:[{id:"arches",label:"Arches",def:"The three great arches that frame the banquet like a stage set."},{id:"table",label:"Banquet table",def:"The long table where the main guests sit, running across the middle."},{id:"figures",label:"Foreground figures",def:"The servants, guests and animals crowded along the front edge of the scene."}],zones:{arches:[{x0:7,y0:0,x1:94,y1:42}],table:[{x0:38,y0:68,x1:63,y1:95}],figures:[{x0:3,y0:55,x1:97,y1:99}]},imageNote:"A great feast fills a hall of arches, with Christ at the center of a long, crowded table.",
  closing:"Think back to Leonardo’s Last Supper, with Christ at its still center. Why might church officials have worried about a sacred meal this crowded and busy?",
+ closingRefs:[{after:"Leonardo’s Last Supper",id:"RE-22"}],
  sourceNums:[253,254],
  backward:{scale:{measurement:'The canvas is approximately 5.6 meters high and 13 meters wide.',setting:'Made for a Dominican monastery refectory in Venice; now in the Gallerie dell’Accademia.'},material:{text:'Veronese painted the large work in oil on canvas.'},synthesis:{subhead:'Who decides what belongs in a religious scene?',title:'Veronese and the Inquisition',text:['Veronese painted this vast banquet for a monastery dining room. In 1573, the Venetian Inquisition questioned him about figures included in what he described as a Last Supper.','During the Counter-Reformation, religious authorities debated the appropriate treatment of sacred subjects. The surviving questioning records reveal a discussion about artistic choice and decorum.','The painting came to be known as Feast in the House of Levi, another biblical meal. Compare its crowded setting with Leonardo’s Last Supper and consider how each artist arranges the figures.']}}};
 window.DECKS[2].cards.push(RE31,RE32,RE33);
@@ -2909,6 +2951,7 @@ var RE34={id:'RE-34',kind:'Fresco',title:'A Judgment Under Debate',work:'The Las
  context:[{term:'Last Judgment',pron:'',def:'In Christian belief, Christ’s judgment of humanity at the end of time.'},{term:'Resurrection',pron:'',def:'A return from death to life.'},{term:'Censorship',pron:'',def:'The restriction or alteration of expression considered objectionable.'}],
  clues:[{id:"christ",label:"Christ",def:"The central figure of Christ, raising his arm above the crowd around him."},{id:"rising",label:"Rising figures",def:"The figures at the lower left lifting from the earth toward the sky."},{id:"descending",label:"Descending figures",def:"The figures at the lower right sinking or dragged downward away from Christ."}],zones:{christ:[{x0:42,y0:30,x1:57,y1:49}],rising:[{x0:5,y0:55,x1:43,y1:86}],descending:[{x0:57,y0:55,x1:95,y1:88}]},imageNote:"At the end of time, Christ judges all people: some rise toward heaven while others fall.",
  closing:"Think back to the Last Judgment carved over the doorway at Autun. How does Michelangelo’s version feel different?",
+ closingRefs:[{after:"doorway at Autun",id:"LM-18"}],
  sourceNums:[255,256,252],
  backward:{scale:{measurement:'The fresco covers the altar wall of the Sistine Chapel.',setting:'It is in the Sistine Chapel in Vatican City.'},material:{text:'Michelangelo painted the scene in fresco on plaster.'},synthesis:{subhead:'Who decides what is appropriate in a sacred image?',title:'Michelangelo’s Last Judgment',text:['Michelangelo painted the Last Judgment on the Sistine Chapel’s altar wall from 1536 to 1541. Christ appears at the center as the dead rise and others descend.','The fresco was completed before the Council of Trent began in 1545, but controversy over its nude figures arose soon after it was unveiled. During the Catholic Reformation, questions about how sacred subjects should be represented gained renewed attention.','In 1564, Church authorities decided that some figures should be covered. Daniele da Volterra painted draperies over some bodies; other coverings were added later. These changes are an example of censorship applied to an existing work.','Compare this debate with the questions asked of Veronese about his Feast in the House of Levi. How might artists and religious authorities have understood the purpose of sacred art differently?']}}};
 window.DECKS[2].cards.push(RE34);
