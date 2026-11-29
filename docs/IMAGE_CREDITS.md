@@ -1753,3 +1753,9 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 
 - [San Lorenzo nave](https://commons.wikimedia.org/wiki/File:Basilica_of_San_Lorenzo,_15th_century,_Florence_(2)_(48768727497).jpg), photograph by Richard Mortel, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized.
 - [St. Nicholas Church interior](https://commons.wikimedia.org/wiki/File:Church_of_St._Nicholas,_Baroque_interior,_!703-63,_Little_Quarter,_Prague_(2)_(26123066732).jpg), photograph by Richard Mortel, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized.
+
+# Baroque Case Review — The Assumption of the Virgin
+
+- [Main image](https://commons.wikimedia.org/wiki/File:Baroque_Rubens_Assumption-of-Virgin-3.png), Peter Paul Rubens, public domain.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Assumption_of_the_Virgin_(detail)_-_WGA20223.jpg), Peter Paul Rubens, public domain.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Assumption_of_the_Virgin_(detail)_-_WGA20222.jpg), Peter Paul Rubens, public domain.

@@ -142,7 +142,7 @@ function rec(){return store.cards[r.id]||{seen:true,text:'',shown:false}}
 function put(o){store.cards[r.id]=o;localStorage.setItem(KEY,JSON.stringify(store))}
 var st=rec();st.seen=true;put(st);
 function pos(cid){for(var i=0;i<d.cards.length;i++)if(d.cards[i].id===cid)return i+1;return 0}
-function draw(){var rc=rec(),w=r.work,isEarlyReview=d.id==='early-medieval'||d.id==='renaissance',canReveal=!isEarlyReview||!!rc.submitted,showAnswer=!!rc.shown&&canReveal;
+function draw(){var rc=rec(),w=r.work,isEarlyReview=d.id==='early-medieval'||d.id==='renaissance'||d.id==='baroque',canReveal=!isEarlyReview||!!rc.submitted,showAnswer=!!rc.shown&&canReveal;
 var tr=r.traits.map(function(t){
   var ps=t.cases.map(function(c){return {id:c,n:pos(c),done:done(find(c).card)}}).sort(function(a,b){return a.n-b.n});
   var dn=ps.filter(function(x){return x.done}).length;
