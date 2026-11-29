@@ -490,3 +490,10 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 
 /* Sentence-check and other recording messages: shown as a small red box beside the button */
 .be-step-foot small.be-error,.be-reflection-foot small.be-error{flex:1 1 260px;display:block;background:#fdecea;border:1px solid #e6a39c;border-radius:8px;padding:.45rem .65rem;color:#8f1e17;font-weight:600;line-height:1.35}
+
+/* "Locate on artwork" button (Rick, 2026-11-29, all case cards): gold when waiting, navy with a gold glow while selected, green once located */
+.be-step .be-locate{background:#f2b632;color:#183348;border:2px solid #d99a12;font-weight:700;padding:.6rem 1rem;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.be-step .be-locate:hover{background:#e0a21a;border-color:#c98b0c;color:#183348}
+.be-step .be-locate.is-located,.be-step .be-locate.is-located:disabled{background:#e6f2e1;color:#2f5a26;border:2px solid #9cc28f;box-shadow:none;opacity:1}
+.be-step .be-locate.is-located:not(:disabled):hover{background:#d6ead0;color:#2f5a26;border-color:#86b378}
+.be-step.active .be-locate,.be-step.active .be-locate:hover{background:#183348;color:#fff;border-color:#183348;box-shadow:0 0 0 4px rgba(242,182,50,.45)}
