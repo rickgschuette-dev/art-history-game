@@ -1748,3 +1748,8 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - [Main](https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg): Nicolas Poussin, public domain; resized.
 - [Inscription detail](https://commons.wikimedia.org/wiki/File:Nicolas_poussin,_i_pastori_in_arcadia_(et_in_arcadia_ego),_1638-40_ca._03.jpg): Sailko, CC BY 3.0; resized.
 - [Woman detail](https://commons.wikimedia.org/wiki/File:Et_in_arcadia_ego_icon_for_wikiportal.png): Witcher of Izalith, CC BY-SA 4.0; circular crop in source.
+
+# Baroque Compare & Contrast
+
+- [San Lorenzo nave](https://commons.wikimedia.org/wiki/File:Basilica_of_San_Lorenzo,_15th_century,_Florence_(2)_(48768727497).jpg), photograph by Richard Mortel, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized.
+- [St. Nicholas Church interior](https://commons.wikimedia.org/wiki/File:Church_of_St._Nicholas,_Baroque_interior,_!703-63,_Little_Quarter,_Prague_(2)_(26123066732).jpg), photograph by Richard Mortel, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized.
