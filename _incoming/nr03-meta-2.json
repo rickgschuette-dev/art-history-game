@@ -1,0 +1,103 @@
+{
+  "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Altes_Museum_%28Berlin%29_%286340516194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "thumbwidth": 1600,
+  "thumbheight": 2133,
+  "thumbattribs": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Altes_Museum_%28Berlin%29_%286340516194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "decoding": "async",
+    "loading": "lazy",
+    "width": 1600,
+    "height": 2133
+  },
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Altes_Museum_%28Berlin%29_%286340516194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "descriptionurl": "https://commons.wikimedia.org/wiki/File:Altes_Museum_(Berlin)_(6340516194).jpg",
+  "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/24667866",
+  "extmetadata": {
+    "DateTime": {
+      "value": "2013-02-15 16:43:32",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Altes Museum (Berlin) (6340516194)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Germany photographs taken on 2011-08-22|Taken with Sony DSC-H5|Flickr images reviewed by File Upload Bot (Magnus Manske)|Photographs by Jean-Pierre Dalbéra|Files with coordinates missing SDC location of creation|Rotunde - Altes Museum Berlin",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "GPSLatitude": {
+      "value": "52.519405",
+      "source": "commons-desc-page"
+    },
+    "GPSLongitude": {
+      "value": "13.398887",
+      "source": "commons-desc-page"
+    },
+    "GPSMapDatum": {
+      "value": "WGS-84",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "<p><b>La rotonde de l'Altes Museum</b>\n</p><p>Le bâtiment de l'Altes Museum (ancien musée) a été construit entre 1823 et 1828 face au Château par Karl Friedrich Schinkel dans un style néoclassique, avec une colonnade ionique, pour abriter la collection d'art de la famille royale prussienne. Il a ouvert ses portes au public en 1830. La rotonde originale se réfère au Panthéon de Rome. Elle était invisible depuis l'extérieur car elle ne devait pas entrer en compétition avec le dôme de la cathédrale voisine. (extrait de Wikipedia)\n</p><p>L'Altes Museum se trouve sur l'île des musées, il présente des collections d'antiquités grecques, étrusques et romaines.\n</p><p>Article Wikipedia sur l'Altes Museum (Berlin)\n<a href=\"https://en.wikipedia.org/wiki/fr:Altes_Museum\" class=\"extiw\" title=\"w:fr:Altes Museum\">fr.wikipedia.org/wiki/Altes_Museum</a>\nsite officiel\n<a rel=\"nofollow\" class=\"external text\" href=\"http://www.smb.museum/smb/standorte/index.php?p=2&amp;objID=24&amp;n=2&amp;lang=en\">www.smb.museum/smb/standorte/index.php?p=2&amp;objID=24&amp;a...</a>\n</p><p>Le projet Museumsinsel (parcours continu dans les musées de l'île)\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"http://www.museumsinsel-berlin.de/\">www.museumsinsel-berlin.de/</a>",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2011-08-22 11:48",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/dalbera/6340516194/\">Altes Museum (Berlin)</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/72746018@N00\">Jean-Pierre Dalbéra</a> from Paris, France",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 2.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 2.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/2.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-2.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}

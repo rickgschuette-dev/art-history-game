@@ -1,0 +1,82 @@
+{
+  "id": "NR-02",
+  "status": "approved",
+  "title": "A Gateway to Berlin",
+  "work": "Brandenburg Gate",
+  "artist": "Carl Gotthard Langhans",
+  "date": "1788–1791 C.E.",
+  "location": "Berlin, Germany",
+  "context": [
+    {
+      "term": "Quadriga",
+      "pron": "KWOD-rih-guh",
+      "def": "A chariot drawn by four horses side by side."
+    },
+    {
+      "term": "Doric order",
+      "def": "A classical architectural style known for columns with simple capitals."
+    },
+    {
+      "term": "Triglyph",
+      "pron": "TRY-glif",
+      "def": "A decorative block with vertical grooves in a Doric frieze."
+    }
+  ],
+  "clues": [
+    {
+      "id": "columns",
+      "label": "What do you notice about the columns?",
+      "zones": [
+        {
+          "x0": 15,
+          "x1": 85,
+          "y0": 50,
+          "y1": 85
+        }
+      ]
+    },
+    {
+      "id": "passages",
+      "label": "How are the passages arranged across the gate?",
+      "zones": [
+        {
+          "x0": 20,
+          "x1": 82,
+          "y0": 50,
+          "y1": 85
+        }
+      ]
+    },
+    {
+      "id": "quadriga",
+      "label": "What do you notice about the sculpture above the gate?",
+      "zones": [
+        {
+          "x0": 40,
+          "x1": 60,
+          "y0": 10,
+          "y1": 33
+        }
+      ]
+    }
+  ],
+  "story": {
+    "text": [
+      "King Frederick William II of Prussia commissioned the Brandenburg Gate as a monumental entrance to Berlin. Carl Gotthard Langhans designed it, drawing inspiration from the gateway to the Acropolis in Athens. Construction took place from 1788 to 1791.",
+      "In 1793, a chariot sculpture designed by Johann Gottfried Schadow was placed above the gate. Napoleon’s forces took it to Paris in 1806; it returned to Berlin in 1814. The detail photograph shows the chariot from another side of the monument.",
+      "The gate has taken on new meanings over time. During the division of Berlin, it stood beside the Berlin Wall. After the wall opened in 1989, it became a symbol of German reunification."
+    ],
+    "closing": "Review Soufflot’s Panthéon, a Paris monument begun before the Brandenburg Gate. How do the architects use columns, and what differences do you notice in the purposes of the two structures?",
+    "closingRefs": [
+      {
+        "link": "Soufflot’s Panthéon",
+        "id": "NR-01"
+      }
+    ]
+  },
+  "imageSources": [
+    "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_seen_from_the_west,_Berlin.jpg",
+    "https://commons.wikimedia.org/wiki/File:Berlin,_Brandenburger_Tor_--_2019_--_6335.jpg",
+    "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_202309_(8).jpg"
+  ]
+}
