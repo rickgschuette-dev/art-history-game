@@ -246,7 +246,7 @@ window.DECKS=[
 {id:"late-medieval",intro:"public/intro/late-medieval.html",title:"Late Medieval",span:"circa 900 C.E. \u2013 1400 C.E.",cards:placeholders('LM')},
 {id:"renaissance",intro:"public/intro/renaissance.html",title:"Renaissance",span:"",cards:placeholders('RE')},
 {id:"baroque",intro:"public/intro/baroque.html",title:"Baroque",span:"",cards:placeholders('BA')},
-{id:"neoclassical-romantic",title:"Neoclassical/Romantic",span:"circa 1750 C.E. \u2013 1870 C.E.",cards:placeholders('NR')},
+{id:"neoclassical-romantic",intro:"public/intro/neoclassical-romantic.html",title:"Neoclassical/Romantic",span:"circa 1750 C.E. \u2013 1870 C.E.",cards:placeholders('NR')},
 {id:"modern",title:"Modern",span:"",cards:placeholders('MO')}
 ];
 var BA01={id:'BA-01',kind:'Oil painting',title:'A Quiet Moment in a Dutch Kitchen',object:'The Milkmaid',playable:true,
