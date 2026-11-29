@@ -3166,3 +3166,23 @@ var NR01={id:'NR-01',kind:'Architecture',title:'A Temple Front in Paris',object:
  credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG',author:'Moonik',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',changes:'Resized to 1600 pixels wide.'}};
 NR01.zones={"portico": [{"x0": 5, "y0": 30, "x1": 50, "y1": 92}, {"x0": 47, "y0": 39, "x1": 60, "y1": 92}, {"x0": 60, "y0": 50, "x1": 64, "y1": 92}], "drum": [{"x0": 50, "y0": 28, "x1": 74, "y1": 39}, {"x0": 60, "y0": 39, "x1": 74, "y1": 50}, {"x0": 64, "y0": 50, "x1": 74, "y1": 54}], "walls": [{"x0": 64, "y0": 54, "x1": 95, "y1": 92}]};
 window.DECKS[4].cards[0]=NR01;
+
+var NR03={id:'NR-03',kind:'Architecture',title:'A Museum for the Public',object:'Altes Museum',playable:true,
+ crumb:'Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.',work:'Altes Museum',date:'1825–1830 C.E.',location:'Berlin, Germany',artist:'Karl Friedrich Schinkel',headline:'Look closely at the building',
+ alt:'A long museum building with a row of tall columns across the front and a broad central staircase.',image:'public/images/artworks/Schinkel-Altes-Museum-NR03-main.jpg',
+ detail:{image:'public/images/artworks/Schinkel-Altes-Museum-NR03-detail1.jpg',alt:'A covered portico with a ceiling of recessed panels, a wall on one side and columns on the other.',caption:'Detail 1: the ceiling above the portico.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Altes_Museum_(Berlin)_(6339765435).jpg',author:'Jean-Pierre Dalbéra',license:'CC BY 2.0',licenseUrl:'https://creativecommons.org/licenses/by/2.0/'}},
+ detail2:{image:'public/images/artworks/Schinkel-Altes-Museum-NR03-detail2.jpg',alt:'Part of a circular room with statues, columns, a curved balcony and decorated recessed panels above.',caption:'Detail 2: the museum’s rotunda.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Altes_Museum_(Berlin)_(6340516194).jpg',author:'Jean-Pierre Dalbéra',license:'CC BY 2.0',licenseUrl:'https://creativecommons.org/licenses/by/2.0/'}},
+ intro:'A long, columned building in Berlin welcomes visitors up a broad flight of steps.',
+ context:[{term:'Coffered ceiling',def:'A ceiling divided into a pattern of recessed panels.'},{term:'Rotunda',def:'A circular room or building, often covered by a dome.'},{term:'Ionic order',def:'A classical architectural style whose columns have capitals with spiral-shaped ornaments.'}],
+ clues:[{id:'columns',label:'How are the columns arranged across the building?'},{id:'steps',label:'How do the steps lead visitors toward the building?'},{id:'shape',label:'What do you notice about the shape of the building behind the columns?'}],
+ zones:{columns:[{x0:12,x1:86,y0:41,y1:69}],steps:[{x0:33,x1:69,y0:67,y1:80}],shape:[{x0:20,x1:80,y0:33,y1:69}]},
+ backward:{scale:{measurement:'A long, broad museum building with eighteen columns across its front.',setting:'The Altes Museum faces the Lustgarten in Berlin, Germany.'},material:{text:'The museum combines masonry construction with a columned portico and decorated ceilings.'},synthesis:{subhead:'A home for ancient art',title:'An Ancient Design for a New Museum',text:[
+  'King Frederick William III of Prussia commissioned a museum in Berlin to display art and antiquities. Designed by Karl Friedrich Schinkel, the building opened in 1830. It is now known as the Altes Museum, or Old Museum.',
+  'Schinkel looked to ancient Greek and Roman architecture for inspiration. A row of eighteen Ionic columns stretches across the front. Behind them, the first detail shows the recessed panels of a coffered ceiling above the portico.',
+  'Inside, a circular room called a rotunda rises beneath a dome. Inspired by the Pantheon in Rome, it was designed as a place to encounter ancient sculpture. The second detail shows part of this room and its coffered dome.'
+ ]}},
+ closing:'Review the Pantheon in Rome, built more than 1,600 years before the Altes Museum. What similarities do you notice between the two interior spaces, and how does each one make you feel?',
+ closingRefs:[{link:'the Pantheon in Rome',path:'public/classical/CL-14-pantheon.html'}],
+ origin:{points:[{label:'Berlin',sub:'Altes Museum',lat:52.5194,lon:13.3989}],map:'public/maps/NR-03.svg',text:'The Altes Museum was built in Berlin, Germany, where it still stands.'},
+ sourceNums:[308,309],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Exterior_views_of_the_Altes_Museum_Berlin.jpg',author:'Yair Haklai',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized.'}};
+window.DECKS[4].cards[2]=NR03;

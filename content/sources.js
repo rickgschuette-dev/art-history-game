@@ -314,5 +314,7 @@ window.SOURCES=[
 {"n":304,"type":"Art history education","cite":"“Jacques-Germain Soufflot, The Panthéon (Church of Ste-Geneviève), Paris.” Smarthistory.","url":"https://smarthistory.org/?p=7510"},
 {"n":305,"type":"Architecture archive","cite":"“The Political Life of a Building.” Canadian Centre for Architecture.","url":"https://www.cca.qc.ca/en/issues/9/let-us-assure-you/32749/the-political-life-of-a-building"},
 {"n":306,"type":"Library resource","cite":"“Le Panthéon de Paris, France.” Bibliothèque nationale de France, Passerelles.","url":"https://passerelles.essentiels.bnf.fr/fr/audio/432e682b-a7d1-435e-b2f5-480a4a5e5ec6-pantheon-paris-france"},
-{"n":307,"type":"Encyclopedia","cite":"“Christopher Wren: Legacy.” Encyclopaedia Britannica.","url":"https://www.britannica.com/biography/Christopher-Wren/Legacy"}
+{"n":307,"type":"Encyclopedia","cite":"“Christopher Wren: Legacy.” Encyclopaedia Britannica.","url":"https://www.britannica.com/biography/Christopher-Wren/Legacy"},
+{"n":308,"type":"Museum history","cite":"“Profile: Altes Museum.” Staatliche Museen zu Berlin.","url":"https://www.smb.museum/en/museums-institutions/altes-museum/about-us/profile/"},
+{"n":309,"type":"Museum history","cite":"“Altes Museum.” Stiftung Preußischer Kulturbesitz.","url":"https://www.preussischer-kulturbesitz.de/en/locations/construction-projects/museumsinsel-master-plan/altes-museum.html"}
 ];
