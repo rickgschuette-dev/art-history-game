@@ -2855,3 +2855,28 @@ lateReviewWork.detail.credit.changes='Resized from the original photograph.';
 lateReviewWork.detail2.image='public/images/artworks/Stefaneschi-Christ-highres.jpg';
 lateReviewWork.credit.url='https://commons.wikimedia.org/wiki/File:Giotto._The_Stefaneschi_Triptych_(verso)_c.1330_220x245cm._Pinacoteca,_Vatican..jpg';
 lateReviewWork.detail2.credit.url='https://commons.wikimedia.org/wiki/File:Giotto._The_Stefaneschi_Triptych_(recto)_c.1330_220x245cm._Pinacoteca,_Vatican..jpg';
+
+// Baroque vocabulary cards: one follows each group of six artwork cards.
+window.DECKS[3].vocab=[
+ {id:'VOC-BA-1',after:6,word:'Torsion',pron:'TOR-shun',def:'A twisting movement or position of the body, or of part of the body.',
+  look:['Does the body turn in more than one direction?','How do the shoulders and hips relate to each other?','What feeling of movement or tension does the twist create?'],
+  example:{id:'BA-03',points:['Look at the turn through the torso and the direction of the shoulders and hips.','The twisting pose helps suggest a figure in the middle of an action.']},
+  recognize:{prompt:'For 3 bonus points, identify this work. You have seen it before.',points:3,correct:1,options:[{case:'BA-01'},{case:'BA-03'},{case:'BA-02'}]}},
+ {id:'VOC-BA-2',after:12,word:'Tenebrism',pron:'TEN-uh-briz-um',def:'A painting approach that uses deep darkness and strongly lit areas to create dramatic contrast.',
+  look:['Where does the brightest light fall?','How much of the scene is in deep shadow?','How does the contrast draw your attention?'],
+  example:{id:'BA-11',points:['Notice how the light picks out the central figure and parts of the horse.','The surrounding darkness makes the illuminated forms stand out.']},
+  recognize:{prompt:'For 3 bonus points, identify this work. You have seen it before.',points:3,correct:2,options:[{case:'BA-07'},{case:'BA-08'},{case:'BA-11'}]}},
+ {id:'VOC-BA-3',after:18,word:'Anachronism',pron:'uh-NAK-ruh-niz-um',def:'Something shown in a time period where it does not historically belong.',
+  look:['What story or event does the work refer to?','Do any details look familiar to people who lived in the artist’s time?','How might bringing different times together change how viewers understand a story?'],
+  example:{id:'BA-08',points:['A kitchen scene familiar to the artist’s time appears alongside a much older biblical story.','The relationship between the women in the kitchen and the scene in the background is open to interpretation.']},
+  recognize:{prompt:'For 3 bonus points, identify this work. You have seen it before.',points:3,correct:0,options:[{case:'BA-08'},{case:'BA-04'},{case:'BA-15'}]}},
+ {id:'VOC-BA-4',after:24,word:'Entablature',pron:'en-TAB-luh-chur',def:'A horizontal structure supported by columns or pilasters, usually made up of an architrave, a frieze, and a cornice.',
+  look:['Can you find a horizontal band resting above columns?','Does it run across more than one column?','Can you see separate horizontal layers within it?'],
+  example:{id:'BA-17',points:['Look above the columns for the horizontal structure they support.','The entablature consists of several horizontal parts, including an architrave, frieze, and cornice.']},
+  recognize:{prompt:'For 3 bonus points, identify this building. You have seen it before.',points:3,correct:1,options:[{case:'BA-06'},{case:'BA-17'},{case:'BA-21'}]}},
+ {id:'VOC-BA-5',after:30,word:'Painterly / Linear',def:'Painterly painting emphasizes brushwork, color, and changing edges. Linear painting emphasizes clear outlines and defined forms. These are ways to describe visual qualities; a painting can combine both.',
+  look:['Are the edges of forms sharply defined or softer and more varied?','Can you see brushstrokes or changes of color that help describe a form?','Which approach seems more prominent in each work?'],
+  example:{id:'BA-30',points:['In this painting, many figures have clearly defined shapes and edges, a feature associated with a linear approach.']},
+  comparison:{heading:'Compare the approaches',items:[{id:'BA-30',label:'Linear: Poussin, Et in Arcadia Ego',note:'Look at the clearly defined figures and their edges.'},{id:'BA-02',label:'Painterly: Hals, The Laughing Cavalier',note:'Look at the visible brushwork and varied edges in the clothing.'}]},
+  recognize:{prompt:'For 3 bonus points, which description best fits a painterly approach?',points:3,correct:1,options:[{label:'Forms defined mainly by crisp outlines'},{label:'Visible brushwork and varied edges'},{label:'A building supported by columns'}]}}
+];
