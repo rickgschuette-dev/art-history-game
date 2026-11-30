@@ -7,6 +7,12 @@ var formerBA08=store.cards['BA-08'];
 if(formerBA08&&formerBA08.observations&&(formerBA08.observations.wool||formerBA08.observations.legs||formerBA08.observations.face)){
  store.cards['BA-08:agnus-dei']=formerBA08;delete store.cards['BA-08'];localStorage.setItem(KEY,JSON.stringify(store));
 }
+// Preserve observations for the former BA-11 when its artwork is replaced.
+var formerBA11=store.cards['BA-11'];
+if(formerBA11&&(!formerBA11.observations||['arms','horse','dark'].some(function(k){return Object.prototype.hasOwnProperty.call(formerBA11.observations,k)}))){
+ var archivedBA11='BA-11:conversion-of-saint-paul';if(store.cards[archivedBA11])archivedBA11+=':'+Date.now();
+ store.cards[archivedBA11]=formerBA11;delete store.cards['BA-11'];localStorage.setItem(KEY,JSON.stringify(store));
+}
 var CFG={saveDraft:false};
 var S={miss:{},finds:[],queue:[],cur:{x:50,y:50},msg:'',done:false,id:null,backJump:null};
 var JUMP=null,adjustCardInset=null;

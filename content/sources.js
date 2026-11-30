@@ -279,7 +279,7 @@ window.SOURCES=[
 {"n":269,"type":"Museum collection","cite":"“Portrait de Charles Ier, roi d’Angleterre, à la chasse.” Musée du Louvre.","url":"https://collections.louvre.fr/en/ark:/53355/cl010062167"},
 {"n":270,"type":"Museum glossary","cite":"“Aerial perspective.” National Gallery, London.","url":"https://www.nationalgallery.org.uk/paintings/glossary/aerial-perspective"},
 {"n":271,"type":"Art terminology","cite":"“Repoussoir.” Getty Art & Architecture Thesaurus.","url":"https://www.getty.edu/vow/AATFullDisplay?subjectid=300133088"},
-{"n":272,"type":"Art history education","cite":"“Caravaggio, The Conversion of St. Paul.” Smarthistory.","url":"https://smarthistory.org/caravaggio-saul/"},
+{"n":272,"type":"Art history education","cite":"“The sacred baroque in the Catholic world.” Smarthistory.","url":"https://smarthistory.org/reframing-art-history/sacred-baroque-catholic-world/"},
 {"n":273,"type":"Museum artist profile","cite":"“Michelangelo Merisi da Caravaggio.” National Gallery, London.","url":"https://www.nationalgallery.org.uk/artists/michelangelo-merisi-da-caravaggio"},
 {"n":274,"type":"Museum collection","cite":"“Louis XIV, roi de France.” Musée du Louvre.","url":"https://collections.louvre.fr/en/ark:/53355/cl010066115"},
 {"n":275,"type":"Cathedral collection","cite":"“Raising of the Cross.” Cathedral of Our Lady, Antwerp.","url":"https://visit.dekathedraal.be/en/raising-cross"},
