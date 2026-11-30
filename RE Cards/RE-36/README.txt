@@ -1,0 +1,1 @@
+Approved RE Card 36. The Ghent Altarpiece draft, images, map and preview are retained for integration in the Renaissance batch. The overview places the outer panels beside the opened interior; retain the explanatory caption when publishing.
