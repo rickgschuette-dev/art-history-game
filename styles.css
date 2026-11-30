@@ -508,3 +508,11 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 .be-step .be-locate.is-located,.be-step .be-locate.is-located:disabled{background:#e6f2e1;color:#2f5a26;border:2px solid #9cc28f;box-shadow:none;opacity:1}
 .be-step .be-locate.is-located:not(:disabled):hover{background:#d6ead0;color:#2f5a26;border-color:#86b378}
 .be-step.active .be-locate,.be-step.active .be-locate:hover{background:#183348;color:#fff;border-color:#183348;box-shadow:0 0 0 4px rgba(242,182,50,.45)}
+
+/* Consistent navigation colors for all artwork cards. */
+.be-card-nav a.card-prev,.skipnav a.card-prev{background:#b3261e;border-color:#b3261e;color:#fff}
+.be-card-nav a.card-prev:hover,.be-card-nav a.card-prev:focus-visible,.skipnav a.card-prev:hover,.skipnav a.card-prev:focus-visible{background:#8f1e17;border-color:#8f1e17;color:#fff}
+.be-card-nav a.card-next,.skipnav a.card-next{background:#28643d;border-color:#28643d;color:#fff}
+.be-card-nav a.card-next:hover,.be-card-nav a.card-next:focus-visible,.skipnav a.card-next:hover,.skipnav a.card-next:focus-visible{background:#1c4c2d;border-color:#1c4c2d;color:#fff}
+.be-reset{background:#f2b632;border-color:#d99a12;color:#183348}
+.be-reset:hover,.be-reset:focus-visible{background:#e0a21a;border-color:#c98b0c;color:#183348}
