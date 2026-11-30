@@ -304,11 +304,14 @@ body[data-view="card"] main:has(.be-card) > .be-words{margin-top:1rem}
 .card-sequence{display:inline-block;color:#625e57;font-size:.9rem;font-weight:700;white-space:nowrap}
 body[data-view="card"] main:has(.nr01-test){padding-top:.35rem}
 .be-coursebar.nr01-test{display:flex;flex-direction:column;align-items:stretch;gap:.8rem;padding:.35rem 0 .9rem}
-.be-coursebar.nr01-test .nr01-meta{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:.4rem 1rem;color:#625e57;font:600 .9rem/1.4 Inter,Arial,sans-serif;white-space:nowrap}
-.be-coursebar.nr01-test .be-card-title{display:block;font:700 2.5rem/1.1 "Cormorant Garamond",Georgia,serif;color:#8c4a27}
+.be-coursebar.nr01-test .nr01-meta{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:.4rem 1rem;color:#625e57;font:600 1.08rem/1.4 Inter,Arial,sans-serif;white-space:nowrap}
+.be-coursebar.nr01-test .be-card-title{display:block;font:700 3rem/1.1 "Cormorant Garamond",Georgia,serif;color:#8c4a27}
 .nr01-test ~ .be-tombstone .be-tl-name,.nr01-test + .be-card .be-tl-name{display:none}
-.nr01-test ~ .be-tombstone>strong,.nr01-test + .be-card .be-tombstone>strong{display:block;margin-top:1.1rem;font:500 1.15rem/1.45 Georgia,serif}
-@media(max-width:650px){.be-coursebar.nr01-test .nr01-meta{font-size:clamp(.6rem,2.7vw,.75rem)}}
+.nr01-test ~ .be-tombstone>strong,.nr01-test + .be-card .be-tombstone>strong{display:block;margin-top:1.1rem;font:500 1.38rem/1.45 Georgia,serif}
+.nr01-test ~ .be-tombstone .be-tl-row>span,.nr01-test + .be-card .be-tombstone .be-tl-row>span{font-size:1.02rem}
+.nr01-test ~ .be-tombstone .be-tl>span:not(.be-tl-bar),.nr01-test + .be-card .be-tombstone .be-tl>span:not(.be-tl-bar){font-size:1.02rem}
+.nr01-test ~ .be-tombstone .be-tl .be-tl-lbl,.nr01-test + .be-card .be-tombstone .be-tl .be-tl-lbl{font-size:.82rem}
+@media(max-width:650px){.be-coursebar.nr01-test .nr01-meta{font-size:clamp(.72rem,3.2vw,.9rem)}}
 .legacy-sequence{margin:0 0 .3rem}
 
 /* The photograph keeps its own aspect ratio inside the banner window, so every
