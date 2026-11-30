@@ -465,6 +465,11 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 .compare-sub{font-size:1rem;margin:.5rem 0 0;color:#5c6260}.compare-tag{color:#71543c;font-weight:700;font-size:.9rem;white-space:nowrap}
 .compare-invitation{margin:1.3rem 0;padding:1.2rem 1.5rem;background:#19364a;color:white;border-radius:13px;font:600 1.35rem/1.45 'Cormorant Garamond',Georgia,serif}
 .compare-works{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start}
+.compare-works-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.compare-works-three .compare-work-top{flex-wrap:wrap}
+.compare-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.9rem}.compare-actions button,.compare-actions a{font:600 .9rem Inter,Arial,sans-serif;padding:.55rem .75rem;border:1px solid #92502f;border-radius:7px;color:#763c27;background:#fff;text-decoration:none;cursor:pointer}
+.compare-dialog{position:fixed;inset:0;margin:auto;max-width:96vw;max-height:95vh;border:0;border-radius:12px;padding:1rem;background:#faf9f6;color:#183649}.compare-dialog::backdrop{background:#000b}.compare-dialog div{display:flex;flex-direction:column;align-items:center;gap:.5rem}.compare-dialog img{display:block;max-width:92vw;max-height:78vh;object-fit:contain}.compare-dialog p{margin:0}.compare-close{align-self:flex-end;font:600 1rem Inter,Arial,sans-serif;padding:.5rem .8rem;cursor:pointer}
+@media(max-width:900px){.compare-works-three{grid-template-columns:1fr}}
 .compare-work{background:#fff;border:1px solid #dfd4c6;border-radius:15px;padding:1.1rem;min-width:0}
 .compare-work-top{display:flex;justify-content:space-between;align-items:center;gap:.8rem}.compare-badge{font-size:.8rem;font-weight:700;letter-spacing:.1em;color:#954b2d;text-transform:uppercase}
 .compare-mag{font-family:Georgia,serif}.compare-mag button[aria-pressed="true"]{background:#ae2422;color:#fff;border-color:#ae2422}
