@@ -1,0 +1,1 @@
+Approved LM Card 33 for later integration with the Late Medieval batch. Card draft, the selected ambulatory photo, the user-selected nave and exterior images, map, and local preview are saved here. The original main-image reconstruction date and later nave are distinguished in the draft. Integrate only when the approved batch is ready.

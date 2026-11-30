@@ -19,5 +19,6 @@ window.CLASSICAL_INDEX=[
  ['Portonaccio Sarcophagus','Artist unknown','circa 190 C.E.','CL-17-portonaccio-sarcophagus.html'],
  ['Colossal Head of Constantine','Artist unknown','circa 315 C.E.','CL-18-colossal-head-of-constantine.html'],
  ['Erechtheion Caryatids','Artists unknown','421–406 B.C.E.','CL-19-erechtheion-caryatid.html'],
- ['Garden Room Fresco','Artists unknown','circa 30–20 B.C.E.','CL-20-livia-garden-fresco-revision.html']
+ ['Garden Room Fresco','Artists unknown','circa 30–20 B.C.E.','CL-20-livia-garden-fresco-revision.html'],
+ ['The Good Shepherd, Catacomb of Priscilla','Artist unknown','second half of the 3rd century C.E.','CL-21-good-shepherd.html']
 ];

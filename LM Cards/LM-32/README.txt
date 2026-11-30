@@ -1,0 +1,1 @@
+Approved LM Card 32. The card draft, images, map, and local preview are retained here for the Late Medieval batch. Main image: Bischöfliche Pressestelle Hildesheim (bph), attribution required; details: Dguendel (CC BY 4.0) and Hildesia (public domain). Integrate after the LM cards are finalized.

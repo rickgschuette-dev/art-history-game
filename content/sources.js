@@ -324,4 +324,13 @@ window.SOURCES=[
 {"n":314,"type":"Research collection","cite":"“ICS Study Collections,” plate 35.2, Crypt of Lucina: Good Shepherd. International Catacomb Society.","url":"https://www.catacombsociety.org/ics-study-collections/"},
 {"n":315,"type":"Library collection","cite":"The Plan of St. Gall. UCLA Library Digital Collections.","url":"https://digital.library.ucla.edu/catalog/ark:/21198/zz0015vcjk"},
 {"n":316,"type":"Heritage site","cite":"Abbey of St Gall. UNESCO World Heritage Centre.","url":"https://whc.unesco.org/en/list/268/"}
+,
+{"n":317,"type":"Historic site","cite":"“The Treasure.” Conques-Marcillac Tourism Office.","url":"https://www.tourisme-conques.fr/en/en-conques/the-treasure"},
+{"n":318,"type":"Research","cite":"“Seeing Faith: Art and the Cult of Sainte Foy.” University of Kent.","url":"https://kar.kent.ac.uk/97038/"},
+{"n":319,"type":"Historic site","cite":"“The Bernward Doors.” Hildesheim Cathedral.","url":"https://www.dom-hildesheim.de/en/treasures/cathedral-works-of-art/the-bernward-doors/"},
+{"n":320,"type":"Museum publication","cite":"Medieval Treasures from Hildesheim. The Metropolitan Museum of Art.","url":"https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Treasures_from_Hildesheim.pdf"},
+{"n":321,"type":"Historic site","cite":"“The Cradle of Gothic Art.” Saint-Denis Basilica.","url":"https://www.saint-denis-basilique.fr/en/discover/the-cradle-of-gothic-art"},
+{"n":322,"type":"Art history education","cite":"“Birth of the Gothic: Abbot Suger and the ambulatory at St. Denis.” Smarthistory.","url":"https://smarthistory.org/birth-of-the-gothic-abbot-suger-and-the-ambulatory-at-st-denis/"},
+{"n":323,"type":"Museum catalogue","cite":"“Maestà Predella Panels.” The National Gallery, London.","url":"https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2011/maesta-predella-panels"},
+{"n":324,"type":"Museum collection","cite":"“The Annunciation.” The National Gallery, London.","url":"https://www.nationalgallery.org.uk/paintings/duccio-the-annunciation"}
 ];

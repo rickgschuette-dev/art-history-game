@@ -147,7 +147,8 @@
     'CL-17-portonaccio-sarcophagus.html',
     'CL-18-colossal-head-of-constantine.html',
     'CL-19-erechtheion-caryatid.html',
-    'CL-20-livia-garden-fresco-revision.html'
+    'CL-20-livia-garden-fresco-revision.html',
+    'CL-21-good-shepherd.html'
   ];
   function routeName(name) {
     return name.toLowerCase().replace(/\.html$/, '');
@@ -156,6 +157,8 @@
   var index = sequence.map(routeName).indexOf(current);
   var next = main.querySelector('.nav a');
   if (next && index !== -1) {
+    var counter = main.querySelector('.nav span');
+    if (counter) counter.textContent = 'Case ' + (index + 1) + ' · ' + sequence.length;
     next.removeAttribute('aria-disabled');
     if (index > 0) {
       var previous = document.createElement('a');

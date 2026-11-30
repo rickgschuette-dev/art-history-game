@@ -1,0 +1,1 @@
+Approved LM Card 31 for the Late Medieval batch. Draft card.js and image files remain here for later integration and publication; preview.html is a local mock-up. The second detail is the user-provided screenshot. Image credits are in card.js.
