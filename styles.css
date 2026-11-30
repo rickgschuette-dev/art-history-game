@@ -525,3 +525,9 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 .be-card-nav a.card-next:hover,.be-card-nav a.card-next:focus-visible,.skipnav a.card-next:hover,.skipnav a.card-next:focus-visible{background:#1c4c2d;border-color:#1c4c2d;color:#fff}
 .be-reset{background:#f2b632;border-color:#d99a12;color:#183348}
 .be-reset:hover,.be-reset:focus-visible{background:#e0a21a;border-color:#c98b0c;color:#183348}
+
+/* Make the ink on the Saint Gall plan easier to see while preserving the original image. */
+.be-stage:has(> img[src$="EM-Saint-Gall-Plan.jpg"]) > img,
+.be-stage:has(> img[src$="EM-Saint-Gall-Plan.jpg"]) > .be-lens {
+  filter: contrast(1.2) saturate(1.7);
+}
