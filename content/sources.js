@@ -318,5 +318,10 @@ window.SOURCES=[
 {"n":308,"type":"Museum history","cite":"“Profile: Altes Museum.” Staatliche Museen zu Berlin.","url":"https://www.smb.museum/en/museums-institutions/altes-museum/about-us/profile/"},
 {"n":309,"type":"Museum history","cite":"“Altes Museum.” Stiftung Preußischer Kulturbesitz.","url":"https://www.preussischer-kulturbesitz.de/en/locations/construction-projects/museumsinsel-master-plan/altes-museum.html"},
 {"n":310,"type":"Art history education","cite":"“Jacopo Tintoretto, Last Supper.” Smarthistory.","url":"https://smarthistory.org/tintoretto-last-supper/"},
-{"n":311,"type":"Museum essay","cite":"“The Byzantine State under Justinian I.” The Metropolitan Museum of Art.","url":"https://www.metmuseum.org/essays/the-byzantine-state-under-justinian-i-justinian-the-great"}
+{"n":311,"type":"Museum essay","cite":"“The Byzantine State under Justinian I.” The Metropolitan Museum of Art.","url":"https://www.metmuseum.org/essays/the-byzantine-state-under-justinian-i-justinian-the-great"},
+{"n":312,"type":"Historic site","cite":"“Guided tour.” Catacombe di Priscilla, Rome.","url":"https://catacombepriscilla.com/en/home-en/"},
+{"n":313,"type":"Art history education","cite":"“Catacomb of Priscilla, Rome.” Smarthistory.","url":"https://smarthistory.org/catacomb-of-priscilla-rome/"},
+{"n":314,"type":"Research collection","cite":"“ICS Study Collections,” plate 35.2, Crypt of Lucina: Good Shepherd. International Catacomb Society.","url":"https://www.catacombsociety.org/ics-study-collections/"},
+{"n":315,"type":"Library collection","cite":"The Plan of St. Gall. UCLA Library Digital Collections.","url":"https://digital.library.ucla.edu/catalog/ark:/21198/zz0015vcjk"},
+{"n":316,"type":"Heritage site","cite":"Abbey of St Gall. UNESCO World Heritage Centre.","url":"https://whc.unesco.org/en/list/268/"}
 ];
