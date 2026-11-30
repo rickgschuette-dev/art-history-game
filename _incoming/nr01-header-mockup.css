@@ -1,0 +1,11 @@
+body[data-view="card"] main:has(.be-card){padding-top:.35rem}
+.be-tombstone .be-tl .be-tl-name{display:none}
+.be-coursebar.preview-header{display:flex;flex-direction:column;align-items:stretch;gap:.8rem;padding:.35rem 0 .9rem}
+.be-coursebar.preview-header .preview-meta-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem 1rem;color:#625e57;font:600 .9rem/1.4 Inter,Arial,sans-serif}
+.be-coursebar.nr-coursebar.preview-header>.preview-meta-row{flex-direction:row;align-items:center}
+.be-coursebar.preview-header .preview-meta-left{display:flex;flex-wrap:wrap;align-items:center;gap:0}
+.be-coursebar.preview-header .nr-period{font:inherit;white-space:nowrap}
+.be-coursebar.preview-header .card-sequence{font:inherit}
+.be-coursebar.preview-header .preview-progress{font:inherit}
+.be-coursebar.preview-header .be-card-title{display:block;font:700 2.5rem/1.1 "Cormorant Garamond",Georgia,serif;color:#8c4a27}
+@media(max-width:650px){.be-coursebar.preview-header .preview-meta-row{font-size:.75rem}.be-coursebar.preview-header .nr-period{white-space:normal}}

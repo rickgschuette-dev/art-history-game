@@ -1,0 +1,107 @@
+{
+  "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/London_-_Old_Palace_Yard_-_Abingdon_Street_-_Fisheye_panorama_of_Palace_of_Westminster_1840-70_%26_Victoria_Tower_1860_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_07.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "thumbwidth": 1600,
+  "thumbheight": 2401,
+  "responsiveUrls": {
+    "2": "https://upload.wikimedia.org/wikipedia/commons/7/71/London_-_Old_Palace_Yard_-_Abingdon_Street_-_Fisheye_panorama_of_Palace_of_Westminster_1840-70_%26_Victoria_Tower_1860_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "thumbattribs": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/London_-_Old_Palace_Yard_-_Abingdon_Street_-_Fisheye_panorama_of_Palace_of_Westminster_1840-70_%26_Victoria_Tower_1860_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_07.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "decoding": "async",
+    "loading": "lazy",
+    "width": 1600,
+    "height": 2401,
+    "srcset": "https://upload.wikimedia.org/wikipedia/commons/7/71/London_-_Old_Palace_Yard_-_Abingdon_Street_-_Fisheye_panorama_of_Palace_of_Westminster_1840-70_%26_Victoria_Tower_1860_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+  },
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/London_-_Old_Palace_Yard_-_Abingdon_Street_-_Fisheye_panorama_of_Palace_of_Westminster_1840-70_%26_Victoria_Tower_1860_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "descriptionurl": "https://commons.wikimedia.org/wiki/File:London_-_Old_Palace_Yard_-_Abingdon_Street_-_Fisheye_panorama_of_Palace_of_Westminster_1840-70_%26_Victoria_Tower_1860_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_07.jpg",
+  "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/131450750",
+  "extmetadata": {
+    "DateTime": {
+      "value": "2023-05-02 20:56:18",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "London - Old Palace Yard - Abingdon Street - Fisheye panorama of Palace of Westminster 1840-70 & Victoria Tower 1860 by Gothic Revival Architects Sir Charles Barry & Augustus Welby Northmore Pugin 07",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Victoria Tower|Self-published work|London photographs taken on 2011-06-17|Buildings in London photographed in 2011|Files with coordinates missing SDC location of creation (51° N, 1° W)|Photographs of London by Txllxt TxllxT",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "GPSLatitude": {
+      "value": "51.498631",
+      "source": "commons-desc-page"
+    },
+    "GPSLongitude": {
+      "value": "-0.125775",
+      "source": "commons-desc-page"
+    },
+    "GPSMapDatum": {
+      "value": "WGS-84",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "London - Old Palace Yard / Abingdon Street - Fisheye panorama of Palace of Westminster 1840-70 &amp; Victoria Tower 1860 by Gothic Revival Architects Sir Charles Barry &amp; Augustus Welby Northmore Pugin",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2011-06-17 14:49:15",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Txllxt_TxllxT\" title=\"User:Txllxt TxllxT\">Txllxt TxllxT</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}

@@ -3,7 +3,6 @@ const dir='C:/Users/Owner/.codex/visualizations/2026/11/28/01a22302-2914-7392-89
 let s=fs.readFileSync(dir+'nr01-pantheon-mockup.html','utf8');
 const swaps=[
  ['NR Card 01 &nbsp; A Temple Front in Paris','NR Card 02 &nbsp; A Gateway to Berlin'],
- ['A large stone building in Paris has a columned entrance and a dome.','A monumental stone gateway in Berlin has columns, open passages, and a sculpture on top.'],
  ['The Panthéon (Church of Sainte-Geneviève); 1757–1790 C.E.; Paris, France; Jacques-Germain Soufflot','Brandenburg Gate; 1788–1791 C.E.; Berlin, Germany; Carl Gotthard Langhans'],
  ['The Panthéon in the Neoclassical and Romantic period','The Brandenburg Gate in the Neoclassical and Romantic period'],
  ['1757–1790','1788–1791'],

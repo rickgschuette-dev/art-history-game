@@ -1,0 +1,113 @@
+{
+  "id": "NR-04",
+  "status": "approved",
+  "kind": "Architecture",
+  "title": "A Gothic Palace for Parliament",
+  "work": "Palace of Westminster",
+  "date": "1840–1870 C.E.",
+  "location": "London, England",
+  "artist": "Charles Barry and Augustus Welby Northmore Pugin",
+  "context": [
+    {
+      "term": "Gothic Revival",
+      "def": "A movement in which artists and architects drew inspiration from medieval Gothic styles."
+    },
+    {
+      "term": "Perpendicular Gothic",
+      "def": "A late medieval English Gothic style known for strong vertical lines and large windows divided by stone bars."
+    },
+    {
+      "term": "Pinnacle",
+      "def": "A small, pointed ornament that rises above a building."
+    }
+  ],
+  "clues": [
+    {
+      "id": "window",
+      "label": "The large pointed window",
+      "zones": [
+        {
+          "x0": 25,
+          "x1": 35,
+          "y0": 36,
+          "y1": 60
+        }
+      ]
+    },
+    {
+      "id": "pinnacles",
+      "label": "The pinnacles",
+      "zones": [
+        {
+          "x0": 7,
+          "x1": 95,
+          "y0": 12,
+          "y1": 42
+        }
+      ]
+    },
+    {
+      "id": "windows",
+      "label": "The rows of tall windows",
+      "zones": [
+        {
+          "x0": 41,
+          "x1": 92,
+          "y0": 42,
+          "y1": 63
+        }
+      ]
+    }
+  ],
+  "story": {
+    "subhead": "A new palace in an old style",
+    "title": "A Medieval Style Reimagined",
+    "text": [
+      "The Palace of Westminster is home to the United Kingdom’s Parliament. After fire destroyed much of the old palace in 1834, a competition called for a new building in a Gothic or Elizabethan style. Charles Barry won the competition, and construction began in 1840.",
+      "Barry planned the new palace as a whole. Augustus Welby Northmore Pugin contributed designs for its Gothic architectural details and interiors. They drew on medieval English architecture, including the style called Perpendicular Gothic.",
+      "The palace’s rebuilding was completed in 1870. The wide-angle detail photograph shows Victoria Tower and a closer view of the stonework. In front of the palace stands a bronze statue of King Richard I on horseback, made by Carlo Marochetti."
+    ],
+    "closing": "Review Notre-Dame de Paris, a medieval Gothic cathedral. Why might Parliament have chosen a medieval-inspired style for its new building?",
+    "closingRefs": [
+      {
+        "link": "Notre-Dame de Paris",
+        "id": "LM-08"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "main.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_-_Old_Palace_Yard_-_Palace_of_Westminster_1840-70_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_-_Equestrian_Statue_of_King_Richard_I_of_England_1856_by_Baron_Carlo_Marochetti.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized."
+    },
+    {
+      "file": "detail-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_-_Old_Palace_Yard_-_Abingdon_Street_-_Fisheye_panorama_of_Palace_of_Westminster_1840-70_%26_Victoria_Tower_1860_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_07.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized."
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "London",
+        "sub": "Palace of Westminster",
+        "lat": 51.4995,
+        "lon": -0.1248
+      }
+    ],
+    "map": "map.svg",
+    "text": "The Palace of Westminster was rebuilt beside the River Thames in London, England."
+  },
+  "sources": [
+    "https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/the-architects/",
+    "https://www.parliament.uk/about/living-heritage/building/palace/architecture/key-dates-fire1834-to-present/",
+    "https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/rebuilding-palace/"
+  ]
+}

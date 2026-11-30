@@ -3181,7 +3181,7 @@ var NR03={id:'NR-03',kind:'Architecture',title:'A Museum for the Public',object:
   'Schinkel looked to ancient Greek and Roman architecture for inspiration. A row of eighteen Ionic columns stretches across the front. Behind them, the first detail shows the recessed panels of a coffered ceiling above the portico.',
   'Inside, a circular room called a rotunda rises beneath a dome. Inspired by the Pantheon in Rome, it was designed as a place to encounter ancient sculpture. The second detail shows part of this room and its coffered dome.'
  ]}},
- closing:'Review the Pantheon in Rome, built more than 1,600 years before the Altes Museum. What similarities do you notice between the two interior spaces, and how does each one make you feel?',
+ closing:'Review the Pantheon in Rome, built more than 1,600 years before the Altes Museum. How might the shape and decoration of the Altes Museum’s rotunda affect a visitor’s experience?',
  closingRefs:[{link:'the Pantheon in Rome',path:'public/classical/CL-14-pantheon.html'}],
  origin:{points:[{label:'Berlin',sub:'Altes Museum',lat:52.5194,lon:13.3989}],map:'public/maps/NR-03.svg',text:'The Altes Museum was built in Berlin, Germany, where it still stands.'},
  sourceNums:[308,309],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Exterior_views_of_the_Altes_Museum_Berlin.jpg',author:'Yair Haklai',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized.'}};

@@ -1,0 +1,130 @@
+{
+  "id": "NR-05",
+  "status": "approved",
+  "kind": "Architecture",
+  "title": "A Palace by the Sea",
+  "work": "Royal Pavilion (Nash’s remodeling)",
+  "date": "1815–1823 C.E.",
+  "location": "Brighton, England",
+  "artist": "John Nash",
+  "context": [
+    {
+      "term": "Minaret",
+      "pron": "MIN-uh-ret",
+      "def": "A tall tower associated with a mosque, sometimes used for the call to prayer."
+    },
+    {
+      "term": "Onion dome",
+      "def": "A dome that curves outward and narrows to a point at the top."
+    },
+    {
+      "term": "Latticework",
+      "def": "An open pattern formed by crossing strips or bars."
+    }
+  ],
+  "clues": [
+    {
+      "id": "dome",
+      "label": "The central onion dome",
+      "zones": [
+        {
+          "x0": 39,
+          "x1": 63,
+          "y0": 15,
+          "y1": 65
+        }
+      ]
+    },
+    {
+      "id": "towers",
+      "label": "The slender towers",
+      "zones": [
+        {
+          "x0": 35,
+          "x1": 40,
+          "y0": 20,
+          "y1": 63
+        },
+        {
+          "x0": 63,
+          "x1": 67,
+          "y0": 20,
+          "y1": 63
+        }
+      ]
+    },
+    {
+      "id": "arches",
+      "label": "The scalloped arches",
+      "zones": [
+        {
+          "x0": 35,
+          "x1": 64,
+          "y0": 69,
+          "y1": 94
+        }
+      ]
+    }
+  ],
+  "story": {
+    "subhead": "A royal retreat in Brighton",
+    "title": "A Seaside Palace with Global Influences",
+    "text": [
+      "The Royal Pavilion began as a seaside retreat for the Prince of Wales, who later became King George IV. Architect John Nash transformed and enlarged the earlier building between 1815 and 1823.",
+      "Nash drew on Indian architecture for the exterior, combining onion domes, slender towers, and patterned arches. Some of the towers resemble minarets, a form associated with mosques; at the Pavilion, some minaret-like features serve as chimneys.",
+      "The royal residence was designed for entertaining and display. Its interiors also included designs inspired by Chinese art. The two detail photographs show the exterior’s patterned arches and towers from closer viewpoints."
+    ],
+    "closing": "Review the Puerta de San Esteban at the Great Mosque of Córdoba, where arches shape an entrance. What impression might the Royal Pavilion’s domes, towers, and arches create for a visitor?",
+    "closingRefs": [
+      {
+        "link": "the Puerta de San Esteban at the Great Mosque of Córdoba",
+        "id": "EM-21"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "main.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brighton_royal_pavilion_Qmin.jpg",
+      "author": "Qmin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Resized."
+    },
+    {
+      "file": "detail-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brighton_-_Royal_Pavilion_1823_John_Nash_-_View_SSW.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized.",
+      "caption": "Detail 1: arches and latticework."
+    },
+    {
+      "file": "detail-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brighton_-_Royal_Pavilion_1815-1832_John_Nash_-_View_WNW.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized.",
+      "caption": "Detail 2: two minaret-like towers."
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Brighton",
+        "sub": "Royal Pavilion",
+        "lat": 50.822,
+        "lon": -0.1372
+      }
+    ],
+    "map": "map.svg",
+    "text": "The Royal Pavilion was remodeled in Brighton, on England’s south coast."
+  },
+  "sources": [
+    "https://brightonmuseums.org.uk/visit/royal-pavilion-garden/our-history/",
+    "https://historicengland.org.uk/listing/the-list/list-entry/1380680?section=official-list-entry",
+    "https://www.metmuseum.org/fr/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-mosque"
+  ]
+}

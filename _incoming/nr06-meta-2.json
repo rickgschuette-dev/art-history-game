@@ -1,0 +1,86 @@
+{
+  "thumburl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Seated_Voltaire_LACMA_M.2004.5_%285_of_6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "thumbwidth": 1600,
+  "thumbheight": 2080,
+  "thumbattribs": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Seated_Voltaire_LACMA_M.2004.5_%285_of_6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "decoding": "async",
+    "loading": "lazy",
+    "width": 1600,
+    "height": 2080
+  },
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Seated_Voltaire_LACMA_M.2004.5_%285_of_6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "descriptionurl": "https://commons.wikimedia.org/wiki/File:Seated_Voltaire_LACMA_M.2004.5_(5_of_6).jpg",
+  "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27291637",
+  "extmetadata": {
+    "DateTime": {
+      "value": "2013-07-17 09:14:00",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "<div class=\"fn\">\nSeated Voltaire (image 5 of 6)</div>",
+      "source": "commons-desc-page"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Artworks without Wikidata item|Artworks with known accession number|Images from LACMA uploaded by Fæ|Public domain images from the Los Angeles County Museum of Art|Images from LACMA uploaded by Fæ (check needed)|Seated Voltaire by Jean-Antoine Houdon (Los Angeles County Museum of Art)",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Artist": {
+      "value": "<div class=\"fn value\">\nJean-Antoine Houdon (France, Paris, 1741-1828)</div>",
+      "source": "commons-desc-page"
+    },
+    "ImageDescription": {
+      "value": "<br>\n<dl><dd>France, circa 1779-1795</dd>\n<dd>Sculpture</dd>\n<dd>Plaster, with vestiges of paint and terracotta slip, with metal supports; on modern painted wood base</dd>\n<dd>Sculpture:  52 1/2 x 35 1/2 x 33 in. (133.35 x 90.17 x 83.82 cm); Base:  34 x 45 x 37 1/4 in. (86.36 x 114.3 x 94.62 cm)</dd>\n<dd>Gift of The Ahmanson Foundation (M.2004.5)</dd>\n<dd><a rel=\"nofollow\" class=\"external text\" href=\"http://www.lacma.org/art/collection/european-sculpture\">European Sculpture</a></dd>\n<dd>Currently on public view: Ahmanson Building, floor 3</dd></dl>",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "between circa 1779 and circa 1795<div style=\"display: none;\">date QS:P571,+1750-00-00T00:00:00Z/7,P1319,+1779-00-00T00:00:00Z/9,P1326,+1795-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<ul><li>Image: <a rel=\"nofollow\" class=\"external free\" href=\"http://collections.lacma.org/sites/default/files/remote_images/piction/ma-2398733-O3.jpg\">http://collections.lacma.org/sites/default/files/remote_images/piction/ma-2398733-O3.jpg</a></li>\n<li>Gallery: <a rel=\"nofollow\" class=\"external free\" href=\"http://collections.lacma.org/node/209607\">http://collections.lacma.org/node/209607</a> <bdi lang=\"en\" dir=\"ltr\" title=\"archived on 15 August 2015 at the Wayback Machine\"><a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20150815085139/http%3A//collections.lacma.org%3A80/node/209607\">archive copy</a> at the <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Wayback_Machine\" class=\"extiw\" title=\"en:Wayback Machine\"><span lang=\"en\" dir=\"ltr\">Wayback Machine</span></a></span></bdi></li></ul>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}
