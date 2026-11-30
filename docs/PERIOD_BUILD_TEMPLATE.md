@@ -213,3 +213,7 @@ The seven traits in the Case File: pattern is the thing; gold replaces space; th
 Closing work: Chapel of San Zeno, Santa Prassede, Rome, about 817–824.
 
 - Standing rule (Rick, 2026-10-25): from LM-13 onward every wall painting is labelled "Fresco wall painting".
+# Deck introduction layout
+
+Place the Start the Cases button after the introductory story and before the sources footnote. Balance the vertical whitespace above and below the button, following `public/intro/baroque.html`. If an introduction has no sources footnote, do not add an empty one.
+
