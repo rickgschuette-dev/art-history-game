@@ -268,6 +268,7 @@ body[data-view="card"] main:has(.be-card) > .be-words{margin-top:1rem}
 .be-step h2{font-size:1.2rem}
 .be-locate{margin-top:.4rem}
 .be-step textarea{display:block;box-sizing:border-box;width:100%;min-height:6rem;margin-top:.75rem;padding:.6rem;border:2px solid #8c7d70;border-radius:7px;background:#fff;color:#1c1e21;font:.82rem/1.45 Inter,sans-serif;resize:vertical}
+.be-reflection textarea{border:2px solid #8c7d70;border-radius:7px}
 .be-step-foot{justify-content:flex-start;flex-wrap:wrap}
 .ba08-compact .be-step{padding:.6rem .75rem}
 .ba08-compact .be-workspace{gap:.5rem}
