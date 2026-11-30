@@ -317,5 +317,6 @@ window.SOURCES=[
 {"n":307,"type":"Encyclopedia","cite":"“Christopher Wren: Legacy.” Encyclopaedia Britannica.","url":"https://www.britannica.com/biography/Christopher-Wren/Legacy"},
 {"n":308,"type":"Museum history","cite":"“Profile: Altes Museum.” Staatliche Museen zu Berlin.","url":"https://www.smb.museum/en/museums-institutions/altes-museum/about-us/profile/"},
 {"n":309,"type":"Museum history","cite":"“Altes Museum.” Stiftung Preußischer Kulturbesitz.","url":"https://www.preussischer-kulturbesitz.de/en/locations/construction-projects/museumsinsel-master-plan/altes-museum.html"},
-{"n":310,"type":"Art history education","cite":"“Jacopo Tintoretto, Last Supper.” Smarthistory.","url":"https://smarthistory.org/tintoretto-last-supper/"}
+{"n":310,"type":"Art history education","cite":"“Jacopo Tintoretto, Last Supper.” Smarthistory.","url":"https://smarthistory.org/tintoretto-last-supper/"},
+{"n":311,"type":"Museum essay","cite":"“The Byzantine State under Justinian I.” The Metropolitan Museum of Art.","url":"https://www.metmuseum.org/essays/the-byzantine-state-under-justinian-i-justinian-the-great"}
 ];
