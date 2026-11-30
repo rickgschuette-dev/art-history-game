@@ -340,4 +340,13 @@ window.SOURCES=[
 {"n":328,"type":"Art history education","cite":"“Hieronymus Bosch, The Garden of Earthly Delights.” Smarthistory.","url":"https://smarthistory.org/bosch-the-garden-of-earthly-delights/"},
 {"n":329,"type":"Art history education","cite":"“El Greco, The Burial of the Count of Orgaz.” Smarthistory.","url":"https://smarthistory.org/el-greco-burial-of-the-count-orgaz/"},
 {"n":330,"type":"Museum essay","cite":"“El Greco (1541–1614).” The Metropolitan Museum of Art.","url":"https://www.metmuseum.org/essays/el-greco-1541-1614"}
+,
+{"n":331,"type":"Museum collection","cite":"“Las Meninas.” Museo Nacional del Prado.","url":"https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f"},
+{"n":332,"type":"Art history education","cite":"“Diego Velázquez, Las Meninas.” Smarthistory.","url":"https://smarthistory.org/diego-velazquez-las-meninas/"},
+{"n":333,"type":"Museum publication","cite":"The Drawings of Annibale Carracci. National Gallery of Art.","url":"https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/research/publications/pdfs/drawings-of-annibale-carracci.pdf"},
+{"n":334,"type":"Museum research","cite":"“The Conservation of the Carracci Cartoons in the National Gallery.” National Gallery, London.","url":"https://www.nationalgallery.org.uk/media/15731/finaldi_harding_wallis1995.pdf"},
+{"n":335,"type":"Museum collection","cite":"“The Swing.” The Wallace Collection.","url":"https://wallacelive.wallacecollection.org/eMP/eMuseumPlus?module=collection&objectId=65364&service=ExternalInterface"},
+{"n":336,"type":"Museum research","cite":"“The Commission.” The Wallace Collection.","url":"https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/origins-of-the-swing/the-commission/"},
+{"n":337,"type":"Museum collection","cite":"“Folding Screen with the Siege of Belgrade and Hunting Scene.” Brooklyn Museum.","url":"https://opencollection.brooklynmuseum.org/objects/207337"},
+{"n":338,"type":"Art history education","cite":"“Screen with the Siege of Belgrade and Hunting Scene.” Smarthistory.","url":"https://smarthistory.org/screen-with-the-siege-of-belgrade-and-hunting-scene-or-brooklyn-biombo/"}
 ];

@@ -3303,10 +3303,629 @@ window.DECKS[2].cards.push(RE37);
 
 var RE38={id:'RE-38',kind:'Oil painting on canvas',title:'Two Worlds Stacked Above a Funeral',work:'The Burial of the Count of Orgaz',object:'The Burial of the Count of Orgaz',date:'1586–1588 C.E.',location:'Church of Santo Tomé, Toledo, Spain',artist:'El Greco',playable:true,crumb:'Renaissance Period, circa 1400 C.E. – 1600 C.E.',image:'public/images/artworks/RE38-El-Greco-Orgaz.jpg',alt:'An arched painting in its church setting shows figures among clouds above a funeral attended by a crowd.',credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:The_Burial_of_the_Count_of_Orgaz_is_located_within_the_Church_of_Santo_Tom%C3%A9_in_Toledo,_Spain.jpg',author:'Stch2022',license:'CC0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'},
  detail:{image:'public/images/artworks/RE38-El-Greco-Burial.jpg',alt:'A close view of the funeral, including a bishop, the man being buried, and mourners.',credit:{word:'Detail image',url:'https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Burial_of_the_Count_of_Orgaz_(detail)_-_WGA10492.jpg',author:'El Greco; Web Gallery of Art',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}},detail2:{image:'public/images/artworks/RE38-El-Greco-Mourner.jpg',alt:'A close view of the face of a dark-haired man with a white collar.',credit:{word:'Detail image',url:'https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Burial_of_the_Count_of_Orgaz_(detail)_-_WGA10493.jpg',author:'El Greco; Web Gallery of Art',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}},
- context:[{term:'Mannerism',pron:'MAN-uh-riz-um',def:'A style in which artists experimented with proportions, space, and poses.'},{term:'Register',def:'A horizontal section of an artwork that contains part of a scene.'},{term:'Vestment',pron:'VEST-muhnt',def:'A garment worn by a member of the clergy during a religious ceremony.'}],clues:[{id:'angel',label:'The angel above the mourners'},{id:'saints',label:'The two figures lowering the body'},{id:'boy',label:'The boy at the lower left'}],zones:{angel:[{x0:27,y0:40,x1:59,y1:62}],saints:[{x0:24,y0:66,x1:67,y1:96}],boy:[{x0:14,y0:75,x1:28,y1:96}]},
+ context:[{term:'Attenuated',pron:'uh-TEN-yoo-ay-ted',def:'Stretched out or made unusually long and slender.'},{term:'Anachronism',pron:'uh-NAK-ruh-niz-um',def:'Something shown in a time period where it does not historically belong.'},{term:'Vestment',pron:'VEST-muhnt',def:'A garment worn by a member of the clergy during a religious ceremony.'}],clues:[{id:'angel',label:'The angel above the mourners'},{id:'saints',label:'The two figures lowering the body'},{id:'boy',label:'The boy at the lower left'}],zones:{angel:[{x0:27,y0:40,x1:59,y1:62}],saints:[{x0:24,y0:66,x1:67,y1:96}],boy:[{x0:14,y0:75,x1:28,y1:96}]},
  closing:'Review Pontormo’s Deposition from the Cross. How do El Greco’s figures and their arrangement shape the story in this painting?',closingRefs:[{link:'Pontormo’s Deposition from the Cross',id:'RE-26'}],origin:{points:[{label:'Toledo',sub:'Church of Santo Tomé',lat:39.8574,lon:-4.0283}],map:'public/maps/RE-38.svg',text:'El Greco painted the work for the Church of Santo Tomé in Toledo, Spain, where it remains.'},
  sourceNums:[329,330],
- backward:{scale:{measurement:'The painting is approximately 4.8 meters high and 3.6 meters wide.',setting:'It remains in the Church of Santo Tomé in Toledo, Spain.'},material:{text:'El Greco painted the work in oil on canvas.'},detailCaption:'Detail: figures at the burial.',detail2Caption:'Detail: a face among the mourners.',synthesis:{subhead:'A funeral and a vision',title:'The Burial of the Count of Orgaz',text:['El Greco painted this work between 1586 and 1588 for the Church of Santo Tomé in Toledo. It tells a local story about the burial of Gonzalo Ruiz, lord of Orgaz, who had supported the church.','According to the story, Saints Stephen and Augustine appeared at the funeral to help bury him. El Greco placed the fourteenth-century burial among mourners dressed in clothing familiar to his own time. This is an example of anachronism: placing something in a time period where it does not historically belong.','Above them, the painting presents a vision of heaven. Born in Crete, El Greco worked in Venice and Rome before settling in Toledo. His art draws on several traditions and is often discussed in connection with Mannerism. El Greco typically painted the human form as long and slender; a mannerist styling that helps identify his art from across the room.']}}};
+ backward:{scale:{measurement:'The painting is approximately 4.8 meters high and 3.6 meters wide.',setting:'It remains in the Church of Santo Tomé in Toledo, Spain.'},material:{text:'El Greco painted the work in oil on canvas.'},detailCaption:'Detail: figures at the burial.',detail2Caption:'Detail: a face among the mourners.',synthesis:{subhead:'A funeral and a vision',title:'The Burial of the Count of Orgaz',text:['El Greco painted this work between 1586 and 1588 for the Church of Santo Tomé in Toledo. It tells a local story about the burial of Gonzalo Ruiz, lord of Orgaz, who had supported the church.','According to the story, Saints Stephen and Augustine appeared at the funeral to help bury him. El Greco placed the fourteenth-century burial among mourners dressed in clothing familiar to his own time. This is an example of anachronism: placing something in a time period where it does not historically belong.','Above them, the painting presents a vision of heaven. Born in Crete, El Greco worked in Venice and Rome before settling in Toledo. His art draws on several traditions and is often discussed in connection with Mannerism. El Greco typically painted the human form as long and slender, or attenuated. This Mannerist styling helps identify his art from across the room.']}}};
 window.DECKS[2].cards.push(RE38);
 
 renaissanceReview.lead='Thirty-eight Renaissance cases are closed. Across this file, you have seen artists look closely at the world, revisit ancient ideas, and find new ways to make images. Here is what your evidence adds up to.';
+
+// Approved additions to the Baroque deck. Stable IDs are retained when the play order changes.
+var BA31={
+  "id": "BA-31",
+  "kind": "Oil painting on canvas",
+  "title": "A Room Full of Gazes",
+  "work": "Las Meninas (The Maids of Honor)",
+  "object": "Las Meninas",
+  "date": "1656 C.E.",
+  "location": "Museo del Prado, Madrid, Spain",
+  "artist": "Diego Velázquez",
+  "playable": true,
+  "crumb": "Baroque Period, circa 1600 C.E. – 1750 C.E.",
+  "image": "public/images/artworks/BA31-Main.jpg",
+  "alt": "A painter stands at a large canvas near a young girl and her attendants. A dog rests in the foreground, while a doorway and a mirror appear at the back of the room.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas_(1656),_by_Velazquez.jpg",
+    "author": "Diego Velázquez",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/BA31-Detail1.png",
+    "alt": "A detail of the painter beside a large canvas.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas_(detail)_by_Diego_Vel%C3%A1zquez.png",
+      "author": "Diego Velázquez",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/BA31-Detail2.jpg",
+    "alt": "A detail of the young princess and an attendant.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_-_Las_Meninas_(detail)_-_WGA24451.jpg",
+      "author": "Diego Velázquez; Web Gallery of Art",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "context": [
+    {
+      "term": "Self-portrait",
+      "def": "A portrait an artist makes of themselves."
+    },
+    {
+      "term": "Infanta",
+      "pron": "in-FAN-tah",
+      "def": "A title for a daughter of the Spanish royal family."
+    },
+    {
+      "term": "Viewpoint",
+      "def": "The position from which a scene is seen."
+    }
+  ],
+  "clues": [
+    {
+      "id": "painter",
+      "label": "The painter beside the canvas"
+    },
+    {
+      "id": "mirror",
+      "label": "The mirror on the back wall"
+    },
+    {
+      "id": "doorway",
+      "label": "The figure in the open doorway"
+    }
+  ],
+  "zones": {
+    "painter": [
+      {
+        "x0": 16,
+        "y0": 48,
+        "x1": 31,
+        "y1": 77
+      }
+    ],
+    "mirror": [
+      {
+        "x0": 37,
+        "y0": 49,
+        "x1": 47,
+        "y1": 63
+      }
+    ],
+    "doorway": [
+      {
+        "x0": 54,
+        "y0": 50,
+        "x1": 63,
+        "y1": 72
+      }
+    ]
+  },
+  "closing": "Review Velázquez’s Christ in the House of Martha and Mary. How do the mirror and the figures’ gazes shape your sense of where you are standing in Las Meninas?",
+  "closingRefs": [
+    {
+      "link": "Velázquez’s Christ in the House of Martha and Mary",
+      "id": "BA-08"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Madrid",
+        "sub": "Spanish royal court",
+        "lat": 40.4168,
+        "lon": -3.7038
+      }
+    ],
+    "map": "public/maps/BA-31.svg",
+    "text": "Velázquez painted Las Meninas while working at the Spanish royal court in Madrid. The painting is now in the Museo del Prado in Madrid."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The painting measures approximately 318 by 276 centimeters (10 feet 5 inches by 9 feet 1 inch).",
+      "setting": "It is in the Museo del Prado, Madrid."
+    },
+    "material": {
+      "text": "Velázquez painted the work in oil on canvas."
+    },
+    "detailCaption": "Detail: Velázquez beside the canvas.",
+    "detail2Caption": "Detail: the Infanta Margarita and an attendant.",
+    "synthesis": {
+      "subhead": "A royal room and a painter",
+      "title": "Las Meninas",
+      "text": [
+        "Diego Velázquez painted Las Meninas in 1656 while he was a painter at the Spanish court. The young girl near the center is the Infanta Margarita, daughter of King Philip IV and Queen Mariana. Her attendants are known as meninas.",
+        "Velázquez included himself at work beside a large canvas. In the mirror on the back wall appear the king and queen. Scholars have proposed different explanations for what the mirror reflects and what Velázquez is painting.",
+        "The work was made for the royal palace in Madrid and is now in the Museo del Prado."
+      ]
+    }
+  },
+  "sourceNums": [
+    331,
+    332
+  ]
+};
+var BA32={
+  "id": "BA-32",
+  "kind": "Ceiling painting",
+  "title": "A Gallery on the Ceiling",
+  "work": "The Loves of the Gods, Farnese Gallery ceiling",
+  "object": "The Loves of the Gods",
+  "date": "1597–1601 C.E.",
+  "location": "Palazzo Farnese, Rome, Italy",
+  "artist": "Annibale Carracci and workshop",
+  "playable": true,
+  "crumb": "Baroque Period, circa 1600 C.E. – 1750 C.E.",
+  "image": "public/images/artworks/BA32-Main.jpg",
+  "alt": "An overhead view of an elaborately decorated ceiling, with colorful mythological scenes surrounded by painted frames and figures.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Volta_della_Galleria_Farnese_dopo_il_restauro_del_2015.jpg",
+    "author": "Annibale Carracci and workshop; photograph from the French Embassy in Italy",
+    "license": "Public domain mark",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/BA32-Detail1.jpg",
+    "alt": "A closer view of the central procession with figures, chariots, and animals.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Rome_Palazzo_Farnese_ceiling_Carracci_frescos_04.jpg",
+      "author": "Annibale Carracci; Web Gallery of Art",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "context": [
+    {
+      "term": "Quadro riportato",
+      "pron": "KWAH-droh ree-por-TAH-toh",
+      "def": "A scene painted on a ceiling or wall to look like a separate framed picture."
+    },
+    {
+      "term": "Dynamism",
+      "def": "A sense of energy and movement in a work of art."
+    },
+    {
+      "term": "Illusionism",
+      "def": "The use of artistic techniques to create an appearance of three-dimensional space or objects."
+    }
+  ],
+  "clues": [
+    {
+      "id": "center",
+      "label": "The large scene in the center"
+    },
+    {
+      "id": "frame",
+      "label": "The gold-colored frame around the scene on the left"
+    },
+    {
+      "id": "medallion",
+      "label": "A green circular medallion"
+    }
+  ],
+  "zones": {
+    "center": [
+      {
+        "x0": 33,
+        "y0": 31,
+        "x1": 66,
+        "y1": 69
+      }
+    ],
+    "frame": [
+      {
+        "x0": 16,
+        "y0": 26,
+        "x1": 30,
+        "y1": 72
+      }
+    ],
+    "medallion": [
+      {
+        "x0": 9,
+        "y0": 5,
+        "x1": 17,
+        "y1": 24
+      },
+      {
+        "x0": 80,
+        "y0": 5,
+        "x1": 89,
+        "y1": 24
+      },
+      {
+        "x0": 9,
+        "y0": 75,
+        "x1": 17,
+        "y1": 94
+      },
+      {
+        "x0": 80,
+        "y0": 75,
+        "x1": 89,
+        "y1": 94
+      }
+    ]
+  },
+  "closing": "Review Michelangelo’s Creation of Adam. How does Carracci’s arrangement of scenes and frames shape your experience of this ceiling?",
+  "closingRefs": [
+    {
+      "link": "Michelangelo’s Creation of Adam",
+      "id": "RE-24"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Rome",
+        "sub": "Palazzo Farnese",
+        "lat": 41.8956,
+        "lon": 12.4723
+      }
+    ],
+    "map": "public/maps/BA-32.svg",
+    "text": "Carracci and his workshop decorated the Farnese Gallery in Palazzo Farnese in Rome, Italy."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The frescoes cover the long vaulted ceiling of the Farnese Gallery.",
+      "setting": "The ceiling is in Palazzo Farnese, Rome."
+    },
+    "material": {
+      "text": "Carracci and his workshop decorated the ceiling primarily in fresco, with some work on dry plaster."
+    },
+    "detailCaption": "Detail: the central procession.",
+    "synthesis": {
+      "subhead": "Stories on a ceiling",
+      "title": "The Loves of the Gods",
+      "text": [
+        "Cardinal Odoardo Farnese commissioned Annibale Carracci to decorate a gallery in his family’s palace in Rome. Carracci worked with his brother Agostino and other artists on the decoration.",
+        "The scenes draw on stories about ancient Greek and Roman gods. The large central picture shows the triumphal procession of Bacchus and Ariadne.",
+        "Carracci arranged scenes within painted frames on the curved ceiling. This approach is called quadro riportato: a painted scene presented as if it were a separate framed picture. Look closely at the frames and the figures around them. Which parts appear to project into the room?"
+      ]
+    },
+    "detail2Caption": "Detail: a framed scene and the surrounding figures."
+  },
+  "detail2": {
+    "image": "public/images/artworks/BA32-Detail2.jpg",
+    "alt": "A framed ceiling scene with figures, surrounded by decorative painted figures and smaller scenes.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci,_Farnese_Ceiling_fragment.jpg",
+      "author": "Aleksandr Sur",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "sourceNums": [
+    333,
+    334
+  ],
+  "timelineBounds": {
+    "start": 1590
+  }
+};
+var BA33={
+  "id": "BA-33",
+  "kind": "Oil painting on canvas",
+  "title": "A Swing in a Secret Garden",
+  "work": "The Swing",
+  "object": "The Swing (Les Hasards heureux de l’escarpolette)",
+  "date": "circa 1767–1768 C.E.",
+  "location": "The Wallace Collection, London, England",
+  "artist": "Jean-Honoré Fragonard",
+  "playable": true,
+  "crumb": "Baroque Period, circa 1600 C.E. – 1750 C.E.",
+  "image": "public/images/artworks/BA33-Main.jpg",
+  "alt": "A woman in a pink dress swings in a garden. A man reclines among the plants at left, and another holds ropes in the shadows at right.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Jean_Honore_Fragonard_The_Swing.jpg",
+    "author": "Jean-Honoré Fragonard",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/BA33-Detail1.jpg",
+    "alt": "A close view of a man reclining among foliage beneath the swing.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Fragonard,_The_Swing-detail_voyeur.jpg",
+      "author": "Jean-Honoré Fragonard",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "context": [
+    {
+      "term": "Rococo",
+      "def": "An eighteenth-century style often associated with playful subjects, delicate colors, and elaborate decoration."
+    },
+    {
+      "term": "Pastel colors",
+      "def": "Soft, pale colors made by mixing a color with white."
+    },
+    {
+      "term": "Cupid",
+      "def": "In Roman mythology, the god of love, often shown as a winged child."
+    }
+  ],
+  "clues": [
+    {
+      "id": "shoe",
+      "label": "The flying shoe"
+    },
+    {
+      "id": "man",
+      "label": "The man among the plants"
+    },
+    {
+      "id": "cupid",
+      "label": "The stone Cupid at the left"
+    }
+  ],
+  "zones": {
+    "shoe": [
+      {
+        "x0": 17,
+        "y0": 50,
+        "x1": 25,
+        "y1": 60
+      }
+    ],
+    "man": [
+      {
+        "x0": 3,
+        "y0": 73,
+        "x1": 31,
+        "y1": 94
+      }
+    ],
+    "cupid": [
+      {
+        "x0": 0,
+        "y0": 45,
+        "x1": 11,
+        "y1": 67
+      }
+    ]
+  },
+  "closing": "Review Watteau’s Pilgrimage to the Isle of Cythera. How do the setting and the figures’ gestures shape the mood of Fragonard’s garden scene?",
+  "closingRefs": [
+    {
+      "link": "Watteau’s Pilgrimage to the Isle of Cythera",
+      "id": "BA-24"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "where the painting was made",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      {
+        "label": "London",
+        "sub": "Wallace Collection",
+        "lat": 51.5178,
+        "lon": -0.1526
+      }
+    ],
+    "map": "public/maps/BA-33.svg",
+    "text": "Fragonard painted The Swing in France. It is now in the Wallace Collection in London, England."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The painting measures approximately 81 by 64.2 centimeters (about 32 by 25 inches).",
+      "setting": "The painting is in the Wallace Collection, London."
+    },
+    "material": {
+      "text": "Fragonard painted the work in oil on canvas."
+    },
+    "detailCaption": "Detail: the man among the plants.",
+    "synthesis": {
+      "subhead": "A playful garden scene",
+      "title": "The Swing",
+      "text": [
+        "Jean-Honoré Fragonard painted The Swing in France around 1767–1768. It is a celebrated example of Rococo, a style associated with elegance, pleasure, and playful scenes.",
+        "A contemporary account describes a court gentleman’s request for a painting of a woman on a swing and a man watching from below. In Fragonard’s finished painting, another man holds the swing’s ropes from the shadows. The people’s identities and relationships are not certain.",
+        "The stone figure at the left represents Cupid, the Roman god of love. Fragonard included small details throughout the garden that invite viewers to look again."
+      ]
+    }
+  },
+  "sourceNums": [
+    335,
+    336
+  ],
+  "timelineBounds": {
+    "end": 1770
+  }
+};
+var BA34={
+  "id": "BA-34",
+  "kind": "Folding screen",
+  "title": "A Hunt on a Folding Screen",
+  "work": "Screen with the Siege of Belgrade and Hunting Scene",
+  "object": "Screen with the Siege of Belgrade and Hunting Scene",
+  "date": "circa 1697–1701 C.E.",
+  "location": "Brooklyn Museum, New York",
+  "artist": "Circle of the González family",
+  "playable": true,
+  "crumb": "Baroque Period, circa 1600 C.E. – 1750 C.E.",
+  "image": "public/images/artworks/BA34-Main.jpg",
+  "alt": "Six painted folding-screen panels show riders, dogs, trees, and flowers in a hunting landscape.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Gonz%C3%A1lez_Family_biombo_enconchado_of_Hunting_Scene_(with_Siege_of_Belgrade_on_reverse)_c._1697-1701.jpg",
+    "author": "Brooklyn Museum, Gift of Lilla Brown in memory of John W. Milliken",
+    "license": "No known copyright restrictions",
+    "licenseUrl": "https://www.brooklynmuseum.org/opencollection/objects/207337"
+  },
+  "detail": {
+    "image": "public/images/artworks/BA34-Detail1.jpg",
+    "alt": "The reverse of the six panels shows a battle and a fortified city.",
+    "credit": {
+      "word": "Reverse image",
+      "url": "https://commons.wikimedia.org/wiki/File:Gonz%C3%A1lez_Family_biombo_enconchado_of_Siege_of_Belgrade_(with_Hunting_Scene_on_reverse)_c._1697-1701.jpg",
+      "author": "Brooklyn Museum, Gift of Lilla Brown in memory of John W. Milliken",
+      "license": "No known copyright restrictions",
+      "licenseUrl": "https://www.brooklynmuseum.org/opencollection/objects/207337"
+    }
+  },
+  "context": [
+    {
+      "term": "Biombo",
+      "pron": "bee-OM-boh",
+      "def": "A folding screen; the Spanish word comes from a Japanese word for a wind screen."
+    },
+    {
+      "term": "Enconchado",
+      "pron": "en-kohn-CHAH-doh",
+      "def": "A painting technique that combines painted images with pieces of mother-of-pearl shell."
+    },
+    {
+      "term": "Inlay",
+      "def": "A material set into the surface of another material to create a design."
+    }
+  ],
+  "clues": [
+    {
+      "id": "riders",
+      "label": "The riders on the right"
+    },
+    {
+      "id": "hinges",
+      "label": "The hinges between the panels"
+    },
+    {
+      "id": "flowers",
+      "label": "The flowered border"
+    }
+  ],
+  "zones": {
+    "riders": [
+      {
+        "x0": 64,
+        "y0": 42,
+        "x1": 78,
+        "y1": 54
+      },
+      {
+        "x0": 64,
+        "y0": 54,
+        "x1": 79,
+        "y1": 71
+      }
+    ],
+    "hinges": [
+      {
+        "x0": 20,
+        "y0": 14,
+        "x1": 25,
+        "y1": 55
+      },
+      {
+        "x0": 34,
+        "y0": 14,
+        "x1": 38,
+        "y1": 55
+      },
+      {
+        "x0": 48,
+        "y0": 14,
+        "x1": 52,
+        "y1": 55
+      },
+      {
+        "x0": 62,
+        "y0": 14,
+        "x1": 66,
+        "y1": 55
+      },
+      {
+        "x0": 76,
+        "y0": 14,
+        "x1": 80,
+        "y1": 55
+      }
+    ],
+    "flowers": [
+      {
+        "x0": 7,
+        "y0": 7,
+        "x1": 92,
+        "y1": 16
+      },
+      {
+        "x0": 7,
+        "y0": 81,
+        "x1": 92,
+        "y1": 87
+      }
+    ]
+  },
+  "closing": "Review the Reliquary Statue of Sainte-Foy. How do the materials and painted details on this screen invite you to look closely at the hunting scene?",
+  "closingRefs": [
+    {
+      "link": "the Reliquary Statue of Sainte-Foy",
+      "id": "LM-31"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Mexico City",
+        "sub": "where the screen was made",
+        "lat": 19.4326,
+        "lon": -99.1332
+      },
+      {
+        "label": "Brooklyn",
+        "sub": "Brooklyn Museum",
+        "lat": 40.6712,
+        "lon": -73.9636
+      }
+    ],
+    "map": "public/maps/BA-34.svg",
+    "text": "Artists working in the circle of the González family made the screen in Mexico City, in the Viceroyalty of New Spain. Six panels are now at the Brooklyn Museum; the other six survive in Mexico."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The six Brooklyn panels measure approximately 230 by 276 centimeters (about 7½ by 9 feet) when open.",
+      "setting": "The six panels shown here are in the Brooklyn Museum, New York."
+    },
+    "material": {
+      "text": "The artists used oil paint on wood and inlaid mother-of-pearl shell."
+    },
+    "detailCaption": "The reverse: the Siege of Belgrade.",
+    "synthesis": {
+      "subhead": "A screen with two sides",
+      "title": "A Screen Made in New Spain",
+      "text": [
+        "Around 1697–1701, artists in the circle of the González family made this folding screen in Mexico City, then the capital of New Spain. Six of its original twelve panels are now in Brooklyn; the other six survive in Mexico.",
+        "One side shows a hunt in a landscape. Turn the screen around and a very different subject appears: a battle at Belgrade, a city in southeastern Europe.",
+        "The screen brings together ideas and materials from different places. Its folding form is related to Japanese screens, its scenes draw on European prints, and its makers worked in Mexico using enconchado: painted images combined with shimmering pieces of mother-of-pearl."
+      ]
+    }
+  },
+  "sourceNums": [
+    337,
+    338
+  ]
+};
+window.DECKS[3].cards.push(BA31,BA32,BA34);
+var baBoucherPosition=window.DECKS[3].cards.findIndex(function(c){return c.id==='BA-25'});
+if(baBoucherPosition<0)throw new Error('Boucher card not found');
+window.DECKS[3].cards.splice(baBoucherPosition+1,0,BA33);
+window.DECKS[3].review.lead='These Baroque cases are closed. Across this file, you have seen artists create dramatic movement, explore light, and look closely at the world. Here is what your evidence adds up to.';
