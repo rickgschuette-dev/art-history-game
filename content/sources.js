@@ -333,4 +333,11 @@ window.SOURCES=[
 {"n":322,"type":"Art history education","cite":"“Birth of the Gothic: Abbot Suger and the ambulatory at St. Denis.” Smarthistory.","url":"https://smarthistory.org/birth-of-the-gothic-abbot-suger-and-the-ambulatory-at-st-denis/"},
 {"n":323,"type":"Museum catalogue","cite":"“Maestà Predella Panels.” The National Gallery, London.","url":"https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2011/maesta-predella-panels"},
 {"n":324,"type":"Museum collection","cite":"“The Annunciation.” The National Gallery, London.","url":"https://www.nationalgallery.org.uk/paintings/duccio-the-annunciation"}
+,
+{"n":325,"type":"Historic site","cite":"“The Ghent Altarpiece.” Saint Bavo’s Cathedral, Ghent.","url":"https://www.sintbaafskathedraal.be/en/history/the-ghent-altarpiece/"},
+{"n":326,"type":"Conservation research","cite":"“The Ghent Altarpiece reveals its greatest secrets.” Royal Institute for Cultural Heritage.","url":"https://www.belspo.be/belspo/organisation/actua/20211013_Press_KikIrpa_Lam_Gods_en.pdf"},
+{"n":327,"type":"Museum collection","cite":"The Garden of Earthly Delights Triptych. Museo Nacional del Prado.","url":"https://www.museodelprado.es/en/the-collection/art-work/the-garden-of-earthly-delights-triptych/02388242-6d6a-4e9e-a992-e1311eab3609"},
+{"n":328,"type":"Art history education","cite":"“Hieronymus Bosch, The Garden of Earthly Delights.” Smarthistory.","url":"https://smarthistory.org/bosch-the-garden-of-earthly-delights/"},
+{"n":329,"type":"Art history education","cite":"“El Greco, The Burial of the Count of Orgaz.” Smarthistory.","url":"https://smarthistory.org/el-greco-burial-of-the-count-orgaz/"},
+{"n":330,"type":"Museum essay","cite":"“El Greco (1541–1614).” The Metropolitan Museum of Art.","url":"https://www.metmuseum.org/essays/el-greco-1541-1614"}
 ];
