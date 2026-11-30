@@ -69,7 +69,12 @@
       a.textContent = '← Back to Card';
       return a;
     }
-    main.insertBefore(returnLink(), main.firstChild);
+    var magnifier = image.closest('section').querySelector('.magnifier');
+    if (magnifier) {
+      var topReturn = returnLink();
+      topReturn.style.marginRight = '.75rem';
+      magnifier.insertBefore(topReturn, magnifier.firstChild);
+    }
     var bottom = document.createElement('div');
     bottom.className = 'primer-story-bottom';
     bottom.appendChild(returnLink());
