@@ -1766,3 +1766,8 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - [Floor plan](https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_de_Paris,_Les_architectes_%C3%A9l%C3%A8ves_de_l%E2%80%99Ecole_des_beaux-arts,_1793-1907,_page_406.jpg): Julien Guadet, after Jacques-Germain Soufflot, in Les architectes élèves de l’École des beaux-arts, 1793–1907 (Paris, 1907), page 406; public domain; original size.
 - [Pediment detail](https://commons.wikimedia.org/wiki/File:Paris,_Panth%C3%A9on_--_2014_--_1676.jpg): Dietmar Rabich, CC BY-SA 4.0; resized to 1600 pixels wide. The photographer asks that credits also give the file title and name Wikimedia Commons; the card credit gives his name, the licence and a link to his file page (open for Rick's decision).
 - Date note: the card's 1757–1790 follows Encyclopaedia Britannica (begun about 1757); the Canadian Centre for Architecture gives 1756 for the start of construction, and other references give 1758.
+
+# NR-06 Christus
+
+- [Main](https://commons.wikimedia.org/wiki/File:Bertel_Thorvaldsen,_Kristus,_1821,_A82,_Thorvaldsensmuseum.png): Thorvaldsens Museum, CC0.
+- [Detail](https://commons.wikimedia.org/wiki/File:Thorvaldsen,_Christ,_Isle_of_Bute3.jpg): Thorvaldsensarkiv, CC BY-SA 4.0; an outdoor copy on the Isle of Bute, Scotland.

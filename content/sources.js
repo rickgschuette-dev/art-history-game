@@ -361,5 +361,7 @@ window.SOURCES=[
 {"n":347,"type":"Historic monument","cite":"“About the Lion Monument.” Löwendenkmal 21.","url":"https://www.loewendenkmal21.ch/en/about/"},
 {"n":348,"type":"Museum research","cite":"“Dying Lion (The Lucerne Lion).” Thorvaldsens Museum Archives.","url":"https://arkivet.thorvaldsensmuseum.dk/articles/print/dying-lion-the-lucerne-lion"},
 {"n":349,"type":"Museum collection","cite":"“Lion Crushing a Serpent.” National Gallery of Art.","url":"https://www.nga.gov/artworks/177975-lion-crushing-serpent"},
-{"n":350,"type":"Museum collection","cite":"“Lion with Snake.” Musée des Beaux-Arts de Lyon.","url":"https://www.mba-lyon.fr/en/fiche-oeuvre/lion-snake"}
+{"n":350,"type":"Museum collection","cite":"“Lion with Snake.” Musée des Beaux-Arts de Lyon.","url":"https://www.mba-lyon.fr/en/fiche-oeuvre/lion-snake"},
+{"n":351,"type":"Museum collection","cite":"“Christ (A82).” Thorvaldsens Museum.","url":"https://kataloget.thorvaldsensmuseum.dk/en/A82"},
+{"n":352,"type":"Research database","cite":"“Christus.” Material and Visual Culture of Religion (MAVCOR), Yale University.","url":"https://mavcor.yale.edu/material-objects/christus"}
 ];
