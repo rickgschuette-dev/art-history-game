@@ -1,3 +1,9 @@
+## Words to Know: future deck vocabulary (2026-11-30)
+
+- Do not use Drapery as a Words to Know term on this or any future card in any deck.
+- Neoclassical is permitted on NR-07 as a final exception; do not add it as a Words to Know term on any later card in any deck.
+- Pronunciation guides are reserved for foreign words or exceptionally obscure English words that are very difficult to pronounce.
+
 # Design rules (middle school, eighth grade)
 
 - Aim between elementary shape-finding and advanced abstract inference: notice, compare, explain with visible evidence.

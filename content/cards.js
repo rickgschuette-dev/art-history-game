@@ -3929,3 +3929,844 @@ var baBoucherPosition=window.DECKS[3].cards.findIndex(function(c){return c.id===
 if(baBoucherPosition<0)throw new Error('Boucher card not found');
 window.DECKS[3].cards.splice(baBoucherPosition+1,0,BA33);
 window.DECKS[3].review.lead='These Baroque cases are closed. Across this file, you have seen artists create dramatic movement, explore light, and look closely at the world. Here is what your evidence adds up to.';
+
+// Approved Neoclassical/Romantic cases; unfinished slots remain placeholders.
+var NR02={
+  "id": "NR-02",
+  "kind": "Architecture",
+  "title": "A Gateway to Berlin",
+  "work": "Brandenburg Gate",
+  "object": "Brandenburg Gate",
+  "date": "1788–1791 C.E.",
+  "location": "Berlin, Germany",
+  "artist": "Carl Gotthard Langhans",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "image": "public/images/artworks/NR02-Main.jpg",
+  "alt": "The Brandenburg Gate viewed from the west, with columns, passageways, and a chariot sculpture above.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_seen_from_the_west,_Berlin.jpg",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR02-Detail1.jpg",
+    "alt": "A closer view of the four-horse chariot from the other side of the gate.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin,_Brandenburger_Tor_--_2019_--_6335.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized."
+    }
+  },
+  "context": [
+    {
+      "term": "Quadriga",
+      "pron": "KWOD-rih-guh",
+      "def": "A chariot drawn by four horses side by side."
+    },
+    {
+      "term": "Doric order",
+      "def": "A classical architectural style known for columns with simple capitals."
+    },
+    {
+      "term": "Triglyph",
+      "pron": "TRY-glif",
+      "def": "A decorative block with vertical grooves in a Doric frieze."
+    }
+  ],
+  "clues": [
+    {
+      "id": "columns",
+      "label": "The columns"
+    },
+    {
+      "id": "passages",
+      "label": "The passageways"
+    },
+    {
+      "id": "quadriga",
+      "label": "The quadriga"
+    }
+  ],
+  "zones": {
+    "columns": [
+      {
+        "x0": 15,
+        "x1": 85,
+        "y0": 50,
+        "y1": 85
+      }
+    ],
+    "passages": [
+      {
+        "x0": 20,
+        "x1": 82,
+        "y0": 50,
+        "y1": 85
+      }
+    ],
+    "quadriga": [
+      {
+        "x0": 40,
+        "x1": 60,
+        "y0": 10,
+        "y1": 33
+      }
+    ]
+  },
+  "closing": "Review Soufflot’s Panthéon, a Paris monument begun before the Brandenburg Gate. How do the columns shape your impression of this gateway?",
+  "closingRefs": [
+    {
+      "link": "Soufflot’s Panthéon",
+      "id": "NR-01"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Berlin",
+        "sub": "Brandenburg Gate",
+        "lat": 52.5163,
+        "lon": 13.3777
+      }
+    ],
+    "text": "The Brandenburg Gate stands in Berlin, Germany.",
+    "map": "public/maps/NR-02.svg"
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The gate is approximately 26 meters (85 feet) high.",
+      "setting": "Berlin, Germany"
+    },
+    "material": {
+      "text": "The gateway was constructed from sandstone."
+    },
+    "detailCaption": "Detail: another view of the quadriga.",
+    "synthesis": {
+      "subhead": "A gateway through history",
+      "title": "The Brandenburg Gate",
+      "text": [
+        "King Frederick William II of Prussia commissioned the Brandenburg Gate as a monumental entrance to Berlin. Carl Gotthard Langhans designed it, drawing inspiration from the gateway to the Acropolis in Athens. Construction took place from 1788 to 1791.",
+        "In 1793, a chariot sculpture designed by Johann Gottfried Schadow was placed above the gate. Napoleon’s forces took it to Paris in 1806; it returned to Berlin in 1814. The detail photograph shows the chariot from another side of the monument.",
+        "The gate has taken on new meanings over time. During the division of Berlin, it stood beside the Berlin Wall. After the wall opened in 1989, it became a symbol of German reunification."
+      ]
+    },
+    "detail2Caption": "Detail: the columns and passageways from below."
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR02-Detail2.jpg",
+    "alt": "The columns and passages viewed from below.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_202309_(8).jpg",
+      "author": "Rəcəb Yaxşı",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized."
+    }
+  },
+  "sourceNums": [
+    339,
+    340
+  ]
+};
+var NR04={
+  "id": "NR-04",
+  "kind": "Architecture",
+  "title": "A Gothic Palace for Parliament",
+  "work": "Palace of Westminster",
+  "object": "Palace of Westminster",
+  "date": "1840–1870 C.E.",
+  "location": "London, England",
+  "artist": "Charles Barry and Augustus Welby Northmore Pugin",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "image": "public/images/artworks/NR04-Main.jpg",
+  "alt": "The Palace of Westminster in London, with tall windows, towers, and an equestrian statue in front.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:London_-_Old_Palace_Yard_-_Palace_of_Westminster_1840-70_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_-_Equestrian_Statue_of_King_Richard_I_of_England_1856_by_Baron_Carlo_Marochetti.jpg",
+    "author": "Txllxt TxllxT",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR04-Detail1.jpg",
+    "alt": "A wide-angle view of Westminster’s Victoria Tower and surrounding stonework.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:London_-_Old_Palace_Yard_-_Abingdon_Street_-_Fisheye_panorama_of_Palace_of_Westminster_1840-70_%26_Victoria_Tower_1860_by_Gothic_Revival_Architects_Sir_Charles_Barry_%26_Augustus_Welby_Northmore_Pugin_07.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized."
+    }
+  },
+  "context": [
+    {
+      "term": "Gothic Revival",
+      "def": "A movement in which artists and architects drew inspiration from medieval Gothic styles."
+    },
+    {
+      "term": "Perpendicular Gothic",
+      "def": "A late medieval English Gothic style known for strong vertical lines and large windows divided by stone bars."
+    },
+    {
+      "term": "Pinnacle",
+      "def": "A small, pointed ornament that rises above a building."
+    }
+  ],
+  "clues": [
+    {
+      "id": "window",
+      "label": "The large pointed window"
+    },
+    {
+      "id": "pinnacles",
+      "label": "The pinnacles"
+    },
+    {
+      "id": "windows",
+      "label": "The rows of tall windows"
+    }
+  ],
+  "zones": {
+    "window": [
+      {
+        "x0": 25,
+        "x1": 35,
+        "y0": 36,
+        "y1": 60
+      }
+    ],
+    "pinnacles": [
+      {
+        "x0": 7,
+        "x1": 95,
+        "y0": 12,
+        "y1": 42
+      }
+    ],
+    "windows": [
+      {
+        "x0": 41,
+        "x1": 92,
+        "y0": 42,
+        "y1": 63
+      }
+    ]
+  },
+  "closing": "Review Notre-Dame de Paris, a medieval Gothic cathedral. Why might Parliament have chosen a medieval-inspired style for its new building?",
+  "closingRefs": [
+    {
+      "link": "Notre-Dame de Paris",
+      "id": "LM-08"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "London",
+        "sub": "Palace of Westminster",
+        "lat": 51.4995,
+        "lon": -0.1248
+      }
+    ],
+    "map": "public/maps/NR-04.svg",
+    "text": "The Palace of Westminster was rebuilt beside the River Thames in London, England."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The palace stretches along the River Thames in London.",
+      "setting": "London, England"
+    },
+    "material": {
+      "text": "The building uses stone, brick, and iron."
+    },
+    "detailCaption": "Detail: Victoria Tower and the stonework.",
+    "synthesis": {
+      "subhead": "A new palace in an old style",
+      "title": "A Medieval Style Reimagined",
+      "text": [
+        "The Palace of Westminster is home to the United Kingdom’s Parliament. After fire destroyed much of the old palace in 1834, a competition called for a new building in a Gothic or Elizabethan style. Charles Barry won the competition, and construction began in 1840.",
+        "Barry planned the new palace as a whole. Augustus Welby Northmore Pugin contributed designs for its Gothic architectural details and interiors. They drew on medieval English architecture, including the style called Perpendicular Gothic.",
+        "The palace’s rebuilding was completed in 1870. The wide-angle detail photograph shows Victoria Tower and a closer view of the stonework. In front of the palace stands a bronze statue of King Richard I on horseback, made by Carlo Marochetti."
+      ]
+    }
+  },
+  "sourceNums": [
+    341,
+    342
+  ]
+};
+var NR05={
+  "id": "NR-05",
+  "kind": "Architecture",
+  "title": "A Palace by the Sea",
+  "work": "Royal Pavilion (Nash’s remodeling)",
+  "object": "Royal Pavilion (Nash’s remodeling)",
+  "date": "1815–1823 C.E.",
+  "location": "Brighton, England",
+  "artist": "John Nash",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "image": "public/images/artworks/NR05-Main.jpg",
+  "alt": "Brighton’s Royal Pavilion, with domes, towers, and arches.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:Brighton_royal_pavilion_Qmin.jpg",
+    "author": "Qmin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR05-Detail1.jpg",
+    "alt": "A closer view of the Pavilion’s arches and latticework.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Brighton_-_Royal_Pavilion_1823_John_Nash_-_View_SSW.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized."
+    }
+  },
+  "context": [
+    {
+      "term": "Minaret",
+      "pron": "MIN-uh-ret",
+      "def": "A tall tower associated with a mosque, sometimes used for the call to prayer."
+    },
+    {
+      "term": "Onion dome",
+      "def": "A dome that curves outward and narrows to a point at the top."
+    },
+    {
+      "term": "Latticework",
+      "def": "An open pattern formed by crossing strips or bars."
+    }
+  ],
+  "clues": [
+    {
+      "id": "dome",
+      "label": "The central onion dome"
+    },
+    {
+      "id": "towers",
+      "label": "The slender towers"
+    },
+    {
+      "id": "arches",
+      "label": "The scalloped arches"
+    }
+  ],
+  "zones": {
+    "dome": [
+      {
+        "x0": 39,
+        "x1": 63,
+        "y0": 15,
+        "y1": 65
+      }
+    ],
+    "towers": [
+      {
+        "x0": 35,
+        "x1": 40,
+        "y0": 20,
+        "y1": 63
+      },
+      {
+        "x0": 63,
+        "x1": 67,
+        "y0": 20,
+        "y1": 63
+      }
+    ],
+    "arches": [
+      {
+        "x0": 35,
+        "x1": 64,
+        "y0": 69,
+        "y1": 94
+      }
+    ]
+  },
+  "closing": "Review the Puerta de San Esteban at the Great Mosque of Córdoba, where arches shape an entrance. What impression might the Royal Pavilion’s domes, towers, and arches create for a visitor?",
+  "closingRefs": [
+    {
+      "link": "the Puerta de San Esteban at the Great Mosque of Córdoba",
+      "id": "EM-21"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Brighton",
+        "sub": "Royal Pavilion",
+        "lat": 50.822,
+        "lon": -0.1372
+      }
+    ],
+    "map": "public/maps/NR-05.svg",
+    "text": "The Royal Pavilion was remodeled in Brighton, on England’s south coast."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The Royal Pavilion was a royal seaside residence in Brighton.",
+      "setting": "Brighton, England"
+    },
+    "material": {
+      "text": "Nash remodeled and enlarged the earlier building."
+    },
+    "detailCaption": "Detail 1: arches and latticework.",
+    "synthesis": {
+      "subhead": "A royal retreat in Brighton",
+      "title": "A Seaside Palace with Global Influences",
+      "text": [
+        "The Royal Pavilion began as a seaside retreat for the Prince of Wales, who later became King George IV. Architect John Nash transformed and enlarged the earlier building between 1815 and 1823.",
+        "Nash drew on Indian architecture for the exterior, combining onion domes, slender towers, and patterned arches. Some of the towers resemble minarets, a form associated with mosques; at the Pavilion, some minaret-like features serve as chimneys.",
+        "The royal residence was designed for entertaining and display. Its interiors also included designs inspired by Chinese art. The two detail photographs show the exterior’s patterned arches and towers from closer viewpoints."
+      ]
+    },
+    "detail2Caption": "Detail 2: two minaret-like towers."
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR05-Detail2.jpg",
+    "alt": "A closer view of two minaret-like towers.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Brighton_-_Royal_Pavilion_1815-1832_John_Nash_-_View_WNW.jpg",
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized."
+    }
+  },
+  "sourceNums": [
+    343,
+    344
+  ]
+};
+var NR07={
+  "id": "NR-07",
+  "kind": "Marble sculpture",
+  "title": "Two Sisters in Stone",
+  "work": "Princesses Louise and Frederica",
+  "object": "Princesses Louise and Frederica",
+  "date": "1795–1797 C.E.",
+  "location": "Alte Nationalgalerie, Berlin, Germany",
+  "artist": "Johann Gottfried Schadow",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "image": "public/images/artworks/NR07-Main.jpg",
+  "alt": "A marble sculpture shows two women standing close together on a pedestal, one with her arm around the other’s shoulder.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:Alte_Nationalgalerie-Schadow-Prinzessinnengruppe_DSC8124.jpg",
+    "author": "Wuselig",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/NR07-Detail1.jpg",
+    "alt": "Close view of the right figure’s face and the hands on her shoulder.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Prinzessinnengruppe_Alte_Nationalgalerie_Friederike.jpg",
+      "author": "Museumsinsulaner",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "context": [
+    {
+      "term": "Double portrait",
+      "def": "A work of art that portrays two people together."
+    },
+    {
+      "term": "Pedestal",
+      "def": "A base or support on which a sculpture stands."
+    },
+    {
+      "term": "Neoclassical",
+      "def": "A style of art and architecture that drew inspiration from the art of ancient Greece and Rome."
+    }
+  ],
+  "clues": [
+    {
+      "id": "hands",
+      "label": "The hands on the shoulder"
+    },
+    {
+      "id": "folds",
+      "label": "The folds of the dress on the left"
+    },
+    {
+      "id": "wreath",
+      "label": "A wreath on the pedestal"
+    }
+  ],
+  "zones": {
+    "hands": [
+      {
+        "x0": 61,
+        "y0": 24,
+        "x1": 72,
+        "y1": 34
+      }
+    ],
+    "folds": [
+      {
+        "x0": 31,
+        "y0": 34,
+        "x1": 49,
+        "y1": 69
+      }
+    ],
+    "wreath": [
+      {
+        "x0": 28,
+        "y0": 73,
+        "x1": 49,
+        "y1": 88
+      },
+      {
+        "x0": 51,
+        "y0": 73,
+        "x1": 70,
+        "y1": 88
+      }
+    ]
+  },
+  "closing": "Review Michelangelo’s Pietà. How do the gestures and poses in Schadow’s sculpture shape your sense of the relationship between the two figures?",
+  "closingRefs": [
+    {
+      "link": "Michelangelo’s Pietà",
+      "id": "RE-05"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Berlin",
+        "sub": "Alte Nationalgalerie",
+        "lat": 52.5209,
+        "lon": 13.3983
+      }
+    ],
+    "map": "public/maps/NR-07.svg",
+    "text": "Schadow worked in Berlin, where the marble sculpture is now in the Alte Nationalgalerie."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The marble sculpture is approximately life-size.",
+      "setting": "The marble version is in the Alte Nationalgalerie, Berlin."
+    },
+    "material": {
+      "text": "Schadow modeled the sculpture in plaster before a marble version was made."
+    },
+    "detailCaption": "Detail: Frederica’s face and the hands on her shoulder.",
+    "synthesis": {
+      "subhead": "A portrait of two sisters",
+      "title": "Princesses Louise and Frederica",
+      "text": [
+        "Johann Gottfried Schadow portrayed the sisters Louise and Frederica of Mecklenburg-Strelitz, who married into the Prussian royal family. He first made a full-size plaster model in 1795; the marble version was completed in 1797.",
+        "Schadow worked in Berlin at a time when artists were studying the art of ancient Greece and Rome. His sculpture brings classical inspiration together with a portrait of two people from his own time.",
+        "The marble sculpture is now in Berlin’s Alte Nationalgalerie. The original plaster model also survives."
+      ]
+    }
+  },
+  "sourceNums": [
+    345,
+    346
+  ]
+};
+var NR08={
+  "id": "NR-08",
+  "kind": "Rock-cut sculpture",
+  "title": "A Lion Carved in Stone",
+  "work": "Lion Monument (Lion of Lucerne)",
+  "object": "Lion Monument",
+  "date": "1820–1821 C.E.",
+  "location": "Lucerne, Switzerland",
+  "artist": "Bertel Thorvaldsen (design); Lukas Ahorn and Urs Pankraz Eggenschwiler (carving)",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "image": "public/images/artworks/NR08-Main.jpg",
+  "alt": "A stone lion lies in a recess carved into a rock face. A broken spear projects from its back, and its paw rests on a shield.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:L%C3%B6wendenkmal_-_The_Lion_Monument_(Lucerne)_02.jpg",
+    "author": "Andrew Shiva / Wikipedia",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/NR08-Detail1.jpg",
+    "alt": "A close view of the lion’s face and paw resting on a shield.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Switzerland-03298_-_Lion_Monument_Detail_(23214235574).jpg",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  "context": [
+    {
+      "term": "Memorial",
+      "def": "A work or place created to remember a person, group, or event."
+    },
+    {
+      "term": "Niche",
+      "def": "A recessed space in a wall or rock face."
+    },
+    {
+      "term": "Fleur-de-lis",
+      "pron": "flur duh LEE",
+      "def": "A stylized flower used as a decorative or symbolic emblem."
+    }
+  ],
+  "clues": [
+    {
+      "id": "spear",
+      "label": "The broken spear in the lion’s back"
+    },
+    {
+      "id": "shield",
+      "label": "The shield beneath the lion’s paw"
+    },
+    {
+      "id": "leg",
+      "label": "The outstretched foreleg"
+    }
+  ],
+  "zones": {
+    "spear": [
+      {
+        "x0": 51,
+        "y0": 38,
+        "x1": 59,
+        "y1": 53
+      }
+    ],
+    "shield": [
+      {
+        "x0": 14,
+        "y0": 58,
+        "x1": 37,
+        "y1": 77
+      }
+    ],
+    "leg": [
+      {
+        "x0": 28,
+        "y0": 59,
+        "x1": 46,
+        "y1": 88
+      }
+    ]
+  },
+  "closing": "Review Bernini’s David. How do the lion’s pose and the surrounding rock shape your response to this monument?",
+  "closingRefs": [
+    {
+      "link": "Bernini’s David",
+      "id": "BA-03"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Lucerne",
+        "sub": "Lion Monument",
+        "lat": 47.0584,
+        "lon": 8.3111
+      },
+      {
+        "label": "Paris",
+        "sub": "Tuileries Palace",
+        "lat": 48.8635,
+        "lon": 2.3271
+      }
+    ],
+    "map": "public/maps/NR-08.svg",
+    "text": "The monument stands in Lucerne, Switzerland. It commemorates Swiss Guards killed in Paris during the French Revolution."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The monument is approximately 10 meters wide and 6 meters high (about 33 by 20 feet).",
+      "setting": "It is carved into a former sandstone quarry in Lucerne, Switzerland."
+    },
+    "material": {
+      "text": "The sculpture was carved directly into the sandstone rock face."
+    },
+    "detailCaption": "Detail: the lion’s face and the shield beneath its paw.",
+    "synthesis": {
+      "subhead": "Remembering the Swiss Guards",
+      "title": "The Lion Monument",
+      "text": [
+        "The Lion Monument commemorates Swiss Guards who died in Paris during the French Revolution. In 1792, revolutionary forces attacked the Tuileries Palace, where the guards were serving King Louis XVI.",
+        "The Danish sculptor Bertel Thorvaldsen designed the monument. Urs Pankraz Eggenschwiler began carving the rock; after his death, Lukas Ahorn continued the work. The monument was inaugurated in Lucerne in 1821.",
+        "The shield beneath the lion bears a fleur-de-lis, an emblem associated with the French monarchy. Another shield bears a Swiss cross."
+      ]
+    }
+  },
+  "sourceNums": [
+    347,
+    348
+  ]
+};
+var NR09={
+  "id": "NR-09",
+  "kind": "Bronze sculpture",
+  "title": "A Struggle in Bronze",
+  "work": "Lion Crushing a Serpent",
+  "object": "Lion Crushing a Serpent",
+  "date": "model 1838; cast by 1873",
+  "location": "National Gallery of Art, Washington, D.C.",
+  "artist": "Antoine-Louis Barye",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "tl": {
+    "year": 1838,
+    "label": "1838 model"
+  },
+  "image": "public/images/artworks/NR09-Main.jpg",
+  "alt": "A bronze sculpture shows a crouching lion over a coiled serpent.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Antoine-Louis_Barye,_Lion_Crushing_a_Serpent,_model_1838,_cast_by_1873,_NGA_177975.jpg",
+    "author": "National Gallery of Art, Washington",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/NR09-Detail1.jpg",
+    "alt": "The lion’s claw and the sculptor’s inscription on an earlier plaster version of the work.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Antoine-Louis_Barye_-_Lion_au_serpent_-_inscription,_1832,_pl%C3%A2tre,_H_2457.jpg",
+      "author": "Romainbehar",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "context": [
+    {
+      "term": "Animalier",
+      "pron": "ah-nee-mah-LYAY",
+      "def": "An artist who specializes in depicting animals."
+    },
+    {
+      "term": "Bronze cast",
+      "def": "A sculpture made by pouring molten bronze into a mold."
+    },
+    {
+      "term": "Romanticism",
+      "def": "A movement in art and literature that valued imagination, feeling, and the power of nature."
+    }
+  ],
+  "clues": [
+    {
+      "id": "mane",
+      "label": "The lion’s mane"
+    },
+    {
+      "id": "snake",
+      "label": "The coiled serpent"
+    },
+    {
+      "id": "haunch",
+      "label": "The lion’s bent hind leg"
+    }
+  ],
+  "zones": {
+    "mane": [
+      {
+        "x0": 29,
+        "y0": 18,
+        "x1": 54,
+        "y1": 55
+      }
+    ],
+    "snake": [
+      {
+        "x0": 28,
+        "y0": 52,
+        "x1": 44,
+        "y1": 69
+      }
+    ],
+    "haunch": [
+      {
+        "x0": 55,
+        "y0": 42,
+        "x1": 78,
+        "y1": 68
+      }
+    ]
+  },
+  "closing": "Review Thorvaldsen’s Lion Monument. How do the lion’s pose and its interaction with the serpent shape your response to Barye’s sculpture?",
+  "closingRefs": [
+    {
+      "link": "Thorvaldsen’s Lion Monument",
+      "id": "NR-08"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Barye’s studio",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      {
+        "label": "Washington, D.C.",
+        "sub": "National Gallery of Art",
+        "lat": 38.8913,
+        "lon": -77.0199
+      }
+    ],
+    "map": "public/maps/NR-09.svg",
+    "text": "Barye worked in Paris, France. This bronze cast is now in the National Gallery of Art in Washington, D.C."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The bronze is approximately 25.1 cm high, 35.9 cm wide, and 18.4 cm deep (about 9⅞ by 14⅛ by 7¼ inches).",
+      "setting": "This bronze is in the National Gallery of Art, Washington, D.C."
+    },
+    "material": {
+      "text": "This version was cast in bronze. The detail photo shows the artist’s inscription on an earlier plaster version."
+    },
+    "detailCaption": "Detail: the claw and Barye’s inscription on an earlier plaster version, 1832.",
+    "synthesis": {
+      "subhead": "A sculptor studies animals",
+      "title": "Lion Crushing a Serpent",
+      "text": [
+        "Antoine-Louis Barye was a French sculptor known for depicting animals. He studied them at the natural history museum’s menagerie in Paris and made drawings to examine their forms.",
+        "Barye first exhibited a plaster version of a lion and serpent in 1833. The work became well known, and he made smaller versions for bronze casts. The bronze shown here was modeled in 1838 and cast by 1873.",
+        "The detail shows Barye’s inscription on an earlier plaster version of the subject, now in Lyon."
+      ]
+    }
+  },
+  "sourceNums": [
+    349,
+    350
+  ]
+};
+window.DECKS[4].cards[1]=NR02;
+window.DECKS[4].cards[3]=NR04;
+window.DECKS[4].cards[4]=NR05;
+window.DECKS[4].cards[6]=NR07;
+window.DECKS[4].cards[7]=NR08;
+window.DECKS[4].cards[8]=NR09;

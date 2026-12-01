@@ -349,4 +349,17 @@ window.SOURCES=[
 {"n":336,"type":"Museum research","cite":"“The Commission.” The Wallace Collection.","url":"https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/origins-of-the-swing/the-commission/"},
 {"n":337,"type":"Museum collection","cite":"“Folding Screen with the Siege of Belgrade and Hunting Scene.” Brooklyn Museum.","url":"https://opencollection.brooklynmuseum.org/objects/207337"},
 {"n":338,"type":"Art history education","cite":"“Screen with the Siege of Belgrade and Hunting Scene.” Smarthistory.","url":"https://smarthistory.org/screen-with-the-siege-of-belgrade-and-hunting-scene-or-brooklyn-biombo/"}
+,
+{"n":339,"type":"Heritage record","cite":"“Brandenburger Tor.” Berlin State Monument Database.","url":"https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09065019"},
+{"n":340,"type":"Government publication","cite":"“The Opening of the Brandenburg Gate.” German Bundestag.","url":"https://www.bundestag.de/resource/blob/348974/958ee85659e44798db46599c558468ab/Vor-25-Jahren-Die-Oeffnung-des-Brandenburger-Tors.pdf"},
+{"n":341,"type":"Government history","cite":"“The Architects.” UK Parliament.","url":"https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/the-architects/"},
+{"n":342,"type":"Government history","cite":"“Rebuilding the Palace.” UK Parliament.","url":"https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/rebuilding-palace/"},
+{"n":343,"type":"Historic site","cite":"“Our History.” Royal Pavilion, Brighton Museums.","url":"https://brightonmuseums.org.uk/visit/royal-pavilion-garden/our-history/"},
+{"n":344,"type":"Heritage record","cite":"“Royal Pavilion.” Historic England.","url":"https://historicengland.org.uk/listing/the-list/list-entry/1380680?section=official-list-entry"},
+{"n":345,"type":"Museum collection","cite":"“Double Statue of Princesses Luise and Friederike.” Staatliche Museen zu Berlin.","url":"https://search.smb.museum/en/object/obj-965111?materials=Marmor&page=3"},
+{"n":346,"type":"Museum research","cite":"“Princess Group by Johann Gottfried Schadow.” Alte Nationalgalerie, Staatliche Museen zu Berlin.","url":"https://www.smb.museum/en/museums-institutions/alte-nationalgalerie/collection-research/conservation-care/princess-group-johann-gottfried-schadow/"},
+{"n":347,"type":"Historic monument","cite":"“About the Lion Monument.” Löwendenkmal 21.","url":"https://www.loewendenkmal21.ch/en/about/"},
+{"n":348,"type":"Museum research","cite":"“Dying Lion (The Lucerne Lion).” Thorvaldsens Museum Archives.","url":"https://arkivet.thorvaldsensmuseum.dk/articles/print/dying-lion-the-lucerne-lion"},
+{"n":349,"type":"Museum collection","cite":"“Lion Crushing a Serpent.” National Gallery of Art.","url":"https://www.nga.gov/artworks/177975-lion-crushing-serpent"},
+{"n":350,"type":"Museum collection","cite":"“Lion with Snake.” Musée des Beaux-Arts de Lyon.","url":"https://www.mba-lyon.fr/en/fiche-oeuvre/lion-snake"}
 ];
