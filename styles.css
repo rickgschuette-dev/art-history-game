@@ -256,7 +256,7 @@ body[data-view="card"] main:has(.be-card) > .be-words{margin-top:1rem}
 .be-detail-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;align-items:start}
 .be-detail-pair[hidden]{display:none}
 .be-detail-pair .be-column-detail{width:100%;max-width:none}
-.be-column-detail.ba-shore-detail{width:100%;max-width:none}.ba-shore-crop{position:relative;width:100%;aspect-ratio:3.09;overflow:hidden;border-radius:9px}.ba-shore-crop img{position:absolute;display:block;max-width:none;width:165%;height:auto;left:0;top:-231%}.ba-shore-detail figcaption{margin-top:.3rem}
+.ba05-crop{width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:9px}.ba05-crop img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(2.5)}.ba05-boat img{transform-origin:0% 72%}.ba05-town img{transform-origin:55% 66%}
 .be-companion-detail{position:relative;overflow:hidden;margin:0;aspect-ratio:4/3;border-radius:10px;background:#eee8df}
 .be-companion-detail img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.6)}
 .be-stage .be-column-detail.is-inset{position:absolute;right:12px;bottom:12px;z-index:5;box-sizing:border-box;width:27%;max-width:280px;padding:4px;background:#fffaf1;border:1px solid #c9b9a6;border-radius:9px;box-shadow:0 3px 12px #0006;cursor:default}
