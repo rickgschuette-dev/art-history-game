@@ -419,5 +419,8 @@ window.SOURCES=[
 {"n":405,"type":"Secondary source","cite":"“Liberty Leading the People by Delacroix.” EBSCO Research Starters.","url":"https://ebsco.com/research-starters/visual-arts/liberty-leading-people-delacroix"},
 {"n":406,"type":"Art history education","cite":"“Chapter 14: Rococo and Neoclassical Art.” BYU Open Learning Network (adapted from Smarthistory).","url":"https://open.byu.edu/docx/12621"},
 {"n":407,"type":"Museum collection","cite":"“Princess Luise and her Sister Friederike of Prussia.” Nationalgalerie, Staatliche Museen zu Berlin, on Google Arts & Culture.","url":"https://artsandculture.google.com/asset/qAEZLAI3S_RkjA"},
-{"n":408,"type":"Secondary source","cite":"Nadine Waldmann, “Masterpiece Story: The Princesses Monument by Johann Gottfried Schadow.” DailyArt Magazine (2026).","url":"https://www.dailyartmagazine.com/prinzessinnengruppe/"}
+{"n":408,"type":"Secondary source","cite":"Nadine Waldmann, “Masterpiece Story: The Princesses Monument by Johann Gottfried Schadow.” DailyArt Magazine (2026).","url":"https://www.dailyartmagazine.com/prinzessinnengruppe/"},
+{"n":409,"type":"Government cultural heritage","cite":"“History and Iconography of the Fountain of the Four Rivers.” VIVE, Italian Ministry of Culture.","url":"https://vive.cultura.gov.it/en/history-and-iconography-fountain-four-rivers"},
+{"n":410,"type":"Museum collection","cite":"“Self-portrait as the Allegory of Painting (La Pittura)” (Portrait of the Artist exhibition). Royal Collection Trust.","url":"https://www.rct.uk/collection/exhibitions/portrait-of-the-artist/the-queens-gallery-buckingham-palace/self-portrait-as-the-allegory-of-painting-la-pittura"},
+{"n":411,"type":"Museum collection","cite":"“Self-portrait as the Allegory of Painting (La Pittura).” Royal Collection Trust, on Google Arts & Culture.","url":"https://artsandculture.google.com/asset/fAHok0QVLkyJXQ"}
 ];
