@@ -1,5 +1,9 @@
 {
   "name": "foundations-of-art-history",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "@netlify/identity": "^2.0.1"
+  }
 }
