@@ -143,3 +143,5 @@ Where each work was made or first set up (shown on the map in More Notes), with 
 | NR-20 | Dresden (Where Friedrich lived and painted) | medium | Dresden is where Friedrich lived and painted; the scene is put together from sketches made in the Elbe Sandstone Mountains. |
 | NR-21 | London (Where Turner showed it, 1840) | medium | The map marks London, where Turner showed the painting at the Royal Academy in 1840; he lived and worked in London. |
 | NR-22 | London (His studio, 1820–1821); Flatford (The scene he painted) | high | Two places: London, where Constable painted it in his studio, and Flatford, Suffolk, the scene he painted. |
+| NR-23 | Ornans (Where he painted it, 1849); Dresden (Lost in the war, 1945) | high | Two places: Ornans, Courbet’s hometown, where he painted it near the road where he saw the workers, and Dresden, where it belonged until it was destroyed in 1945. |
+| NR-24 | London (The room, 1866–67) | high | The room was decorated in place at the South Kensington Museum, now the Victoria and Albert Museum, where it remains. |

@@ -1848,3 +1848,13 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - [Main](https://commons.wikimedia.org/wiki/File:John_Constable_The_Hay_Wain.jpg): John Constable, Public domain; resized.
 - [Detail 1](https://commons.wikimedia.org/wiki/File:John_constable,_il_carro_di_fieno,_1821,_02.jpg): Sailko, CC BY 3.0; resized.
 - [Detail 2](https://commons.wikimedia.org/wiki/File:John_constable,_il_carro_di_fieno,_1821,_04.jpg): Sailko, CC BY 3.0; resized.
+
+# NR-23 The Stone Breakers
+
+- [Main](https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg): Gustave Courbet, Public domain; downloaded at original size.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg): Gustave Courbet, Public domain; cropped from the main image.
+
+# NR-24 The Green Dining Room (now the Morris Room)
+
+- [Main](https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_the_Morris_Room.jpg): Pierre Tribhou, CC0 1.0; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_the_Morris_Room_02.jpg): Pierre Tribhou, CC0 1.0; resized.

@@ -7049,3 +7049,355 @@ var NR22={
   ]
 };
 window.DECKS[4].cards[21]=NR22;
+
+// NR-23 and NR-24, wired in 2026-12-02
+var NR23={
+  "id": "NR-23",
+  "kind": "Oil painting",
+  "title": "Hard Work by the Roadside",
+  "work": "The Stone Breakers",
+  "object": "The Stone Breakers",
+  "date": "1849 C.E.",
+  "location": "Destroyed in 1945 (formerly in Dresden, Germany)",
+  "artist": "Gustave Courbet",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR23-Main.jpg",
+  "alt": "A painting of two poor workers breaking stones beside a country road. On the left, a boy in a torn shirt and patched trousers carries a heavy basket of stones, his back turned to us. On the right, an old man in a straw hat kneels on a pad of straw and raises a hammer over a heap of broken stones. A dark hillside fills almost the whole background, leaving only a small patch of blue sky at the upper right. A cooking pot sits on the ground at the far right.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg",
+    "author": "Gustave Courbet",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Downloaded at original size."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR23-Detail1.jpg",
+    "alt": "A close view of the old man. A wide straw hat hides his face as he kneels on straw and lifts his hammer over a heap of broken stones. His patched trousers, worn wooden clogs and a metal cooking pot beside him show how poor he is.",
+    "caption": "Detail: the old man raising his hammer, with the workers’ cooking pot beside him.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg",
+      "author": "Gustave Courbet",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "intro": "Gustave Courbet painted these two road workers in 1849. When the picture went on show in Paris, it shocked many viewers and helped launch a new movement called Realism.",
+  "context": [
+    {
+      "term": "Realism",
+      "pron": "",
+      "def": "An art movement of the mid-1800s that showed ordinary, everyday life truthfully, without making it look noble or heroic."
+    },
+    {
+      "term": "History painting",
+      "pron": "",
+      "def": "A painting that tells a story from history, the Bible, myth or literature, often on a large scale."
+    },
+    {
+      "term": "Hierarchy of genres",
+      "pron": "",
+      "def": "The ranking of the types of painting set by the French Royal Academy in the 1600s, with history painting at the top and still life at the bottom."
+    }
+  ],
+  "clues": [
+    {
+      "id": "boy",
+      "label": "The boy with the basket",
+      "def": "The young worker on the left carries a heavy basket of broken stones. His shirt is torn, and his trousers are held up by a single strap."
+    },
+    {
+      "id": "oldman",
+      "label": "The old man with the hammer",
+      "def": "The older worker kneels on a pad of straw and raises his hammer over the stones. His straw hat shades his face."
+    },
+    {
+      "id": "hill",
+      "label": "The dark hillside",
+      "def": "A shadowy hill fills the background and blocks out almost all of the sky, leaving only a small patch of blue in the upper right corner."
+    }
+  ],
+  "zones": {
+    "boy": [
+      {
+        "x0": 16,
+        "y0": 6,
+        "x1": 41.5,
+        "y1": 94
+      }
+    ],
+    "oldman": [
+      {
+        "x0": 54,
+        "y0": 19,
+        "x1": 93,
+        "y1": 97
+      },
+      {
+        "x0": 41.5,
+        "y0": 70,
+        "x1": 54,
+        "y1": 88
+      }
+    ],
+    "hill": [
+      {
+        "x0": 0,
+        "y0": 0,
+        "x1": 100,
+        "y1": 6
+      },
+      {
+        "x0": 41.5,
+        "y0": 6,
+        "x1": 100,
+        "y1": 19
+      },
+      {
+        "x0": 0,
+        "y0": 6,
+        "x1": 16,
+        "y1": 32
+      }
+    ]
+  },
+  "closing": "Courbet painted two road workers nearly life-size, on the kind of large canvas usually saved for heroes. What do you think he wanted visitors to feel about these two men?",
+  "closingRefs": [],
+  "origin": {
+    "points": [
+      {
+        "label": "Ornans",
+        "sub": "Where he painted it, 1849",
+        "lat": 47.1056,
+        "lon": 6.1447,
+        "side": "right"
+      },
+      {
+        "label": "Dresden",
+        "sub": "Lost in the war, 1945",
+        "lat": 51.0504,
+        "lon": 13.7373,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/NR-23.svg",
+    "text": "Courbet painted the picture in Ornans, his hometown in eastern France, near the road where he had seen the two workers. It was destroyed near Dresden, Germany, in 1945, during the Second World War."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "165 × 257 cm (65 × 101 in): nearly as long as a ping-pong table.",
+      "setting": "Until 1945 the painting belonged to the picture gallery in Dresden, Germany. Because it was destroyed, we know it today only from photographs."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Courbet kept to earthy browns, grays and dull greens, and his brushwork is rough, like the stones themselves."
+    },
+    "detailCaption": "Detail: the old man raising his hammer, with the workers’ cooking pot beside him.",
+    "synthesis": {
+      "subhead": "Two workers by the road",
+      "title": "The Stone Breakers",
+      "text": [
+        "In November 1849, Gustave Courbet was on his way to paint a landscape near his hometown of Ornans, in eastern France, when he stopped to watch two men breaking stones on the road. He told a friend that he had rarely seen misery so complete, and that the idea for a painting came to him on the spot.",
+        "Courbet described an old man of seventy, kneeling with his hammer raised and his face shaded by a straw hat, and a boy of about fifteen carrying a basket of broken stones, his shirt torn and his shoes full of holes. One seems too old for such back-breaking work, and the other seems too young. Neither turns to show us his face. Behind them a dark hill fills the canvas, leaving only a small patch of blue sky in the upper right corner, so the two workers seem trapped.",
+        "Since the 1600s, the French Royal Academy had ranked the types of painting in a hierarchy of genres. At the top was history painting, which showed heroes from history, the Bible or myth on large canvases. Scenes of everyday life ranked much lower and were usually small. Courbet ignored the rule. He painted two poor road workers nearly life-size, on a canvas big enough for a history painting.",
+        "When the painting was shown at the Paris Salon of 1850–51, many critics complained that Courbet’s figures were ugly. Courbet believed an artist should paint only real things that he could see. He became the leader of Realism, which showed ordinary life truthfully, without the perfect heroes of Neoclassical art or the dramatic storms and battles of Romantic art. The Stone Breakers later belonged to a museum in Dresden, Germany. It was destroyed in February 1945, near the end of the Second World War, when a truck carrying it and other paintings was bombed."
+      ]
+    }
+  },
+  "imageNote": "Courbet’s The Stone Breakers, an old man and a boy in ragged clothes breaking stones beside a road under a dark hillside.",
+  "sourceNums": [
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420
+  ]
+};
+window.DECKS[4].cards[22]=NR23;
+var NR24={
+  "id": "NR-24",
+  "kind": "Interior decoration",
+  "title": "A Dining Room Made by Hand",
+  "work": "The Green Dining Room (now the Morris Room)",
+  "object": "The Green Dining Room (now the Morris Room)",
+  "date": "1866–1867 C.E.",
+  "location": "Victoria and Albert Museum, London, England",
+  "artist": "Morris, Marshall, Faulkner & Co. (William Morris, Philip Webb and Edward Burne-Jones)",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the room",
+  "image": "public/images/artworks/NR24-Main.jpg",
+  "alt": "A view up into a richly decorated room. The pale ceiling is covered with orange and gold flower patterns and sunburst circles. Just below it, a band of red, blue and gold runs around the walls, with small animals racing along it. The green walls are covered with raised branches of olive leaves dotted with small red flowers. A tall window in the middle is filled with round panes of glass and two stained-glass figures of women in white, and another tall window glows on the right. Along the lower wall, a row of gold panels is painted with dark leaves and fruit. Two modern chandeliers hang from the ceiling.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_the_Morris_Room.jpg",
+    "author": "Pierre Tribhou",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR24-Detail1.jpg",
+    "alt": "A close view of the lower wall. Green wooden panelling frames gold panels painted with dark leaves, pomegranates and cherries, and one panel shows a woman in a long red dress. Above the panelling, the plaster wall is raised in a pattern of olive branches with small red flowers.",
+    "caption": "Detail: painted panels of fruit, leaves and a woman, below the olive-branch plaster.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_the_Morris_Room_02.jpg",
+      "author": "Pierre Tribhou",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "In 1866 a young design firm led by William Morris began decorating this dining room for a museum in London. Its patterns were drawn, carved and painted by hand, and the firm’s work helped launch the Arts and Crafts movement.",
+  "context": [
+    {
+      "term": "Arts and Crafts",
+      "pron": "",
+      "def": "A design movement begun by William Morris in 1861 that valued beautiful, handmade objects over cheap, machine-made goods."
+    },
+    {
+      "term": "Frieze",
+      "pron": "",
+      "def": "A horizontal band of carved or painted decoration, usually running along the top of a wall."
+    },
+    {
+      "term": "Dado",
+      "pron": "DAY-doh",
+      "def": "The lower part of a wall, often covered with wooden panels and finished differently from the wall above."
+    }
+  ],
+  "clues": [
+    {
+      "id": "frieze",
+      "label": "The hounds and hares",
+      "def": "A band of red, blue and gold runs around the top of the walls. Along it, hounds chase hares in a race that never ends."
+    },
+    {
+      "id": "olive",
+      "label": "The olive branches",
+      "def": "Raised plaster branches of olive leaves, dotted with small red flowers, climb across the green walls."
+    },
+    {
+      "id": "glass",
+      "label": "The stained-glass window",
+      "def": "Above rows of round glass panes, two women in white robes gather flowers."
+    }
+  ],
+  "zones": {
+    "frieze": [
+      {
+        "x0": 0,
+        "y0": 41,
+        "x1": 28,
+        "y1": 58
+      },
+      {
+        "x0": 28,
+        "y0": 43,
+        "x1": 59.5,
+        "y1": 51.5
+      },
+      {
+        "x0": 59.5,
+        "y0": 25,
+        "x1": 79,
+        "y1": 41
+      }
+    ],
+    "olive": [
+      {
+        "x0": 42,
+        "y0": 55,
+        "x1": 59.5,
+        "y1": 87
+      },
+      {
+        "x0": 59.5,
+        "y0": 42,
+        "x1": 81,
+        "y1": 83
+      },
+      {
+        "x0": 0,
+        "y0": 59,
+        "x1": 27,
+        "y1": 86
+      }
+    ],
+    "glass": [
+      {
+        "x0": 28.5,
+        "y0": 52,
+        "x1": 41.5,
+        "y1": 99
+      },
+      {
+        "x0": 86,
+        "y0": 0,
+        "x1": 100,
+        "y1": 96
+      }
+    ]
+  },
+  "closing": "Review the Sainte-Chapelle. Morris and his friends covered almost every surface of this dining room with pattern and color. Does all that pattern make the room feel calm or busy to you?",
+  "closingRefs": [
+    {
+      "link": "the Sainte-Chapelle",
+      "id": "LM-09"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "London",
+        "sub": "The room, 1866–67",
+        "lat": 51.4966,
+        "lon": -0.1722,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/NR-24.svg",
+    "text": "Morris, Marshall, Faulkner & Co. decorated the room in 1866–67 for the South Kensington Museum in London. The museum is now the Victoria and Albert Museum, and the room is still there."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "A single room on the museum’s ground floor, decorated on every surface from the dado up to the ceiling.",
+      "setting": "It was one of three refreshment rooms the museum added in the 1860s. The other two were decorated by James Gamble and Edward Poynter."
+    },
+    "material": {
+      "text": "Painted plaster with touches of gold on the ceiling and frieze, raised plaster on the walls, painted wooden panelling, and stained glass set among round panes of “bullseye” glass. The panelling, now forest green, was first meant to be blue."
+    },
+    "detailCaption": "Detail: painted panels of fruit, leaves and a woman, below the olive-branch plaster.",
+    "synthesis": {
+      "subhead": "A museum restaurant made by hand",
+      "title": "The Green Dining Room",
+      "text": [
+        "The South Kensington Museum in London, today the Victoria and Albert Museum, was the first museum in the world to have a restaurant. In 1865 its director, Henry Cole, asked a young and little-known firm, Morris, Marshall, Faulkner & Co., to decorate one of three new dining rooms. William Morris was only 31.",
+        "Morris shared the work with two friends, the architect Philip Webb and the painter Edward Burne-Jones. Webb designed the ceiling and much of the walls, including a plaster frieze of hounds chasing hares, inspired by the same scene carved on the stone font, or baptism basin, in Newcastle Cathedral. Raised plaster olive branches wind across the green walls. Around the dado, painted panels of fruit and leaves sit beside Burne-Jones’s figures for the signs of the zodiac and the months, and his stained-glass windows show girls gathering flowers.",
+        "Morris lived in an age of steam-powered factories, but he refused to use mass production. As a teenager in 1851, he even refused to go inside the Great Exhibition, a famous show of machine-age goods, saying it was a matter of taste. Like the craftsmen of the Middle Ages, his firm made everything by hand. Even the ceiling patterns were pricked straight into the wet plaster.",
+        "The room was a success, and artists such as James McNeill Whistler met there for meals. Morris’s firm, founded in 1861, is seen as the start of the Arts and Crafts movement, and this room was one of its first big public commissions. Today it is called the Morris Room."
+      ]
+    }
+  },
+  "imageNote": "The Green Dining Room at the Victoria and Albert Museum, with olive-branch walls, a painted ceiling and stained-glass windows.",
+  "sourceNums": [
+    421,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428,
+    429
+  ]
+};
+window.DECKS[4].cards[23]=NR24;
