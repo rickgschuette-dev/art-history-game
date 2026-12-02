@@ -4397,8 +4397,8 @@ var NR07={
       "def": "A base or support on which a sculpture stands."
     },
     {
-      "term": "Neoclassical",
-      "def": "A style of art and architecture that drew inspiration from the art of ancient Greece and Rome."
+      "term": "Idealization",
+      "def": "Presenting a person or place according to an ideal."
     }
   ],
   "clues": [
@@ -4480,14 +4480,16 @@ var NR07={
       "title": "Princesses Louise and Frederica",
       "text": [
         "Johann Gottfried Schadow portrayed the sisters Louise and Frederica of Mecklenburg-Strelitz, who married into the Prussian royal family. He first made a full-size plaster model in 1795; the marble version was completed in 1797.",
-        "Schadow worked in Berlin at a time when artists were studying the art of ancient Greece and Rome. His sculpture brings classical inspiration together with a portrait of two people from his own time.",
+        "Schadow worked in Berlin at a time when artists were studying the art of ancient Greece and Rome. His sculpture brings classical inspiration together with a portrait of two people from his own time. Schadow’s style mixes idealization with a close look at real life, so the sisters are true portraits that still have the calm grace of classical statues.",
         "The marble sculpture is now in Berlin’s Alte Nationalgalerie. The original plaster model also survives."
       ]
     }
   },
   "sourceNums": [
     345,
-    346
+    346,
+    407,
+    408
   ]
 };
 var NR08={
@@ -6110,9 +6112,9 @@ var NR17={
       "def": "The part of a work of art that draws the viewer’s eye first."
     },
     {
-      "term": "Romanticism",
+      "term": "Pendant",
       "pron": "",
-      "def": "A movement in art and literature that valued imagination, feeling, and the power of nature."
+      "def": "One of a pair of works of art made to be shown together, also called a companion piece."
     }
   ],
   "clues": [
@@ -6198,7 +6200,7 @@ var NR17={
       "title": "The Third of May 1808",
       "text": [
         "In 1807 Napoleon sent French troops into Spain and soon made his brother Joseph king. On May 2, 1808, the people of Madrid rose up against the French. Starting that same afternoon, French soldiers rounded up rebels and shot them, and the executions went on into the night of May 3.",
-        "In 1814, as the war ended, Spain’s Regency Council asked Goya to paint the uprising. He made two huge canvases: The 2nd of May shows the street fighting, and this one shows the executions that followed, on a rainy night outside Madrid.",
+        "In 1814, as the war ended, Spain’s Regency Council asked Goya to paint the uprising. He made two huge canvases as pendants, a pair meant to be seen together: The 2nd of May shows the street fighting, and this one shows the executions that followed, on a rainy night outside Madrid.",
         "Battle paintings had usually shown brave heroes and bloodless deaths. Goya instead showed a poor laborer facing a row of soldiers whose faces we cannot see, lit by a single lantern on the ground. His raised arms recall Christ on the cross, and his right hand bears a mark like Christ’s wounds. The painting has even been called the world’s first modern painting."
       ]
     }
@@ -6262,9 +6264,9 @@ var NR18={
   "intro": "Théodore Géricault painted the survivors of a real French shipwreck and showed the huge canvas at the Paris Salon of 1819.",
   "context": [
     {
-      "term": "Pyramidal composition",
+      "term": "Preparatory study",
       "pron": "",
-      "def": "An arrangement of figures into a triangle shape, wide at the base and rising to a point at the top."
+      "def": "A drawing or painting an artist makes to work out ideas, poses or details before starting the finished work."
     },
     {
       "term": "Monumental",
@@ -6360,8 +6362,8 @@ var NR18={
       "title": "The Raft of the Medusa",
       "text": [
         "On July 2, 1816, the French navy ship Medusa, carrying officials to the colony of Senegal, ran aground off the coast of West Africa. Its captain had been given his command through royal favor. The most important passengers took the lifeboats, and 150 others were crowded onto a raft that was then cut loose. Only 15 were still alive when the ship Argus found them.",
-        "Géricault read the survivors’ accounts and interviewed them, got a small model of the raft from the ship’s carpenter, and made more than 100 studies. He chose the moment when the men first saw the Argus, a tiny speck on the horizon. The man waving the cloth at the top was modeled by Joseph, a well-known model of Haitian descent.",
-        "Huge canvases like this one were meant for heroes from history, the Bible and myth. Géricault used that grand size for ordinary people caught in a recent disaster that had become a political scandal, and the painting shocked visitors to the Salon. He had just spent a year in Italy, where he became fascinated with Michelangelo, and he gave even the dying men strong, muscular bodies."
+        "Géricault read the survivors’ accounts and interviewed them, got a small model of the raft from the ship’s carpenter, and made more than 100 preparatory studies. He chose the moment when the men first saw the Argus, a tiny speck on the horizon. The man waving the cloth at the top was modeled by Joseph, a well-known model of Haitian descent.",
+        "Monumental canvases like this one were meant for heroes from history, the Bible and myth. Géricault used that grand size for ordinary people caught in a recent disaster that had become a political scandal, and the painting shocked visitors to the Salon. He had just spent a year in Italy, where he became fascinated with Michelangelo, and he gave even the dying men strong, muscular bodies."
       ]
     }
   },

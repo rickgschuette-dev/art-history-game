@@ -59,9 +59,9 @@ var NR17={
       "def": "The part of a work of art that draws the viewer’s eye first."
     },
     {
-      "term": "Romanticism",
+      "term": "Pendant",
       "pron": "",
-      "def": "A movement in art and literature that valued imagination, feeling, and the power of nature."
+      "def": "One of a pair of works of art made to be shown together, also called a companion piece."
     }
   ],
   "clues": [
@@ -147,7 +147,7 @@ var NR17={
       "title": "The Third of May 1808",
       "text": [
         "In 1807 Napoleon sent French troops into Spain and soon made his brother Joseph king. On May 2, 1808, the people of Madrid rose up against the French. Starting that same afternoon, French soldiers rounded up rebels and shot them, and the executions went on into the night of May 3.",
-        "In 1814, as the war ended, Spain’s Regency Council asked Goya to paint the uprising. He made two huge canvases: The 2nd of May shows the street fighting, and this one shows the executions that followed, on a rainy night outside Madrid.",
+        "In 1814, as the war ended, Spain’s Regency Council asked Goya to paint the uprising. He made two huge canvases as pendants, a pair meant to be seen together: The 2nd of May shows the street fighting, and this one shows the executions that followed, on a rainy night outside Madrid.",
         "Battle paintings had usually shown brave heroes and bloodless deaths. Goya instead showed a poor laborer facing a row of soldiers whose faces we cannot see, lit by a single lantern on the ground. His raised arms recall Christ on the cross, and his right hand bears a mark like Christ’s wounds. The painting has even been called the world’s first modern painting."
       ]
     }

@@ -417,5 +417,7 @@ window.SOURCES=[
 {"n":403,"type":"Art history education","cite":"“The influence of Géricault and Gros” (Delacroix course). OpenLearn, The Open University.","url":"https://www.open.edu/openlearn/history-the-arts/history-art/delacroix/content-section-3.2"},
 {"n":404,"type":"Encyclopedia","cite":"“Liberty Leading the People.” Encyclopaedia Britannica.","url":"https://www.britannica.com/topic/Liberty-Leading-the-People"},
 {"n":405,"type":"Secondary source","cite":"“Liberty Leading the People by Delacroix.” EBSCO Research Starters.","url":"https://ebsco.com/research-starters/visual-arts/liberty-leading-people-delacroix"},
-{"n":406,"type":"Art history education","cite":"“Chapter 14: Rococo and Neoclassical Art.” BYU Open Learning Network (adapted from Smarthistory).","url":"https://open.byu.edu/docx/12621"}
+{"n":406,"type":"Art history education","cite":"“Chapter 14: Rococo and Neoclassical Art.” BYU Open Learning Network (adapted from Smarthistory).","url":"https://open.byu.edu/docx/12621"},
+{"n":407,"type":"Museum collection","cite":"“Princess Luise and her Sister Friederike of Prussia.” Nationalgalerie, Staatliche Museen zu Berlin, on Google Arts & Culture.","url":"https://artsandculture.google.com/asset/qAEZLAI3S_RkjA"},
+{"n":408,"type":"Secondary source","cite":"Nadine Waldmann, “Masterpiece Story: The Princesses Monument by Johann Gottfried Schadow.” DailyArt Magazine (2026).","url":"https://www.dailyartmagazine.com/prinzessinnengruppe/"}
 ];

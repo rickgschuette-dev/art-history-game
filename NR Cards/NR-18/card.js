@@ -49,9 +49,9 @@ var NR18={
   "intro": "Théodore Géricault painted the survivors of a real French shipwreck and showed the huge canvas at the Paris Salon of 1819.",
   "context": [
     {
-      "term": "Pyramidal composition",
+      "term": "Preparatory study",
       "pron": "",
-      "def": "An arrangement of figures into a triangle shape, wide at the base and rising to a point at the top."
+      "def": "A drawing or painting an artist makes to work out ideas, poses or details before starting the finished work."
     },
     {
       "term": "Monumental",
@@ -147,8 +147,8 @@ var NR18={
       "title": "The Raft of the Medusa",
       "text": [
         "On July 2, 1816, the French navy ship Medusa, carrying officials to the colony of Senegal, ran aground off the coast of West Africa. Its captain had been given his command through royal favor. The most important passengers took the lifeboats, and 150 others were crowded onto a raft that was then cut loose. Only 15 were still alive when the ship Argus found them.",
-        "Géricault read the survivors’ accounts and interviewed them, got a small model of the raft from the ship’s carpenter, and made more than 100 studies. He chose the moment when the men first saw the Argus, a tiny speck on the horizon. The man waving the cloth at the top was modeled by Joseph, a well-known model of Haitian descent.",
-        "Huge canvases like this one were meant for heroes from history, the Bible and myth. Géricault used that grand size for ordinary people caught in a recent disaster that had become a political scandal, and the painting shocked visitors to the Salon. He had just spent a year in Italy, where he became fascinated with Michelangelo, and he gave even the dying men strong, muscular bodies."
+        "Géricault read the survivors’ accounts and interviewed them, got a small model of the raft from the ship’s carpenter, and made more than 100 preparatory studies. He chose the moment when the men first saw the Argus, a tiny speck on the horizon. The man waving the cloth at the top was modeled by Joseph, a well-known model of Haitian descent.",
+        "Monumental canvases like this one were meant for heroes from history, the Bible and myth. Géricault used that grand size for ordinary people caught in a recent disaster that had become a political scandal, and the painting shocked visitors to the Salon. He had just spent a year in Italy, where he became fascinated with Michelangelo, and he gave even the dying men strong, muscular bodies."
       ]
     }
   },
