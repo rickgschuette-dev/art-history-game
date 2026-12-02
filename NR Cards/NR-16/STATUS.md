@@ -1,0 +1,4 @@
+# NR-16 Bank of England (Soane)
+
+- Status: APPROVED by Rick on 2026-12-01. Rick's main photo and detail #2 showed Herbert Baker's 1925–39 rebuilding, so the main image is Joseph Gandy's 1830 bird's-eye view of Soane's Bank (public domain), commissioned by Soane. Detail #1 is a crop of Gandy's intact corner; detail #2 is Katie Chan's photo of Soane's surviving outer wall (CC BY-SA 3.0). Rick's Lothbury Court engraving (804x538) was not used.
+- Wire-in at end of session: copy main.jpg, detail-1.jpg, detail-2.jpg to public/images/artworks as NR16-Main.jpg, NR16-Detail1.jpg, NR16-Detail2.jpg; NR-16.svg to public/maps/NR-16.svg; add the card from card.js (paths changed) to content/cards.js at slot 15; add sources-add.json (374–378) to content/sources.js; add IMAGE_CREDITS and PLACE_OF_ORIGIN entries. Closing links to the Classical Primer page public/classical/CL-14-pantheon.html.

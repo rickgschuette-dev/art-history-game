@@ -1771,3 +1771,80 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 
 - [Main](https://commons.wikimedia.org/wiki/File:Bertel_Thorvaldsen,_Kristus,_1821,_A82,_Thorvaldsensmuseum.png): Thorvaldsens Museum, CC0.
 - [Detail](https://commons.wikimedia.org/wiki/File:Thorvaldsen,_Christ,_Isle_of_Bute3.jpg): Thorvaldsensarkiv, CC BY-SA 4.0; an outdoor copy on the Isle of Bute, Scotland.
+
+# NR-10 George Washington
+
+- [Main](https://commons.wikimedia.org/wiki/File:Jean-Antoine_Houdon%27s_George_Washington.jpg): SuperShadowP1ay, CC BY-SA 4.0; resized to 1600 pixels high.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Statue_of_George_Washington_-_Virginia_State_House_-_Richmond_-_Virginia_-_USA_(47003340824).jpg): Adam Jones, CC BY-SA 2.0; cropped to the head and resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Jean-Antoine_Houdon%27s_George_Washington.jpg): SuperShadowP1ay, CC BY-SA 4.0; cropped from the main image.
+
+# NR-11 Ugolino and His Sons
+
+- [Main](https://commons.wikimedia.org/wiki/File:Ugolino_and_His_Sons_MET_DP247545.jpg): The Metropolitan Museum of Art, CC0; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Ugolino_and_His_Sons_MET_DP247541.jpg): The Metropolitan Museum of Art, CC0; resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Ugolino_and_His_Sons_MET_DP244579.jpg): The Metropolitan Museum of Art, CC0; resized.
+
+# NR-12 Oath of the Horatii
+
+- [Main](https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_020.jpg): The Yorck Project, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Oath_of_the_Horatii_(detail)_-_WGA6055.jpg): Web Gallery of Art, Public domain; shown at original size.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Louis_david,_il_giuramento_degli_orazi,_1784,_04.jpg): Sailko, CC BY 3.0; resized.
+
+# NR-13 Cornelia, Mother of the Gracchi, Pointing to Her Children as Her Treasures
+
+- [Main](https://commons.wikimedia.org/wiki/File:Kauffmann_Cornelia_mater_Gracchorum.jpg): Virginia Museum of Fine Arts, Public domain; shown at original size.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Kauffmann_Cornelia_mater_Gracchorum.jpg): Virginia Museum of Fine Arts, Public domain; cropped from the main image.
+
+# NR-14 The Death of Marat
+
+- [Main](https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg): Royal Museums of Fine Arts of Belgium, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Jacques-louis_david,_la_morte_di_marat,_1793,_03.jpg): Sailko, CC BY 3.0; resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Jacques-louis_david,_la_morte_di_marat,_1793,_05_lettera.jpg): Sailko, CC BY 3.0; resized.
+
+# NR-15 Monticello
+
+- [Main](https://commons.wikimedia.org/wiki/File:Monticello_2010-10-29.jpg): YF12s, CC BY-SA 3.0; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Monticello,_State_Route_53_vicinity,_Charlottesville,_Charlottesville,_VA_HABS_VA,2-CHAR.V,1-_(sheet_3_of_32).tif): Historic American Buildings Survey, Public domain; cropped and resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Monticello,_State_Route_53_vicinity,_Charlottesville,_Charlottesville,_VA_HABS_VA,2-CHAR.V,1-_(sheet_21_of_32).tif): Historic American Buildings Survey, Public domain; cropped and resized.
+
+# NR-16 Bank of England
+
+- [Main](https://commons.wikimedia.org/wiki/File:Aerial_cutaway_view_of_Soane%27s_Bank_of_England_by_JM_Gandy_1830.jpg): Joseph Michael Gandy, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Aerial_cutaway_view_of_Soane%27s_Bank_of_England_by_JM_Gandy_1830.jpg): Joseph Michael Gandy, Public domain; cropped from the main image.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:EH1079134_Bank_of_England_03.JPG): Katie Chan, CC BY-SA 3.0; resized.
+
+# NR-17 The 3rd of May 1808 in Madrid (The Executions)
+
+- [Main](https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg): Museo Nacional del Prado, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Goya_3may_men.jpg): Museo Nacional del Prado, Public domain; resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Goya_3may_monk.jpg): Museo Nacional del Prado, Public domain; resized.
+
+# NR-18 The Raft of the Medusa
+
+- [Main](https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg): Unknown photographer, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_g%C3%A9ricault,_la_zattera_della_medusa,_1819,_03.jpg): Sailko, CC BY 3.0; resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_g%C3%A9ricault,_la_zattera_della_medusa,_1819,_04.jpg): Sailko, CC BY 3.0; resized.
+
+# NR-19 Liberty Leading the People (July 28, 1830)
+
+- [Main](https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg): Unknown photographer, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg): Unknown photographer, Public domain; cropped from the main image.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Louvre-Lens_-_Galerie_du_Temps_(2013)_-_203_-_RF_129_(H)_(J%C3%84NNICK_J%C3%A9r%C3%A9my).JPG): Jérémy-Günther-Heinz Jähnick, Public domain; resized.
+
+# NR-20 Wanderer above the Sea of Fog
+
+- [Main](https://commons.wikimedia.org/wiki/File:Ueber-die-sammlung-19-jahrhundert-caspar-david-friedrich-wanderer-ueber-dem-nebelmeer.jpg): Hamburger Kunsthalle, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:CDF_Der_Wanderer_ueber_dem_Nebelmeer_Hinterkopf_zoom_Kunsthalle_Hamburg_2015.jpg): Bildforyou7, Public domain; resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Ueber-die-sammlung-19-jahrhundert-caspar-david-friedrich-wanderer-ueber-dem-nebelmeer.jpg): Hamburger Kunsthalle, Public domain; cropped from the main image.
+
+# NR-21 Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On)
+
+- [Main](https://commons.wikimedia.org/wiki/File:Slave-ship.jpg): Museum of Fine Arts, Boston, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Slave-ship.jpg): Museum of Fine Arts, Boston, Public domain; cropped from the main image.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Slave-ship.jpg): Museum of Fine Arts, Boston, Public domain; cropped from the main image.
+
+# NR-22 The Hay Wain
+
+- [Main](https://commons.wikimedia.org/wiki/File:John_Constable_The_Hay_Wain.jpg): John Constable, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:John_constable,_il_carro_di_fieno,_1821,_02.jpg): Sailko, CC BY 3.0; resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:John_constable,_il_carro_di_fieno,_1821,_04.jpg): Sailko, CC BY 3.0; resized.

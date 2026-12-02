@@ -3197,7 +3197,7 @@ var NR01={id:'NR-01',kind:'Architecture',title:'A Temple Front in Paris',object:
   ]}
  },
  imageNote:'The Panthéon’s columned porch and dome, seen from one front corner.',
- closing:'Review Wren’s St. Paul’s Cathedral, finished about fifty years before Soufflot began. Why might Soufflot crown his church with a dome like Wren’s, yet give it the front of an ancient temple?',
+ closing:'Review Wren’s St. Paul’s Cathedral. Why might Soufflot give his church the front of an ancient temple?',
  closingRefs:[{link:'Wren’s St. Paul’s Cathedral',id:'BA-17'}],
  origin:{points:[{label:'Paris',sub:'Montagne Sainte-Geneviève',lat:48.8462,lon:2.3464}],map:'public/maps/NR-01.svg',text:'Soufflot’s church was built in Paris, on the Montagne Sainte-Geneviève, where it still stands.'},
  sourceNums:[303,304,305,306,307],
@@ -4908,3 +4908,2141 @@ window.DECKS[4].cards[5]=NR06;
 window.DECKS[4].cards[6]=NR07;
 window.DECKS[4].cards[7]=NR08;
 window.DECKS[4].cards[8]=NR09;
+
+// NR-10 to NR-22, wired in 2026-12-02
+var NR10={
+  "id": "NR-10",
+  "kind": "Marble sculpture",
+  "title": "A Citizen-Soldier in Marble",
+  "work": "George Washington",
+  "object": "George Washington",
+  "date": "1785–1792 C.E.",
+  "location": "Virginia State Capitol, Richmond, Virginia, USA",
+  "artist": "Jean-Antoine Houdon",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the statue",
+  "image": "public/images/artworks/NR10-Main.jpg",
+  "alt": "A life-size white marble statue of George Washington in a long military coat, vest, breeches and tall boots, seen from below. His right hand rests on a walking cane; his left hand rests on a cloak draped over a tall bundle of rods, with a sword hanging at its side. The statue stands on an inscribed pedestal in a domed room with yellow walls.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:Jean-Antoine_Houdon%27s_George_Washington.jpg",
+    "author": "SuperShadowP1ay",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized to 1600 pixels high."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR10-Detail1.jpg",
+    "alt": "A close view of the marble head of George Washington, looking slightly upward, with his hair tied back and a high, folded collar.",
+    "caption": "Detail: the head, with hair tied back and a high collar.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Statue_of_George_Washington_-_Virginia_State_House_-_Richmond_-_Virginia_-_USA_(47003340824).jpg",
+      "author": "Adam Jones",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Cropped to the head and resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR10-Detail2.jpg",
+    "alt": "A closer view of the left side of the statue: a hand resting on a draped cloak, a tall bundle of rods bound with a strap, and a sword hanging beside it.",
+    "caption": "Detail: the left side of the statue, under Washington’s hand.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Jean-Antoine_Houdon%27s_George_Washington.jpg",
+      "author": "SuperShadowP1ay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "intro": "In 1784 Virginia’s General Assembly commissioned a marble statue of George Washington, and Thomas Jefferson engaged the French sculptor Jean-Antoine Houdon to make it.",
+  "context": [
+    {
+      "term": "Contrapposto",
+      "pron": "kon-truh-POH-stoh",
+      "def": "A pose with weight on one leg, causing the hips and shoulders to tilt."
+    },
+    {
+      "term": "Fasces",
+      "pron": "FAS-eez",
+      "def": "A bundle of rods tied together, carried in ancient Rome as a sign of a leader’s authority."
+    },
+    {
+      "term": "Attribute",
+      "pron": "",
+      "def": "An object a figure holds or wears that identifies who they are, such as keys for Saint Peter or a sword for a knight."
+    }
+  ],
+  "clues": [
+    {
+      "id": "contrapposto",
+      "label": "Contrapposto",
+      "def": "The relaxed stance, with the weight on one leg and the other knee slightly bent."
+    },
+    {
+      "id": "fasces",
+      "label": "Fasces",
+      "def": "The tall bundle of rods under his left hand, bound together with straps."
+    },
+    {
+      "id": "attributes",
+      "label": "Attributes",
+      "def": "The walking cane in his right hand and the sword hung up beside the rods."
+    }
+  ],
+  "zones": {
+    "contrapposto": [
+      {
+        "x0": 41,
+        "y0": 40,
+        "x1": 54,
+        "y1": 69
+      }
+    ],
+    "fasces": [
+      {
+        "x0": 54,
+        "y0": 33,
+        "x1": 62,
+        "y1": 68
+      }
+    ],
+    "attributes": [
+      {
+        "x0": 29,
+        "y0": 37,
+        "x1": 41,
+        "y1": 68
+      },
+      {
+        "x0": 62,
+        "y0": 32,
+        "x1": 67,
+        "y1": 52
+      }
+    ]
+  },
+  "closing": "Review Michelangelo’s David. Why might Houdon show Washington in the uniform he really wore?",
+  "closingRefs": [
+    {
+      "link": "Michelangelo’s David",
+      "id": "RE-23"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Houdon’s studio",
+        "lat": 48.8566,
+        "lon": 2.3522
+      }
+    ],
+    "map": "public/maps/NR-10.svg",
+    "text": "Houdon carved the statue in Paris. It was shipped to Richmond, Virginia, in 1796, where it still stands."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "About 1.88 m (6 ft 2 in) high: life-size, the height of a tall man.",
+      "setting": "The statue stands at the center of the Rotunda of the Virginia State Capitol in Richmond, beneath the dome. The words on the pedestal were placed there by Virginia’s General Assembly as a monument of affection and gratitude to Washington."
+    },
+    "material": {
+      "text": "Carrara marble, a fine white marble from Italy. Houdon carved it in his Paris studio, working from the face mask, body measurements and clay bust he made at Mount Vernon."
+    },
+    "detailCaption": "Detail: the head, with hair tied back and a high collar.",
+    "detail2Caption": "Detail: the left side of the statue, under Washington’s hand.",
+    "synthesis": {
+      "subhead": "A general who gave up power",
+      "title": "Washington as Citizen and Soldier",
+      "text": [
+        "In 1784 Virginia’s General Assembly ordered a statue of George Washington “of the finest marble and best workmanship.” Thomas Jefferson, then in Paris, engaged the French sculptor Jean-Antoine Houdon. In October 1785 Houdon spent two weeks at Washington’s home, Mount Vernon, where he made a plaster mask of Washington’s face, measured his body and modeled a clay bust.",
+        "Back in Paris, Houdon carved the statue in white marble. Washington asked to be shown in the clothes of his own day rather than an ancient toga, so Houdon dressed him in his general’s uniform. Houdon dated the statue 1788 but finished it about four years later, and it reached Richmond in 1796.",
+        "The objects around Washington tell his story. The fasces, an ancient Roman sign of authority, has thirteen rods for the thirteen states. His sword hangs on the rods instead of in his hand, he leans on a walking cane, and a plow stands behind him. Together they recall Cincinnatus, a Roman general who gave up power and went home to his farm, as Washington did after the Revolutionary War."
+      ]
+    }
+  },
+  "imageNote": "The marble statue of George Washington in the Rotunda of the Virginia State Capitol, seen from below.",
+  "sourceNums": [
+    353,
+    354,
+    355
+  ]
+};
+window.DECKS[4].cards[9]=NR10;
+var NR11={
+  "id": "NR-11",
+  "kind": "Marble sculpture",
+  "title": "A Father in Despair",
+  "work": "Ugolino and His Sons",
+  "object": "Ugolino and His Sons",
+  "date": "1865–1867 C.E.",
+  "location": "The Metropolitan Museum of Art, New York, USA",
+  "artist": "Jean-Baptiste Carpeaux",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the sculpture",
+  "image": "public/images/artworks/NR11-Main.jpg",
+  "alt": "A white marble group of five figures on a rocky base. A muscular older man sits at the top, pressing his fingers to his mouth and staring ahead. Four boys crowd around his legs and lap, one looking up at his face and one curled at his feet.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:Ugolino_and_His_Sons_MET_DP247545.jpg",
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR11-Detail1.jpg",
+    "alt": "A close view of the older man’s face, with furrowed brow and staring eyes, as he presses the fingers of both hands against his mouth.",
+    "caption": "Detail: Ugolino’s head and hands.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Ugolino_and_His_Sons_MET_DP247541.jpg",
+      "author": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR11-Detail2.jpg",
+    "alt": "A close view of a bare foot on a rock, its toes curled tightly over one another, with tense tendons along the top of the foot.",
+    "caption": "Detail: Ugolino’s foot on the rock.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Ugolino_and_His_Sons_MET_DP244579.jpg",
+      "author": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "Jean-Baptiste Carpeaux modeled this group in Rome as a prize-winning student, and this marble version was carved in Paris in 1865–1867.",
+  "context": [
+    {
+      "term": "Pathos",
+      "pron": "",
+      "def": "A quality in art that stirs strong feelings of pity, sorrow or suffering in the viewer."
+    },
+    {
+      "term": "Anatomy",
+      "pron": "",
+      "def": "The structure of the human body, including its bones, muscles and tendons."
+    },
+    {
+      "term": "Pyramidal composition",
+      "pron": "",
+      "def": "An arrangement of figures into a triangle shape, wide at the base and rising to a point at the top."
+    }
+  ],
+  "clues": [
+    {
+      "id": "hands",
+      "label": "Hands at his mouth",
+      "def": "Ugolino’s fingers pressed against his mouth, below his staring eyes."
+    },
+    {
+      "id": "toes",
+      "label": "Clenched toes",
+      "def": "Ugolino’s toes curled tightly over the rock beneath him."
+    },
+    {
+      "id": "children",
+      "label": "The children",
+      "def": "The four boys pressed around their father, each in a different pose."
+    }
+  ],
+  "zones": {
+    "hands": [
+      {
+        "x0": 52,
+        "y0": 12,
+        "x1": 73,
+        "y1": 31
+      }
+    ],
+    "toes": [
+      {
+        "x0": 48,
+        "y0": 64,
+        "x1": 62,
+        "y1": 76
+      }
+    ],
+    "children": [
+      {
+        "x0": 23,
+        "y0": 37,
+        "x1": 48,
+        "y1": 81
+      },
+      {
+        "x0": 62,
+        "y0": 32,
+        "x1": 81,
+        "y1": 82
+      }
+    ]
+  },
+  "closing": "Review Thorvaldsen’s Christus. How does Carpeaux’s crowded, twisting group make you feel?",
+  "closingRefs": [
+    {
+      "link": "Thorvaldsen’s Christus",
+      "id": "NR-06"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Rome",
+        "sub": "Modeled at the Villa Medici, 1857–1861",
+        "lat": 41.9097,
+        "lon": 12.4823
+      },
+      {
+        "label": "Paris",
+        "sub": "Carved in marble, 1865–1867",
+        "lat": 48.8566,
+        "lon": 2.3522
+      }
+    ],
+    "map": "public/maps/NR-11.svg",
+    "text": "Carpeaux modeled the group in Rome while studying at the French Academy at the Villa Medici. This marble version was carved in Paris in 1865–1867."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "197.5 cm high, 149.9 cm wide and 110.5 cm deep (6 ft 5¾ in × 4 ft 11 in × 3 ft 7½ in). The marble weighs about 2,248 kg (4,955 lb), about as much as a large pickup truck.",
+      "setting": "This marble version is in the European sculpture galleries of The Metropolitan Museum of Art in New York. A bronze cast of the group, ordered by the French state in 1862, is in the Musée d’Orsay in Paris."
+    },
+    "material": {
+      "text": "Saint-Béat marble, a white marble from the Pyrenees mountains of southern France. Carpeaux worked from living models to get every muscle and tendon right."
+    },
+    "detailCaption": "Detail: Ugolino’s head and hands.",
+    "detail2Caption": "Detail: Ugolino’s foot on the rock.",
+    "synthesis": {
+      "subhead": "A father’s despair",
+      "title": "Ugolino and His Sons",
+      "text": [
+        "In 1854 Jean-Baptiste Carpeaux won the Prix de Rome, a prize that sent young French artists to study in Rome. There he spent years on this group, finishing it in 1861. His subject came from Dante’s Inferno, a long poem from the 1300s: Count Ugolino of Pisa was locked in a tower with his sons and grandsons in 1288 and left to starve.",
+        "Carpeaux shows Ugolino biting his fingers in despair while the children cling to him. He studied Michelangelo’s figures in the Sistine Chapel and the ancient Laocoön group, and he worked from living models, including a Roman family he housed and fed at his own expense. The French state ordered a bronze cast in 1862, and this marble was carved in Paris a few years later.",
+        "Neoclassical sculptors aimed for calm, balanced figures. Carpeaux packed his group into a twisting pyramid of straining muscles and raw feeling, showing the Romantic love of strong emotion in stone."
+      ]
+    }
+  },
+  "imageNote": "Carpeaux’s marble group of Ugolino and his sons in The Metropolitan Museum of Art.",
+  "sourceNums": [
+    356,
+    357,
+    358
+  ]
+};
+window.DECKS[4].cards[10]=NR11;
+var NR12={
+  "id": "NR-12",
+  "kind": "Oil painting",
+  "title": "Three Brothers Make a Promise",
+  "work": "Oath of the Horatii",
+  "object": "Oath of the Horatii",
+  "date": "1784 C.E.",
+  "location": "Musée du Louvre, Paris, France",
+  "artist": "Jacques-Louis David",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR12-Main.jpg",
+  "alt": "A large painting of a courtyard with three stone arches. On the left, three young men in helmets and armor stand close together, stretching their right arms toward three swords. In the center an older man in a red cloak raises the swords. On the right, women in soft robes sit slumped together, with two small children behind them.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_020.jpg",
+    "author": "The Yorck Project",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR12-Detail1.jpg",
+    "alt": "A close view of two women leaning against each other, eyes closed and heads bowed, with an older woman holding two small children behind them.",
+    "caption": "Detail: the women on the right.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Oath_of_the_Horatii_(detail)_-_WGA6055.jpg",
+      "author": "Web Gallery of Art",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Shown at original size."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR12-Detail2.jpg",
+    "alt": "A close view of three young men in crested helmets, their faces in profile and their bare arms stretched forward.",
+    "caption": "Detail: the brothers’ helmets and outstretched arms.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Louis_david,_il_giuramento_degli_orazi,_1784,_04.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "Jacques-Louis David painted this canvas in Rome in 1784 as his first commission for King Louis XVI and showed it at the Paris Salon of 1785.",
+  "context": [
+    {
+      "term": "History painting",
+      "pron": "",
+      "def": "A painting that tells a story from history, the Bible, myth or literature, often on a large scale."
+    },
+    {
+      "term": "Crest",
+      "pron": "",
+      "def": "A ridge or plume of feathers or horsehair along the top of a helmet."
+    },
+    {
+      "term": "Arcade",
+      "pron": "",
+      "def": "A series of arches supported by columns or piers."
+    }
+  ],
+  "clues": [
+    {
+      "id": "oath",
+      "label": "The oath salute",
+      "def": "The three brothers’ right arms stretched straight out toward the swords."
+    },
+    {
+      "id": "swords",
+      "label": "The swords",
+      "def": "The three swords their father holds up in the center."
+    },
+    {
+      "id": "women",
+      "label": "The grieving women",
+      "def": "The women on the right, slumped together in soft, curving poses."
+    }
+  ],
+  "zones": {
+    "oath": [
+      {
+        "x0": 22,
+        "y0": 40,
+        "x1": 43,
+        "y1": 52
+      }
+    ],
+    "swords": [
+      {
+        "x0": 43,
+        "y0": 29,
+        "x1": 52,
+        "y1": 55
+      },
+      {
+        "x0": 40,
+        "y0": 52,
+        "x1": 47,
+        "y1": 63
+      }
+    ],
+    "women": [
+      {
+        "x0": 63,
+        "y0": 56,
+        "x1": 99,
+        "y1": 95
+      }
+    ]
+  },
+  "closing": "Review Poussin’s Et in Arcadia Ego. How do the straight lines and firm poses in David’s painting make the oath feel?",
+  "closingRefs": [
+    {
+      "link": "Poussin’s Et in Arcadia Ego",
+      "id": "BA-30"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Rome",
+        "sub": "Where David painted it, 1784",
+        "lat": 41.9028,
+        "lon": 12.4964
+      }
+    ],
+    "map": "public/maps/NR-12.svg",
+    "text": "David painted the canvas in Rome in 1784 and sent it to Paris for the Salon of 1785."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "330 × 425 cm (10 ft 10 in × 13 ft 11 in): taller than a basketball hoop, which stands 10 ft (3.05 m) off the floor.",
+      "setting": "The painting was made for King Louis XVI and hangs today in the Louvre in Paris. David signed it in Latin at the lower left, saying he made it in Rome in 1784."
+    },
+    "material": {
+      "text": "Oil paint on canvas. David used sharp outlines and smooth, even surfaces, so the figures look as solid as carved stone."
+    },
+    "detailCaption": "Detail: the women on the right.",
+    "detail2Caption": "Detail: the brothers’ helmets and outstretched arms.",
+    "synthesis": {
+      "subhead": "A promise to Rome",
+      "title": "The Oath of the Horatii",
+      "text": [
+        "In 1784 the government of King Louis XVI gave Jacques-Louis David his first royal commission. David went to Rome to paint it, signed the canvas there in 1784, and showed it at the Paris Salon of 1785, where visitors were amazed by it.",
+        "The story comes from the Roman historian Livy. Rome and the nearby city of Alba agreed to settle their war with a fight between three brothers from each side. Livy never describes an oath; David invented this moment, when the three Horatii brothers swear to their father that they will win or die for Rome.",
+        "The two families were joined by marriage, so the women on the right know they will lose someone whatever happens. One is married to a Horatius but is a sister of the enemy brothers, and Camilla is engaged to one of them. David said he owed his subject to the playwright Corneille but his painting to the French artist Poussin."
+      ]
+    }
+  },
+  "imageNote": "David’s Oath of the Horatii, set in a courtyard framed by three arches.",
+  "sourceNums": [
+    359,
+    360
+  ]
+};
+window.DECKS[4].cards[11]=NR12;
+var NR13={
+  "id": "NR-13",
+  "kind": "Oil painting",
+  "title": "A Mother’s Greatest Treasures",
+  "work": "Cornelia, Mother of the Gracchi, Pointing to Her Children as Her Treasures",
+  "object": "Cornelia, Mother of the Gracchi",
+  "date": "circa 1785 C.E.",
+  "location": "Virginia Museum of Fine Arts, Richmond, Virginia, USA",
+  "artist": "Angelica Kauffman",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR13-Main.jpg",
+  "alt": "A painting of a room with tall stone columns and a view of hills and sky. In the center a woman in a white dress and yellow mantle holds a little girl’s hand and holds out her other hand toward two boys on the left. On the right a seated woman in red holds up a long gold chain above a box of jewels in her lap.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Kauffmann_Cornelia_mater_Gracchorum.jpg",
+    "author": "Virginia Museum of Fine Arts",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Shown at original size."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR13-Detail1.jpg",
+    "alt": "A close view of the woman in white holding her small daughter’s hand, while the little girl reaches into a box of jewels on the lap of a seated woman in red who holds up a gold chain.",
+    "caption": "Detail: Cornelia, her daughter and the visitor’s jewels.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Kauffmann_Cornelia_mater_Gracchorum.jpg",
+      "author": "Virginia Museum of Fine Arts",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "intro": "Angelica Kauffman painted this scene from ancient Roman history in Naples in 1785 for the English collector George Bowles.",
+  "context": [
+    {
+      "term": "Exemplum virtutis",
+      "pron": "ig-ZEM-plum vir-TOO-tis",
+      "def": "A work of art that tells the story of a person whose good conduct is held up as an example to follow."
+    },
+    {
+      "term": "Casket",
+      "pron": "",
+      "def": "A small, often decorated box for holding jewels or other valuables."
+    },
+    {
+      "term": "Contrast",
+      "pron": "",
+      "def": "A strong difference between parts of a work of art, such as light and dark, or plain and rich colors."
+    }
+  ],
+  "clues": [
+    {
+      "id": "hand",
+      "label": "The open hand",
+      "def": "Cornelia’s hand, held out palm up toward her two sons."
+    },
+    {
+      "id": "jewels",
+      "label": "The jewels",
+      "def": "The gold chain the visitor holds up and the casket of jewels in her lap."
+    },
+    {
+      "id": "sons",
+      "label": "The two sons",
+      "def": "Tiberius and Gaius, the boys Cornelia points to as her treasures."
+    }
+  ],
+  "zones": {
+    "hand": [
+      {
+        "x0": 35,
+        "y0": 42,
+        "x1": 43,
+        "y1": 54
+      }
+    ],
+    "jewels": [
+      {
+        "x0": 63,
+        "y0": 38,
+        "x1": 84,
+        "y1": 58
+      },
+      {
+        "x0": 69,
+        "y0": 58,
+        "x1": 80,
+        "y1": 69
+      }
+    ],
+    "sons": [
+      {
+        "x0": 2,
+        "y0": 30,
+        "x1": 34,
+        "y1": 86
+      }
+    ]
+  },
+  "closing": "Review Boucher’s The Breakfast. Does Cornelia’s simple dress make her look more important to you than her richly dressed visitor, or less?",
+  "closingRefs": [
+    {
+      "link": "Boucher’s The Breakfast",
+      "id": "BA-25"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Naples",
+        "sub": "Where Kauffman painted it, 1785",
+        "lat": 40.8518,
+        "lon": 14.2681
+      }
+    ],
+    "map": "public/maps/NR-13.svg",
+    "text": "Kauffman painted the canvas in Naples in 1785. It was shown in London at the Royal Academy the next year."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "101.6 × 127 cm (40 × 50 in): a little taller than a kitchen counter, which stands about 36 in (91 cm) off the floor.",
+      "setting": "The painting was made for the English collector George Bowles and belongs today to the Virginia Museum of Fine Arts in Richmond. Kauffman signed it on the base of the column at the right."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Kauffman used smooth brushwork and clear, bright colors, setting Cornelia’s plain white dress against the visitor’s rich red and gold."
+    },
+    "detailCaption": "Detail: Cornelia, her daughter and the visitor’s jewels.",
+    "synthesis": {
+      "subhead": "Children as treasures",
+      "title": "Cornelia, Mother of the Gracchi",
+      "text": [
+        "The story comes from the ancient Roman writer Valerius Maximus. A wealthy visitor showed Cornelia, a Roman widow from a noble family, her fine jewels and asked to see Cornelia’s jewels in return. Cornelia brought forward her children and said that they were her only jewels. The painting is an exemplum virtutis, a picture that holds Cornelia up as a model of virtue.",
+        "Cornelia stands at the center, holding the hand of her daughter, Sempronia, who looks down at the casket of jewels in the visitor’s lap. With her other hand Cornelia points to her sons. The older boy, Tiberius, leads his younger brother, Gaius, by the hand. Both boys grew up to become famous leaders in Rome.",
+        "Kauffman sets up a contrast between Cornelia’s simple clothes and her visitor’s rich red dress. The calm, simple style of the painting was part of a turn away from the playful luxury of the Rococo, the style that had been fashionable earlier in the century.",
+        "Kauffman painted the picture in Naples in 1785 for George Bowles, her most important British patron, and it was shown at the Royal Academy in London in 1786. Kauffman was one of the most celebrated artists of her day: in 1768 she and the flower painter Mary Moser were the only two women among the founding members of the Royal Academy of Arts."
+      ]
+    }
+  },
+  "imageNote": "Kauffman’s Cornelia, Mother of the Gracchi, set in a room framed by tall stone columns.",
+  "sourceNums": [
+    361,
+    362,
+    363,
+    364,
+    406
+  ]
+};
+window.DECKS[4].cards[12]=NR13;
+var NR14={
+  "id": "NR-14",
+  "kind": "Oil painting",
+  "title": "A Fallen Hero of the Revolution",
+  "work": "The Death of Marat",
+  "object": "The Death of Marat",
+  "date": "1793 C.E.",
+  "location": "Royal Museums of Fine Arts of Belgium, Brussels, Belgium",
+  "artist": "Jacques-Louis David",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR14-Main.jpg",
+  "alt": "A painting of a man slumped dead in a bathtub draped with a white sheet, his head wrapped in a white cloth and a wound on his chest. His right arm hangs down to the floor, still holding a quill pen, and a knife lies on the floor. His left hand holds a letter above a board covered in green cloth. A plain wooden crate stands at the right, and the whole top half of the painting is an empty, dark wall.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg",
+    "author": "Royal Museums of Fine Arts of Belgium",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR14-Detail1.jpg",
+    "alt": "A close view of Marat’s head, wrapped in a white cloth and resting on his shoulder, with his eyes closed and a wound below his collarbone.",
+    "caption": "Detail: Marat’s head and the wound.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Jacques-louis_david,_la_morte_di_marat,_1793,_03.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR14-Detail2.jpg",
+    "alt": "A close view of Marat’s hand holding a handwritten letter with smudges of blood, above an inkwell, a quill and a small note on a wooden crate.",
+    "caption": "Detail: Corday’s letter in Marat’s hand.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Jacques-louis_david,_la_morte_di_marat,_1793,_05_lettera.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "Jacques-Louis David painted his murdered friend, the French revolutionary Jean-Paul Marat, in 1793, at the request of the National Convention.",
+  "context": [
+    {
+      "term": "Propaganda",
+      "pron": "",
+      "def": "Art or information made to spread a political idea and win people over to it."
+    },
+    {
+      "term": "Martyr",
+      "pron": "",
+      "def": "A person who dies because of their beliefs."
+    },
+    {
+      "term": "Negative space",
+      "pron": "",
+      "def": "The open space around and between the main forms in a work of art."
+    }
+  ],
+  "clues": [
+    {
+      "id": "wall",
+      "label": "The empty wall",
+      "def": "The dark, bare wall that fills the top half of the painting."
+    },
+    {
+      "id": "letter",
+      "label": "The letter and the knife",
+      "def": "The bloodstained letter in Marat’s left hand and the knife on the floor."
+    },
+    {
+      "id": "arm",
+      "label": "The hanging arm",
+      "def": "Marat’s right arm, hanging limp toward the floor with the pen still in his hand."
+    }
+  ],
+  "zones": {
+    "wall": [
+      {
+        "x0": 3,
+        "y0": 2,
+        "x1": 97,
+        "y1": 38
+      }
+    ],
+    "letter": [
+      {
+        "x0": 67,
+        "y0": 50,
+        "x1": 85,
+        "y1": 62
+      },
+      {
+        "x0": 6,
+        "y0": 94,
+        "x1": 31,
+        "y1": 100
+      }
+    ],
+    "arm": [
+      {
+        "x0": 15,
+        "y0": 62,
+        "x1": 36,
+        "y1": 93
+      },
+      {
+        "x0": 36,
+        "y0": 84,
+        "x1": 55,
+        "y1": 99
+      }
+    ]
+  },
+  "closing": "Review Michelangelo’s Pietà. Does the placement of Marat’s arms and torso give you an actual sense he is already dead?",
+  "closingRefs": [
+    {
+      "link": "Michelangelo’s Pietà",
+      "id": "RE-05"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Where David painted it, 1793",
+        "lat": 48.8566,
+        "lon": 2.3522
+      }
+    ],
+    "map": "public/maps/NR-14.svg",
+    "text": "David painted the canvas in Paris in 1793. After 1815 he took it with him into exile in Brussels, where it remains today."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "165 × 128 cm (5 ft 5 in × 4 ft 2 in): about four-fifths the height of a classroom door, which stands about 6 ft 8 in (203 cm) tall.",
+      "setting": "The painting belongs to the Royal Museums of Fine Arts of Belgium in Brussels, which have owned it since 1893. David signed it on the wooden crate with the words “À MARAT, DAVID” (To Marat, David)."
+    },
+    "material": {
+      "text": "Oil paint on canvas. David used only a few quiet colors and placed Marat, the letter, the pen and the knife in a band of light close to the front of the picture."
+    },
+    "detailCaption": "Detail: Marat’s head and the wound.",
+    "detail2Caption": "Detail: Corday’s letter in Marat’s hand.",
+    "synthesis": {
+      "subhead": "A martyr for the Revolution",
+      "title": "The Death of Marat",
+      "text": [
+        "Jean-Paul Marat was a doctor and journalist whose newspaper, The Friend of the People, backed the most radical side of the French Revolution. A painful skin disease led him to work in a medicinal bath. On July 13, 1793, Charlotte Corday, a young woman who opposed his politics, was let in to see him and stabbed him in the chest.",
+        "The National Convention, the Revolution’s governing assembly, asked David to paint the scene. David was Marat’s close friend and a fellow Jacobin. He left out the killer, the room and every sign of the date, keeping only the bath, the letter Corday used to get in, the pen and the bloodstained knife, so that Marat looks like a hero who gave his life for his ideals.",
+        "David made Marat look young and calm, with smooth skin and a single small wound, and gave him the limp, hanging arm of the dead Christ in works such as Michelangelo’s Pietà and Caravaggio’s Entombment. The painting turned a political leader into a martyr. When the Revolution turned against Marat in 1794, David hid the painting, and after 1815 he took it with him into exile in Brussels."
+      ]
+    }
+  },
+  "imageNote": "David’s The Death of Marat, with an empty dark wall above the bathtub.",
+  "sourceNums": [
+    365,
+    366,
+    367,
+    368,
+    369
+  ]
+};
+window.DECKS[4].cards[13]=NR14;
+var NR15={
+  "id": "NR-15",
+  "kind": "Architecture",
+  "title": "Three Stories Disguised as One",
+  "work": "Monticello",
+  "object": "Monticello",
+  "date": "1768–1809 C.E.",
+  "location": "Charlottesville, Virginia, USA",
+  "artist": "Thomas Jefferson",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the building",
+  "image": "public/images/artworks/NR15-Main.jpg",
+  "alt": "A red brick house seen across a wide green lawn. At the center, four white columns hold up a white triangular pediment, and a low white dome rises behind it. White trim and a white railing run along the roofline, and tall windows with dark green shutters line the brick walls on either side.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Monticello_2010-10-29.jpg",
+    "author": "YF12s",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR15-Detail1.jpg",
+    "alt": "A measured architectural drawing of the house’s first floor plan, with a columned porch at the top and bottom, a large entrance hall and parlor in the center, and rooms with angled, many-sided walls on either side.",
+    "caption": "Detail: a measured drawing of the first floor plan.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Monticello,_State_Route_53_vicinity,_Charlottesville,_Charlottesville,_VA_HABS_VA,2-CHAR.V,1-_(sheet_3_of_32).tif",
+      "author": "Historic American Buildings Survey",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped and resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR15-Detail2.jpg",
+    "alt": "A measured drawing that slices through the house from end to end, showing the cellar, the tall first-floor rooms, and the dome room with round windows above the roofline.",
+    "caption": "Detail: a measured drawing that cuts through the house from end to end.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Monticello,_State_Route_53_vicinity,_Charlottesville,_Charlottesville,_VA_HABS_VA,2-CHAR.V,1-_(sheet_21_of_32).tif",
+      "author": "Historic American Buildings Survey",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped and resized."
+    }
+  },
+  "intro": "Thomas Jefferson designed Monticello as his own home and kept rebuilding it for more than forty years, from 1768 to 1809.",
+  "context": [
+    {
+      "term": "Palladian",
+      "pron": "puh-LAY-dee-un",
+      "def": "In the style of the Italian architect Andrea Palladio, who based his buildings on the columns, temple fronts and balanced plans of ancient Rome."
+    },
+    {
+      "term": "Portico",
+      "pron": "",
+      "def": "A roofed entrance porch supported by columns."
+    },
+    {
+      "term": "Balustrade",
+      "pron": "BAL-uh-strayd",
+      "def": "A railing made of a row of small supports topped by a horizontal rail."
+    }
+  ],
+  "clues": [
+    {
+      "id": "dome",
+      "label": "The dome",
+      "def": "The low, eight-sided dome that rises above the center of the house."
+    },
+    {
+      "id": "portico",
+      "label": "The portico",
+      "def": "The white columns and triangular pediment at the center of the front."
+    },
+    {
+      "id": "balustrade",
+      "label": "The balustrade",
+      "def": "The white railing that runs along the edge of the roof on both sides."
+    }
+  ],
+  "zones": {
+    "dome": [
+      {
+        "x0": 39,
+        "y0": 19,
+        "x1": 61,
+        "y1": 32.5
+      }
+    ],
+    "portico": [
+      {
+        "x0": 39,
+        "y0": 33,
+        "x1": 61,
+        "y1": 63
+      }
+    ],
+    "balustrade": [
+      {
+        "x0": 13,
+        "y0": 30,
+        "x1": 38.5,
+        "y1": 42
+      },
+      {
+        "x0": 61.5,
+        "y0": 30,
+        "x1": 86,
+        "y1": 42
+      }
+    ]
+  },
+  "closing": "Review Palladio’s Villa Rotonda. Does Monticello look to you like a house with only one story?",
+  "closingRefs": [
+    {
+      "link": "Palladio’s Villa Rotonda",
+      "id": "RE-28"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Charlottesville",
+        "sub": "Monticello, on its mountaintop",
+        "lat": 38.0086,
+        "lon": -78.4532
+      }
+    ],
+    "map": "public/maps/NR-15.svg",
+    "text": "Monticello was built on a leveled mountaintop just outside Charlottesville, Virginia, where it still stands."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "110 ft (33.5 m) long and 44 ft 7 in (13.6 m) high at the top of the dome: a little longer than a basketball court, which measures 94 ft (28.7 m).",
+      "setting": "The house stands alone on a hilltop rather than beside a river, as most large Virginia plantation houses of the time did. Its west front, shown here, is the view on the back of the U.S. nickel."
+    },
+    "material": {
+      "text": "Red brick, made on the site by enslaved workers and laid with limestone mortar, set off by white-painted trim and a wooden balustrade along the roofline."
+    },
+    "detailCaption": "Detail: a measured drawing of the first floor plan.",
+    "detail2Caption": "Detail: a measured drawing that cuts through the house from end to end.",
+    "synthesis": {
+      "subhead": "A Roman house for a new republic",
+      "title": "Monticello",
+      "text": [
+        "Thomas Jefferson, the author of the Declaration of Independence and the third president of the United States, never trained as an architect. He taught himself from books, beginning with an English edition of the Italian architect Andrea Palladio. In 1768 his enslaved workers began leveling a hilltop near Charlottesville for his house, which he named Monticello, Italian for “little mountain.”",
+        "From 1784 to 1789 Jefferson lived in Paris as the American minister to France and admired its new Neoclassical buildings. In 1796 he tore down the upper story and rebuilt the house, finishing in 1809. Following the Hôtel de Salm in Paris, he made the three-story house look as if it had only one story: the second-floor windows start at floor level so they look like part of the windows below, and the third floor is lit by skylights that cannot be seen from the ground. The dome, based on Palladio’s drawing of an ancient Roman temple, was the first on an American house.",
+        "Jefferson used the forms of ancient Roman architecture to stand for the ideals of the classical past, such as democracy, education and civic responsibility. Yet Monticello was built in part by the enslaved people he owned, more than 600 men, women and children over his lifetime, who were denied those same ideals."
+      ]
+    }
+  },
+  "imageNote": "Jefferson’s Monticello, seen from the west lawn.",
+  "sourceNums": [
+    370,
+    371,
+    372,
+    373
+  ]
+};
+window.DECKS[4].cards[14]=NR15;
+var NR16={
+  "id": "NR-16",
+  "kind": "Architecture",
+  "title": "A Bank Lit from Above",
+  "work": "Bank of England",
+  "object": "Bank of England",
+  "date": "1788–1833 C.E.",
+  "location": "Threadneedle Street, London, England",
+  "artist": "Sir John Soane",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR16-Main.jpg",
+  "alt": "A watercolor painting of a huge, low building seen from high above. Its roofs are gone and many walls are broken away like an ancient ruin, so the rooms, courtyards and curved halls inside can be seen. At the lower left one corner is still whole, with a long wall of columns and glass-topped domes on the roof. Beams of light shine down from the sky.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_cutaway_view_of_Soane%27s_Bank_of_England_by_JM_Gandy_1830.jpg",
+    "author": "Joseph Michael Gandy",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR16-Detail1.jpg",
+    "alt": "A close view of the corner of the Bank that the painter left whole: a long stone wall lined with columns, and above it a flat roof with a round glass-sided dome and a smaller glass dome.",
+    "caption": "Detail: the corner Gandy left whole, with glass lanterns on the roof.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_cutaway_view_of_Soane%27s_Bank_of_England_by_JM_Gandy_1830.jpg",
+      "author": "Joseph Michael Gandy",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR16-Detail2.jpg",
+    "alt": "A photograph of a tall, windowless stone wall with carved columns curving along a city street, with a newer, taller building rising behind it and a man standing at its foot.",
+    "caption": "Detail: Soane’s outer wall as it stands today.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:EH1079134_Bank_of_England_03.JPG",
+      "author": "Katie Chan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "Sir John Soane was architect to the Bank of England from 1788 to 1833. In 1830 his painter, Joseph Gandy, pictured the whole Bank from above as if it were an ancient ruin.",
+  "context": [
+    {
+      "term": "Lantern",
+      "pron": "",
+      "def": "A small structure at the top of a dome or tower, often with openings that admit light."
+    },
+    {
+      "term": "Cutaway",
+      "pron": "",
+      "def": "A drawing or painting with parts removed so that you can see inside."
+    },
+    {
+      "term": "Capriccio",
+      "pron": "kuh-PREE-chee-oh",
+      "def": "A painting or drawing that shows real or imagined buildings in an invented scene, such as a building pictured as a ruin."
+    }
+  ],
+  "clues": [
+    {
+      "id": "lanterns",
+      "label": "The glass lanterns",
+      "def": "The glass-sided domes on the roof that let daylight down into the halls below."
+    },
+    {
+      "id": "wall",
+      "label": "The outer wall",
+      "def": "The long stone wall lined with columns that wraps around the Bank, with no windows to the street."
+    },
+    {
+      "id": "halls",
+      "label": "The open halls",
+      "def": "The roofless rooms in the middle, where you can look down into curved walls, arches and vaults."
+    }
+  ],
+  "zones": {
+    "lanterns": [
+      {
+        "x0": 5,
+        "y0": 49,
+        "x1": 13,
+        "y1": 57.5
+      },
+      {
+        "x0": 22,
+        "y0": 55,
+        "x1": 28,
+        "y1": 62
+      }
+    ],
+    "wall": [
+      {
+        "x0": 0.5,
+        "y0": 63,
+        "x1": 41,
+        "y1": 82
+      }
+    ],
+    "halls": [
+      {
+        "x0": 46,
+        "y0": 24,
+        "x1": 80,
+        "y1": 56
+      }
+    ]
+  },
+  "closing": "Review the Pantheon in Rome. Does Gandy’s painting make the Bank look like an ancient Roman ruin to you?",
+  "closingRefs": [
+    {
+      "link": "the Pantheon in Rome",
+      "path": "public/classical/CL-14-pantheon.html"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "London",
+        "sub": "Threadneedle Street, City of London",
+        "lat": 51.5142,
+        "lon": -0.0885
+      }
+    ],
+    "map": "public/maps/NR-16.svg",
+    "text": "Soane’s Bank stood on Threadneedle Street in the City of London. Only its outer wall still stands there today."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "About 3½ acres (1.4 hectares): more than two and a half American football fields, end zones included. The outer wall is more than 2.5 m (8 ft) thick.",
+      "setting": "The Bank fills a whole block in the City of London, the city’s financial district. Today Soane’s windowless outer wall wraps around the taller bank that Herbert Baker built inside it between 1925 and 1939."
+    },
+    "material": {
+      "text": "Stone, brick and terracotta. Soane built his domes from light, hollow clay “cones” and avoided wood, so the halls would be hard to burn."
+    },
+    "detailCaption": "Detail: the corner Gandy left whole, with glass lanterns on the roof.",
+    "detail2Caption": "Detail: Soane’s outer wall as it stands today.",
+    "synthesis": {
+      "subhead": "Daylight from the roof",
+      "title": "The Bank of England",
+      "text": [
+        "Sir John Soane was architect to the Bank of England for 45 years, from 1788 to 1833. Hall by hall he rebuilt and enlarged it until it filled a whole city block, and he wrapped the site in a solid stone wall with no windows to protect the money inside.",
+        "Because the rooms inside were only one story high, Soane could light them from above. Glass lanterns and skylights crowned shallow domes and vaults, so daylight poured down into the banking halls instead of coming through windows in the walls.",
+        "In 1830 Soane had his painter, Joseph Gandy, show the finished Bank from above as if it were an ancient ruin, with its roofs torn away so you can see inside. It was first shown at the Royal Academy that year, and Soane hung it in his own house. About a century later the Bank really was torn down: between 1925 and 1939 the architect Herbert Baker rebuilt it, keeping only Soane’s outer wall."
+      ]
+    }
+  },
+  "imageNote": "Gandy’s 1830 bird’s-eye view of Soane’s Bank of England, painted as if it were a ruin.",
+  "sourceNums": [
+    374,
+    375,
+    376,
+    377,
+    378
+  ]
+};
+window.DECKS[4].cards[15]=NR16;
+var NR17={
+  "id": "NR-17",
+  "kind": "Oil painting",
+  "title": "One Lantern in the Dark",
+  "work": "The 3rd of May 1808 in Madrid (The Executions)",
+  "object": "The Third of May 1808",
+  "date": "1814 C.E.",
+  "location": "Museo Nacional del Prado, Madrid, Spain",
+  "artist": "Francisco de Goya",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR17-Main.jpg",
+  "alt": "A large painting of a night execution. On the right, a tight row of soldiers in long grey coats and tall hats aims rifles from the shadows. On the left, a man in a white shirt and yellow trousers kneels with his arms raised, lit by a square lantern on the ground. Men around him hide their faces or pray, and bodies lie on the ground in front of him. A dark hill and a town with a church tower rise behind.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg",
+    "author": "Museo Nacional del Prado",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR17-Detail1.jpg",
+    "alt": "A close view of the man in the white shirt with both arms raised and his eyes wide, beside other men who clench their fists or stare in fear.",
+    "caption": "Detail: the man in white and the men beside him.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Goya_3may_men.jpg",
+      "author": "Museo Nacional del Prado",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR17-Detail2.jpg",
+    "alt": "A close view of a kneeling monk in a grey robe, his head bowed and his hands clasped in prayer.",
+    "caption": "Detail: a monk praying with clasped hands.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Goya_3may_monk.jpg",
+      "author": "Museo Nacional del Prado",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "Francisco de Goya painted this scene in 1814, six years after French soldiers executed rebels on the edge of Madrid.",
+  "context": [
+    {
+      "term": "Painterly",
+      "pron": "",
+      "def": "An approach to painting that emphasizes the effects of brushwork, color, and changing edges."
+    },
+    {
+      "term": "Focal point",
+      "pron": "",
+      "def": "The part of a work of art that draws the viewer’s eye first."
+    },
+    {
+      "term": "Romanticism",
+      "pron": "",
+      "def": "A movement in art and literature that valued imagination, feeling, and the power of nature."
+    }
+  ],
+  "clues": [
+    {
+      "id": "man",
+      "label": "The man in white",
+      "def": "The man in the white shirt and yellow trousers, with his arms flung wide."
+    },
+    {
+      "id": "lantern",
+      "label": "The lantern",
+      "def": "The square lantern on the ground, the only light in the scene."
+    },
+    {
+      "id": "squad",
+      "label": "The firing squad",
+      "def": "The row of soldiers on the right, leaning into their rifles with their faces turned away from us."
+    }
+  ],
+  "zones": {
+    "man": [
+      {
+        "x0": 21,
+        "y0": 37,
+        "x1": 42,
+        "y1": 72
+      }
+    ],
+    "lantern": [
+      {
+        "x0": 56,
+        "y0": 66,
+        "x1": 64,
+        "y1": 82
+      }
+    ],
+    "squad": [
+      {
+        "x0": 64.5,
+        "y0": 38,
+        "x1": 99,
+        "y1": 92
+      },
+      {
+        "x0": 43,
+        "y0": 45,
+        "x1": 64,
+        "y1": 56
+      }
+    ]
+  },
+  "closing": "Review David’s Oath of the Horatii. Which figure does your eye land on first in Goya’s painting?",
+  "closingRefs": [
+    {
+      "link": "David’s Oath of the Horatii",
+      "id": "NR-12"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Madrid",
+        "sub": "Where Goya painted it, 1814",
+        "lat": 40.4168,
+        "lon": -3.7038
+      }
+    ],
+    "map": "public/maps/NR-17.svg",
+    "text": "Goya painted the canvas in Madrid in 1814. It hangs today in the Museo del Prado in Madrid."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "268 × 347 cm (8 ft 10 in × 11 ft 5 in): wider than a one-car garage door, which is about 9 ft (2.7 m) wide.",
+      "setting": "The painting hangs in the Museo del Prado in Madrid. In 1938, during the Spanish Civil War, it was damaged when the truck carrying it had an accident; the Prado restored it in 2008."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Goya worked quickly with loose, visible brushstrokes, and used the lantern’s glow to light the people being shot while the soldiers stay in shadow."
+    },
+    "detailCaption": "Detail: the man in white and the men beside him.",
+    "detail2Caption": "Detail: a monk praying with clasped hands.",
+    "synthesis": {
+      "subhead": "War without heroes",
+      "title": "The Third of May 1808",
+      "text": [
+        "In 1807 Napoleon sent French troops into Spain and soon made his brother Joseph king. On May 2, 1808, the people of Madrid rose up against the French. Starting that same afternoon, French soldiers rounded up rebels and shot them, and the executions went on into the night of May 3.",
+        "In 1814, as the war ended, Spain’s Regency Council asked Goya to paint the uprising. He made two huge canvases: The 2nd of May shows the street fighting, and this one shows the executions that followed, on a rainy night outside Madrid.",
+        "Battle paintings had usually shown brave heroes and bloodless deaths. Goya instead showed a poor laborer facing a row of soldiers whose faces we cannot see, lit by a single lantern on the ground. His raised arms recall Christ on the cross, and his right hand bears a mark like Christ’s wounds. The painting has even been called the world’s first modern painting."
+      ]
+    }
+  },
+  "imageNote": "Goya’s The Third of May 1808, with a single lantern lighting the scene.",
+  "sourceNums": [
+    379,
+    380,
+    381
+  ]
+};
+window.DECKS[4].cards[16]=NR17;
+var NR18={
+  "id": "NR-18",
+  "kind": "Oil painting",
+  "title": "Waving at a Ship Far Away",
+  "work": "The Raft of the Medusa",
+  "object": "The Raft of the Medusa",
+  "date": "1818–1819 C.E.",
+  "location": "Musée du Louvre, Paris, France",
+  "artist": "Théodore Géricault",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR18-Main.jpg",
+  "alt": "A huge painting of a crowded wooden raft tossing on a dark, stormy sea under a torn sail. Men climb over one another toward the right, where a man at the top waves a cloth at the horizon. Along the front edge lie men who are dead or dying, and an older man in a red cloth sits holding a young man’s body.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+    "author": "Unknown photographer",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR18-Detail1.jpg",
+    "alt": "A close view of a pale man lying on his back at the front of the raft, his head tipped back and his eyes closed, with waves splashing over the boards.",
+    "caption": "Detail: a man lying back at the front edge of the raft.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_g%C3%A9ricault,_la_zattera_della_medusa,_1819,_03.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR18-Detail2.jpg",
+    "alt": "A close view of a grey-haired man in a red head cloth resting his head on his hand, with one arm across the body of a pale young man lying in front of him.",
+    "caption": "Detail: the father holding his son.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_g%C3%A9ricault,_la_zattera_della_medusa,_1819,_04.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "Théodore Géricault painted the survivors of a real French shipwreck and showed the huge canvas at the Paris Salon of 1819.",
+  "context": [
+    {
+      "term": "Pyramidal composition",
+      "pron": "",
+      "def": "An arrangement of figures into a triangle shape, wide at the base and rising to a point at the top."
+    },
+    {
+      "term": "Monumental",
+      "pron": "",
+      "def": "Very large in size, or grand and important in effect."
+    },
+    {
+      "term": "Salon",
+      "pron": "",
+      "def": "The official art exhibition held in Paris, where artists showed their newest work to the public and the critics."
+    }
+  ],
+  "clues": [
+    {
+      "id": "cloth",
+      "label": "The waving cloth",
+      "def": "The man at the top of the group, waving a red and white cloth toward the horizon."
+    },
+    {
+      "id": "bodies",
+      "label": "The bodies in front",
+      "def": "The dead and dying men sprawled along the front edge of the raft."
+    },
+    {
+      "id": "sail",
+      "label": "The sail",
+      "def": "The torn sail and mast leaning back to the left, away from the men reaching up on the right."
+    }
+  ],
+  "zones": {
+    "cloth": [
+      {
+        "x0": 64,
+        "y0": 5,
+        "x1": 77,
+        "y1": 40
+      }
+    ],
+    "bodies": [
+      {
+        "x0": 8,
+        "y0": 64,
+        "x1": 42,
+        "y1": 97
+      },
+      {
+        "x0": 58,
+        "y0": 78,
+        "x1": 95,
+        "y1": 97
+      }
+    ],
+    "sail": [
+      {
+        "x0": 12,
+        "y0": 5,
+        "x1": 44,
+        "y1": 50
+      }
+    ]
+  },
+  "closing": "Review Michelangelo’s The Last Judgment. Do the men on Géricault’s raft look to you like starving castaways or like strong heroes?",
+  "closingRefs": [
+    {
+      "link": "Michelangelo’s The Last Judgment",
+      "id": "RE-34"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Where Géricault painted it, 1818–1819",
+        "lat": 48.8566,
+        "lon": 2.3522
+      }
+    ],
+    "map": "public/maps/NR-18.svg",
+    "text": "Géricault painted the canvas in Paris, in a studio he rented because it was big enough to hold it. It hangs today in the Louvre."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "491 × 716 cm (16 ft 1 in × 23 ft 6 in): about as tall as a giraffe, which stands 14 to 18 ft (4.3 to 5.5 m) high.",
+      "setting": "Géricault showed the painting at the Paris Salon of 1819. It hangs today in the Louvre in Paris."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Géricault used murky browns and greens with strong contrasts of light and dark, and drew the living and the dead to get every body right."
+    },
+    "detailCaption": "Detail: a man lying back at the front edge of the raft.",
+    "detail2Caption": "Detail: the father holding his son.",
+    "synthesis": {
+      "subhead": "A scandal at sea",
+      "title": "The Raft of the Medusa",
+      "text": [
+        "On July 2, 1816, the French navy ship Medusa, carrying officials to the colony of Senegal, ran aground off the coast of West Africa. Its captain had been given his command through royal favor. The most important passengers took the lifeboats, and 150 others were crowded onto a raft that was then cut loose. Only 15 were still alive when the ship Argus found them.",
+        "Géricault read the survivors’ accounts and interviewed them, got a small model of the raft from the ship’s carpenter, and made more than 100 studies. He chose the moment when the men first saw the Argus, a tiny speck on the horizon. The man waving the cloth at the top was modeled by Joseph, a well-known model of Haitian descent.",
+        "Huge canvases like this one were meant for heroes from history, the Bible and myth. Géricault used that grand size for ordinary people caught in a recent disaster that had become a political scandal, and the painting shocked visitors to the Salon. He had just spent a year in Italy, where he became fascinated with Michelangelo, and he gave even the dying men strong, muscular bodies."
+      ]
+    }
+  },
+  "imageNote": "Géricault’s The Raft of the Medusa, with the survivors signaling a distant ship.",
+  "sourceNums": [
+    382,
+    383,
+    402,
+    403
+  ]
+};
+window.DECKS[4].cards[17]=NR18;
+var NR19={
+  "id": "NR-19",
+  "kind": "Oil painting",
+  "title": "A Flag Over the Barricade",
+  "work": "Liberty Leading the People (July 28, 1830)",
+  "object": "Liberty Leading the People",
+  "date": "1830 C.E.",
+  "location": "Musée du Louvre, Paris, France",
+  "artist": "Eugène Delacroix",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR19-Main.jpg",
+  "alt": "A large painting of a street battle. At the center a woman representing Liberty, her yellow dress fallen from her shoulders like an ancient statue, strides over a heap of rubble and bodies, holding up the red, white and blue French flag and a musket. Beside her a man in a top hat carries a gun, a worker raises a sword and a boy waves two pistols. Smoke fills the sky, and the towers of a cathedral appear at the right.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg",
+    "author": "Unknown photographer",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR19-Detail1.jpg",
+    "alt": "A close view of two men side by side: on the left a worker in a white shirt with a strap across his chest, raising a curved sword, and on the right a man in a black top hat and coat holding a hunting gun.",
+    "caption": "Detail: a worker with a sword and a man in a top hat.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg",
+      "author": "Unknown photographer",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR19-Detail2.jpg",
+    "alt": "A close view of a fallen soldier lying in the rubble in the lower right of the painting, his uniform with gold shoulder decorations, beneath the feet of the fighters.",
+    "caption": "Detail: a fallen soldier in the rubble.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Louvre-Lens_-_Galerie_du_Temps_(2013)_-_203_-_RF_129_(H)_(J%C3%84NNICK_J%C3%A9r%C3%A9my).JPG",
+      "author": "Jérémy-Günther-Heinz Jähnick",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "Eugène Delacroix painted this scene in the autumn of 1830, only months after the street fighting in Paris that it shows.",
+  "context": [
+    {
+      "term": "Phrygian cap",
+      "pron": "FRIJ-ee-un",
+      "def": "A soft, cone-shaped cap that, since ancient times, has stood for freedom."
+    },
+    {
+      "term": "Barricade",
+      "pron": "",
+      "def": "A barrier quickly piled up across a street to block an enemy’s way."
+    },
+    {
+      "term": "Colore",
+      "pron": "koh-LOH-ray",
+      "def": "An approach to painting that emphasizes the use of color and light."
+    }
+  ],
+  "clues": [
+    {
+      "id": "flag",
+      "label": "The flag",
+      "def": "The red, white and blue flag of France, raised high at the top of the painting."
+    },
+    {
+      "id": "liberty",
+      "label": "Liberty",
+      "def": "The woman striding over the barricade in a soft red cap, carrying the flag and a musket."
+    },
+    {
+      "id": "fighters",
+      "label": "The fighters",
+      "def": "The people charging with her: a man in a top hat, a worker with a sword and a boy waving two pistols."
+    }
+  ],
+  "zones": {
+    "flag": [
+      {
+        "x0": 32,
+        "y0": 0,
+        "x1": 62,
+        "y1": 20
+      }
+    ],
+    "liberty": [
+      {
+        "x0": 46,
+        "y0": 20.5,
+        "x1": 70,
+        "y1": 68
+      }
+    ],
+    "fighters": [
+      {
+        "x0": 18,
+        "y0": 23,
+        "x1": 34,
+        "y1": 62
+      },
+      {
+        "x0": 1,
+        "y0": 22,
+        "x1": 17,
+        "y1": 60
+      },
+      {
+        "x0": 70.5,
+        "y0": 29,
+        "x1": 85,
+        "y1": 62
+      }
+    ]
+  },
+  "closing": "Review Artemisia Gentileschi’s Self-Portrait as the Allegory of Painting. Does Delacroix’s Liberty look to you more like an idea come to life or like a real woman fighting in the street?",
+  "closingRefs": [
+    {
+      "link": "Artemisia Gentileschi’s Self-Portrait as the Allegory of Painting",
+      "id": "BA-18"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Where Delacroix painted it, 1830",
+        "lat": 48.8566,
+        "lon": 2.3522
+      }
+    ],
+    "map": "public/maps/NR-19.svg",
+    "text": "Delacroix painted the canvas in Paris in 1830, the city where the fighting took place. It hangs today in the Louvre."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "260 × 325 cm (8 ft 6 in × 10 ft 8 in): a little wider than a ping-pong table is long, which is 9 ft (2.74 m).",
+      "setting": "The painting hangs in the Louvre in Paris. In 2023 and 2024 the museum cleaned away eight layers of yellowed varnish, bringing back Delacroix’s bright colors."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Delacroix built the scene with color and free, open brushwork, and repeated the flag’s red, white and blue in the clothes of the man looking up at Liberty."
+    },
+    "detailCaption": "Detail: a worker with a sword and a man in a top hat.",
+    "detail2Caption": "Detail: a fallen soldier in the rubble.",
+    "synthesis": {
+      "subhead": "Three days of revolution",
+      "title": "Liberty Leading the People",
+      "text": [
+        "In July 1830 the people of Paris rose up against King Charles X. After three days of street fighting, remembered as the Three Glorious Days, the king gave up his throne and was replaced by Louis-Philippe, the so-called Citizen King.",
+        "The woman at the center is not a real person but an allegory of Liberty. Even so, Delacroix gave her the sturdy look of a working woman of Paris. She wears a Phrygian cap, the kind given to freed slaves in ancient Rome, and looks back to make sure her followers are coming. Around her are a factory worker with a sword, a well-dressed man in a top hat with a hunting gun and a boy waving two pistols, showing that the revolution belonged to everyone.",
+        "Delacroix was a leader of the painters who valued color and loose brushwork over careful outline drawing. In October 1830 he wrote to his brother that although he might not have fought for his country, at least he would paint for her. The painting was shown at the Salon of 1831, where critics argued over whether it was heroic or distasteful, and the French government bought it."
+      ]
+    }
+  },
+  "imageNote": "Delacroix’s Liberty Leading the People, with Liberty raising the French flag over a barricade.",
+  "sourceNums": [
+    384,
+    385,
+    404,
+    405
+  ]
+};
+window.DECKS[4].cards[18]=NR19;
+var NR20={
+  "id": "NR-20",
+  "kind": "Oil painting",
+  "title": "A Man Above the Clouds",
+  "work": "Wanderer above the Sea of Fog",
+  "object": "Wanderer above the Sea of Fog",
+  "date": "circa 1817 C.E.",
+  "location": "Hamburger Kunsthalle, Hamburg, Germany",
+  "artist": "Caspar David Friedrich",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR20-Main.jpg",
+  "alt": "A painting of a man in a dark green coat seen from behind, standing on a dark, jagged rock high above a sea of white fog. He leans on a walking stick and looks out over misty valleys where rocky peaks poke through. Far off, pale blue mountains and a tall, flat-topped rock rise under a cloudy sky.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Ueber-die-sammlung-19-jahrhundert-caspar-david-friedrich-wanderer-ueber-dem-nebelmeer.jpg",
+    "author": "Hamburger Kunsthalle",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR20-Detail1.jpg",
+    "alt": "A very close view of the back of the man’s head: wind-blown reddish-blond hair and the top of his coat collar, with fine cracks running across the old paint.",
+    "caption": "Detail: the back of the wanderer’s head, up close.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:CDF_Der_Wanderer_ueber_dem_Nebelmeer_Hinterkopf_zoom_Kunsthalle_Hamburg_2015.jpg",
+      "author": "Bildforyou7",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR20-Detail2.jpg",
+    "alt": "A close view of the right side of the painting: a tall, flat-topped rock standing alone above a dark ridge, and below it a rocky hill with small trees rising out of thick white fog.",
+    "caption": "Detail: the distant rock and the peaks in the fog.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Ueber-die-sammlung-19-jahrhundert-caspar-david-friedrich-wanderer-ueber-dem-nebelmeer.jpg",
+      "author": "Hamburger Kunsthalle",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "intro": "Caspar David Friedrich painted this lone hiker around 1817. It has become one of the best-known images of German Romanticism.",
+  "context": [
+    {
+      "term": "Rückenfigur",
+      "pron": "ROOK-en-fih-goor",
+      "def": "A figure shown from behind, so that the viewer looks out at the scene along with them."
+    },
+    {
+      "term": "Sublime",
+      "pron": "",
+      "def": "A feeling of awe, and even fear, caused by something vast or powerful, such as towering mountains or a stormy sea."
+    },
+    {
+      "term": "Vantage point",
+      "pron": "",
+      "def": "The position, real or imagined, where an artist places the viewer in relation to a scene. Whether high or low, near or far, it controls how much we see and how we relate to what is shown."
+    }
+  ],
+  "clues": [
+    {
+      "id": "wanderer",
+      "label": "The wanderer",
+      "def": "The man in a dark green coat, seen from behind, resting on a walking stick."
+    },
+    {
+      "id": "crag",
+      "label": "The rocky crag",
+      "def": "The dark, jagged rocks he stands on at the bottom of the painting."
+    },
+    {
+      "id": "fog",
+      "label": "The sea of fog",
+      "def": "The mist that fills the valleys below, with rocky peaks poking through."
+    }
+  ],
+  "zones": {
+    "wanderer": [
+      {
+        "x0": 40,
+        "y0": 33,
+        "x1": 60,
+        "y1": 71
+      }
+    ],
+    "crag": [
+      {
+        "x0": 15,
+        "y0": 72,
+        "x1": 90,
+        "y1": 100
+      }
+    ],
+    "fog": [
+      {
+        "x0": 0,
+        "y0": 40,
+        "x1": 38,
+        "y1": 70
+      },
+      {
+        "x0": 62,
+        "y0": 30,
+        "x1": 100,
+        "y1": 70
+      }
+    ]
+  },
+  "closing": "Review Bruegel’s Hunters in the Snow. What do you think the artist’s intent was by placing the viewer behind the wanderer?",
+  "closingRefs": [
+    {
+      "link": "Bruegel’s Hunters in the Snow",
+      "id": "RE-09"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Dresden",
+        "sub": "Where Friedrich lived and painted",
+        "lat": 51.0504,
+        "lon": 13.7373
+      }
+    ],
+    "map": "public/maps/NR-20.svg",
+    "text": "Friedrich painted the canvas in Dresden, near the sandstone mountains he sketched. It hangs today in the Hamburger Kunsthalle in Hamburg."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "94.8 × 74.8 cm (37⅓ × 29½ in): a little shorter than an acoustic guitar, which is about 40 in (100 cm) long.",
+      "setting": "The painting belongs to the Hamburger Kunsthalle in Hamburg, Germany, which acquired it in 1970."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Friedrich set the dark figure and rocks against a pale, misty background, so the man stands out sharply while the far mountains fade away."
+    },
+    "detailCaption": "Detail: the back of the wanderer’s head, up close.",
+    "detail2Caption": "Detail: the distant rock and the peaks in the fog.",
+    "synthesis": {
+      "subhead": "Alone with nature",
+      "title": "Wanderer above the Sea of Fog",
+      "text": [
+        "Caspar David Friedrich, a German painter, walked and sketched in the sandstone mountains along the Elbe River in Saxony. This painting is not one real view. Friedrich put it together in his studio from sketches of different places: the rocks under the wanderer’s feet come from a hill called the Kaiserkrone, the flat-topped rock far off on the right is the Zirkelstein, and the peak on the left may be the Rosenberg.",
+        "We see the man only from behind, a kind of figure called a Rückenfigur that Friedrich used again and again. Because we cannot see his face, we stand with him and look out over the fog through his eyes.",
+        "Romantic artists and writers called the awe people feel before vast, wild nature the sublime. Next to the endless sea of fog and the faraway peaks, the wanderer looks small and alone. The painting is now seen as one of the most important works of German Romanticism."
+      ]
+    }
+  },
+  "imageNote": "Friedrich’s Wanderer above the Sea of Fog, a lone figure seen from behind on a rocky peak.",
+  "sourceNums": [
+    386,
+    387,
+    388,
+    389
+  ]
+};
+window.DECKS[4].cards[19]=NR20;
+var NR21={
+  "id": "NR-21",
+  "kind": "Oil painting",
+  "title": "Storm over a Slave Ship",
+  "work": "Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On)",
+  "object": "Slave Ship",
+  "date": "1840 C.E.",
+  "location": "Museum of Fine Arts, Boston, Massachusetts, USA",
+  "artist": "Joseph Mallord William Turner",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR21-Main.jpg",
+  "alt": "A painting of a stormy sea under a blazing sky. A glowing yellow sun sits low over the water in the center, with red, orange, and pale clouds swirling around it. On the left, a dark sailing ship with bare, leaning masts plunges through white waves. In the foreground, iron chains, raised hands, and a chained leg sink into the brownish-gold water among fish, gulls, and strange sea creatures.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Slave-ship.jpg",
+    "author": "Museum of Fine Arts, Boston",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR21-Detail1.jpg",
+    "alt": "A close view of the ship: two tall, bare masts lean in the wind as white waves crash against the hull, set against a sky of red, orange, and gold.",
+    "caption": "Detail: the ship heading into the storm.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Slave-ship.jpg",
+      "author": "Museum of Fine Arts, Boston",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR21-Detail2.jpg",
+    "alt": "A close view of the lower right corner: a dark leg with an iron shackle sinks into the water, surrounded by open-mouthed fish, sea creatures, and white gulls.",
+    "caption": "Detail: a chained leg among the fish and sea creatures.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Slave-ship.jpg",
+      "author": "Museum of Fine Arts, Boston",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "intro": "Joseph Mallord William Turner painted this stormy sea in 1840. Behind its blazing colors lies the story of a real crime from the days of the slave trade.",
+  "context": [
+    {
+      "term": "Impasto",
+      "pron": "im-PAH-stoh",
+      "def": "Paint applied thickly enough to create a textured surface."
+    },
+    {
+      "term": "Abolition",
+      "pron": "",
+      "def": "The movement to end slavery and the trade in enslaved people."
+    },
+    {
+      "term": "Abstraction",
+      "pron": "",
+      "def": "An approach to art that moves away from showing things as they look in real life, letting color, shape, and brushwork carry the meaning."
+    }
+  ],
+  "clues": [
+    {
+      "id": "ship",
+      "label": "The slave ship",
+      "def": "The dark sailing ship on the left, its bare masts leaning as it heads into the storm."
+    },
+    {
+      "id": "sun",
+      "label": "The blazing sun",
+      "def": "The glowing yellow sun low over the water in the center, with fiery clouds swirling around it."
+    },
+    {
+      "id": "chains",
+      "label": "The shackled limbs",
+      "def": "Chains, raised hands, and a chained leg sinking into the waves in the foreground, with fish and sea creatures crowding around them."
+    }
+  ],
+  "zones": {
+    "ship": [
+      {
+        "x0": 19,
+        "y0": 37,
+        "x1": 45,
+        "y1": 62
+      }
+    ],
+    "sun": [
+      {
+        "x0": 47,
+        "y0": 38,
+        "x1": 63,
+        "y1": 66
+      }
+    ],
+    "chains": [
+      {
+        "x0": 66,
+        "y0": 76,
+        "x1": 92,
+        "y1": 100
+      },
+      {
+        "x0": 34,
+        "y0": 77,
+        "x1": 50,
+        "y1": 96
+      }
+    ]
+  },
+  "closing": "Review Géricault’s The Raft of the Medusa. Does the storm in Turner’s painting feel hot or cold to you?",
+  "closingRefs": [
+    {
+      "link": "Géricault’s The Raft of the Medusa",
+      "id": "NR-18"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "London",
+        "sub": "Where Turner showed it, 1840",
+        "lat": 51.5074,
+        "lon": -0.1278
+      }
+    ],
+    "map": "public/maps/NR-21.svg",
+    "text": "Turner showed the painting at the Royal Academy in London in 1840. It hangs today in the Museum of Fine Arts, Boston."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "90.8 × 122.6 cm (35¾ × 48¼ in): about as wide as a 55-inch television, but taller.",
+      "setting": "The painting belongs to the Museum of Fine Arts, Boston, which bought it in 1899."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Turner swept hot reds, oranges, and yellows across the canvas until sea and sky seem to melt into each other."
+    },
+    "detailCaption": "Detail: the ship heading into the storm.",
+    "detail2Caption": "Detail: a chained leg among the fish and sea creatures.",
+    "synthesis": {
+      "subhead": "A crime at sea",
+      "title": "Slave Ship",
+      "text": [
+        "Joseph Mallord William Turner, an English painter famous for his seas and storms, based this painting on a real crime. In 1781 the crew of the British slave ship Zong, sailing from West Africa to Jamaica, threw around 130 enslaved Africans into the sea. The owners then claimed insurance money for the people who had been drowned, as if they were lost cargo. No one was ever tried for the murders.",
+        "Turner showed the painting at the Royal Academy in London in 1840. In the exhibition catalogue he printed lines from his own poem, which tell the crew to “throw overboard / The dead and dying – ne’er heed their chains.” That June, a great convention met in London to call for an end to slavery everywhere. Britain had already outlawed its own slave trade in 1807 and freed enslaved people across its empire in 1833.",
+        "Most of the canvas is a blaze of sun, cloud, and churning water, with the ship pushed off to the left as the typhoon closes in. Only by looking closely at the lower right do we find a leg still in chains, sinking among fish and strange sea creatures. Turner lets hot color and light, more than clear outlines, carry the scene, a step toward abstraction.",
+        "Critics in 1840 mocked the painting’s fierce colors, and it did not sell. The young critic John Ruskin received it from his father as a New Year’s present in 1844 and called it Turner’s noblest work. He later found its grim subject hard to live with and sold it to an American buyer in 1872."
+      ]
+    }
+  },
+  "imageNote": "Turner’s Slave Ship, a ship heading into a storm under a blazing sun, with chained figures sinking in the waves.",
+  "sourceNums": [
+    390,
+    391,
+    392,
+    393,
+    394
+  ]
+};
+window.DECKS[4].cards[20]=NR21;
+var NR22={
+  "id": "NR-22",
+  "kind": "Oil painting",
+  "title": "Noon by the Millpond",
+  "work": "The Hay Wain",
+  "object": "The Hay Wain",
+  "date": "1821 C.E.",
+  "location": "The National Gallery, London, England",
+  "artist": "John Constable",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR22-Main.jpg",
+  "alt": "A painting of a sunny summer landscape under a sky full of white and gray clouds. On the left, a red-roofed cottage stands among tall, dark trees beside a millpond. In the shallow water, a team of horses pulls an empty wooden hay wagon toward a bright green meadow on the right. A small black-and-white dog stands on the near bank, watching.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:John_Constable_The_Hay_Wain.jpg",
+    "author": "John Constable",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR22-Detail1.jpg",
+    "alt": "A close view of the cottage: whitewashed walls, red tiled roofs and brick chimneys, with dark trees crowding behind it and the millstream running past below.",
+    "caption": "Detail: Willy Lott’s house beside the millstream.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:John_constable,_il_carro_di_fieno,_1821,_02.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR22-Detail2.jpg",
+    "alt": "A close view of the hay wain in the river: horses with red harness splash through the water, pulling an empty wooden wagon with large spoked wheels and two men aboard, while flecks of white paint make the water glint.",
+    "caption": "Detail: the hay wain crossing the shallow water.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:John_constable,_il_carro_di_fieno,_1821,_04.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "intro": "John Constable painted this quiet river scene in 1821. It shows the Suffolk countryside where he grew up, and it has become one of the most popular paintings in England.",
+  "context": [
+    {
+      "term": "Naturalism",
+      "pron": "",
+      "def": "The representation of subjects with close attention to their appearance in the natural world."
+    },
+    {
+      "term": "Plein air",
+      "pron": "plen AIR",
+      "def": "Painting outdoors, directly in front of the subject, rather than in a studio. The words are French for “open air.”"
+    },
+    {
+      "term": "Constable’s snow",
+      "pron": "",
+      "def": "The tiny flecks of white paint Constable dabbed onto his landscapes to show sunlight sparkling on leaves and water."
+    }
+  ],
+  "clues": [
+    {
+      "id": "wain",
+      "label": "The hay wain",
+      "def": "The empty wooden wagon in the middle of the river, pulled by horses through the shallow water."
+    },
+    {
+      "id": "house",
+      "label": "Willy Lott’s house",
+      "def": "The red-roofed cottage on the left, half hidden by trees, where a tenant farmer named Willy Lott lived."
+    },
+    {
+      "id": "sky",
+      "label": "The cloudy sky",
+      "def": "The big sky of puffy white and gray clouds drifting over the trees and the sunlit meadow."
+    }
+  ],
+  "zones": {
+    "wain": [
+      {
+        "x0": 48,
+        "y0": 70,
+        "x1": 76,
+        "y1": 90
+      }
+    ],
+    "house": [
+      {
+        "x0": 0,
+        "y0": 28,
+        "x1": 21,
+        "y1": 70
+      }
+    ],
+    "sky": [
+      {
+        "x0": 50,
+        "y0": 0,
+        "x1": 100,
+        "y1": 48
+      },
+      {
+        "x0": 0,
+        "y0": 0,
+        "x1": 50,
+        "y1": 17
+      }
+    ]
+  },
+  "closing": "Review Ruisdael’s The Windmill at Wijk bij Duurstede. Does Constable’s sky feel as important to you as the hay wain the painting is named after?",
+  "closingRefs": [
+    {
+      "link": "Ruisdael’s The Windmill at Wijk bij Duurstede",
+      "id": "BA-05"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "London",
+        "sub": "His studio, 1820–1821",
+        "lat": 51.5074,
+        "lon": -0.1278,
+        "side": "left"
+      },
+      {
+        "label": "Flatford",
+        "sub": "The scene he painted",
+        "lat": 51.9561,
+        "lon": 1.0201,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/NR-22.svg",
+    "text": "Constable painted the picture in his London studio, working from sketches of Flatford in Suffolk, about a mile from where he was born. It hangs today in the National Gallery, London."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "130.2 × 185.4 cm (51¼ × 73 in): about as wide as a twin bed is long.",
+      "setting": "The painting belongs to the National Gallery in London, which received it as a gift from the collector Henry Vaughan in 1886."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Constable mixed many shades of green for the trees and meadows, then dabbed on flecks of white and yellow to make the sunlight sparkle."
+    },
+    "detailCaption": "Detail: Willy Lott’s house beside the millstream.",
+    "detail2Caption": "Detail: the hay wain crossing the shallow water.",
+    "synthesis": {
+      "subhead": "The countryside of his boyhood",
+      "title": "The Hay Wain",
+      "text": [
+        "John Constable painted the countryside where he grew up, along the River Stour in Suffolk, in eastern England. This is the millpond at Flatford, beside a watermill the Constable family ran for nearly a hundred years, about a mile from the village where he was born. The red-roofed house on the left belonged to a tenant farmer, Willy Lott. The empty hay wain is splashing across the shallow water toward the meadow beyond, where haymakers are at work.",
+        "Although it looks as if it were painted on the spot, Constable made the picture in his London studio over about five months. He worked from open-air sketches made over several years, and he even painted a full-size practice version first. He also learned from older painters, especially the Dutch artist Jacob van Ruisdael, whose landscapes he copied many times. He showed it at the Royal Academy in 1821 under the title Landscape: Noon. Reviewers praised it, but it did not sell.",
+        "In 1824 an art dealer took the painting to the Salon in Paris, where it caused a stir, and the French king, Charles X, awarded Constable a gold medal. Eugène Delacroix recalled that Théodore Géricault, the painter of The Raft of the Medusa, had come home from England deeply impressed by it.",
+        "Constable lived through the Industrial Revolution, when factories and fast-growing towns were changing Britain, yet none of that appears here. Instead he shows the calm countryside of his childhood under sun and shifting clouds. To make leaves and water sparkle, he dabbed on tiny flecks of white paint, which critics nicknamed “Constable’s snow.”"
+      ]
+    }
+  },
+  "imageNote": "Constable’s The Hay Wain, a hay wagon crossing a millpond beside a cottage under a cloudy summer sky.",
+  "sourceNums": [
+    395,
+    396,
+    397,
+    398,
+    399,
+    400,
+    401
+  ]
+};
+window.DECKS[4].cards[21]=NR22;

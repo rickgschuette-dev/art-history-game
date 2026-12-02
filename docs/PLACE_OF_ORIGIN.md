@@ -130,3 +130,16 @@ Where each work was made or first set up (shown on the map in More Notes), with 
 | BA-30 | Rome (where Poussin worked) | high |  |
 | NR-01 | Paris (Montagne Sainte-Geneviève) | high |  |
 | NR-06 | Copenhagen (Thorvaldsens Museum, where the plaster model is held) | high |  |
+| NR-10 | Paris (Houdon’s studio) | high |  |
+| NR-11 | Rome (Modeled at the Villa Medici, 1857–1861); Paris (Carved in marble, 1865–1867) | high |  |
+| NR-12 | Rome (Where David painted it, 1784) | high |  |
+| NR-13 | Naples (Where Kauffman painted it, 1785) | high |  |
+| NR-14 | Paris (Where David painted it, 1793) | high |  |
+| NR-15 | Charlottesville (Monticello, on its mountaintop) | high |  |
+| NR-16 | London (Threadneedle Street, City of London) | high |  |
+| NR-17 | Madrid (Where Goya painted it, 1814) | high |  |
+| NR-18 | Paris (Where Géricault painted it, 1818–1819) | high |  |
+| NR-19 | Paris (Where Delacroix painted it, 1830) | high |  |
+| NR-20 | Dresden (Where Friedrich lived and painted) | medium | Dresden is where Friedrich lived and painted; the scene is put together from sketches made in the Elbe Sandstone Mountains. |
+| NR-21 | London (Where Turner showed it, 1840) | medium | The map marks London, where Turner showed the painting at the Royal Academy in 1840; he lived and worked in London. |
+| NR-22 | London (His studio, 1820–1821); Flatford (The scene he painted) | high | Two places: London, where Constable painted it in his studio, and Flatford, Suffolk, the scene he painted. |
