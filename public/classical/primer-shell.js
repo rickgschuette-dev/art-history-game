@@ -22,7 +22,7 @@
     '</a>' +
     '<nav class="primer-tools" aria-label="Classical Primer links">' +
       '<span>Classical Primer</span><a href="../../index.html#/novice">Novice</a>' +
-      '<a class="primer-exit" href="../../index.html#/goodbye">Exit</a><a href="../../index.html#/sources">Sources</a><a href="../../index.html#/help">Help</a>' +
+      '<a class="primer-exit" href="../../index.html#/goodbye">Save and Exit</a><a href="../../index.html#/sources">Sources</a><a href="../../index.html#/help">Help</a>' +
     '</nav>';
   document.body.insertBefore(shell, main);
 
