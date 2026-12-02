@@ -1,0 +1,2 @@
+.course-exit{position:absolute;top:1rem;right:1rem;border:2px solid #4e1d2d;border-radius:6px;padding:.3rem .9rem;background:#4e1d2d;color:#fff;font:bold 1rem Georgia,serif;text-decoration:none;line-height:1.4}
+.course-exit:hover,.course-exit:focus-visible{background:#fff;color:#4e1d2d}

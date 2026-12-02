@@ -22,7 +22,7 @@
     '</a>' +
     '<nav class="primer-tools" aria-label="Classical Primer links">' +
       '<span>Classical Primer</span><a href="../../index.html#/novice">Novice</a>' +
-      '<a href="../../index.html#/sources">Sources</a><a href="../../index.html#/help">Help</a>' +
+      '<a class="primer-exit" href="../../index.html#/goodbye">Exit</a><a href="../../index.html#/sources">Sources</a><a href="../../index.html#/help">Help</a>' +
     '</nav>';
   document.body.insertBefore(shell, main);
 
@@ -36,7 +36,7 @@
     '.primer-brand{position:absolute;left:5%;top:50%;transform:translateY(-50%);display:block}' +
     '.primer-brand img{display:block;height:clamp(67px,10.08vw,125px);width:auto}' +
     '.primer-tools{position:absolute;right:14px;top:12px;display:flex;align-items:center;gap:1rem;background:rgba(10,24,38,.62);padding:.3rem .85rem;border-radius:999px;font-size:.9rem}' +
-    '.primer-tools span{color:#e3d4b9;font-weight:bold}.primer-tools a{color:#fff;text-decoration:none}.primer-tools a:hover{text-decoration:underline}' +
+    '.primer-tools span{color:#e3d4b9;font-weight:bold}.primer-tools a{color:#fff;text-decoration:none}.primer-tools a:hover{text-decoration:underline}.primer-tools a.primer-exit{border:2px solid #e3d4b9;border-radius:6px;padding:.3rem .9rem;color:#e3d4b9;font-weight:bold}.primer-tools a.primer-exit:hover,.primer-tools a.primer-exit:focus-visible{background:#e3d4b9;color:#1b2f5e}' +
     '.primer-banner-lens{position:absolute;left:56.8%;top:35.3%;width:4.95%;height:33.2%;z-index:1}' +
     '.primer-banner-glass{position:absolute;inset:13% 15% 12% 14%;border-radius:50%;background-image:var(--primer-card-art);background-size:260% auto;background-position:27% 47%;box-shadow:inset 0 0 5px #0008}' +
     '.primer-banner-lens img{position:absolute;inset:0;width:100%;height:100%}' +
