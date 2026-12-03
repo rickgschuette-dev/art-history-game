@@ -1,7 +1,7 @@
 window.DECKS[4].vocab=window.DECKS[4].vocab||[];
 window.DECKS[4].vocab.push({
   "id": "VOC-NR-2",
-  "after": 14,
+  "after": 11,
   "word": "Exemplum virtutis",
   "pron": "ig-ZEM-plum vir-TOO-tis",
   "think": "What virtue does this painting hold up as an example, and what in the picture tells you so?",

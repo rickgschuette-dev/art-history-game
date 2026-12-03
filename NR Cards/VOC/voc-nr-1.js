@@ -1,7 +1,7 @@
 window.DECKS[4].vocab=window.DECKS[4].vocab||[];
 window.DECKS[4].vocab.push({
   "id": "VOC-NR-1",
-  "after": 10,
+  "after": 5,
   "word": "Idealization",
   "think": "What would you say about this sculpture and idealism?",
   "def": "Showing a person or thing as more perfect than in real life, following an ideal of beauty, balance or virtue.",

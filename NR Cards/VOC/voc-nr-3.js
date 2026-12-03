@@ -1,7 +1,7 @@
 window.DECKS[4].vocab=window.DECKS[4].vocab||[];
 window.DECKS[4].vocab.push({
   "id": "VOC-NR-3",
-  "after": 18,
+  "after": 16,
   "word": "Pathos",
   "pron": "PAY-thos",
   "think": "How does Goya make the viewer feel for the people in this painting, and why might he have wanted that reaction?",

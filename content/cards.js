@@ -8348,7 +8348,7 @@ window.DECKS[4].cards[30]=NR31;
 d.vocab=[
  {
   "id": "VOC-NR-1",
-  "after": 10,
+  "after": 5,
   "word": "Idealization",
   "think": "What would you say about this sculpture and idealism?",
   "def": "Showing a person or thing as more perfect than in real life, following an ideal of beauty, balance or virtue.",
@@ -8368,7 +8368,7 @@ d.vocab=[
  },
  {
   "id": "VOC-NR-2",
-  "after": 14,
+  "after": 11,
   "word": "Exemplum virtutis",
   "pron": "ig-ZEM-plum vir-TOO-tis",
   "think": "What virtue does this painting hold up as an example, and what in the picture tells you so?",
@@ -8384,7 +8384,7 @@ d.vocab=[
  },
  {
   "id": "VOC-NR-3",
-  "after": 18,
+  "after": 16,
   "word": "Pathos",
   "pron": "PAY-thos",
   "think": "How does Goya make the viewer feel for the people in this painting, and why might he have wanted that reaction?",
@@ -8400,7 +8400,7 @@ d.vocab=[
  },
  {
   "id": "VOC-NR-4",
-  "after": 23,
+  "after": 21,
   "word": "The Salon",
   "pron": "sa-LOHN",
   "think": "Why might Géricault have chosen this size and this subject for a public exhibition like the Salon?",
@@ -8416,7 +8416,7 @@ d.vocab=[
  },
  {
   "id": "VOC-NR-5",
-  "after": 28,
+  "after": 26,
   "word": "Plein air",
   "pron": "plen AIR",
   "think": "Constable finished this painting in his London studio, working from sketches he made outdoors. What in the picture still gives the feeling that it was painted in the open air?",

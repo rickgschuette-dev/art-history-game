@@ -1,7 +1,7 @@
 window.DECKS[4].vocab=window.DECKS[4].vocab||[];
 window.DECKS[4].vocab.push({
   "id": "VOC-NR-4",
-  "after": 23,
+  "after": 21,
   "word": "The Salon",
   "pron": "sa-LOHN",
   "think": "Why might Géricault have chosen this size and this subject for a public exhibition like the Salon?",
