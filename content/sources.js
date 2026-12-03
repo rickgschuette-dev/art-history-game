@@ -440,5 +440,11 @@ window.SOURCES=[
 {"n":426,"type":"Museum collection","cite":"Edward Burne-Jones, “Panelling for the Green Dining Room,” 1866–1867. Victoria and Albert Museum, London.","url":"https://collections.vam.ac.uk/item/O89008/panelling-for-the-green-dining-painting-design-burne-jones-edward"},
 {"n":427,"type":"Secondary source","cite":"Easby, Rebecca Jeffrey. “William Morris, The Green Dining Room.” Smarthistory, October 15, 2023.","url":"https://smarthistory.org/william-morris-the-green-dining-room/"},
 {"n":428,"type":"Scholarship","cite":"Wildman, Stephen. “The Green Dining Room, South Kensington (now Victoria and Albert) Museum, London.” Burne-Jones Catalogue Raisonné, 2019.","url":"https://www.eb-j.org/browse-artwork-detail/MTMzMg=="},
-{"n":429,"type":"Museum glossary","cite":"“Arts and Crafts.” Art Terms. Tate, London.","url":"https://www.tate.org.uk/art/art-terms/a/arts-and-crafts"}
+{"n":429,"type":"Museum glossary","cite":"“Arts and Crafts.” Art Terms. Tate, London.","url":"https://www.tate.org.uk/art/art-terms/a/arts-and-crafts"},
+{"n":430,"type":"Museum collection","cite":"Thomas Cole, “View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow,” 1836 (08.228). The Metropolitan Museum of Art, New York.","url":"https://www.metmuseum.org/art/collection/search/10497"},
+{"n":431,"type":"Museum essay","cite":"Avery, Kevin J. “The Hudson River School.” Heilbrunn Timeline of Art History. The Metropolitan Museum of Art, New York, October 2004.","url":"https://www.metmuseum.org/toah/hd/hurs/hd_hurs.htm"},
+{"n":432,"type":"Contemporary document","cite":"Cole, Thomas. “Essay on American Scenery.” American Monthly Magazine 1 (January 1836): 1–12. Thomas Cole National Historic Site, Primary Sources.","url":"https://thomascole.org/primary-sources"},
+{"n":433,"type":"Teaching resource","cite":"National Endowment for the Humanities. “Thomas Cole, View from Mount Holyoke (The Oxbow), 1836.” Picturing America: Teachers Resource Book, 2008.","url":"https://webarchive.library.unt.edu/eot2008/20090109145856/http:/picturingamerica.neh.gov/downloads/pdfs/Resource_Guide_Chapters/PictAmer_Resource_Book_Chapter_5A.pdf"},
+{"n":434,"type":"Secondary source","cite":"Zygmont, Bryan. “Thomas Cole, The Oxbow.” Smarthistory, August 9, 2015.","url":"https://smarthistory.org/cole-the-oxbow/"},
+{"n":435,"type":"Museum glossary","cite":"“Picturesque.” Art Terms. Tate, London.","url":"https://www.tate.org.uk/art/art-terms/p/picturesque"}
 ];

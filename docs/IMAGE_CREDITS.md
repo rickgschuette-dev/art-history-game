@@ -1858,3 +1858,9 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 
 - [Main](https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_the_Morris_Room.jpg): Pierre Tribhou, CC0 1.0; resized.
 - [Detail 1](https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_the_Morris_Room_02.jpg): Pierre Tribhou, CC0 1.0; resized.
+
+# NR-25 View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm (The Oxbow)
+
+- [Main](https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Oxbow_(The_Connecticut_River_near_Northampton_1836).jpg): The Metropolitan Museum of Art, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:View_from_Mount_Holyoke,_Northampton,_Massachusetts,_after_a_Thunderstorm%E2%80%94The_Oxbow_MET_DP-12550-011.jpg): The Metropolitan Museum of Art, CC0 1.0; resized; picture frame edge cropped.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:View_from_Mount_Holyoke,_Northampton,_Massachusetts,_after_a_Thunderstorm%E2%80%94The_Oxbow_MET_DP-12550-005.jpg): The Metropolitan Museum of Art, CC0 1.0; resized; picture frame edge cropped.
