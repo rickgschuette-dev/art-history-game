@@ -146,3 +146,4 @@ Where each work was made or first set up (shown on the map in More Notes), with 
 | NR-23 | Ornans (Where he painted it, 1849); Dresden (Lost in the war, 1945) | high | Two places: Ornans, Courbet’s hometown, where he painted it near the road where he saw the workers, and Dresden, where it belonged until it was destroyed in 1945. |
 | NR-24 | London (The room, 1866–67) | high | The room was decorated in place at the South Kensington Museum, now the Victoria and Albert Museum, where it remains. |
 | NR-25 | Mount Holyoke, Massachusetts (The view); New York (First shown, 1836) | high | Cole painted the view from Mount Holyoke above the Connecticut River and first showed the painting at the National Academy of Design in New York in 1836. Now in the Metropolitan Museum of Art, New York. |
+| NR-26 | Paris (Painted 1863; shown 1865) | high | Painted in Manet’s Paris studio in 1863 and first shown at the Paris Salon of 1865. Now in the Musée d’Orsay, Paris. |

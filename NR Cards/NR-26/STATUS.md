@@ -1,6 +1,6 @@
 # NR-26 — Édouard Manet, Olympia (1863), head detail
 
-- Status: MOCK-UP v1 shown to Rick on 2026-12-03, awaiting approval. Not yet wired into content/cards.js or content/sources.js.
+- Status: APPROVED by Rick on 2026-12-03. Wired into the game files on 2026-12-03.
 - Work: Rick chose Olympia over Le Déjeuner sur l'herbe. Main image is the head only; the Story states that the full painting is a reclining nude.
 - Slot: window.DECKS[4].cards[25]. Sources 436–439 (pending in sources-add.json). Next free source number: 440.
 - Main image: cropped to the head and neck ribbon from "Edouard_Manet_-_Olympia_-_Google_Art_Project.jpg" (Musée d'Orsay photograph, public domain), 1150 × 830 px at native resolution. Rick's first link (Gasometer Oberhausen, "Der schöne Schein") was rejected because it photographs a replica; Rick approved the crop from the original on 2026-12-03.

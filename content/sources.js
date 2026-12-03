@@ -446,5 +446,9 @@ window.SOURCES=[
 {"n":432,"type":"Contemporary document","cite":"Cole, Thomas. “Essay on American Scenery.” American Monthly Magazine 1 (January 1836): 1–12. Thomas Cole National Historic Site, Primary Sources.","url":"https://thomascole.org/primary-sources"},
 {"n":433,"type":"Teaching resource","cite":"National Endowment for the Humanities. “Thomas Cole, View from Mount Holyoke (The Oxbow), 1836.” Picturing America: Teachers Resource Book, 2008.","url":"https://webarchive.library.unt.edu/eot2008/20090109145856/http:/picturingamerica.neh.gov/downloads/pdfs/Resource_Guide_Chapters/PictAmer_Resource_Book_Chapter_5A.pdf"},
 {"n":434,"type":"Secondary source","cite":"Zygmont, Bryan. “Thomas Cole, The Oxbow.” Smarthistory, August 9, 2015.","url":"https://smarthistory.org/cole-the-oxbow/"},
-{"n":435,"type":"Museum glossary","cite":"“Picturesque.” Art Terms. Tate, London.","url":"https://www.tate.org.uk/art/art-terms/p/picturesque"}
+{"n":435,"type":"Museum glossary","cite":"“Picturesque.” Art Terms. Tate, London.","url":"https://www.tate.org.uk/art/art-terms/p/picturesque"},
+{"n":436,"type":"Museum collection","cite":"Édouard Manet, “Olympia,” 1863 (RF 644). Musée d’Orsay, Paris.","url":"https://www.musee-orsay.fr/fr/oeuvres/712"},
+{"n":437,"type":"Museum label","cite":"Édouard Manet, “Olympia,” 1863–65 (Musée d’Orsay, RF 644), lent to the exhibition Manet/Degas, 2023–24. The Metropolitan Museum of Art, New York.","url":"https://www.metmuseum.org/art/collection/search/845070"},
+{"n":438,"type":"Scholarship","cite":"Murrell, Denise. Posing Modernity: The Black Model from Manet and Matisse to Today. New Haven: Yale University Press; New York: Wallach Art Gallery, Columbia University, 2018.","url":"https://columbia.edu/cu/wallach/exhibitions/Posing%20Modernity.html"},
+{"n":439,"type":"Secondary source","cite":"“Édouard Manet, Olympia.” Smarthistory.","url":"https://smarthistory.org/?p=20654"}
 ];

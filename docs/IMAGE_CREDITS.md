@@ -1864,3 +1864,8 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - [Main](https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Oxbow_(The_Connecticut_River_near_Northampton_1836).jpg): The Metropolitan Museum of Art, Public domain; resized.
 - [Detail 1](https://commons.wikimedia.org/wiki/File:View_from_Mount_Holyoke,_Northampton,_Massachusetts,_after_a_Thunderstorm%E2%80%94The_Oxbow_MET_DP-12550-011.jpg): The Metropolitan Museum of Art, CC0 1.0; resized; picture frame edge cropped.
 - [Detail 2](https://commons.wikimedia.org/wiki/File:View_from_Mount_Holyoke,_Northampton,_Massachusetts,_after_a_Thunderstorm%E2%80%94The_Oxbow_MET_DP-12550-005.jpg): The Metropolitan Museum of Art, CC0 1.0; resized; picture frame edge cropped.
+
+# NR-26 Olympia (detail of the head)
+
+- [Main](https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project.jpg): Musée d'Orsay (Google Art Project), Public domain; cropped to the head at native resolution. (Rick's first link, a photo of a replica at the Gasometer Oberhausen, was not used.)
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD_(cropped).jpg): Musée d'Orsay (Google Art Project), Public domain; bottom cropped.
