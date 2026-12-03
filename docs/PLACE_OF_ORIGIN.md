@@ -147,3 +147,8 @@ Where each work was made or first set up (shown on the map in More Notes), with 
 | NR-24 | London (The room, 1866–67) | high | The room was decorated in place at the South Kensington Museum, now the Victoria and Albert Museum, where it remains. |
 | NR-25 | Mount Holyoke, Massachusetts (The view); New York (First shown, 1836) | high | Cole painted the view from Mount Holyoke above the Connecticut River and first showed the painting at the National Academy of Design in New York in 1836. Now in the Metropolitan Museum of Art, New York. |
 | NR-26 | Paris (Painted 1863; shown 1865) | high | Painted in Manet’s Paris studio in 1863 and first shown at the Paris Salon of 1865. Now in the Musée d’Orsay, Paris. |
+| NR-27 | London (Painted 1781; shown 1782) | high | Painted in London and first shown at the Royal Academy exhibition of 1782. Now in the Detroit Institute of Arts. |
+| NR-28 | Barbizon (Painted 1857) | high | Painted at Barbizon, where Millet lived from 1849, and first shown at the Paris Salon of 1857. Now in the Musée d’Orsay, Paris. |
+| NR-29 | Paris (Painted 1832; shown 1833) | high | Painted in Paris and shown at the Paris Salon of 1833. Now in the Musée du Louvre, Paris. |
+| NR-30 | Paris (Painted 1852–55; shown 1853) | high | Sketched at the horse market on the Boulevard de l’Hôpital, painted in Bonheur’s Paris studio, shown at the Paris Salon of 1853. Now in the Metropolitan Museum of Art, New York. |
+| NR-31 | Paris (Arc de Triomphe, 1833–36) | high | Carved in place on the Arc de Triomphe, on the side facing the Champs-Élysées, where it remains. |

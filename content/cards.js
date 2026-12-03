@@ -7664,3 +7664,681 @@ var NR26={
   "sourceNums": [436, 437, 438, 439]
 };
 window.DECKS[4].cards[25]=NR26;
+
+// NR-27, wired in 2026-12-03
+var NR27={
+  "id": "NR-27",
+  "kind": "Oil painting",
+  "title": "A Visitor in the Night",
+  "work": "The Nightmare",
+  "object": "The Nightmare",
+  "date": "1781 C.E.",
+  "location": "Detroit Institute of Arts, Detroit, United States",
+  "artist": "Henry Fuseli",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR27-Main.jpg",
+  "alt": "A dark bedroom hung with heavy red curtains. A young woman in a long white gown lies asleep on her back across a bed, her head and one arm hanging down over the edge. A small, dark, hairy creature with a grimacing face squats on top of her, staring out of the painting. Behind it, the pale head of a horse with blank white eyes pushes through a gap in the curtains. On a small table at the left stand a bottle and a mirror.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg",
+    "author": "Detroit Institute of Arts",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR27-Detail1.jpg",
+    "alt": "A close view of a pale gray horse’s head emerging from the darkness between red curtains. Its ears are pricked, its nostrils flared, and its eyes are blank white with no pupils.",
+    "caption": "Detail: the horse’s head, with blank white eyes, between the curtains.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg",
+      "author": "Detroit Institute of Arts",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR27-Detail2.jpg",
+    "alt": "A close view of the sleeping woman’s face, seen upside down as her head hangs over the edge of the bed. Her eyes are closed, her cheeks are flushed, and her curly hair falls down toward the floor beside her bare arm.",
+    "caption": "Detail: the sleeper’s face, upside down over the edge of the bed.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg",
+      "author": "Detroit Institute of Arts",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "intro": "Henry Fuseli was born in Zurich, Switzerland, in 1741 and made his career as a painter in London. He painted The Nightmare in 1781 and showed it the next year at the annual exhibition of the Royal Academy of Arts in London, where it became a sensation.",
+  "context": [
+    {
+      "term": "Incubus",
+      "pron": "IN-kyuh-bus",
+      "def": "In old European folklore, an evil spirit believed to sit on the chest of a sleeping person and bring bad dreams."
+    },
+    {
+      "term": "Tenebrism",
+      "pron": "TEN-uh-briz-um",
+      "def": "A painting approach using deep darkness and strong light to create dramatic contrast."
+    },
+    {
+      "term": "Visionary",
+      "pron": "",
+      "def": "Art that shows dreams, visions or imagined worlds, rather than people and places the artist has actually seen."
+    }
+  ],
+  "clues": [
+    {
+      "id": "horse",
+      "label": "The staring horse",
+      "def": "A pale horse’s head pushes through the curtains, its eyes blank and white."
+    },
+    {
+      "id": "demon",
+      "label": "The crouching demon",
+      "def": "A small, hairy creature squats on top of the sleeper and stares straight out of the painting."
+    },
+    {
+      "id": "sleeper",
+      "label": "The fallen sleeper",
+      "def": "The woman lies thrown back across the bed, her head and one arm hanging over the edge."
+    }
+  ],
+  "zones": {
+    "horse": [
+      { "x0": 16, "y0": 6, "x1": 38, "y1": 37 }
+    ],
+    "demon": [
+      { "x0": 55, "y0": 6, "x1": 79, "y1": 44 }
+    ],
+    "sleeper": [
+      { "x0": 70, "y0": 44, "x1": 99, "y1": 98 },
+      { "x0": 8, "y0": 44, "x1": 70, "y1": 64 }
+    ]
+  },
+  "closing": "Review David’s The Death of Marat. What does Fuseli’s choice to let the woman’s head and arm fall over the edge of the bed do to the mood of the painting?",
+  "closingRefs": [
+    {
+      "link": "The Death of Marat",
+      "id": "NR-14"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "London", "sub": "Painted 1781; shown 1782", "lat": 51.5074, "lon": -0.1278, "side": "right" }
+    ],
+    "map": "public/maps/NR-27.svg",
+    "text": "Fuseli painted The Nightmare in London in 1781 and first showed it at the Royal Academy there in 1782. It is now in the Detroit Institute of Arts in the United States."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "101.7 × 127.1 cm (40 × 50 in): a little narrower than an adult’s outstretched arms.",
+      "setting": "The painting belongs to the Detroit Institute of Arts, which bought it in 1955."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Fuseli set the pale woman and her white gown against a very dark room, so the light falls only where he wants the eye to go."
+    },
+    "detailCaption": "Detail: the horse’s head, with blank white eyes, between the curtains.",
+    "detail2Caption": "Detail: the sleeper’s face, upside down over the edge of the bed.",
+    "synthesis": {
+      "subhead": "A painting made from a bad dream",
+      "title": "The Nightmare",
+      "text": [
+        "In 1782 most paintings at the Royal Academy told stories from history, the Bible or famous books, and many taught a lesson. The Nightmare did neither. It showed a scene that came only from Fuseli’s imagination, and visitors were shocked, thrilled and frightened all at once. It is one of the first great visionary paintings of the Romantic age, made while the calm, orderly style of Neoclassicism was still the fashion.",
+        "Fuseli built the picture from old beliefs about bad dreams. In European folklore, an incubus was a spirit that sat on a sleeper’s chest and pressed the breath out of them, and a “mare” was a goblin that brought bad dreams. Fuseli painted both: the crouching incubus on the woman, and a horse, a play on the word “mare,” peering through the curtains.",
+        "The lighting adds to the fear. Using tenebrism, Fuseli lit the sleeping woman so brightly that her white gown almost glows, while the demon, the horse and the rest of the room sink into darkness. The Detroit Institute of Arts describes the painting as showing how the woman feels in the grip of her dream, not what she sees.",
+        "The painting made Fuseli famous. In 1783 the engraver Thomas Burke made an inexpensive print of it, and copies sold widely. More than a century later, a print of The Nightmare hung in the Vienna apartment of Sigmund Freud, the doctor who studied the meaning of dreams."
+      ]
+    }
+  },
+  "imageNote": "Henry Fuseli’s The Nightmare, with a demon crouching on a sleeping woman and a horse looking in through the curtains.",
+  "sourceNums": [440, 441, 442]
+};
+window.DECKS[4].cards[26]=NR27;
+
+// NR-28, wired in 2026-12-03
+var NR28={
+  "id": "NR-28",
+  "kind": "Oil painting",
+  "title": "Bending for What Was Left Behind",
+  "work": "The Gleaners (Des glaneuses)",
+  "object": "The Gleaners",
+  "date": "1857 C.E.",
+  "location": "Musée d’Orsay, Paris, France",
+  "artist": "Jean-François Millet",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR28-Main.jpg",
+  "alt": "Three women in plain work clothes and head scarves bend low over a flat, golden field of cut wheat stubble in the foreground. Two stoop almost to the ground to pick up stray stalks, and the third, holding a bundle of stalks behind her back, bends over to look for more. Far behind them, under a pale, hazy sky, huge haystacks rise beside a loaded cart and a crowd of harvest workers, and a single man on horseback watches from the right.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+    "author": "Musée d’Orsay (Google Art Project)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR28-Detail1.jpg",
+    "alt": "A close view of the far distance: a man on a dark horse sits watching the field, in front of farm buildings, trees, sheaves of wheat and small figures of harvest workers in the pale haze.",
+    "caption": "Detail: the man on horseback watching over the harvest.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+      "author": "Musée d’Orsay (Google Art Project)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR28-Detail2.jpg",
+    "alt": "A close view of the gleaners’ hands: a stooping woman with a red scarf reaches one rough, tanned hand to the ground for a stalk while holding a small bunch of wheat in the other, and beside her another woman grips a larger bundle of stalks.",
+    "caption": "Detail: hands reaching for single stalks, and the small bundles they have gathered.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+      "author": "Musée d’Orsay (Google Art Project)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "intro": "Jean-François Millet grew up on a farm in Normandy and later settled in the village of Barbizon, near Paris, where he painted the lives of country people. He showed The Gleaners at the Paris Salon of 1857. It was the result of about ten years of work on the same subject.",
+  "context": [
+    {
+      "term": "Gleaning",
+      "pron": "",
+      "def": "Gathering the stray stalks of grain left behind in a field after the harvest."
+    },
+    {
+      "term": "Barbizon School",
+      "pron": "bar-bee-ZOHN",
+      "def": "A group of French painters who worked around the village of Barbizon, near Paris, from about the 1830s to the 1870s, painting the countryside and country life."
+    },
+    {
+      "term": "Genre painting",
+      "pron": "",
+      "def": "A picture of ordinary people and activities from everyday life."
+    }
+  ],
+  "clues": [
+    {
+      "id": "backs",
+      "label": "The bent backs",
+      "def": "Three women stoop low over the field, their backs curved as they reach for the ground."
+    },
+    {
+      "id": "harvest",
+      "label": "The distant harvest",
+      "def": "Far behind them, huge haystacks and a loaded cart stand among a crowd of harvest workers."
+    },
+    {
+      "id": "stubble",
+      "label": "The bare stubble",
+      "def": "Short, cut stalks of wheat cover the ground where the reapers have already passed."
+    }
+  ],
+  "zones": {
+    "backs": [
+      { "x0": 18, "y0": 28, "x1": 88, "y1": 80 }
+    ],
+    "harvest": [
+      { "x0": 10, "y0": 17, "x1": 62, "y1": 37 },
+      { "x0": 62, "y0": 24, "x1": 96, "y1": 33 }
+    ],
+    "stubble": [
+      { "x0": 0, "y0": 80, "x1": 100, "y1": 100 },
+      { "x0": 0, "y0": 37, "x1": 18, "y1": 80 },
+      { "x0": 88, "y0": 37, "x1": 100, "y1": 80 }
+    ]
+  },
+  "closing": "Review Courbet’s The Stone Breakers. How does placing the three gleaners so close to us, and the rich harvest so small and far away, affect the way you see these women?",
+  "closingRefs": [
+    {
+      "link": "The Stone Breakers",
+      "id": "NR-23"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Barbizon", "sub": "Painted 1857", "lat": 48.4446, "lon": 2.6005, "side": "right" }
+    ],
+    "map": "public/maps/NR-28.svg",
+    "text": "Millet painted The Gleaners at his home in Barbizon, south of Paris, and showed it at the Paris Salon of 1857. It is now in the Musée d’Orsay in Paris."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "83.5 × 110 cm (33 × 43 in): a little wider than a standard doorway.",
+      "setting": "The painting was given to the French state in 1890 by Madame Pommery, entered the Louvre, and has hung in the Musée d’Orsay since 1986."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Low, slanting sunlight picks out the women’s hands, necks, shoulders and backs, while the distant harvest fades into a soft golden haze."
+    },
+    "detailCaption": "Detail: the man on horseback watching over the harvest.",
+    "detail2Caption": "Detail: hands reaching for single stalks, and the small bundles they have gathered.",
+    "synthesis": {
+      "subhead": "Dignity in hard work",
+      "title": "The Gleaners",
+      "text": [
+        "After a harvest in nineteenth-century France, the poorest families of the countryside were allowed to walk the cut fields and pick up the stray stalks the harvesters had missed. This was called gleaning, and it was slow, back-breaking work, done mostly by women.",
+        "Millet belonged to the Barbizon School, painters who lived in a small village near Paris and studied the countryside around them. He had grown up on a farm, and he painted farm workers again and again. In The Gleaners he made three of them nearly as large as the heroes of a history painting, even though a scene of ordinary work like this was usually treated as a small genre painting.",
+        "Millet did not make the women look pitiful, and he did not tell a story about them. He simply showed their work, steadily and with respect. Together with Courbet’s The Stone Breakers, The Gleaners helped bring the lives of ordinary working people into serious painting."
+      ]
+    }
+  },
+  "imageNote": "Jean-François Millet’s The Gleaners: three women gathering stray stalks of wheat after the harvest.",
+  "sourceNums": [443, 444]
+};
+window.DECKS[4].cards[27]=NR28;
+
+// NR-29, wired in 2026-12-03
+var NR29={
+  "id": "NR-29",
+  "kind": "Oil painting",
+  "title": "A Man Who Owned the News",
+  "work": "Portrait of Monsieur Bertin (Louis-François Bertin)",
+  "object": "Portrait of Monsieur Bertin",
+  "date": "1832 C.E.",
+  "location": "Musée du Louvre, Paris, France",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR29-Main.jpg",
+  "alt": "A portrait of a heavy-set older man with untidy gray hair, seated and leaning slightly forward in a wooden armchair against a plain brown background. He wears a black coat, a dark patterned waistcoat with a watch chain, and a white shirt collar and neckcloth. He looks straight out at the viewer with a firm, unsmiling expression, and his hands rest on his knees with the fingers spread. The words J. INGRES PINXIT 1832 are painted at the upper left and L.F. BERTIN at the upper right.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Louis-Francois_Bertin.jpg",
+    "author": "Jean-Auguste-Dominique Ingres (Musée du Louvre)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": ""
+  },
+  "detail": {
+    "image": "public/images/artworks/NR29-Detail1.jpg",
+    "alt": "A close view of the bottom of the painting: the man’s two pale hands rest on his black trousers, the fingers spread and slightly bent like claws, with white shirt cuffs showing at the wrists.",
+    "caption": "Detail: Monsieur Bertin’s hands resting on his knees.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Louis-Francois_Bertin.jpg",
+      "author": "Jean-Auguste-Dominique Ingres (Musée du Louvre)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR29-Detail2.jpg",
+    "alt": "A pencil drawing on pale paper of an open right hand seen from above, its fingers spread and bent, with a smaller sketch of the thumb at the lower right and handwriting along the bottom.",
+    "caption": "Detail: Ingres’s pencil study for Monsieur Bertin’s right hand, 1832 (Harvard Art Museums).",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Ingres_-_Study_for_the_Right_Hand_of_Monsieur_Louis_Bertin,_1943.853.jpg",
+      "author": "Harvard Art Museums",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": ""
+    }
+  },
+  "intro": "Jean-Auguste-Dominique Ingres painted this portrait of Louis-François Bertin in Paris in 1832, when Bertin was 66. Bertin ran the Journal des débats, one of the most powerful newspapers in France. Ingres showed the portrait at the Paris Salon of 1833, where it won praise from critics and the public alike.",
+  "context": [
+    {
+      "term": "Bourgeoisie",
+      "pron": "boor-zhwah-ZEE",
+      "def": "The middle class of business owners, bankers, lawyers and merchants, who gained wealth and power in Europe in the 1800s."
+    },
+    {
+      "term": "Preparatory study",
+      "pron": "",
+      "def": "A drawing or painting an artist makes to work out ideas, poses or details before starting the finished work."
+    },
+    {
+      "term": "Linear",
+      "pron": "",
+      "def": "An approach to art that emphasizes clear outlines and defined forms."
+    }
+  ],
+  "clues": [
+    {
+      "id": "stare",
+      "label": "The steady stare",
+      "def": "Under heavy eyelids, his eyes look straight out at the viewer."
+    },
+    {
+      "id": "hands",
+      "label": "The spread hands",
+      "def": "His hands press down on his knees, the fingers spread wide."
+    },
+    {
+      "id": "chair",
+      "label": "The polished chair",
+      "def": "A small spot of light shines on the curved wooden arm of his chair."
+    }
+  ],
+  "zones": {
+    "stare": [
+      { "x0": 38, "y0": 26, "x1": 64, "y1": 40 }
+    ],
+    "hands": [
+      { "x0": 0, "y0": 80, "x1": 22, "y1": 98 },
+      { "x0": 40, "y0": 84, "x1": 66, "y1": 100 }
+    ],
+    "chair": [
+      { "x0": 70, "y0": 63, "x1": 100, "y1": 92 }
+    ]
+  },
+  "closing": "Review Rigaud’s Portrait of Louis XIV. What does Ingres’s plain, empty background do to the way you see Monsieur Bertin?",
+  "closingRefs": [
+    {
+      "link": "Portrait of Louis XIV",
+      "id": "BA-12"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Paris", "sub": "Painted 1832; shown 1833", "lat": 48.8566, "lon": 2.3522, "side": "right" }
+    ],
+    "map": "public/maps/NR-29.svg",
+    "text": "Ingres painted the portrait in Paris in 1832 and showed it at the Paris Salon of 1833. It is now in the Musée du Louvre, also in Paris."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "116 × 95 cm (45¾ × 37½ in): close to life size from the knees up.",
+      "setting": "The portrait stayed with Bertin’s descendants until the Musée du Louvre bought it in 1897."
+    },
+    "material": {
+      "text": "Oil paint on canvas, worked so smoothly that brushstrokes are almost impossible to see."
+    },
+    "detailCaption": "Detail: Monsieur Bertin’s hands resting on his knees.",
+    "detail2Caption": "Detail: Ingres’s pencil study for Monsieur Bertin’s right hand, 1832 (Harvard Art Museums).",
+    "synthesis": {
+      "subhead": "The face of a new kind of power",
+      "title": "Portrait of Monsieur Bertin",
+      "text": [
+        "Louis-François Bertin was not a king or a general. He was a newspaper man. His Journal des débats shaped what educated people in France read and believed, and after the revolution of 1830 it supported the new king, Louis-Philippe. To many people, Bertin stood for the bourgeoisie, the business class that was taking power in France.",
+        "Ingres had trained with Jacques-Louis David and was the leading Neoclassical painter of his day. He thought of himself first as a painter of great history scenes, but it was his portraits that made him famous. His sitters came from every corner of Parisian society, and he became known as the painter of “Tout-Paris,” meaning everyone who mattered in the city.",
+        "Ingres worked slowly and carefully. Before he began the painting, he drew Bertin again and again. The pencil drawing in the second detail is one such preparatory study, made to get the right hand exactly right. His linear style, with crisp outlines and sharply defined forms, came from his years of training in classical drawing.",
+        "When the portrait was shown at the Salon of 1833, both critics and the public admired it, and it remains one of the most famous portraits Ingres ever painted."
+      ]
+    }
+  },
+  "imageNote": "Ingres’s portrait of the newspaper owner Louis-François Bertin, painted in 1832.",
+  "sourceNums": [445, 446, 447, 448, 449]
+};
+window.DECKS[4].cards[28]=NR29;
+
+// NR-30, wired in 2026-12-03
+var NR30={
+  "id": "NR-30",
+  "kind": "Oil painting",
+  "title": "Thunder at the Market",
+  "work": "The Horse Fair",
+  "object": "The Horse Fair",
+  "date": "1852–1855 C.E.",
+  "location": "The Metropolitan Museum of Art, New York, United States",
+  "artist": "Rosa Bonheur",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/NR30-Main.jpg",
+  "alt": "A very wide painting of a crowd of powerful horses being led and ridden past the viewer along a dusty, tree-lined road. Black, brown, chestnut and dappled white horses toss their heads and lift their hooves, while men in shirtsleeves and blue smocks grip their halters and try to hold them back. At the center a dark horse rears up on its hind legs. Clouds of dust rise from the road, a stormy blue sky fills the upper left, and far off at the left the pale dome of a large building shows above the trees.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Rosa_bonheur_horse_fair_1835_55FXD.jpg",
+    "author": "Rosa Bonheur (The Metropolitan Museum of Art)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR30-Detail1.jpg",
+    "alt": "A close view of the center of the painting: a white horse with a flowing mane rears and twists, a dappled gray horse with a knotted tail plunges forward, and men in white shirts pull hard on their halters amid the dust.",
+    "caption": "Detail: the white and dappled gray horses at the center of the crowd.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Rosa_Bonheur_The_Horse_Fair_detail.jpg",
+      "author": "Wikipedia Loves Art participant",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR30-Detail2.jpg",
+    "alt": "A close view of a dark horse rearing, its ears back, eyes rolling and mouth open against the bit, while a man in a blue smock clings to its halter and leans away.",
+    "caption": "Detail: the head of the rearing dark horse and the handler holding on.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Rosa_bonheur_horse_fair_1835_55FXD.jpg",
+      "author": "Rosa Bonheur (The Metropolitan Museum of Art)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "intro": "Rosa Bonheur was born in France in 1822 and became one of the most celebrated painters of her time. She painted The Horse Fair in Paris between 1852 and 1855 and first showed it at the Paris Salon of 1853, where it was widely praised.",
+  "context": [
+    {
+      "term": "Animalier",
+      "pron": "ah-nee-mah-LYAY",
+      "def": "An artist who specializes in depicting animals."
+    },
+    {
+      "term": "Dynamism",
+      "pron": "",
+      "def": "A sense of energy and movement in a work of art."
+    },
+    {
+      "term": "Study from life",
+      "pron": "",
+      "def": "A drawing or painting made by looking directly at a real person, animal or place, rather than working from memory or imagination."
+    }
+  ],
+  "clues": [
+    {
+      "id": "rearing",
+      "label": "The rearing horse",
+      "def": "At the center, a dark horse rises up on its hind legs while a handler hangs on."
+    },
+    {
+      "id": "gray",
+      "label": "The dappled gray",
+      "def": "A spotted gray horse, seen from behind at a sharp angle, plunges forward into the crowd."
+    },
+    {
+      "id": "dome",
+      "label": "The distant dome",
+      "def": "Far off at the left, a pale dome rises above the trees."
+    }
+  ],
+  "zones": {
+    "rearing": [
+      { "x0": 33, "y0": 26, "x1": 51, "y1": 62 }
+    ],
+    "gray": [
+      { "x0": 55, "y0": 42, "x1": 81, "y1": 88 }
+    ],
+    "dome": [
+      { "x0": 0, "y0": 20, "x1": 15, "y1": 48 }
+    ]
+  },
+  "closing": "Review the Brandenburg Gate. What does Bonheur’s choice to fill the road with crowding horses and rising dust do to the sense of movement in her painting?",
+  "closingRefs": [
+    {
+      "link": "the Brandenburg Gate",
+      "id": "NR-02"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Paris", "sub": "Painted 1852–55; shown 1853", "lat": 48.8366, "lon": 2.36, "side": "right" }
+    ],
+    "map": "public/maps/NR-30.svg",
+    "text": "Bonheur sketched at the horse market on the Boulevard de l’Hôpital in Paris, painted the picture in her Paris studio, and first showed it at the Paris Salon of 1853. It is now in the Metropolitan Museum of Art in New York."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "244.5 × 506.7 cm (8 × 16⅝ ft): longer than a family car.",
+      "setting": "Cornelius Vanderbilt bought the painting and gave it to the Metropolitan Museum of Art in New York in 1887. It has been one of the museum’s most popular paintings ever since."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Bonheur went back to the painting in 1855 and retouched it, which is why the date beside her signature ends in a “5.”"
+    },
+    "detailCaption": "Detail: the white and dappled gray horses at the center of the crowd.",
+    "detail2Caption": "Detail: the head of the rearing dark horse and the handler holding on.",
+    "synthesis": {
+      "subhead": "A painter who went to the market",
+      "title": "The Horse Fair",
+      "text": [
+        "Rosa Bonheur was trained by her father, a painter, and by her twenties she was already well known as an animalier. The Horse Fair, her largest painting, made her famous across Europe and America.",
+        "To get the horses right, Bonheur went to the horse market on the Boulevard de l’Hôpital in Paris twice a week for about a year and a half, sketching the animals as they were bought and sold. A woman with a sketchbook in that crowd would have drawn stares, so she dressed in men’s clothes, with permission from the Paris police.",
+        "Bonheur learned from the English horse painter George Stubbs, from the Romantic painters Théodore Géricault and Eugène Delacroix, and from ancient Greek sculpture. She called The Horse Fair her own “Parthenon frieze,” after the parade of horsemen carved on the great temple in Athens. Her painting joins the dynamism the Romantics loved to careful study from life.",
+        "After the Salon, a British art dealer bought the painting and showed it around England, and Queen Victoria reportedly asked to see it at Buckingham Palace. In 1887 the American businessman Cornelius Vanderbilt bought it for the Metropolitan Museum of Art."
+      ]
+    }
+  },
+  "imageNote": "Rosa Bonheur’s The Horse Fair: a crowd of horses being led to market along a tree-lined road in Paris.",
+  "sourceNums": [450, 451]
+};
+window.DECKS[4].cards[29]=NR30;
+
+// NR-31, wired in 2026-12-03 (extends the NR deck past 30 cases)
+var NR31={
+  "id": "NR-31",
+  "kind": "Stone relief sculpture",
+  "title": "A Call to Arms in Stone",
+  "work": "The Departure of the Volunteers of 1792 (La Marseillaise)",
+  "object": "The Departure of the Volunteers of 1792 (La Marseillaise)",
+  "date": "1833–1836 C.E.",
+  "location": "Arc de Triomphe, Paris, France",
+  "artist": "François Rude",
+  "playable": true,
+  "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
+  "headline": "Look closely at the sculpture",
+  "image": "public/images/artworks/NR31-Main.jpg",
+  "alt": "A huge pale stone sculpture carved onto the wall of a monument, below a carved band of repeating square-hook patterns. At the top, a winged woman in armor and a flowing cloak flies forward, one arm thrown up, sword pointing ahead, mouth open in a shout. Below her, the upper bodies of a crowd of warriors in ancient-style armor and helmets surge forward: a bearded older man raises his arm, and others beside him carry shields, spears and a bow.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Marseillaise_by_Fran%C3%A7ois_Rude,_Arc_de_Triomphe,_Paris_6_March_2015.jpg",
+    "author": "Ana Paula Hirama",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "Resized; cropped."
+  },
+  "detail": {
+    "image": "public/images/artworks/NR31-Detail1.jpg",
+    "alt": "A close view, from below, of the winged woman’s head: her face is twisted in a shout, her hair flies back under a helmet, and her open hand reaches up against a blue sky.",
+    "caption": "Detail: the shouting head of the winged figure of Liberty.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Marseillaise_(4)_Arc_de_l%27Etoile_Paris.jpg",
+      "author": "Siren-Com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/NR31-Detail2.jpg",
+    "alt": "A view looking up at one corner of the Arc de Triomphe: the sculpture fills the lower part of a massive stone pillar, beside the great arched opening, with names carved into the inner walls.",
+    "caption": "Detail: the sculpture in place on a pillar of the Arc de Triomphe.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Marseillaise,_Arc_de_Triomphe,_Paris_9_September_2015.jpg",
+      "author": "VarockAndRoll",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Resized; cropped."
+    }
+  },
+  "intro": "François Rude carved this huge stone sculpture for the Arc de Triomphe in Paris between 1833 and 1836. It honors the volunteers who rushed to defend France in 1792. People soon called it La Marseillaise, after the marching song of 1792 that became France’s national anthem.",
+  "context": [
+    {
+      "term": "High relief",
+      "pron": "",
+      "def": "Sculpture carved so deeply that the figures stand far out from the background, almost like freestanding statues."
+    },
+    {
+      "term": "Personification",
+      "pron": "",
+      "def": "The representation of an idea as a person."
+    },
+    {
+      "term": "Triumphal arch",
+      "pron": "",
+      "def": "A freestanding arch built to honor a ruler or celebrate a military victory, often decorated with carved scenes."
+    }
+  ],
+  "clues": [
+    {
+      "id": "liberty",
+      "label": "The winged figure",
+      "def": "A winged woman in armor sweeps forward above the crowd, sword pointing the way."
+    },
+    {
+      "id": "leader",
+      "label": "The bearded leader",
+      "def": "An older bearded warrior raises his arm to call the others forward."
+    },
+    {
+      "id": "key",
+      "label": "The key pattern",
+      "def": "A carved band of repeating square hooks runs across the top of the wall."
+    }
+  ],
+  "zones": {
+    "liberty": [
+      { "x0": 12, "y0": 12, "x1": 92, "y1": 62 }
+    ],
+    "leader": [
+      { "x0": 32, "y0": 62, "x1": 62, "y1": 100 }
+    ],
+    "key": [
+      { "x0": 0, "y0": 0, "x1": 100, "y1": 11 }
+    ]
+  },
+  "closing": "Review Delacroix’s Liberty Leading the People. How does Rude’s choice to place the shouting winged figure high above the warriors affect the way the whole group seems to move?",
+  "closingRefs": [
+    {
+      "link": "Liberty Leading the People",
+      "id": "NR-19"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Paris", "sub": "Arc de Triomphe, 1833–36", "lat": 48.8738, "lon": 2.295, "side": "right" }
+    ],
+    "map": "public/maps/NR-31.svg",
+    "text": "Rude carved the sculpture in place on the Arc de Triomphe in Paris, where it still stands on the side of the arch facing the Champs-Élysées."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "About 12.8 m (42 ft) high: taller than a four-story building.",
+      "setting": "It fills the lower part of one of the four great pillars of the Arc de Triomphe, on the side facing the Champs-Élysées. The sculpture was restored in 1989."
+    },
+    "material": {
+      "text": "Limestone, carved in place on the monument. Rude first worked out the design in small clay and plaster models, one of which is now in the Musée du Louvre."
+    },
+    "detailCaption": "Detail: the shouting head of the winged figure of Liberty.",
+    "detail2Caption": "Detail: the sculpture in place on a pillar of the Arc de Triomphe.",
+    "synthesis": {
+      "subhead": "A nation called to defend itself",
+      "title": "La Marseillaise",
+      "text": [
+        "Napoleon ordered the Arc de Triomphe in 1806 to celebrate the victories of his armies, but it was still unfinished when he fell from power. The government of King Louis-Philippe finished the triumphal arch in the 1830s, and in July 1833 it commissioned François Rude, a sculptor from Dijon, to carve one of its four large scenes.",
+        "Rude chose the moment in 1792 when the young French Republic, threatened by foreign armies, called on its citizens to volunteer. Rude added a personification of Liberty, calling the nation to war. Rude borrowed the heroic language of Greek and Roman sculpture, but the burst of emotion he gave it is fully Romantic.",
+        "Most carvings on buildings are shallow, but Rude cut his deep into the stone in high relief. Of all the sculptures on the arch, his became the most famous, and Parisians named it after the stirring marching song of the same year, La Marseillaise."
+      ]
+    }
+  },
+  "imageNote": "François Rude’s La Marseillaise on the Arc de Triomphe in Paris.",
+  "sourceNums": [452, 453, 454, 455]
+};
+window.DECKS[4].cards[30]=NR31;

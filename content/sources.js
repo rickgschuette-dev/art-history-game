@@ -450,5 +450,21 @@ window.SOURCES=[
 {"n":436,"type":"Museum collection","cite":"Édouard Manet, “Olympia,” 1863 (RF 644). Musée d’Orsay, Paris.","url":"https://www.musee-orsay.fr/fr/oeuvres/712"},
 {"n":437,"type":"Museum label","cite":"Édouard Manet, “Olympia,” 1863–65 (Musée d’Orsay, RF 644), lent to the exhibition Manet/Degas, 2023–24. The Metropolitan Museum of Art, New York.","url":"https://www.metmuseum.org/art/collection/search/845070"},
 {"n":438,"type":"Scholarship","cite":"Murrell, Denise. Posing Modernity: The Black Model from Manet and Matisse to Today. New Haven: Yale University Press; New York: Wallach Art Gallery, Columbia University, 2018.","url":"https://columbia.edu/cu/wallach/exhibitions/Posing%20Modernity.html"},
-{"n":439,"type":"Secondary source","cite":"“Édouard Manet, Olympia.” Smarthistory.","url":"https://smarthistory.org/?p=20654"}
+{"n":439,"type":"Secondary source","cite":"“Édouard Manet, Olympia.” Smarthistory.","url":"https://smarthistory.org/?p=20654"},
+{"n":440,"type":"Museum collection","cite":"Henry Fuseli, “The Nightmare,” 1781 (55.5.A). Detroit Institute of Arts, Detroit.","url":"https://dia.org/collection/nightmare-45573"},
+{"n":441,"type":"Encyclopedia","cite":"“The Nightmare.” Encyclopaedia Britannica.","url":"https://www.britannica.com/topic/The-Nightmare"},
+{"n":442,"type":"Secondary source","cite":"“Henry Fuseli, The Nightmare.” Smarthistory.","url":"https://smarthistory.org/?p=1346"},
+{"n":443,"type":"Museum collection","cite":"Jean-François Millet, “Des glaneuses,” 1857 (RF 592). Musée d’Orsay, Paris.","url":"https://www.musee-orsay.fr/en/artworks/des-glaneuses-342"},
+{"n":444,"type":"Museum collection","cite":"“Des glaneuses ou Les glaneuses” (RF 592). Collections des musées de France (Joconde), Ministère de la Culture.","url":"https://pop.culture.gouv.fr/notice/joconde/000PE002031"},
+{"n":445,"type":"Museum collection","cite":"“Louis François Bertin dit Bertin l’aîné” (RF 1071). Collections des musées de France (Joconde), Ministère de la Culture.","url":"https://pop.culture.gouv.fr/notice/joconde/000PE001559"},
+{"n":446,"type":"Museum essay","cite":"“1824–1834: Late Recognition.” Ingres. Musée du Louvre, Paris.","url":"https://mini-site.louvre.fr/ingres/1.4.3.3_en.html"},
+{"n":447,"type":"Museum collection","cite":"Jean-Auguste-Dominique Ingres, “Study for the Right Hand of Monsieur Louis Bertin,” 1832 (1943.853). Harvard Art Museums/Fogg Museum, Cambridge, Massachusetts.","url":"https://www.harvardartmuseums.org/collections/object/297623"},
+{"n":448,"type":"Encyclopedia","cite":"“J.-A.-D. Ingres: Maturity.” Encyclopaedia Britannica.","url":"https://www.britannica.com/topic/Portrait-of-Monsieur-Bertin"},
+{"n":449,"type":"Museum description","cite":"“Portrait of Louis-François Bertin, also known as ‘Bertin l’Aîné’ (1766–1841).” Rmn-Grand Palais, on Google Arts & Culture.","url":"https://artsandculture.google.com/asset/hQHaAiv0BrDRyw"},
+{"n":450,"type":"Museum collection","cite":"Rosa Bonheur, “The Horse Fair,” 1852–55 (87.25). The Metropolitan Museum of Art, New York.","url":"https://www.metmuseum.org/art/collection/search/435702"},
+{"n":451,"type":"Museum audio guide","cite":"Rabinow, Rebecca. Audio guide, “The Horse Fair,” Gallery 812. The Metropolitan Museum of Art, New York.","url":"https://www.metmuseum.org/art/collection/search/435702"},
+{"n":452,"type":"Museum collection","cite":"François Rude, “Le Départ des volontaires en 1792, dit aussi La Marseillaise. Esquisse” (RF 1720). Collections des musées de France (Joconde), Ministère de la Culture.","url":"https://pop.culture.gouv.fr/notice/joconde/M5037011890"},
+{"n":453,"type":"Reference database","cite":"“Le Départ des Volontaires.” Cultural Objects Name Authority (CONA). Getty Research Institute.","url":"https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700008473"},
+{"n":454,"type":"Secondary source","cite":"“François Rude, La Marseillaise.” Smarthistory.","url":"https://smarthistory.org/?p=1338"},
+{"n":455,"type":"Encyclopedia","cite":"“François Rude.” Encyclopaedia Britannica.","url":"https://www.britannica.com/print/article/512145"}
 ];

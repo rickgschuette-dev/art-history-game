@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><base href="/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundations of Art History</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><span class="photo"><img class="bgimg" src="public/images/banner-gallery.jpg" alt=""><img id="frameart" alt=""><span id="lens" aria-hidden="true"><span class="glass"></span><img class="ring" src="public/images/lens-ring.png" alt=""></span></span><a class="brand" href="#/" title="Home" aria-label="Foundations of Art History — home"><img src="public/images/case-files-logo.png" alt="Foundations of Art History"></a><span class="rt"><button type="button" id="savelvl" hidden>Save Level</button><button type="button" id="exitgame" hidden>Exit Game</button><a href="#/sources">Sources</a><a href="#/help">Help</a></span></header>
+<nav class="lvls" aria-label="Levels"><a href="#/novice" data-lvl="apprentice">Novice</a><a href="#/level/journeyman" data-lvl="journeyman">Apprentice</a><a href="#/level/scholar" data-lvl="scholar">Artisan</a><a href="#/level/maestro" data-lvl="maestro">Master</a><a href="#/teacher" data-lvl="teacher">Teacher Review</a></nav>
+<main id="app" tabindex="-1"></main>
+<script src="content/cards.js"></script>
+<script src="content/sources.js"></script>
+<script src="content/classical-index.js"></script>
+<script src="auth.js"></script>
+<script src="NR%20Cards/NR-29/card.js"></script>
+<script>/* preview only: the card's new sources, added to sources.js when the card is wired in */
+(function(){var add=[{"n": 445, "type": "Museum collection", "cite": "“Louis François Bertin dit Bertin l’aîné” (RF 1071). Collections des musées de France (Joconde), Ministère de la Culture.", "url": "https://pop.culture.gouv.fr/notice/joconde/000PE001559"}, {"n": 446, "type": "Museum essay", "cite": "“1824–1834: Late Recognition.” Ingres. Musée du Louvre, Paris.", "url": "https://mini-site.louvre.fr/ingres/1.4.3.3_en.html"}, {"n": 447, "type": "Museum collection", "cite": "Jean-Auguste-Dominique Ingres, “Study for the Right Hand of Monsieur Louis Bertin,” 1832 (1943.853). Harvard Art Museums/Fogg Museum, Cambridge, Massachusetts.", "url": "https://www.harvardartmuseums.org/collections/object/297623"}, {"n": 448, "type": "Encyclopedia", "cite": "“J.-A.-D. Ingres: Maturity.” Encyclopaedia Britannica.", "url": "https://www.britannica.com/topic/Portrait-of-Monsieur-Bertin"}, {"n": 449, "type": "Museum description", "cite": "“Portrait of Louis-François Bertin, also known as ‘Bertin l’Aîné’ (1766–1841).” Rmn-Grand Palais, on Google Arts & Culture.", "url": "https://artsandculture.google.com/asset/hQHaAiv0BrDRyw"}];window.SOURCES=window.SOURCES||[];add.forEach(function(s){if(!window.SOURCES.some(function(x){return x&&x.n===s.n}))window.SOURCES.push(s)})})();</script>
+<script src="app.js"></script>
+</body>
+</html>

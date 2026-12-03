@@ -1869,3 +1869,33 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 
 - [Main](https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project.jpg): Musée d'Orsay (Google Art Project), Public domain; cropped to the head at native resolution. (Rick's first link, a photo of a replica at the Gasometer Oberhausen, was not used.)
 - [Detail 1](https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD_(cropped).jpg): Musée d'Orsay (Google Art Project), Public domain; bottom cropped.
+
+# NR-27 The Nightmare
+
+- [Main](https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg): Detroit Institute of Arts, Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg): Detroit Institute of Arts, Public domain; cropped from the main image (horse's head).
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg): Detroit Institute of Arts, Public domain; cropped from the main image (the woman's face).
+
+# NR-28 The Gleaners (Des glaneuses)
+
+- [Main](https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg): Musée d'Orsay (Google Art Project), Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg): Musée d'Orsay (Google Art Project), Public domain; cropped from the main image (the man on horseback and the distant harvest).
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg): Musée d'Orsay (Google Art Project), Public domain; cropped from the main image (the gleaners' hands).
+
+# NR-29 Portrait of Monsieur Bertin
+
+- [Main](https://commons.wikimedia.org/wiki/File:Louis-Francois_Bertin.jpg): Jean-Auguste-Dominique Ingres (Musée du Louvre), Public domain; used at original size.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Louis-Francois_Bertin.jpg): same file, Public domain; cropped from the main image (the hands).
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Ingres_-_Study_for_the_Right_Hand_of_Monsieur_Louis_Bertin,_1943.853.jpg): Harvard Art Museums, Public domain; used at original size (Ingres's pencil study of the right hand).
+
+# NR-30 The Horse Fair
+
+- [Main](https://commons.wikimedia.org/wiki/File:Rosa_bonheur_horse_fair_1835_55FXD.jpg): Rosa Bonheur (The Metropolitan Museum of Art), Public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Rosa_Bonheur_The_Horse_Fair_detail.jpg): Wikipedia Loves Art participant, Public domain; resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Rosa_bonheur_horse_fair_1835_55FXD.jpg): Public domain; cropped from the main image (the rearing dark horse's head).
+
+# NR-31 The Departure of the Volunteers of 1792 (La Marseillaise)
+
+- [Main](https://commons.wikimedia.org/wiki/File:La_Marseillaise_by_Fran%C3%A7ois_Rude,_Arc_de_Triomphe,_Paris_6_March_2015.jpg): Ana Paula Hirama, CC BY-SA 2.0; resized; cropped above the young volunteer's waist (Rick, 2026-12-03).
+- [Detail 1](https://commons.wikimedia.org/wiki/File:La_Marseillaise_(4)_Arc_de_l%27Etoile_Paris.jpg): Siren-Com, CC BY-SA 3.0; resized.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:La_Marseillaise,_Arc_de_Triomphe,_Paris_9_September_2015.jpg): VarockAndRoll, CC BY-SA 2.0; resized; bottom cropped to remove the photographer's watermark.
