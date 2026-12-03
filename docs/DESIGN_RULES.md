@@ -201,3 +201,12 @@ Nothing is written beneath the main image on a case card. The status line that u
 
 ## No points anywhere (Rick, 2026-12-03)
 Case Files is an interactive curriculum, not a game: no points, scores or bonus-point wording appear anywhere a student can see. Vocabulary cards no longer ask the student to identify the example work (the recognize question is no longer shown, and any recognize data is ignored). Instead the example is shown with its title, and a 'From the story:' line gives one or two sentences of the work's history, taken from that card's Story (field example.history). The deck list shows 'Read' for vocabulary rows. The locate-style vocabulary card (VOC-05) keeps its clicking but ends with 'All 3 found.' The capstone's optional box is headed 'ONE MORE THOUGHT (OPTIONAL)'. This supersedes the earlier vocabulary bonus-question rules in this file.
+
+## Vocabulary cards: Think Like An Art Historian (Rick, 2026-12-03)
+Supersedes the 'From the story' line above. Vocabulary cards show the definition, Look for, and the example image with its caption only: no 'See the full case' link, no explanation sentences and no story line under the image. Below the example is a box headed 'Think Like An Art Historian' with one open question (field `think`; if missing, the card asks 'What would you say about this [work type] and [term]?'). The student writes at least three words and clicks Save answer; the answer is saved in the browser. Note: the Teacher Review page does not yet receive student work.
+
+## Compare & Contrast cards (Rick, 2026-12-03)
+Observation only: questions provoke thought but ask for no writing. The bottom shows '← Back to the deck' and 'Open the Case Review →' (the second appears once the deck has a Case Review). The line 'Keep any connections you notice in mind as you open your Case Review.' has been removed from every deck.
+
+## Case Review (Rick, 2026-12-03)
+The final work must be one the student has not seen in the deck and should draw together the period's ideals. The NR review uses the 50-word mini-essay (Submit, then 'Show what an art historian would say'), like Early Medieval, Renaissance and Baroque.

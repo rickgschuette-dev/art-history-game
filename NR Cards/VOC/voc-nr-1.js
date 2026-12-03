@@ -3,6 +3,7 @@ window.DECKS[4].vocab.push({
   "id": "VOC-NR-1",
   "after": 10,
   "word": "Idealization",
+  "think": "What would you say about this sculpture and idealism?",
   "def": "Showing a person or thing as more perfect than in real life, following an ideal of beauty, balance or virtue.",
   "look": [
     "Are the faces and bodies smooth and flawless, or do they show wrinkles, scars or signs of age?",

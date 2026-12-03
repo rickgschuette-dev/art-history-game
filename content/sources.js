@@ -466,5 +466,9 @@ window.SOURCES=[
 {"n":452,"type":"Museum collection","cite":"François Rude, “Le Départ des volontaires en 1792, dit aussi La Marseillaise. Esquisse” (RF 1720). Collections des musées de France (Joconde), Ministère de la Culture.","url":"https://pop.culture.gouv.fr/notice/joconde/M5037011890"},
 {"n":453,"type":"Reference database","cite":"“Le Départ des Volontaires.” Cultural Objects Name Authority (CONA). Getty Research Institute.","url":"https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700008473"},
 {"n":454,"type":"Secondary source","cite":"“François Rude, La Marseillaise.” Smarthistory.","url":"https://smarthistory.org/?p=1338"},
-{"n":455,"type":"Encyclopedia","cite":"“François Rude.” Encyclopaedia Britannica.","url":"https://www.britannica.com/print/article/512145"}
+{"n":455,"type":"Encyclopedia","cite":"“François Rude.” Encyclopaedia Britannica.","url":"https://www.britannica.com/print/article/512145"},
+{"n":456,"type":"Encyclopedia","cite":"“The Death of General Wolfe.” Encyclopaedia Britannica.","url":"https://www.britannica.com/topic/The-Death-of-General-Wolfe"},
+{"n":457,"type":"Secondary source","cite":"Bryan Zygmont, “Benjamin West, The Death of General Wolfe.” Smarthistory, via Art History II (Lumen Learning).","url":"https://courses.lumenlearning.com/suny-arthistory2/chapter/benjamin-west/"},
+{"n":458,"type":"Museum collection","cite":"“The Death of General Wolfe,” after Benjamin West, engraving, 1776. Royal Academy of Arts Collection.","url":"https://royalacademy.org.uk/art-artists/work-of-art/the-death-of-general-wolfe"},
+{"n":459,"type":"Secondary source","cite":"C. P. Stacey, “Benjamin West and ‘The Death of Wolfe.’” National Gallery of Canada Bulletin 7, via Library and Archives Canada.","url":"https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/bulletin/num7/stacey1.html"}
 ];

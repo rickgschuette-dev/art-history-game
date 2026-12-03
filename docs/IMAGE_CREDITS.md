@@ -1899,3 +1899,9 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - [Main](https://commons.wikimedia.org/wiki/File:La_Marseillaise_by_Fran%C3%A7ois_Rude,_Arc_de_Triomphe,_Paris_6_March_2015.jpg): Ana Paula Hirama, CC BY-SA 2.0; resized; cropped above the young volunteer's waist (Rick, 2026-12-03).
 - [Detail 1](https://commons.wikimedia.org/wiki/File:La_Marseillaise_(4)_Arc_de_l%27Etoile_Paris.jpg): Siren-Com, CC BY-SA 3.0; resized.
 - [Detail 2](https://commons.wikimedia.org/wiki/File:La_Marseillaise,_Arc_de_Triomphe,_Paris_9_September_2015.jpg): VarockAndRoll, CC BY-SA 2.0; resized; bottom cropped to remove the photographer's watermark.
+
+# NR Case Review: Benjamin West, The Death of General Wolfe (1770, National Gallery of Canada)
+
+- [Main](https://commons.wikimedia.org/wiki/File:Benjamin_West_005.jpg): Benjamin West; The Yorck Project; public domain; resized.
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Benjamin_west_Death_wolfe_noble_savage.jpg): Benjamin West; public domain. A crop of the same 1770 painting.
+- Detail 2: cropped from the main image above. The Royal Ontario Museum photo first proposed shows West's 1776 replica, so it was not used (originals only).

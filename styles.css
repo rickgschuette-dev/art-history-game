@@ -534,3 +534,9 @@ body[data-view="compare"] .top .photo #frameart,body[data-view="compare"] .top .
 /* Wrong-click red X on case images (2026-12-03) */
 .be-miss{position:absolute;z-index:5;pointer-events:none;color:#c62828;font:700 1.7rem/1 Inter,Arial,sans-serif;text-shadow:0 0 3px #fff,0 0 6px #fff;transform:translate(-50%,-50%);animation:be-miss-fade 1.1s ease forwards}
 @keyframes be-miss-fade{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}15%{opacity:1;transform:translate(-50%,-50%) scale(1)}70%{opacity:1}100%{opacity:0}}
+.vthink{margin:0 0 1.3rem;padding:1rem 1.2rem;background:#f8f6f1;border:1px solid #cdb8a6;border-radius:12px}
+.vthink h2{margin:0 0 .35rem;font:700 1.35rem/1.15 "Cormorant Garamond",Georgia,serif;color:#4e1d2d}
+.vthink .vthink-q{margin:0 0 .55rem;font-weight:600;color:#1c2b3a;line-height:1.4}
+.vthink textarea{box-sizing:border-box;width:100%;min-height:6rem;border:1px solid #d5cec3;border-radius:8px;padding:.65rem;background:#fff;color:#1c1e21;font:.95rem/1.5 Inter,sans-serif;resize:vertical}
+.vthink-foot{display:flex;justify-content:space-between;align-items:center;gap:.7rem;margin-top:.55rem}
+.vthink-foot small{color:#625e57}
