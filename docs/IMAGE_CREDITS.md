@@ -1905,3 +1905,9 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - [Main](https://commons.wikimedia.org/wiki/File:Benjamin_West_005.jpg): Benjamin West; The Yorck Project; public domain; resized.
 - [Detail 1](https://commons.wikimedia.org/wiki/File:Benjamin_west_Death_wolfe_noble_savage.jpg): Benjamin West; public domain. A crop of the same 1770 painting.
 - Detail 2: cropped from the main image above. The Royal Ontario Museum photo first proposed shows West's 1776 replica, so it was not used (originals only).
+
+# MO-01 Impression, Sunrise
+
+- [Main](https://commons.wikimedia.org/wiki/File:Impression-soleil-levant.jpg): Claude Monet (Musée Marmottan Monet), Public domain; used at original size (1170 px).
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Impression-soleil-levant.jpg): same file, Public domain; cropped from the main image (the sun above the cranes). Rick's second link (Soleil_levant_Claude_Monet.jpg) was a second scan of the whole painting, so it was not used.
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Monet-modifi%C3%A9_pour_portail.png): Witcher of Izalith, CC0 1.0; used at original size (round crop of the rowboat and the sun's reflection).

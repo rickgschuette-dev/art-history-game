@@ -470,5 +470,7 @@ window.SOURCES=[
 {"n":456,"type":"Encyclopedia","cite":"“The Death of General Wolfe.” Encyclopaedia Britannica.","url":"https://www.britannica.com/topic/The-Death-of-General-Wolfe"},
 {"n":457,"type":"Secondary source","cite":"Bryan Zygmont, “Benjamin West, The Death of General Wolfe.” Smarthistory, via Art History II (Lumen Learning).","url":"https://courses.lumenlearning.com/suny-arthistory2/chapter/benjamin-west/"},
 {"n":458,"type":"Museum collection","cite":"“The Death of General Wolfe,” after Benjamin West, engraving, 1776. Royal Academy of Arts Collection.","url":"https://royalacademy.org.uk/art-artists/work-of-art/the-death-of-general-wolfe"},
-{"n":459,"type":"Secondary source","cite":"C. P. Stacey, “Benjamin West and ‘The Death of Wolfe.’” National Gallery of Canada Bulletin 7, via Library and Archives Canada.","url":"https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/bulletin/num7/stacey1.html"}
+{"n":459,"type":"Secondary source","cite":"C. P. Stacey, “Benjamin West and ‘The Death of Wolfe.’” National Gallery of Canada Bulletin 7, via Library and Archives Canada.","url":"https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/bulletin/num7/stacey1.html"},
+{"n":460,"type":"Museum collection","cite":"“Impression, Sunrise.” Musée Marmottan Monet, Paris.","url":"https://museemarmottanmonet.com/en/impression-sunrise/"},
+{"n":461,"type":"Secondary source","cite":"“Claude Monet, Impression, Sunrise.” Smarthistory.","url":"https://smarthistory.org/claude-monets-impression-sunrise/"}
 ];
