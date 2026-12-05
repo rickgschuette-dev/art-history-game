@@ -1911,3 +1911,49 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - [Main](https://commons.wikimedia.org/wiki/File:Impression-soleil-levant.jpg): Claude Monet (Musée Marmottan Monet), Public domain; used at original size (1170 px).
 - [Detail 1](https://commons.wikimedia.org/wiki/File:Impression-soleil-levant.jpg): same file, Public domain; cropped from the main image (the sun above the cranes). Rick's second link (Soleil_levant_Claude_Monet.jpg) was a second scan of the whole painting, so it was not used.
 - [Detail 2](https://commons.wikimedia.org/wiki/File:Monet-modifi%C3%A9_pour_portail.png): Witcher of Izalith, CC0 1.0; used at original size (round crop of the rowboat and the sun's reflection).
+
+# MO-02 The Thinker (Le Penseur)
+- [Main](https://commons.wikimedia.org/wiki/File:Le_Penseur_Mus%C3%A9e_Rodin_Paris_S.1295.jpg): Jebulon, CC0 1.0; used as provided
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Le_Penseur_Mus%C3%A9e_Rodin_Paris_S.1295.jpg): Jebulon, CC0 1.0; cropped from the main image
+
+# MO-03 Little Dancer Aged Fourteen
+- [Main](https://commons.wikimedia.org/wiki/File:Edgar_Degas,_Little_Dancer_Aged_Fourteen,_1878-1881,_NGA_110292.jpg): National Gallery of Art, Washington, CC0 1.0; used as provided
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Edgar_Degas,_Little_Dancer_Aged_Fourteen,_1878-1881,_NGA_110292.jpg): National Gallery of Art, Washington, CC0 1.0; cropped from the main image
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Little_dancer_aged_fourteen_1999.80.28-7.jpg): National Gallery of Art, Washington, CC0 1.0; used as provided
+
+# MO-04 A Sunday on La Grande Jatte
+- [Main](https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Un_dimanche_apr%C3%A8s-midi_%C3%A0_l%27%C3%AEle_de_la_Grande_Jatte.jpg): Georges Seurat (Art Institute of Chicago), Public domain; used as provided
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project-x2-y1.jpg): Georges Seurat (Art Institute of Chicago, Google Art Project), Public domain; used as provided
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project-x2-y0.jpg): Georges Seurat (Art Institute of Chicago, Google Art Project), Public domain; used as provided
+
+# MO-05 Paris Street; Rainy Day
+- [Main](https://www.artic.edu/artworks/20684/paris-street-rainy-day): Gustave Caillebotte (Art Institute of Chicago), CC0 1.0; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Detail_Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg): Gustave Caillebotte (Art Institute of Chicago, Google Art Project), Public domain; resized
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Paris_Street_Rainy_Day_-_signature.jpg): Gustave Caillebotte (Art Institute of Chicago), Public domain; used as provided
+
+# MO-06 Wainwright Building
+- [Main](https://commons.wikimedia.org/wiki/File:Louis_Sullivan_-_Wainwright_Building,_Seventh_%2B_Chestnut_Streets,_Saint_Louis,_St._Louis_City_County,_MO.jpg): Paul Piaget, Historic American Buildings Survey, 1967, Public domain; used as provided
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Louis_Sullivan_-_Wainwright_Building,_Seventh_%2B_Chestnut_Streets,_Saint_Louis,_St._Louis_City_County,_MO.jpg): Paul Piaget, Historic American Buildings Survey, 1967, Public domain; cropped from the main image
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Louis_Sullivan_-_cornice_detail_-_Wainwright_Building,_Seventh_%2B_Chestnut_Streets,_Saint_Louis,_St._Louis_City_County,_MO.jpg): Historic American Buildings Survey, Public domain; used as provided
+
+# MO-07 The Starry Night
+- [Main](https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_2.jpg): Ismoon, after the Google Art Project image, CC BY-SA 4.0; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project-x0-y0.jpg): Vincent van Gogh (Museum of Modern Art, Google Art Project), Public domain; used as provided
+- [Detail 2](https://commons.wikimedia.org/wiki/File:The_Starry_night_by_Van_Gogh,_detail_of_the_sky.jpg): Cathrotterdam, CC BY-SA 4.0; resized
+
+# MO-08 The Child’s Bath
+- [Main](https://www.artic.edu/artworks/111442/the-child-s-bath): Mary Cassatt (Art Institute of Chicago), CC0 1.0; resized
+- [Detail 1](https://www.artic.edu/artworks/111442/the-child-s-bath): Mary Cassatt (Art Institute of Chicago), CC0 1.0; cropped from the main image
+
+# MO-09 The Scream
+- [Main](https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg): Edvard Munch (National Museum of Art, Architecture and Design, Oslo), Public domain; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Edvard_Munch,_The_Scream,_1893,_National_Gallery,_Oslo_(1)_(35658212823).jpg): Richard Mortel, CC BY 2.0; resized
+
+# MO-10 Mont Sainte-Victoire
+- [Main](https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_C%C3%A9zanne_108.jpg): Paul Cézanne (Philadelphia Museum of Art), The Yorck Project, Public domain; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_C%C3%A9zanne_108.jpg): Paul Cézanne (Philadelphia Museum of Art), The Yorck Project, Public domain; cropped from the main image
+- [Detail 2](https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Mont_Sainte-Victoire_-_L.1988.62.5_-_Princeton_University_Art_Museum.jpg): Paul Cézanne (Princeton University Art Museum), Public domain; used as provided
+
+# RE-24 Creation of Adam — detail 3 (added 2026-12-05)
+
+- [Detail 3](https://commons.wikimedia.org/wiki/File:Michelangelo_-_Studies_of_a_reclining_male_nude,_1926,1009.1.jpg): Michelangelo (British Museum, 1926,1009.1), Public domain (PD-Art); cropped to remove the color bar and scale. Saved as Michelangelo-CreationAdam-Study.jpg.

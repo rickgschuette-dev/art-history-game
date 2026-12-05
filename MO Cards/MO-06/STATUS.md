@@ -1,0 +1,8 @@
+# MO-06 — Adler & Sullivan, Wainwright Building, St. Louis (1890–1891)
+
+- Status: APPROVED by Rick on 2026-12-04 (mock-up v1). Saved in this folder only — NOT wired into content/cards.js and NOT committed (approved MO cards wait here until Rick says to push live).
+- Slot: numbered MO-06 to match Rick's "Card 6"; MO-05 is left open (his notes pair this card with the Eiffel Tower, not yet sent). window.DECKS[5].cards[5]. Sources 467–470 (pending in sources-add.json). Next free source number: 471.
+- Images: Rick's main and detail-1 links show the Guaranty (Prudential) Building in Buffalo (1894–96), not the Wainwright; his detail-2 link was a Commons search page. Replaced with Historic American Buildings Survey photos of the Wainwright itself (public domain): main = Paul Piaget, HABS, 1967 (Commons "Louis Sullivan - Wainwright Building, Seventh + Chestnut Streets…"), resized to 1,600 px; detail 1 = crop of the main image (two-story stone base); detail 2 = HABS cornice detail, resized. Originals in src/.
+- Words to Know: Steel frame, Cornice, Terra cotta (all new; no pronunciation guides). Steel frame is used in the intro and Story; Cornice and Terra cotta in feature C. Pier was avoided because its existing definition (LM-22) says "stone support" and these piers are brick.
+- Closing links to the Classical Primer's Pantheon (CL-14): a portico of tall classical columns, to set against Sullivan's base–shaft–top tower. Used once before as a review work.
+- Map: St. Louis, with a United States locator inset. The map tool's land data has no US state lines, so the main map shows land only. Config: _incoming/nr-map-build/config-mo06.json, built with generate-inset.mjs (a copy of tools/make_origin_map.mjs with local imports, which supports the inset setting).

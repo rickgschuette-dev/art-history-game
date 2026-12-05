@@ -256,6 +256,7 @@ body[data-view="card"] main:has(.be-card) > .be-words{margin-top:1rem}
 .be-detail-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;align-items:start}
 .be-detail-pair[hidden]{display:none}
 .be-detail-pair .be-column-detail{width:100%;max-width:none}
+.be-detail-stack>.be-column-detail:first-child{grid-row:span 2}
 .ba05-crop{width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:9px}.ba05-crop img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(2.5)}.ba05-boat img{transform-origin:0% 72%}.ba05-town img{transform-origin:55% 66%}
 .be-companion-detail{position:relative;overflow:hidden;margin:0;aspect-ratio:4/3;border-radius:10px;background:#eee8df}
 .be-companion-detail img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.6)}

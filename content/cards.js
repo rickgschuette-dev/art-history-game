@@ -8685,3 +8685,1198 @@ var MO01={
   "sourceNums": [460, 461]
 };
 window.DECKS[5].cards[0]=MO01;
+
+// MO-02, wired in 2026-12-05
+var MO02={
+  "id": "MO-02",
+  "kind": "Bronze sculpture",
+  "title": "The Weight of a Thought",
+  "work": "The Thinker (Le Penseur)",
+  "object": "The Thinker",
+  "date": "modeled 1880 C.E.; this cast 1904 C.E.",
+  "tl": { "year": 1880, "label": "1880" },
+  "location": "Musée Rodin, Paris, France",
+  "artist": "Auguste Rodin",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the sculpture",
+  "image": "public/images/artworks/MO02-Main.jpg",
+  "alt": "A large green-and-dark bronze statue of a seated nude man on a tall stone pedestal in a garden, seen from the front right against a cloudy sky. He leans far forward, his chin resting on the back of his right hand, and his right elbow crosses over onto his left thigh. His left hand hangs loosely over his left knee, and his bare feet grip the edge of a rough rock seat. The pedestal is carved with the words LE PENSEUR DE RODIN OFFERT PAR SOUSCRIPTION PUBLIQUE AU PEUPLE DE PARIS MCMVI. Tall clipped evergreen trees and a stone building stand behind.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:Le_Penseur_Mus%C3%A9e_Rodin_Paris_S.1295.jpg",
+    "author": "Jebulon",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO02-Detail1.jpg",
+    "alt": "A close view of the bronze man’s bowed head, the back of his hand pressed under his chin, and his bent right arm folding down toward his knee. The green and dark bronze surface is uneven and mottled.",
+    "caption": "Detail: the head, hand and folded arm.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Penseur_Mus%C3%A9e_Rodin_Paris_S.1295.jpg",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height: 189 cm / 74.4 in. Width: 98 cm / 38.6 in.",
+  "intro": "Auguste Rodin first modeled this figure in 1880, about 70 centimeters tall, for The Gates of Hell, a pair of doors based on the Inferno of the Italian poet Dante. In 1904 he enlarged it to this monumental size. This bronze was presented to the city of Paris and set up outside the Panthéon in 1906. It moved to the garden of the Musée Rodin in 1922.",
+  "context": [
+    {
+      "term": "Torsion",
+      "pron": "",
+      "def": "A twisting of the body that can suggest movement and tension."
+    },
+    {
+      "term": "Heroic nude",
+      "pron": "",
+      "def": "An unclothed figure with a powerful, idealized body, in the tradition of ancient Greek and Roman sculpture."
+    },
+    {
+      "term": "Cast",
+      "pron": "",
+      "def": "A sculpture made by pouring melted metal into a mold. Several casts can be made from one model."
+    }
+  ],
+  "clues": [
+    {
+      "id": "torsion",
+      "label": "Torsion",
+      "def": "The right elbow crosses the body to rest on the left thigh."
+    },
+    {
+      "id": "hand",
+      "label": "Hand under the chin",
+      "def": "The back of the hand presses against the mouth and chin."
+    },
+    {
+      "id": "toes",
+      "label": "Curled toes",
+      "def": "Bare toes grip the edge of the rough rock seat."
+    }
+  ],
+  "zones": {
+    "torsion": [
+      { "x0": 53, "y0": 33, "x1": 79, "y1": 46 }
+    ],
+    "hand": [
+      { "x0": 56, "y0": 20, "x1": 81, "y1": 32 }
+    ],
+    "toes": [
+      { "x0": 38, "y0": 59, "x1": 70, "y1": 72 }
+    ]
+  },
+  "closing": "Review Donatello’s David. How does the rough, uneven bronze of The Thinker affect the mood you sense in the figure?",
+  "closingRefs": [
+    {
+      "link": "David",
+      "id": "RE-15"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Paris", "sub": "Rodin’s studio, 1880", "lat": 48.8566, "lon": 2.3522, "side": "right" }
+    ],
+    "map": "public/maps/MO-02.svg",
+    "text": "Rodin modeled the figure in Paris. This monumental cast stood outside the Panthéon from 1906 and has been in the garden of the Musée Rodin in Paris since 1922."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "189 × 98 × 140 cm (74.4 × 38.6 × 55.1 in): as tall as a man over six feet, even though the figure is seated.",
+      "setting": "Garden of the Musée Rodin, Paris, on a tall stone pedestal. Rodin’s first version, about 70 cm (28 in) tall, was made for the top of The Gates of Hell."
+    },
+    "material": {
+      "text": "Bronze, cast in 1904 by the Paris foundry of Alexis Rudier."
+    },
+    "detailCaption": "Detail: the head, hand and folded arm.",
+    "synthesis": {
+      "subhead": "A poet becomes The Thinker",
+      "title": "The Thinker",
+      "text": [
+        "Rodin designed the figure in 1880 for The Gates of Hell, a pair of doors based on the Inferno, the first part of Dante’s Divine Comedy. It was meant to sit high above the doors. Rodin first called it The Poet: it stood for Dante himself, looking down on the circles of Hell and thinking about his poem. The doors were never cast in bronze during Rodin’s lifetime.",
+        "Rodin showed the figure on its own in 1888, and by 1896 it was known as The Thinker. It became so popular that more than fifty casts were made at its first size. In 1904 Rodin enlarged it to a monumental figure, and this cast, made by the Paris foundry of Alexis Rudier, was presented to the city of Paris and set up outside the Panthéon in 1906. Another cast marks Rodin’s own grave at Meudon.",
+        "For the pose, Rodin looked back to Michelangelo’s seated figures. He gave Dante the body of a heroic nude, the ideal that ancient and Neoclassical sculptors had prized. Yet the Musée Rodin describes the figure as both a tortured body and a free-thinking man trying to rise above his suffering. A classical body carrying a troubled inner life helped lead sculpture into the Modern period."
+      ]
+    }
+  },
+  "imageNote": "Auguste Rodin’s The Thinker in the garden of the Musée Rodin, Paris.",
+  "sourceNums": [462, 463]
+};
+window.DECKS[5].cards[1]=MO02;
+
+// MO-03, wired in 2026-12-05
+var MO03={
+  "id": "MO-03",
+  "kind": "Wax sculpture with cloth and hair",
+  "title": "A Dancer, Not a Goddess",
+  "work": "Little Dancer Aged Fourteen",
+  "object": "Little Dancer Aged Fourteen",
+  "date": "1878–1881 C.E.",
+  "location": "National Gallery of Art, Washington, D.C., USA",
+  "artist": "Edgar Degas",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the sculpture",
+  "image": "public/images/artworks/MO03-Main.jpg",
+  "alt": "A brown wax statue of a young girl in ballet clothes standing on a square wooden base. She wears a pale yellow bodice and a gray net tutu made of real fabric. Her head tips back with her chin raised and her eyes nearly closed, her arms are held behind her back, and her feet in ballet slippers point out to the sides, one in front of the other.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas,_Little_Dancer_Aged_Fourteen,_1878-1881,_NGA_110292.jpg",
+    "author": "National Gallery of Art, Washington",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO03-Detail1.jpg",
+    "alt": "A close view of the wax girl’s face, tilted upward, with her eyes half closed, her lips pressed together and her hair combed back from a ragged fringe.",
+    "caption": "Detail: the raised face, with eyes half closed.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas,_Little_Dancer_Aged_Fourteen,_1878-1881,_NGA_110292.jpg",
+      "author": "National Gallery of Art, Washington",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/MO03-Detail2.jpg",
+    "alt": "The statue seen from behind: a pale silk ribbon is tied around the end of her braided hair, and her hands are clasped together behind her back above the gray tutu.",
+    "caption": "Detail: the back of the figure, with a ribbon tied in her real hair and her hands clasped behind her.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Little_dancer_aged_fourteen_1999.80.28-7.jpg",
+      "author": "National Gallery of Art, Washington",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "size": "Height: 98.9 cm / 38.9 in, without the base.",
+  "intro": "Edgar Degas modeled this figure in wax between 1878 and 1881. He showed it at the sixth Impressionist exhibition in Paris in the spring of 1881, the only sculpture he ever exhibited in public. His model was Marie van Goethem, a student at the Paris Opera ballet school and the daughter of a Belgian tailor and a laundress.",
+  "context": [
+    {
+      "term": "Realism",
+      "pron": "",
+      "def": "An art movement of the mid-1800s that showed ordinary, everyday life truthfully, without making it look noble or heroic."
+    },
+    {
+      "term": "Mixed media",
+      "pron": "",
+      "def": "A work of art made from more than one kind of material."
+    },
+    {
+      "term": "Turnout",
+      "pron": "",
+      "def": "In ballet, turning the legs outward from the hips, so that the feet point to the sides."
+    }
+  ],
+  "clues": [
+    {
+      "id": "chin",
+      "label": "Raised chin",
+      "def": "The head tips back, and the chin pushes forward and up."
+    },
+    {
+      "id": "turnout",
+      "label": "Turnout",
+      "def": "The feet point out to the sides, one placed in front of the other."
+    },
+    {
+      "id": "tutu",
+      "label": "A real tutu",
+      "def": "A skirt of real net fabric sits on the wax body."
+    }
+  ],
+  "zones": {
+    "chin": [
+      { "x0": 48, "y0": 11, "x1": 67, "y1": 24 }
+    ],
+    "turnout": [
+      { "x0": 22, "y0": 76, "x1": 40, "y1": 86 },
+      { "x0": 51, "y0": 76, "x1": 65, "y1": 87 }
+    ],
+    "tutu": [
+      { "x0": 36, "y0": 40, "x1": 75, "y1": 57 }
+    ]
+  },
+  "closing": "Review Courbet’s The Stone Breakers. Does Degas’s dancer strike you more as a performer on a stage or as a young worker on the job?",
+  "closingRefs": [
+    {
+      "link": "The Stone Breakers",
+      "id": "NR-23"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Paris", "sub": "Degas’s studio, 1878–81", "lat": 48.8566, "lon": 2.3522, "side": "right" }
+    ],
+    "map": "public/maps/MO-03.svg",
+    "text": "Degas modeled the figure in his studio in Paris. The original wax is now in the National Gallery of Art in Washington, D.C."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "98.9 × 34.7 × 35.2 cm (38.9 × 13.7 × 13.9 in) without the base: a little taller than a kitchen counter.",
+      "setting": "National Gallery of Art, Washington, D.C., Collection of Mr. and Mrs. Paul Mellon."
+    },
+    "material": {
+      "text": "Colored beeswax and clay over a metal frame, with human hair, a silk and linen ribbon, a cotton bodice, a cotton and silk tutu and linen slippers, on a wooden base."
+    },
+    "detailCaption": "Detail: the raised face, with eyes half closed.",
+    "detail2Caption": "Detail: the back of the figure, with a ribbon tied in her real hair and her hands clasped behind her.",
+    "synthesis": {
+      "subhead": "A working girl in the gallery",
+      "title": "Little Dancer Aged Fourteen",
+      "text": [
+        "The young students of the Paris Opera ballet school were nicknamed petits rats, little rats. The name was partly an insult that linked them to dirt and poverty. Many came from poor families, like Marie van Goethem, and trained for years in the hope of earning a living on the stage.",
+        "When Degas showed the figure in 1881, most critics called her ugly, though they admitted she was startlingly true to life. The writer Joris-Karl Huysmans called her a “terrible reality.” Degas had carried Realism, which painters such as Courbet had used for ordinary workers, into sculpture, the art most closely tied to ideal beauty.",
+        "Degas never had the figure cast in metal. After his death in 1917, about 150 small figures were found in his studio, and between 1919 and 1932 a Paris foundry made bronze casts of many of them, including this dancer. The original is mixed media, and it is the wax figure Degas himself made and showed in 1881."
+      ]
+    }
+  },
+  "imageNote": "Edgar Degas’s Little Dancer Aged Fourteen, the original wax, in the National Gallery of Art, Washington, D.C.",
+  "sourceNums": [464]
+};
+window.DECKS[5].cards[2]=MO03;
+
+// MO-04, wired in 2026-12-05
+var MO04={
+  "id": "MO-04",
+  "kind": "Oil painting",
+  "title": "A Park Built from Dots",
+  "work": "A Sunday on La Grande Jatte",
+  "object": "A Sunday on La Grande Jatte",
+  "date": "1884–1886 C.E.",
+  "location": "Art Institute of Chicago, Chicago, Illinois, USA",
+  "artist": "Georges Seurat",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO04-Main.jpg",
+  "alt": "A large painting of a crowded riverside park on a sunny day. Dozens of people in 1880s clothing stand, sit and stroll on the grass under trees, many holding open parasols. At the right, a tall couple in dark clothes stand in side view facing left; at the lower left, a man in a top hat and a woman sit on the shaded grass beside a man lying down. Boats sail on the river at the left. The whole surface is made of small dots and dashes of color, framed by a painted border of colored dots.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Un_dimanche_apr%C3%A8s-midi_%C3%A0_l%27%C3%AEle_de_la_Grande_Jatte.jpg",
+    "author": "Georges Seurat (Art Institute of Chicago)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO04-Detail1.jpg",
+    "alt": "A close view of a woman seated under a dark parasol and a girl beside her holding a small bunch of flowers. Their dresses, faces and the grass around them are made of thousands of separate dots and short strokes of color.",
+    "caption": "Detail: two seated figures, built from separate touches of color.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project-x2-y1.jpg",
+      "author": "Georges Seurat (Art Institute of Chicago, Google Art Project)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/MO04-Detail2.jpg",
+    "alt": "A close view of the top of the painting: a pale tree trunk branches upward through dark green leaves, with the top of a red parasol at the left, strollers on the grass and sailboats on the river beyond. A narrow strip of the dotted red and blue border runs across the top edge.",
+    "caption": "Detail: trees and strollers near the top edge, below a strip of the painted border.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project-x2-y0.jpg",
+      "author": "Georges Seurat (Art Institute of Chicago, Google Art Project)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "Height: 207.5 cm / 81.7 in. Width: 308.1 cm / 121.3 in.",
+  "intro": "Georges Seurat painted this huge canvas between 1884 and 1886, after making many drawings and smaller oil studies. It shows Parisians of every age and class spending a Sunday on La Grande Jatte, an island park in the River Seine. Seurat unveiled it in May 1886 at the eighth and last Impressionist exhibition, where it drew both admiration and controversy. He added the painted border in 1888–89.",
+  "context": [
+    {
+      "term": "Pointillism",
+      "pron": "POYN-tuh-liz-um",
+      "def": "A way of painting with many small dots or dabs of pure, unmixed color placed side by side."
+    },
+    {
+      "term": "Optical mixing",
+      "pron": "",
+      "def": "The blending of separate touches of color in the viewer’s eye, so that from a distance they seem to form a new color."
+    },
+    {
+      "term": "Frieze",
+      "pron": "",
+      "def": "A horizontal band of carved or painted decoration, usually running along the top of a wall."
+    }
+  ],
+  "clues": [
+    {
+      "id": "profile",
+      "label": "Strict profile",
+      "def": "The tall couple at the right stand in exact side view, facing left."
+    },
+    {
+      "id": "parasols",
+      "label": "Repeated parasols",
+      "def": "Open parasols repeat the same curved shape across the park."
+    },
+    {
+      "id": "shadows",
+      "label": "Bands of shadow",
+      "def": "Strips of dark shade lie across the sunlit grass."
+    }
+  ],
+  "zones": {
+    "profile": [
+      { "x0": 73, "y0": 10, "x1": 97, "y1": 90 }
+    ],
+    "parasols": [
+      { "x0": 43, "y0": 12, "x1": 56, "y1": 21 },
+      { "x0": 52, "y0": 36, "x1": 64, "y1": 45 },
+      { "x0": 27, "y0": 35, "x1": 36, "y1": 42 }
+    ],
+    "shadows": [
+      { "x0": 0, "y0": 64, "x1": 72, "y1": 100 },
+      { "x0": 30, "y0": 42, "x1": 60, "y1": 51 }
+    ]
+  },
+  "closing": "Review the Ara Pacis Augustae. How does Seurat’s choice to set his figures in stiff, still rows change the feeling of a relaxed Sunday in the park?",
+  "closingRefs": [
+    {
+      "link": "Ara Pacis Augustae",
+      "path": "public/classical/CL-10-ara-pacis-revision.html"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Paris", "sub": "Seurat’s studio; La Grande Jatte", "lat": 48.8566, "lon": 2.3522, "side": "right" }
+    ],
+    "map": "public/maps/MO-04.svg",
+    "text": "Seurat painted the canvas in his studio in Paris, working from drawings and studies made on La Grande Jatte, an island in the Seine at the edge of the city. It is now in the Art Institute of Chicago."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "207.5 × 308.1 cm (81.7 × 121.3 in): about the size of a single garage door.",
+      "setting": "Art Institute of Chicago, Helen Birch Bartlett Memorial Collection."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Seurat added the painted border of colored dots in 1888–89."
+    },
+    "detailCaption": "Detail: two seated figures, built from separate touches of color.",
+    "detail2Caption": "Detail: trees and strollers near the top edge, below a strip of the painted border.",
+    "synthesis": {
+      "subhead": "Modern life with the calm of a classical frieze",
+      "title": "A Sunday on La Grande Jatte",
+      "text": [
+        "Seurat prepared the painting with many drawings and small oil sketches, and at least one full-size study. Two years after he began, he went back to the canvas to strengthen the outlines of some figures and to add others.",
+        "He built the picture from small dots and dashes of color placed side by side, a method later called Pointillism. It depends on optical mixing: from a distance, the separate touches blend in the viewer’s eye. Seurat and the painters who followed him wanted a more measured method, grounded in the science of light and color, than the quick brushwork of the Impressionists.",
+        "The Art Institute of Chicago notes that Seurat wanted to paint modern life with the dignity of a classical Greek frieze. He took the Impressionists’ favorite subject, Parisians at leisure, and gave it the order and stillness of Neoclassical art. The painting launched a new movement, Neo-Impressionism."
+      ]
+    }
+  },
+  "imageNote": "Georges Seurat’s A Sunday on La Grande Jatte — 1884, in the Art Institute of Chicago.",
+  "sourceNums": [465, 466]
+};
+window.DECKS[5].cards[3]=MO04;
+
+// MO-05, wired in 2026-12-05
+var MO05={
+  "id": "MO-05",
+  "kind": "Oil painting",
+  "title": "Strangers in the Rain",
+  "work": "Paris Street; Rainy Day",
+  "object": "Paris Street; Rainy Day",
+  "date": "1877 C.E.",
+  "location": "Art Institute of Chicago, Chicago, Illinois, USA",
+  "artist": "Gustave Caillebotte",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO05-Main.jpg",
+  "alt": "A very large painting of a wide Paris crossroads on a rainy day. Pale stone apartment buildings line the streets, and one wedge-shaped building points toward the viewer in the distance. A tall green lamppost stands near the center. At the right, a well-dressed couple under one large gray umbrella walk toward us, the man in a top hat, the woman with a veil. Other people with umbrellas cross the shining cobblestone street behind them, and a carriage stands at the left.",
+  "credit": {
+    "word": "Image",
+    "url": "https://www.artic.edu/artworks/20684/paris-street-rainy-day",
+    "author": "Gustave Caillebotte (Art Institute of Chicago)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO05-Detail1.jpg",
+    "alt": "A close view of the couple under their shared gray umbrella: the man with a moustache and top hat holds the umbrella’s wooden handle, and the woman beside him wears a fur collar and a small veil. The lamppost rises at the left, and people with umbrellas cross the wet street behind them.",
+    "caption": "Detail: the couple under the umbrella.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Detail_Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg",
+      "author": "Gustave Caillebotte (Art Institute of Chicago, Google Art Project)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/MO05-Detail2.jpg",
+    "alt": "A close view of the painted signature on the cobblestones: G. Caillebotte. 1877, in dark paint.",
+    "caption": "Detail: the signature and date on the paving stones.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Paris_Street_Rainy_Day_-_signature.jpg",
+      "author": "Gustave Caillebotte (Art Institute of Chicago)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "Height: 212.2 cm / 83.5 in. Width: 276.2 cm / 108.7 in.",
+  "intro": "Gustave Caillebotte painted this huge picture in 1877. It shows a busy crossroads near the Saint-Lazare train station in Paris, close to where his family lived. He showed it at the third Impressionist exhibition in April 1877. The Art Institute of Chicago bought it in 1964.",
+  "context": [
+    {
+      "term": "Flâneur",
+      "pron": "flah-NUR",
+      "def": "A person who strolls the streets of a city with no errand, simply to watch modern life."
+    },
+    {
+      "term": "Bourgeoisie",
+      "pron": "boor-zhwah-ZEE",
+      "def": "The middle class of business owners, bankers, lawyers and merchants, who gained wealth and power in Europe in the 1800s."
+    },
+    {
+      "term": "Vanishing point",
+      "pron": "",
+      "def": "The point where receding parallel lines appear to meet."
+    }
+  ],
+  "clues": [
+    {
+      "id": "lamppost",
+      "label": "The lamppost",
+      "def": "A tall green lamppost splits the picture down the middle."
+    },
+    {
+      "id": "couple",
+      "label": "The couple under the umbrella",
+      "def": "A well-dressed couple share one large umbrella as they walk toward us."
+    },
+    {
+      "id": "cobblestones",
+      "label": "Wet paving stones",
+      "def": "Rounded cobblestones shine with rain across the street."
+    }
+  ],
+  "zones": {
+    "lamppost": [
+      { "x0": 45, "y0": 0, "x1": 52, "y1": 76 }
+    ],
+    "couple": [
+      { "x0": 51, "y0": 22, "x1": 90, "y1": 100 }
+    ],
+    "cobblestones": [
+      { "x0": 0, "y0": 64, "x1": 46, "y1": 100 }
+    ]
+  },
+  "closing": "Review Seurat’s A Sunday on La Grande Jatte. How does the open space around Caillebotte’s walkers change how close they seem to one another?",
+  "closingRefs": [
+    {
+      "link": "A Sunday on La Grande Jatte",
+      "id": "MO-04"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Paris", "sub": "Place de Dublin, near Saint-Lazare", "lat": 48.8822, "lon": 2.3241, "side": "right" }
+    ],
+    "map": "public/maps/MO-05.svg",
+    "text": "Caillebotte painted this crossroads, now called the Place de Dublin, near the Saint-Lazare train station in Paris. The painting is now in the Art Institute of Chicago."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "212.2 × 276.2 cm (83.5 × 108.7 in): about 7 feet tall and 9 feet wide, almost the size of a garage door.",
+      "setting": "Art Institute of Chicago, Charles H. and Mary F. S. Worcester Collection."
+    },
+    "material": {
+      "text": "Oil paint on canvas, painted smoothly, with the brushstrokes kept small."
+    },
+    "detailCaption": "Detail: the couple under the umbrella.",
+    "detail2Caption": "Detail: the signature and date on the paving stones.",
+    "synthesis": {
+      "subhead": "A new city, a new kind of picture",
+      "title": "Paris Street; Rainy Day",
+      "text": [
+        "In the 1850s and 1860s, Baron Haussmann rebuilt much of Paris. Wide new boulevards and tall apartment buildings took the place of many narrow old streets. The crossroads in this painting, now called the Place de Dublin, was part of that new city.",
+        "In 1877 Caillebotte was 29 years old and wealthy. He was the youngest member of the Impressionist group and also its most active one, and he collected his friends’ paintings. His collection now forms the heart of the Musée d’Orsay in Paris.",
+        "Writers of the time described a new kind of city person, the flâneur, who strolled the boulevards just to watch modern life. Most of the people who had time to stroll there belonged to the bourgeoisie. Caillebotte planned the picture as carefully as a Renaissance painter, with its lines leading to a vanishing point, but his subject was completely new."
+      ]
+    }
+  },
+  "imageNote": "Gustave Caillebotte’s Paris Street; Rainy Day, in the Art Institute of Chicago.",
+  "sourceNums": [485, 486, 487]
+};
+window.DECKS[5].cards[4]=MO05;
+
+// MO-06, wired in 2026-12-05
+var MO06={
+  "id": "MO-06",
+  "kind": "Architecture",
+  "title": "A Column of Offices",
+  "work": "Wainwright Building",
+  "object": "Wainwright Building",
+  "date": "1890–1891 C.E.",
+  "location": "Seventh and Chestnut Streets, St. Louis, Missouri, USA",
+  "artist": "Dankmar Adler and Louis Sullivan",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the building",
+  "image": "public/images/artworks/MO06-Main.jpg",
+  "alt": "A black-and-white photograph of a ten-story office building on a city street corner, seen from below. The two lowest floors are plain, heavy stone with square windows and shopfronts. Above them, thin upright strips of brick rise between rows of windows for seven floors, with small panels of ornament between the windows. At the top, a deep band thick with leafy ornament and round windows runs around the building under a wide, projecting ledge. Cars of the 1960s are parked along the street.",
+  "credit": {
+    "word": "Photo",
+    "url": "https://commons.wikimedia.org/wiki/File:Louis_Sullivan_-_Wainwright_Building,_Seventh_%2B_Chestnut_Streets,_Saint_Louis,_St._Louis_City_County,_MO.jpg",
+    "author": "Paul Piaget, Historic American Buildings Survey, 1967",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO06-Detail1.jpg",
+    "alt": "A close view of the building’s corner at street level: two stories of heavy, rough-faced stone blocks with deep-set square windows and a shopfront entrance, under a band of carved ornament where the brick upper floors begin.",
+    "caption": "Detail: the two-story stone base at the street corner.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Louis_Sullivan_-_Wainwright_Building,_Seventh_%2B_Chestnut_Streets,_Saint_Louis,_St._Louis_City_County,_MO.jpg",
+      "author": "Paul Piaget, Historic American Buildings Survey, 1967",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/MO06-Detail2.jpg",
+    "alt": "A close view of the top of the building: under a projecting ledge edged with a looping pattern, a deep band of swirling leaves surrounds a row of round windows. Below it, ornamented tops crown the brick strips between the highest windows.",
+    "caption": "Detail: the leafy band and round windows below the cornice.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Louis_Sullivan_-_cornice_detail_-_Wainwright_Building,_Seventh_%2B_Chestnut_Streets,_Saint_Louis,_St._Louis_City_County,_MO.jpg",
+      "author": "Historic American Buildings Survey",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "",
+  "intro": "Dankmar Adler and Louis Sullivan designed this ten-story office building in 1890–91 for Ellis Wainwright, a wealthy St. Louis brewer. It was the firm’s first building framed completely in iron and steel. Today it is a National Historic Landmark and holds offices of the State of Missouri.",
+  "context": [
+    {
+      "term": "Steel frame",
+      "pron": "",
+      "def": "A skeleton of steel beams and columns that carries a building’s weight, so the outside walls no longer have to."
+    },
+    {
+      "term": "Cornice",
+      "pron": "",
+      "def": "A projecting ledge that runs along the top of a building or wall."
+    },
+    {
+      "term": "Terra cotta",
+      "pron": "",
+      "def": "Baked clay, often molded into decorative shapes and used to cover the outside of buildings."
+    }
+  ],
+  "clues": [
+    {
+      "id": "base",
+      "label": "Two-story base",
+      "def": "Two floors of plain, heavy stone meet the street."
+    },
+    {
+      "id": "verticals",
+      "label": "Soaring verticals",
+      "def": "Tall brick strips rise between the windows, floor after floor, without a break."
+    },
+    {
+      "id": "cornice",
+      "label": "The cornice",
+      "def": "A deep band of terra cotta leaves, under a wide projecting ledge, crowns the top."
+    }
+  ],
+  "zones": {
+    "base": [
+      { "x0": 3, "y0": 74, "x1": 94, "y1": 97 }
+    ],
+    "verticals": [
+      { "x0": 42, "y0": 28, "x1": 92, "y1": 73 },
+      { "x0": 5, "y0": 40, "x1": 35, "y1": 77 },
+      { "x0": 34, "y0": 20, "x1": 43, "y1": 75 }
+    ],
+    "cornice": [
+      { "x0": 30, "y0": 1, "x1": 50, "y1": 20 },
+      { "x0": 45, "y0": 9, "x1": 72, "y1": 28 },
+      { "x0": 65, "y0": 19, "x1": 97, "y1": 42 },
+      { "x0": 10, "y0": 24, "x1": 33, "y1": 48 },
+      { "x0": 1, "y0": 40, "x1": 15, "y1": 53 }
+    ]
+  },
+  "closing": "Review the Pantheon in Rome. Does the Wainwright Building feel to you more like one giant column or like a stack of office floors?",
+  "closingRefs": [
+    {
+      "link": "Pantheon in Rome",
+      "path": "public/classical/CL-14-pantheon.html"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "St. Louis", "sub": "Seventh and Chestnut Streets, 1890–91", "lat": 38.6269, "lon": -90.1922, "side": "right" }
+    ],
+    "map": "public/maps/MO-06.svg",
+    "text": "The building still stands where it was built, at Seventh and Chestnut Streets in downtown St. Louis, Missouri."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "Ten stories tall, on a city street corner.",
+      "setting": "Downtown St. Louis, Missouri. The building was restored in 1981 for the State of Missouri, with a new addition beside it."
+    },
+    "material": {
+      "text": "A steel frame covered with brown sandstone on the first two floors, brick on the upper floors, and molded terra cotta ornament."
+    },
+    "detailCaption": "Detail: the two-story stone base at the street corner.",
+    "detail2Caption": "Detail: the leafy band and round windows below the cornice.",
+    "synthesis": {
+      "subhead": "A new kind of building finds its shape",
+      "title": "Wainwright Building",
+      "text": [
+        "Before steel frames, the outside walls of a tall building had to carry its whole weight, so the lowest walls grew very thick. A steel frame carries the weight itself, which let architects build higher, with thinner walls and larger windows. Sullivan did not invent the steel frame, but the Wainwright was the first steel-frame building in St. Louis.",
+        "Sullivan had to decide what an office tower should look like, since no tradition told him. The building’s National Historic Landmark nomination calls the Wainwright his most thorough attempt to create a form suited to the many-story office block.",
+        "In 1896 Sullivan wrote that a tall office building “must be tall, every inch of it tall.” In the same essay he declared that “form ever follows function”: a building’s shape should grow out of the work it does. Shortened to “form follows function,” the phrase became a motto for modern architects."
+      ]
+    }
+  },
+  "imageNote": "The Wainwright Building in St. Louis, photographed for the Historic American Buildings Survey in 1967.",
+  "sourceNums": [467, 468, 469, 470]
+};
+window.DECKS[5].cards[5]=MO06;
+
+// MO-07, wired in 2026-12-05
+var MO07={
+  "id": "MO-07",
+  "kind": "Oil painting",
+  "title": "A Night That Will Not Stand Still",
+  "work": "The Starry Night",
+  "object": "The Starry Night",
+  "date": "June 1889 C.E.",
+  "tl": { "year": 1889, "label": "1889" },
+  "location": "Museum of Modern Art, New York, USA",
+  "artist": "Vincent van Gogh",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO07-Main.jpg",
+  "alt": "A night landscape painted in thick, curving strokes of blue, white and yellow. A huge sky fills most of the canvas, with swirling bands of light, glowing stars ringed in yellow, and a bright crescent moon at the upper right. At the left, a dark, flame-shaped tree rises from the bottom edge high into the sky. At the lower right, a small village of houses with lit windows and a church with a tall, thin spire sits beneath rolling blue hills.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_2.jpg",
+    "author": "Ismoon, after the Google Art Project image",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO07-Detail1.jpg",
+    "alt": "A close view of the upper left of the painting: the dark green top of the tree rises among swirling blue strokes and round stars ringed in yellow and white.",
+    "caption": "Detail: the top of the cypress among the stars.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project-x0-y0.jpg",
+      "author": "Vincent van Gogh (Museum of Modern Art, Google Art Project)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/MO07-Detail2.jpg",
+    "alt": "A close photograph of the painting’s surface at the upper edge, below the gilded frame: the stars are built of thick, raised ridges of yellow, green and white paint, and short blue strokes stand up from the canvas around them.",
+    "caption": "Detail: thick ridges of paint in the stars near the top edge.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Starry_night_by_Van_Gogh,_detail_of_the_sky.jpg",
+      "author": "Cathrotterdam",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized."
+    }
+  },
+  "size": "Height: 73.7 cm / 29 in. Width: 92.1 cm / 36.3 in.",
+  "intro": "Vincent van Gogh painted The Starry Night in June 1889 in Saint-Rémy-de-Provence, in southern France, where he was living at the asylum of Saint-Paul-de-Mausole. That September he sent it to his brother Theo, an art dealer in Paris. The Museum of Modern Art in New York acquired it in 1941.",
+  "context": [
+    {
+      "term": "Post-Impressionism",
+      "pron": "",
+      "def": "The work of several painters of the 1880s and 1890s, including van Gogh, who built on Impressionism but used color and brushwork more freely to express feeling and structure."
+    },
+    {
+      "term": "Repoussoir",
+      "pron": "ruh-poo-SWAHR",
+      "def": "A foreground element that helps draw the eye into a picture."
+    },
+    {
+      "term": "Impasto",
+      "pron": "im-PAH-stoh",
+      "def": "Paint applied thickly enough to create a textured surface."
+    }
+  ],
+  "clues": [
+    {
+      "id": "cypress",
+      "label": "The cypress",
+      "def": "A dark tree, painted in long, flame-like strokes, rises from the bottom edge into the sky as a repoussoir."
+    },
+    {
+      "id": "swirl",
+      "label": "The great swirl",
+      "def": "A wave of light, made of strokes that curl around one another, rolls through the middle of the sky."
+    },
+    {
+      "id": "village",
+      "label": "The quiet village",
+      "def": "Small houses and a church spire, built of short, straight strokes, sit low beneath the hills."
+    }
+  ],
+  "zones": {
+    "cypress": [
+      { "x0": 12, "y0": 3, "x1": 47, "y1": 100 }
+    ],
+    "swirl": [
+      { "x0": 44, "y0": 14, "x1": 82, "y1": 56 },
+      { "x0": 24, "y0": 14, "x1": 46, "y1": 45 }
+    ],
+    "village": [
+      { "x0": 48, "y0": 60, "x1": 100, "y1": 100 },
+      { "x0": 54, "y0": 48, "x1": 61, "y1": 62 }
+    ]
+  },
+  "closing": "Review Friedrich’s Wanderer above the Sea of Fog. How does the tall, dark cypress change the way you sense the size of the night sky?",
+  "closingRefs": [
+    {
+      "link": "Wanderer above the Sea of Fog",
+      "id": "NR-20"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Saint-Rémy-de-Provence", "sub": "Saint-Paul asylum, 1889", "lat": 43.7795, "lon": 4.8335, "side": "left" }
+    ],
+    "map": "public/maps/MO-07.svg",
+    "text": "Van Gogh painted the canvas at the asylum of Saint-Paul-de-Mausole, just outside Saint-Rémy-de-Provence in southern France. It is now in the Museum of Modern Art in New York."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "73.7 × 92.1 cm (29 × 36¼ in): about as wide as a front door.",
+      "setting": "Museum of Modern Art, New York, acquired through the Lillie P. Bliss Bequest."
+    },
+    "material": {
+      "text": "Oil paint on canvas, much of it laid on thickly and left with the marks of the brush."
+    },
+    "detailCaption": "Detail: the top of the cypress among the stars.",
+    "detail2Caption": "Detail: thick ridges of paint in the stars near the top edge.",
+    "synthesis": {
+      "subhead": "Seeing, remembering and choosing",
+      "title": "The Starry Night",
+      "text": [
+        "Van Gogh had entered the asylum at Saint-Rémy in May 1889 to be treated for a mental illness. Between bad spells he worked steadily. He preferred to paint from what he could see, so he painted the view from his window, the asylum garden and the countryside nearby.",
+        "He wrote to Theo that he had looked at the countryside from his window “a long time before sunrise, with nothing but the morning star, which looked very big.” Yet the painting is not a simple record of that view. The Museum of Modern Art describes it as both an exercise in observation and a clear departure from it. The village was invented, and its church spire recalls the churches of his native Netherlands.",
+        "It is easy to explain the painting only through van Gogh’s illness, but every part of the picture was chosen, including the tall cypress set at the front edge as a repoussoir. He belonged to the painters later called Post-Impressionists, who kept Impressionism’s bright color but used it, along with bold brushwork and thick impasto, to carry feeling as well as to describe what they saw."
+      ]
+    }
+  },
+  "imageNote": "Vincent van Gogh’s The Starry Night, in the Museum of Modern Art, New York.",
+  "sourceNums": [471, 472]
+};
+window.DECKS[5].cards[6]=MO07;
+
+// MO-08, wired in 2026-12-05
+var MO08={
+  "id": "MO-08",
+  "kind": "Oil painting",
+  "title": "A Bath Seen from Above",
+  "work": "The Child’s Bath",
+  "object": "The Child’s Bath",
+  "date": "1893 C.E.",
+  "location": "Art Institute of Chicago, Chicago, Illinois, USA",
+  "artist": "Mary Cassatt",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO08-Main.jpg",
+  "alt": "A tall painting seen from above. A dark-haired woman in a long dress with wide green, white and lilac stripes sits holding a young child on her lap. The child, wrapped in a white towel at the waist, looks down as the woman washes the child’s foot in a round white basin on the floor. A patterned red and green carpet covers the floor, a white water pitcher with a painted flower stands at the lower right, cut off by the bottom edge, and a painted green chest with flowers fills the top of the picture.",
+  "credit": {
+    "word": "Image",
+    "url": "https://www.artic.edu/artworks/111442/the-child-s-bath",
+    "author": "Mary Cassatt (Art Institute of Chicago)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO08-Detail1.jpg",
+    "alt": "A close view of the round white basin seen from above: the woman’s hand holds the child’s foot in the water while the child’s other foot rests on the bottom of the basin. The red and green carpet pattern surrounds it.",
+    "caption": "Detail: the washbasin, seen from above.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://www.artic.edu/artworks/111442/the-child-s-bath",
+      "author": "Mary Cassatt (Art Institute of Chicago)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height: 101.3 cm / 39.9 in. Width: 67.3 cm / 26.5 in.",
+  "intro": "Mary Cassatt, an American who spent most of her adult life in France, painted The Child’s Bath in 1893. She was the only American artist to exhibit with the French Impressionists, after Edgar Degas invited her to join them in 1877. The painting was widely exhibited from 1893, and in 1910 the Art Institute of Chicago bought it, the first work by Cassatt to enter the museum.",
+  "context": [
+    {
+      "term": "Ukiyo-e",
+      "pron": "oo-KEE-oh-ay",
+      "def": "Japanese woodblock prints and paintings of everyday life and entertainment, popular from the 1600s to the 1800s. The name means “pictures of the floating world.”"
+    },
+    {
+      "term": "Japonisme",
+      "pron": "zhah-poh-NEEZ-muh",
+      "def": "The enthusiasm for Japanese art and design in Europe and America in the late 1800s, and its influence on Western artists."
+    },
+    {
+      "term": "Cropping",
+      "pron": "",
+      "def": "Cutting off part of a figure or object at the edge of a picture."
+    }
+  ],
+  "clues": [
+    {
+      "id": "basin",
+      "label": "The basin from above",
+      "def": "We look straight down into the round washbasin and the water inside it."
+    },
+    {
+      "id": "stripes",
+      "label": "Bold stripes",
+      "def": "Wide green, white and lilac stripes run down the woman’s dress."
+    },
+    {
+      "id": "pitcher",
+      "label": "The cropped pitcher",
+      "def": "A white water pitcher is cut off by the bottom edge of the canvas."
+    }
+  ],
+  "zones": {
+    "basin": [
+      { "x0": 14, "y0": 64, "x1": 66, "y1": 90 }
+    ],
+    "stripes": [
+      { "x0": 0, "y0": 17, "x1": 42, "y1": 64 },
+      { "x0": 66, "y0": 42, "x1": 99, "y1": 72 }
+    ],
+    "pitcher": [
+      { "x0": 66, "y0": 71, "x1": 97, "y1": 100 }
+    ]
+  },
+  "closing": "Review Vermeer’s The Milkmaid. How does Cassatt’s choice to look down from above change how close you feel to the woman and child?",
+  "closingRefs": [
+    {
+      "link": "The Milkmaid",
+      "id": "BA-01"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Paris", "sub": "Cassatt’s home and studio", "lat": 48.8566, "lon": 2.3522, "side": "right" }
+    ],
+    "map": "public/maps/MO-08.svg",
+    "text": "Cassatt painted the canvas in France, where she lived and worked, with her home and studio in Paris. It is now in the Art Institute of Chicago."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "101.3 × 67.3 cm (39.9 × 26.5 in): a little larger than a standard 24-by-36-inch poster.",
+      "setting": "Art Institute of Chicago, Robert A. Waller Fund, 1910."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Cassatt signed it in blue paint on the floor at the lower left."
+    },
+    "detailCaption": "Detail: the washbasin, seen from above.",
+    "synthesis": {
+      "subhead": "Japanese prints and a quiet moment at home",
+      "title": "The Child’s Bath",
+      "text": [
+        "In 1890 the École des Beaux-Arts in Paris held a large exhibition of Japanese ukiyo-e prints. Cassatt was struck by it and set out to make her own series of color prints in the Japanese spirit. This enthusiasm, called Japonisme, was shared by many of her fellow Impressionists.",
+        "Japanese printmakers often showed women bathing children, and the subject suited Cassatt, who became known for her many pictures of mothers and children. The Child’s Bath, larger and painted in oil, is the high point of her Japanese-inspired work of the early 1890s.",
+        "From the prints she also borrowed ways of arranging a picture, among them flat, decorative patterns and the habit of cropping figures and objects at the edge. Like the Realists before her, she treated an ordinary moment as worthy of serious art, but she set it in the privacy of a home rather than on the grand stage of history painting."
+      ]
+    }
+  },
+  "imageNote": "Mary Cassatt’s The Child’s Bath, in the Art Institute of Chicago.",
+  "sourceNums": [474, 475, 476, 477]
+};
+window.DECKS[5].cards[7]=MO08;
+
+// MO-09, wired in 2026-12-05
+var MO09={
+  "id": "MO-09",
+  "kind": "Tempera and crayon on cardboard",
+  "title": "A Scream Through Nature",
+  "work": "The Scream",
+  "object": "The Scream",
+  "date": "1893 C.E.",
+  "location": "National Museum, Oslo, Norway",
+  "artist": "Edvard Munch",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the picture",
+  "image": "public/images/artworks/MO09-Main.jpg",
+  "alt": "A picture on cardboard of a pale, bald figure with a skull-like face, hands pressed to its head and mouth wide open, standing on a bridge or path at the lower center. A straight railing runs from the left edge diagonally behind the figure and out at the lower right. Two dark figures walk away at the far left. Behind them, a blue fjord swirls, and above it the sky is filled with wavy bands of red, orange and yellow. The figure’s body and the land beside it are made of the same curving lines.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "author": "Edvard Munch (National Museum of Art, Architecture and Design, Oslo)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO09-Detail1.jpg",
+    "alt": "A close photograph of the figure’s face and hands: round empty eyes, two dots for a nose, a long oval mouth, and hands pressed to the sides of the head, drawn in yellow, brown and blue strokes of crayon and paint.",
+    "caption": "Detail: the face and hands of the figure.",
+    "credit": {
+      "word": "Detail photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_The_Scream,_1893,_National_Gallery,_Oslo_(1)_(35658212823).jpg",
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized."
+    }
+  },
+  "size": "Height: 91 cm / 35.8 in. Width: 73.5 cm / 28.9 in.",
+  "intro": "Edvard Munch made this picture in 1893 with tempera paint and wax crayon on cardboard. It is the first of four colorful versions of The Scream. It belongs to the National Museum in Oslo, Norway, where the lights are kept dim because the old cardboard is so fragile.",
+  "context": [
+    {
+      "term": "Expressionism",
+      "pron": "",
+      "def": "A style of art in which artists bend shapes and colors to show strong feelings, rather than showing things as they look."
+    },
+    {
+      "term": "Tempera",
+      "pron": "",
+      "def": "Paint made from pigment mixed with a binder, often egg yolk."
+    },
+    {
+      "term": "Orthogonals",
+      "pron": "",
+      "def": "Lines that appear to recede toward a vanishing point."
+    }
+  ],
+  "clues": [
+    {
+      "id": "orthogonals",
+      "label": "Orthogonals",
+      "def": "The straight lines of the railing rush back into the distance."
+    },
+    {
+      "id": "sky",
+      "label": "The rippling sky",
+      "def": "Wavy bands of red, orange and yellow fill the sky."
+    },
+    {
+      "id": "figure",
+      "label": "The figure",
+      "def": "A pale figure with its hands to its head, shaped by the same wavy lines."
+    }
+  ],
+  "zones": {
+    "orthogonals": [
+      { "x0": 6, "y0": 37, "x1": 26, "y1": 56 },
+      { "x0": 20, "y0": 48, "x1": 45, "y1": 69 },
+      { "x0": 38, "y0": 58, "x1": 62, "y1": 77 },
+      { "x0": 60, "y0": 68, "x1": 96, "y1": 93 }
+    ],
+    "sky": [
+      { "x0": 0, "y0": 0, "x1": 93, "y1": 30 }
+    ],
+    "figure": [
+      { "x0": 40, "y0": 48, "x1": 64, "y1": 100 }
+    ]
+  },
+  "closing": "Review Goya’s The 3rd of May 1808 in Madrid. Does the scream in Munch’s picture seem to come from the figure, or from the whole landscape around it?",
+  "closingRefs": [
+    {
+      "link": "The 3rd of May 1808 in Madrid",
+      "id": "NR-17"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Kristiania (Oslo)", "sub": "Setting of the walk", "lat": 59.9139, "lon": 10.7522, "side": "right" }
+    ],
+    "map": "public/maps/MO-09.svg",
+    "text": "The scene is set near Kristiania, today’s Oslo, in Norway, where Munch took the walk that inspired it. The picture is now in the National Museum in Oslo."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "91 × 73.5 cm (35.8 × 28.9 in): about as tall as a kitchen counter.",
+      "setting": "National Museum, Oslo, shown in a dimly lit room to protect the fragile cardboard."
+    },
+    "material": {
+      "text": "Tempera paint and wax crayon on cardboard. In places the bare brown cardboard shows through."
+    },
+    "detailCaption": "Detail: the face and hands of the figure.",
+    "synthesis": {
+      "subhead": "Painting a feeling",
+      "title": "The Scream",
+      "text": [
+        "The picture began with a walk. Munch was out at sunset with two friends when the sky turned blood red. His friends kept walking, but Munch stopped. He felt what he called a great scream passing through nature.",
+        "Before it was a picture, it was a poem. In the winter of 1892, Munch wrote about the walk in his diary. Over the next years he turned the memory into paintings, drawings and prints.",
+        "Faint pencil words in the sky say, “Can only have been painted by a madman!” For years, people thought a visitor had written them. The museum has now confirmed that Munch wrote them himself.",
+        "Munch did not paint the sunset the way it looked. He painted the way it felt. Artists in the early 1900s who worked this way are called Expressionists, and Expressionism grew from pictures like this one."
+      ]
+    }
+  },
+  "imageNote": "Edvard Munch’s The Scream (1893), in the National Museum, Oslo.",
+  "sourceNums": [478, 479, 480]
+};
+window.DECKS[5].cards[8]=MO09;
+
+// MO-10, wired in 2026-12-05
+var MO10={
+  "id": "MO-10",
+  "kind": "Oil painting",
+  "title": "A Mountain Built of Color",
+  "work": "Mont Sainte-Victoire",
+  "object": "Mont Sainte-Victoire",
+  "date": "1902–1904 C.E.",
+  "location": "Philadelphia Museum of Art, Philadelphia, Pennsylvania, USA",
+  "artist": "Paul Cézanne",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO10-Main.jpg",
+  "alt": "A landscape painting of a wide plain under a large blue-violet mountain. The mountain’s peak rises near the center against a sky of blue and gray-green patches. The plain below is made of flat patches of yellow, orange and green, with a few small houses with orange-red roofs. The bottom edge is filled with dark green, blue and gray patches of trees.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_C%C3%A9zanne_108.jpg",
+    "author": "Paul Cézanne (Philadelphia Museum of Art), The Yorck Project",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO10-Detail1.jpg",
+    "alt": "A close view of the mountain’s peak: slanting strokes and flat patches of blue, violet, pink and white build the rocky slopes against a patchy blue sky.",
+    "caption": "Detail: the peak of the mountain.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_C%C3%A9zanne_108.jpg",
+      "author": "Paul Cézanne (Philadelphia Museum of Art), The Yorck Project",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "detail2": {
+    "image": "public/images/artworks/MO10-Detail2.jpg",
+    "alt": "Another, taller painting of the same mountain by Cézanne: the blue mountain sits under a green-blue sky, above fields and trees made of patches of green and yellow, with a few orange roofs.",
+    "caption": "Another of Cézanne’s paintings of the same mountain, about 1904–06 (Princeton University Art Museum).",
+    "credit": {
+      "word": "Image of another version",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Mont_Sainte-Victoire_-_L.1988.62.5_-_Princeton_University_Art_Museum.jpg",
+      "author": "Paul Cézanne (Princeton University Art Museum)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "Height: 73 cm / 28.7 in. Width: 91.9 cm / 36.2 in.",
+  "intro": "Paul Cézanne painted this view between 1902 and 1904. Mont Sainte-Victoire rises near Aix-en-Provence, the town in southern France where he was born. He painted it from a hill near the new studio he had built there in 1902. The painting is now in the Philadelphia Museum of Art.",
+  "context": [
+    {
+      "term": "Motif",
+      "pron": "moh-TEEF",
+      "def": "The subject an artist chooses to paint, often again and again."
+    },
+    {
+      "term": "Color plane",
+      "pron": "",
+      "def": "A flat patch of color that an artist uses like a building block to show form and space."
+    },
+    {
+      "term": "Atmospheric perspective",
+      "pron": "",
+      "def": "Suggesting distance by softening colors and details."
+    }
+  ],
+  "clues": [
+    {
+      "id": "peak",
+      "label": "The peak",
+      "def": "The mountaintop rises in sharp, slanting strokes of blue and violet."
+    },
+    {
+      "id": "houses",
+      "label": "Red-roofed houses",
+      "def": "A few small houses with orange-red roofs sit among the fields."
+    },
+    {
+      "id": "foreground",
+      "label": "The dark foreground",
+      "def": "Heavy patches of dark green, blue and gray fill the bottom edge."
+    }
+  ],
+  "zones": {
+    "peak": [
+      { "x0": 40, "y0": 8, "x1": 68, "y1": 34 }
+    ],
+    "houses": [
+      { "x0": 22, "y0": 64, "x1": 42, "y1": 81 },
+      { "x0": 52, "y0": 64, "x1": 64, "y1": 78 }
+    ],
+    "foreground": [
+      { "x0": 0, "y0": 81, "x1": 100, "y1": 100 }
+    ]
+  },
+  "closing": "Review Cole’s The Oxbow. Without a road or a river to lead your eye, how does Cézanne make you feel the distance to the mountain?",
+  "closingRefs": [
+    {
+      "link": "The Oxbow",
+      "id": "NR-25"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "Aix-en-Provence", "sub": "Hill of Les Lauves, 1902–04", "lat": 43.5397, "lon": 5.4455, "side": "left" }
+    ],
+    "map": "public/maps/MO-10.svg",
+    "text": "Cézanne painted the view from the hill of Les Lauves, just north of Aix-en-Provence in southern France, near his studio. The painting is now in the Philadelphia Museum of Art."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "73 × 91.9 cm (28.7 × 36.2 in): about as wide as a front door.",
+      "setting": "Philadelphia Museum of Art, George W. Elkins Collection."
+    },
+    "material": {
+      "text": "Oil paint on canvas, laid on in flat patches with the brush marks left showing."
+    },
+    "detailCaption": "Detail: the peak of the mountain.",
+    "detail2Caption": "Another of Cézanne’s paintings of the same mountain, about 1904–06 (Princeton University Art Museum).",
+    "synthesis": {
+      "subhead": "Making Impressionism solid",
+      "title": "Mont Sainte-Victoire",
+      "text": [
+        "Cézanne painted this mountain again and again, in oils and watercolors, for the rest of his life. He liked to work outdoors, in front of his motif. In his last years he walked uphill from his studio to a spot with a wide view of the mountain.",
+        "Cézanne had shown his work with the Impressionists, but he wanted something more. He said he wanted to make Impressionism “something solid and durable like the art of museums.” Instead of quick dabs of light, he laid down flat color planes side by side, like building blocks. He used warm and cool colors, more than lines, to show distance, a kind of atmospheric perspective.",
+        "Young painters studied his pictures closely. A few years after Cézanne died in 1906, Pablo Picasso and Georges Braque began a new style, Cubism, built on his way of breaking a scene into blocks of color."
+      ]
+    }
+  },
+  "imageNote": "Paul Cézanne’s Mont Sainte-Victoire, in the Philadelphia Museum of Art.",
+  "sourceNums": [481, 482, 483]
+};
+window.DECKS[5].cards[9]=MO10;
+
+// RE-24 revision, approved by Rick 2026-12-05: detail 3 (red chalk study for Adam) stacked under detail 2; "Cartoon" replaces "Fresco cycle"
+(function(){var c=RE24;
+c.detailStack=true;
+c.context[2]={term:"Cartoon",pron:"",def:"A full-size drawing on heavy paper, used to transfer a design onto a wall, panel or tapestry. The word comes from the Italian cartone, \u201cheavy paper.\u201d"};
+c.detail3={image:"public/images/artworks/Michelangelo-CreationAdam-Study.jpg",
+ alt:"A red chalk drawing on worn paper of a muscular nude man reclining on his side, his left knee raised and his arm reaching forward, with two small separate studies of a hand. The figure matches Adam on the Sistine Chapel ceiling.",
+ caption:"Detail: Michelangelo\u2019s red chalk study for Adam, drawn from a live model, about 1511 (British Museum).",
+ credit:{word:"Drawing",url:"https://commons.wikimedia.org/wiki/File:Michelangelo_-_Studies_of_a_reclining_male_nude,_1926,1009.1.jpg",author:"Michelangelo (British Museum)",license:"Public domain",licenseUrl:"https://creativecommons.org/publicdomain/mark/1.0/",changes:"Cropped to remove the color bar and scale."}};
+c.backward=c.backward||{};c.backward.detail3Caption=c.detail3.caption;
+if(c.backward.synthesis&&c.backward.synthesis.text)c.backward.synthesis.text.push("Michelangelo worked out each figure on paper before painting it. His red chalk study for Adam, drawn from a live model in about 1511, survives in the British Museum. From studies like this he made full-size cartoons to transfer each design onto the fresh plaster; almost none of the ceiling cartoons survive.");
+if(c.sourceNums.indexOf(473)<0)c.sourceNums.push(473);
+})();
