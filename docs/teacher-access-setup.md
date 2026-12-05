@@ -1,5 +1,7 @@
 # Teacher access setup
 
+> For the current multi-class setup, use [homeschool-class-setup.md](homeschool-class-setup.md). The notes below describe the earlier teacher-only prototype.
+
 This first access-control release is for teachers only. Students cannot create accounts or enter Teacher Review.
 
 ## One-time Netlify setup

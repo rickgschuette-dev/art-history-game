@@ -2,6 +2,7 @@
 
 [build]
   publish = "."
+  command = "pnpm exec esbuild src/teacher-identity.js --bundle --platform=browser --format=iife --outfile=public/teacher-identity.js"
 
 [functions]
   node_bundler = "esbuild"

@@ -1,5 +1,7 @@
 # Teacher Review access code
 
+> Legacy single-class trial only. The homeschool class flow uses individual teacher accounts; see [homeschool-class-setup.md](homeschool-class-setup.md). The old shared code does not grant access to the new classes.
+
 Teacher Review uses one shared access code during curriculum testing. The code is never stored in the repository or sent to a browser until a teacher types it into the sign-in form.
 
 ## Set the code in Netlify
