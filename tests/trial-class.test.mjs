@@ -7,13 +7,15 @@ function setup(authorized = true) {
  const db = { sql: async (parts, ...v) => {
   const q = parts.join('?').replace(/\s+/g, ' ').trim();
   if (q.startsWith('INSERT INTO trial_login_attempts')) return [{ attempts: ++state.attempts }];
-  if (q.startsWith('INSERT INTO trial_students')) { const s = { id: v[0], display_name: v[1], code: v[2], work: { cards: {} }, active: true }; state.students.push(s); return [s]; }
+  if (q.startsWith('INSERT INTO trial_students')) { const s = { id: v[0], display_name: v[1], code: v[2], work: { cards: {} }, reviewed_cards: {}, active: true }; state.students.push(s); return [s]; }
   if (q.startsWith('SELECT id, display_name, code, work')) return state.students;
   if (q.startsWith('SELECT id, display_name, work FROM trial_students')) return state.students.filter(s => s.code === v[0] && s.active);
   if (q.startsWith('INSERT INTO trial_student_sessions')) { state.sessions.set(v[0], v[1]); return []; }
   if (q.startsWith('SELECT s.id')) return state.students.filter(s => s.id === state.sessions.get(v[0]) && s.active);
   if (q.startsWith('UPDATE trial_students SET work')) { state.students.find(s => s.id === v[1]).work = JSON.parse(v[0]); return []; }
   if (q.startsWith('UPDATE trial_students SET active')) { state.students.find(s => s.id === v[0]).active = q.includes('active = true'); return []; }
+  if (q.startsWith('SELECT work FROM trial_students')) return state.students.filter(s => s.id === v[0] && s.active).map(s => ({ work: s.work }));
+  if (q.startsWith('UPDATE trial_students SET reviewed_cards')) { const s=state.students.find(s=>s.id===v[2] && s.active); if(!s || JSON.stringify(s.work)!==v[3]) return []; s.reviewed_cards[v[0]]=v[1]; return [{ id:s.id }]; }
   if (q.startsWith('SELECT unlocked')) return [{ unlocked: state.levels }];
   if (q.startsWith('UPDATE trial_settings')) { state.levels = JSON.parse(v[0]); return []; }
   if (q.startsWith('DELETE FROM trial_student_sessions')) { state.sessions.delete(v[0]); return []; }
@@ -48,4 +50,19 @@ test('login attempts are limited', async () => {
  const { handler } = setup(); let response;
  for (let i = 0; i < 11; i++) response = await handler(req('login', 'POST', { code: '0000' }), { ip: '127.0.0.1' });
  assert.equal(response.status, 429);
+});
+test('only completed cards are marked new, and explicit review persists until work changes', async () => {
+ const { handler }=setup();
+ const student=(await (await handler(req('roster','POST',{name:'Emma R.'}))).json()).student;
+ const login=await handler(req('login','POST',{code:student.code}),{ip:'127.0.0.1'}), session=login.headers.get('set-cookie').split(';')[0];
+ await handler(req('work','PUT',{cards:{'EM-01':{complete:true,answer:'First'},'EM-02':{complete:false}}},session));
+ let roster=(await (await handler(req('roster'))).json()).students[0];
+ assert.deepEqual(Object.keys(roster.completed_cards),['EM-01']);
+ const fingerprint=roster.completed_cards['EM-01'];
+ assert.equal((await handler(req('review','POST',{studentId:student.id,cardId:'EM-01',fingerprint}))).status,200);
+ roster=(await (await handler(req('roster'))).json()).students[0];assert.equal(roster.reviewed_cards['EM-01'],fingerprint);
+ await handler(req('work','PUT',{cards:{'EM-01':{complete:true,answer:'Changed'}}},session));
+ roster=(await (await handler(req('roster'))).json()).students[0];assert.notEqual(roster.completed_cards['EM-01'],roster.reviewed_cards['EM-01']);
+ assert.equal((await handler(req('review','POST',{studentId:student.id,cardId:'EM-01',fingerprint}))).status,409);
+ const unauthorized=setup(false);assert.equal((await unauthorized.handler(req('review','POST',{studentId:student.id,cardId:'EM-01',fingerprint}))).status,401);
 });

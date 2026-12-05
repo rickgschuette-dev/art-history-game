@@ -7,6 +7,10 @@ const json = (data, status = 200, extra = {}) => Response.json(data, { status, h
 const hash = value => createHash('sha256').update(value).digest('hex');
 const cookie = request => (request.headers.get('cookie') || '').split(';').map(s => s.trim()).find(s => s.startsWith('trial_student='))?.slice(14) || '';
 const expired = 'trial_student=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0';
+function completedCards(work) {
+ const cards = work?.cards || {};
+ return Object.fromEntries(Object.entries(cards).filter(([id, record]) => /^[A-Z]{2}-\d{2}$/.test(id) && record && (record.complete || record.points > 0)).map(([id, record]) => [id, hash(JSON.stringify(record))]));
+}
 
 export function createTrialClass({ database = getDatabase, teacher = teacherSession } = {}) {
  return async function trialClass(request, context = {}) {
@@ -60,7 +64,10 @@ export function createTrialClass({ database = getDatabase, teacher = teacherSess
    }
    if (action === 'roster') {
     const auth = await teacher(request); if (!auth.ok) return json({ error: 'Teacher sign-in required.' }, 401);
-    if (request.method === 'GET') return json({ students: await db.sql`SELECT id, display_name, code, work, active FROM trial_students ORDER BY active DESC, display_name, id` });
+    if (request.method === 'GET') {
+     const students = await db.sql`SELECT id, display_name, code, work, active, reviewed_cards FROM trial_students ORDER BY active DESC, display_name, id`;
+     return json({ students: students.map(s => ({ ...s, completed_cards: completedCards(s.work) })) });
+    }
     if (request.method === 'POST') {
      const body = await request.json().catch(() => ({})); const name = typeof body.name === 'string' ? body.name.trim() : '';
      if (!name || name.length > 100 || /[\u0000-\u001f\u007f]/.test(name)) return json({ error: 'Enter a student name.' }, 400);
@@ -83,6 +90,18 @@ export function createTrialClass({ database = getDatabase, teacher = teacherSess
      await db.sql`UPDATE trial_students SET active = true WHERE id = ${body.id}`;
      return json({ ok: true });
     }
+   }
+   if (action === 'review' && request.method === 'POST') {
+    const auth = await teacher(request); if (!auth.ok) return json({ error: 'Teacher sign-in required.' }, 401);
+    const body = await request.json().catch(() => ({}));
+    if (!/^[0-9a-f-]{36}$/i.test(body.studentId || '') || !/^[A-Z]{2}-\d{2}$/.test(body.cardId || '') || !/^[a-f0-9]{64}$/.test(body.fingerprint || '')) return json({ error: 'Invalid review.' }, 400);
+    const rows = await db.sql`SELECT work FROM trial_students WHERE id = ${body.studentId} AND active = true`;
+    if (!rows.length) return json({ error: 'Student not found.' }, 404);
+    const work = rows[0].work;
+    if (completedCards(work)[body.cardId] !== body.fingerprint) return json({ error: 'This work changed. Refresh and review it again.' }, 409);
+    const updated = await db.sql`UPDATE trial_students SET reviewed_cards = jsonb_set(reviewed_cards, ARRAY[${body.cardId}]::text[], to_jsonb(${body.fingerprint}::text), true) WHERE id = ${body.studentId} AND active = true AND work = ${JSON.stringify(work)}::jsonb RETURNING id`;
+    if (!updated.length) return json({ error: 'This work changed. Refresh and review it again.' }, 409);
+    return json({ ok: true });
    }
    return json({ error: 'Not found.' }, 404);
   } catch (error) { console.error('Trial class error', error); return json({ error: 'Class data is temporarily unavailable.' }, 503); }
