@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@netlify/database':
         specifier: ^2.0.4
-        version: 2.0.4
+        version: 2.0.4(@electric-sql/pglite@0.2.17)
       '@netlify/functions':
         specifier: ^6.1.2
         version: 6.1.2
@@ -18,11 +18,17 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1
     devDependencies:
+      '@electric-sql/pglite':
+        specifier: ^0.2.17
+        version: 0.2.17
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
 
 packages:
+
+  '@electric-sql/pglite@0.2.17':
+    resolution: {integrity: sha512-qEpKRT2oUaWDH6tjRxLHjdzMqRUGYDnGZlKrnL4dJ77JVMcP2Hpo3NYnOSPKdZdeec57B6QPprCUFg0picx5Pw==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -353,6 +359,8 @@ packages:
 
 snapshots:
 
+  '@electric-sql/pglite@0.2.17': {}
+
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
 
@@ -437,12 +445,12 @@ snapshots:
     dependencies:
       '@netlify/runtime-utils': 3.1.0
 
-  '@netlify/database@2.0.4':
+  '@netlify/database@2.0.4(@electric-sql/pglite@0.2.17)':
     dependencies:
       '@neondatabase/serverless': 1.2.2
       '@netlify/runtime-utils': 3.1.0
       pg: 8.23.1
-      waddler: 0.1.1(@neondatabase/serverless@1.2.2)(pg@8.23.1)
+      waddler: 0.1.1(@electric-sql/pglite@0.2.17)(@neondatabase/serverless@1.2.2)(pg@8.23.1)
       ws: 8.23.1
     transitivePeerDependencies:
       - '@clickhouse/client'
@@ -558,8 +566,9 @@ snapshots:
 
   split2@4.2.0: {}
 
-  waddler@0.1.1(@neondatabase/serverless@1.2.2)(pg@8.23.1):
+  waddler@0.1.1(@electric-sql/pglite@0.2.17)(@neondatabase/serverless@1.2.2)(pg@8.23.1):
     optionalDependencies:
+      '@electric-sql/pglite': 0.2.17
       '@neondatabase/serverless': 1.2.2
       pg: 8.23.1
 

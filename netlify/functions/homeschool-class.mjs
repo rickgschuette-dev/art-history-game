@@ -1,6 +1,6 @@
 import { getDatabase } from '@netlify/database';
 import { getUser } from '@netlify/identity';
-import { randomUUID, randomInt, randomBytes, createHash } from 'node:crypto';
+import { randomUUID, randomBytes, createHash } from 'node:crypto';
 
 const hash = value => createHash('sha256').update(value).digest('hex');
 const headers = { 'Cache-Control': 'private, no-store' };
@@ -10,7 +10,7 @@ const cookie = req => (req.headers.get('cookie') || '').split(';').map(x => x.tr
 const complete = work => Object.fromEntries(Object.entries(work?.cards || {}).filter(([id, r]) => /^[A-Z]{2}-\d{2}$/.test(id) && r && (r.complete || r.points > 0)).map(([id, r]) => [id, hash(JSON.stringify(r))]));
 
 // All teacher-owned operations check the authenticated owner in the SQL query.
-export function createHomeschoolClass({ database = getDatabase, currentUser = getUser } = {}) {
+export function createHomeschoolClass({ database = getDatabase, currentUser = getUser, developerEmail = () => typeof Netlify !== 'undefined' ? Netlify.env.get('DEVELOPER_TEACHER_EMAIL') : process.env.DEVELOPER_TEACHER_EMAIL } = {}) {
  return async function homeschoolClass(req, context = {}) {
   const action = new URL(req.url).searchParams.get('action');
   if (req.method !== 'GET' && req.headers.get('origin') !== new URL(req.url).origin) return json({ error: 'Request origin not allowed.' }, 403);
@@ -49,7 +49,9 @@ export function createHomeschoolClass({ database = getDatabase, currentUser = ge
    }
    const teacher = await currentUser();
    if (!teacher || !teacher.roles?.includes('teacher')) return json({ error: 'Teacher sign-in required.' }, 401);
-   if (action === 'classes' && req.method === 'GET') return json({ classes: await db.sql`SELECT id, name, unlocked FROM homeschool_classes WHERE teacher_id = ${teacher.id} ORDER BY created_at, id` });
+   const configuredEmail = developerEmail();
+   const isDeveloper = !!(configuredEmail && teacher.email && configuredEmail.trim().toLowerCase() === teacher.email.trim().toLowerCase());
+   if (action === 'classes' && req.method === 'GET') return json({ classes: await db.sql`SELECT id, name, unlocked FROM homeschool_classes WHERE teacher_id = ${teacher.id} ORDER BY created_at, id`, can_assign_developer_code: isDeveloper });
    if (action === 'classes' && req.method === 'POST') {
     const body = await req.json().catch(() => ({})), name = typeof body.name === 'string' ? body.name.trim() : '';
     if (!name || name.length > 100 || /[\u0000-\u001f\u007f]/.test(name)) return json({ error: 'Enter a class name.' }, 400);
@@ -74,12 +76,21 @@ export function createHomeschoolClass({ database = getDatabase, currentUser = ge
    if (action === 'roster' && req.method === 'POST') {
     const body = await req.json().catch(() => ({})), name = typeof body.name === 'string' ? body.name.trim() : '';
     if (!name || name.length > 100 || /[\u0000-\u001f\u007f]/.test(name)) return json({ error: 'Enter a student name.' }, 400);
+    if (body.developer_code === true) {
+     if (!isDeveloper) return json({ error: 'The developer test code is reserved.' }, 403);
+     const rows = await db.sql`INSERT INTO homeschool_students (id, class_id, display_name, code) VALUES (${randomUUID()}, ${classId}, ${name}, '9999') ON CONFLICT (code) DO NOTHING RETURNING id, display_name, code, work, active, reviewed_cards`;
+     return rows.length ? json({ student: rows[0] }, 201) : json({ error: 'The developer test code is already assigned. Check your class rosters or contact the administrator.' }, 409);
+    }
     for (let i = 0; i < 100; i++) {
-     const code = String(randomInt(10000)).padStart(4, '0');
-     const rows = await db.sql`INSERT INTO homeschool_students (id, class_id, display_name, code) VALUES (${randomUUID()}, ${classId}, ${name}, ${code}) ON CONFLICT (code) DO NOTHING RETURNING id, display_name, code, work, active, reviewed_cards`;
+     const rows = await db.sql`INSERT INTO homeschool_students (id, class_id, display_name, code)
+      SELECT ${randomUUID()}, ${classId}, ${name}, candidate.code::text
+      FROM generate_series(1001, 9998) AS candidate(code)
+      WHERE NOT EXISTS (SELECT 1 FROM homeschool_students existing WHERE existing.code = candidate.code::text)
+      ORDER BY candidate.code / 1000, random()
+      LIMIT 1 ON CONFLICT (code) DO NOTHING RETURNING id, display_name, code, work, active, reviewed_cards`;
      if (rows.length) return json({ student: rows[0] }, 201);
     }
-    return json({ error: 'Could not assign a code. Please try again.' }, 503);
+    return json({ error: 'No student code could be assigned. Please try again or contact the administrator.' }, 503);
    }
    if (action === 'roster' && (req.method === 'PUT' || req.method === 'DELETE')) {
     const body = await req.json().catch(() => ({})); if (!isId(body.id)) return json({ error: 'Invalid student.' }, 400);

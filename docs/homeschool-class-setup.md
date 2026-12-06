@@ -9,6 +9,16 @@ This version separates classes by teacher account. The old shared-code trial rec
 3. Deploy the repository. The Netlify build bundles `src/teacher-identity.js` into `public/teacher-identity.js`. Check the deploy log for build and migration errors.
 4. After the deploy succeeds, invite the teachers who should have accounts through the Netlify Identity dashboard. They choose a password from their invitation. The deployed signup event assigns the teacher role; role changes take effect on the next login or token refresh. If the role is not immediately visible after accepting an invitation, sign out and sign in again. Existing Identity users need the teacher role assigned separately.
 
+### Developer test student
+
+Set the Netlify environment variable `DEVELOPER_TEACHER_EMAIL` to the email address of the developer's own teacher account. Make it available to Functions in the production context, then deploy again. When that teacher signs in, the class roster offers **Use my developer test code (9999)** when adding a student. Other teachers cannot use that option or assign `9999`. If `9999` was already assigned before this rule existed, the system reports the conflict and does not change the existing student.
+
+This code is intentionally easy to guess and is only for fictional test data. Removing the test student from the roster retains the record and reserves the code. Do not delete the record or its work without an explicit decision.
+
+### Ordinary student codes
+
+The first 999 codes assigned are randomly selected from `1001` through `1999`; `1000` is unused. Once the first group is exhausted, assignments use `2xxx`, then `3xxx` and so on through `9998`. Previously assigned codes, including inactive students' codes, remain reserved. The prefix identifies an assignment group; it does not report how many students actually signed in. Codes are assigned when a teacher adds students to the roster.
+
 Identity does not run under `netlify dev`, so invitation, sign-in, password recovery and server-side teacher authorization require verification on a deployed site. Deploy previews may include copies of production database data; do not share preview links if they contain student information.
 
 ## Test with fictional data first
