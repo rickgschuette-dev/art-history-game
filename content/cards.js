@@ -3091,7 +3091,7 @@ var RE35={id:'RE-35',kind:'Oil painting',title:'A Supper in Glowing Light',work:
  context:[{term:'Aura',pron:'AW-ruh',def:'A glow or radiance surrounding a figure or object.'},{term:'Mannerism',pron:'MAN-uh-riz-um',def:'A style of art that often uses unusual arrangements, poses, or proportions for expressive effect.'},{term:'Receding diagonal',pron:'',def:'A slanting line that appears to move away from the viewer, creating a sense of depth.'}],
  clues:[{id:'table',label:'The long table',def:'The table around which the diners gather.'},{id:'lamp',label:'The hanging lamp',def:'The lamp near the upper left of the painting.'},{id:'cat',label:'The cat and basket',def:'The cat reaching into a basket near the bottom of the painting.'}],
  zones:{table:[{x0:25,y0:55,x1:47,y1:72},{x0:43,y0:47,x1:58,y1:66},{x0:57,y0:41,x1:70,y1:57}],lamp:[{x0:16,y0:9,x1:27,y1:21}],cat:[{x0:42,y0:75,x1:63,y1:99}]},
- closing:'Review Leonardo’s Last Supper. How do the light and the arrangement of Tintoretto’s figures shape your experience of this scene?',closingRefs:[{link:'Leonardo’s Last Supper',id:'RE-22'}],
+ closing:'Review Leonardo’s Last Supper. Where do the light and the arrangement of Tintoretto’s figures lead your eye in this scene?',closingRefs:[{link:'Leonardo’s Last Supper',id:'RE-22'}],
  origin:{points:[{label:'Venice',sub:'San Giorgio Maggiore',lat:45.4299,lon:12.3434}],map:'public/maps/RE-35.svg',text:'Tintoretto painted this work for the church of San Giorgio Maggiore in Venice, where it remains.'},sourceNums:[310],
  backward:{scale:{measurement:'The painting measures about 3.65 meters high and 5.68 meters wide.',setting:'It hangs in the Basilica di San Giorgio Maggiore in Venice.'},material:{text:'Tintoretto painted the scene in oil on canvas.'},detailCaption:'Detail: the cat and basket.',detail2Caption:'Detail: figures at the table and a servant.',synthesis:{subhead:'A sacred meal in a busy room',title:'Tintoretto’s Last Supper',text:['Tintoretto painted this Last Supper near the end of his life for San Giorgio Maggiore in Venice. It shows Jesus sharing a final meal with his followers.','A hanging lamp lights the room, while a brilliant aura surrounds Christ and smaller halos mark his followers. Faint, angelic figures appear in the shadows overhead.','As you encounter other works by Tintoretto, look for a glow that often outlines his figures. Think of it as a “Tintoretto aura,” a clue that can help you recognize his paintings.','Tintoretto worked in the late Renaissance, when some artists explored the unusual arrangements and dramatic effects associated with Mannerism. His treatment of light and movement also anticipates qualities found in some Baroque works.']}}};
 window.DECKS[2].cards.push(RE35);
@@ -3267,7 +3267,7 @@ window.DECKS[1].cards.push(LM32);
 var LM33={id:'LM-33',kind:'Architecture',title:'A Walk in Colored Light',work:'Ambulatory and Chevet of Saint-Denis',object:'Abbey Church of Saint-Denis, ambulatory and chevet',date:'1140–1144 C.E.; later alterations',location:'Saint-Denis, France',artist:'Builders unknown; commissioned by Abbot Suger',playable:true,crumb:'Late Medieval Period, circa 900 C.E. – 1400 C.E.',image:'public/images/artworks/LM33-Saint-Denis-Ambulatory.jpg',alt:'Stone arches and columns frame stained-glass windows in chapels beside an ambulatory.',credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Saint-Denis_(93),_basilique_Saint-Denis,_d%C3%A9ambulatoire_1.jpg',author:'Pierre Poschadel',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'},
  detail:{image:'public/images/artworks/LM33-Saint-Denis-Nave.jpg',alt:'A view along the high, vaulted nave of Saint-Denis.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Basilica_of_Saint_Denis,_Saint_Denis,_France.jpg',author:'Ninaras',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}},detail2:{image:'public/images/artworks/LM33-Saint-Denis-Exterior.jpg',alt:'The western exterior of the Basilica of Saint-Denis.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Basilica_of_Saint_Denis,_Paris,_France.JPG',author:'Ninaras',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}},
  context:[{term:'Ambulatory',pron:'AM-byuh-luh-tor-ee',def:'A passage that curves around the eastern end of a church.'},{term:'Chevet',pron:'shuh-VAY',def:'The eastern end of a church, including the area around the choir.'},{term:'Radiating chapels',def:'Chapels arranged around the curved eastern end of a church.'}],clues:[{id:'arches',label:'The pointed arches'},{id:'column',label:'The central column'},{id:'windows',label:'The stained-glass windows'}],zones:{arches:[{x0:6,y0:4,x1:95,y1:39}],column:[{x0:47,y0:29,x1:62,y1:89}],windows:[{x0:17,y0:42,x1:33,y1:71},{x0:56,y0:40,x1:68,y1:72},{x0:71,y0:43,x1:79,y1:71}]},
- closing:'Review Durham Cathedral. How do the windows and stone supports shape your experience of the ambulatory at Saint-Denis?',closingRefs:[{link:'Durham Cathedral',id:'LM-04'}],origin:{points:[{label:'Saint-Denis',sub:'Near Paris, France',lat:48.9362,lon:2.3598}],map:'public/maps/LM-33.svg',text:'The abbey church stands in Saint-Denis, just north of Paris, France.'},
+ closing:'Review Durham Cathedral. What do the large windows and slender stone supports do to the walls of the ambulatory at Saint-Denis?',closingRefs:[{link:'Durham Cathedral',id:'LM-04'}],origin:{points:[{label:'Saint-Denis',sub:'Near Paris, France',lat:48.9362,lon:2.3598}],map:'public/maps/LM-33.svg',text:'The abbey church stands in Saint-Denis, just north of Paris, France.'},
  sourceNums:[321,322],
  backward:{scale:{measurement:'The ambulatory curves around the eastern end of the church.',setting:'The former abbey church stands in Saint-Denis, north of Paris.'},material:{text:'The ambulatory is built of stone and contains stained-glass windows; the church was altered over time.'},detailCaption:'The later nave of Saint-Denis.',detail2Caption:'The church’s western exterior.',synthesis:{subhead:'A new way to shape a church',title:'The Ambulatory at Saint-Denis',text:['Abbot Suger directed the rebuilding of the eastern end of the abbey church at Saint-Denis. Its new chevet was consecrated in 1144 and became an influential early example of Gothic architecture.','An ambulatory allowed visitors to move around the choir and reach the chapels at the eastern end. Suger connected the chapels to one another and valued the light that entered through their windows.','Pointed arches and ribbed vaults helped shape this space. The church continued to change after Suger’s time: the nave shown in the first detail was rebuilt later, during the thirteenth century.']}}};
 window.DECKS[1].cards.push(LM33);
@@ -3558,7 +3558,7 @@ var BA32={
       }
     ]
   },
-  "closing": "Review Michelangelo’s Creation of Adam. How does Carracci’s arrangement of scenes and frames shape your experience of this ceiling?",
+  "closing": "Review Michelangelo’s Creation of Adam. How does Carracci’s arrangement of scenes and frames organize this crowded ceiling?",
   "closingRefs": [
     {
       "link": "Michelangelo’s Creation of Adam",
@@ -4579,7 +4579,7 @@ var NR08={
       }
     ]
   },
-  "closing": "Review Bernini’s David. How do the lion’s pose and the surrounding rock shape your response to this monument?",
+  "closing": "Review Bernini’s David. What do the lion’s pose and the rock around it suggest about the event this monument remembers?",
   "closingRefs": [
     {
       "link": "Bernini’s David",
@@ -4718,7 +4718,7 @@ var NR09={
       }
     ]
   },
-  "closing": "Review Thorvaldsen’s Lion Monument. How do the lion’s pose and its interaction with the serpent shape your response to Barye’s sculpture?",
+  "closing": "Review Thorvaldsen’s Lion Monument. Where in Barye’s sculpture do you see the struggle between the lion and the serpent most clearly?",
   "closingRefs": [
     {
       "link": "Thorvaldsen’s Lion Monument",
@@ -4862,7 +4862,7 @@ var NR06={
       }
     ]
   },
-  "closing": "Review Bernini’s David. How do the pose and gesture of Thorvaldsen’s figure shape your response to it?",
+  "closing": "Review Bernini’s David. What do the open arms and calm pose suggest about the kind of Christ Thorvaldsen wanted to show?",
   "closingRefs": [
     {
       "link": "Bernini’s David",
@@ -5190,7 +5190,7 @@ var NR11={
       }
     ]
   },
-  "closing": "Review Thorvaldsen’s Christus. How does Carpeaux’s crowded, twisting group make you feel?",
+  "closing": "Review Thorvaldsen’s Christus. Where in Carpeaux’s crowded, twisting group do you see the most tension?",
   "closingRefs": [
     {
       "link": "Thorvaldsen’s Christus",
@@ -6824,7 +6824,7 @@ var NR21={
       }
     ]
   },
-  "closing": "Review Géricault’s The Raft of the Medusa. Does the storm in Turner’s painting feel hot or cold to you?",
+  "closing": "Review Géricault’s The Raft of the Medusa. How does Turner use color to paint the storm?",
   "closingRefs": [
     {
       "link": "Géricault’s The Raft of the Medusa",
@@ -6989,7 +6989,7 @@ var NR22={
       }
     ]
   },
-  "closing": "Review Ruisdael’s The Windmill at Wijk bij Duurstede. Does Constable’s sky feel as important to you as the hay wain the painting is named after?",
+  "closing": "Review Ruisdael’s The Windmill at Wijk bij Duurstede. How much of the painting does Constable give to the sky, compared with the hay wain the painting is named after?",
   "closingRefs": [
     {
       "link": "Ruisdael’s The Windmill at Wijk bij Duurstede",
@@ -7347,7 +7347,7 @@ var NR24={
       }
     ]
   },
-  "closing": "Review the Sainte-Chapelle. Morris and his friends covered almost every surface of this dining room with pattern and color. Does all that pattern make the room feel calm or busy to you?",
+  "closing": "Review the Sainte-Chapelle. Morris and his friends covered almost every surface of this dining room with pattern and color. How do all those patterns tie the walls, ceiling and furniture together?",
   "closingRefs": [
     {
       "link": "the Sainte-Chapelle",
@@ -9310,7 +9310,7 @@ var MO06={
       { "x0": 1, "y0": 40, "x1": 15, "y1": 53 }
     ]
   },
-  "closing": "Review the Pantheon in Rome. Does the Wainwright Building feel to you more like one giant column or like a stack of office floors?",
+  "closing": "Review the Pantheon in Rome. Does the Wainwright Building read more like one giant column or like a stack of office floors?",
   "closingRefs": [
     {
       "link": "Pantheon in Rome",
@@ -9570,7 +9570,7 @@ var MO08={
       { "x0": 66, "y0": 71, "x1": 97, "y1": 100 }
     ]
   },
-  "closing": "Review Vermeer’s The Milkmaid. How does Cassatt’s choice to look down from above change how close you feel to the woman and child?",
+  "closing": "Review Vermeer’s The Milkmaid. How does Cassatt’s choice to look down from above change what you can see of the woman and child?",
   "closingRefs": [
     {
       "link": "The Milkmaid",
@@ -9829,7 +9829,7 @@ var MO10={
       { "x0": 0, "y0": 81, "x1": 100, "y1": 100 }
     ]
   },
-  "closing": "Review Cole’s The Oxbow. Without a road or a river to lead your eye, how does Cézanne make you feel the distance to the mountain?",
+  "closing": "Review Cole’s The Oxbow. Without a road or a river to lead your eye, how does Cézanne show the distance to the mountain?",
   "closingRefs": [
     {
       "link": "The Oxbow",
@@ -11030,7 +11030,7 @@ var MO18={
       }
     ]
   },
-  "closing": "Review the Sutton Hoo purse lid, another gold ornament that mixes human figures with fierce, hook-beaked birds and beasts. How does Lalique’s choice to join a woman’s body to an insect with claws change the way you feel about this jewel?",
+  "closing": "Review the Sutton Hoo purse lid, another gold ornament that mixes human figures with fierce, hook-beaked birds and beasts. Where does the woman end and the insect begin in Lalique’s jewel?",
   "closingRefs": [
     {
       "link": "Sutton Hoo purse lid",
@@ -11181,7 +11181,7 @@ var MO19={
       }
     ]
   },
-  "closing": "Review Emperor Justinian and His Attendants, a mosaic of richly patterned figures set against a gold background. How does Klimt’s choice to wrap the couple in gold change the way you feel about their kiss?",
+  "closing": "Review Emperor Justinian and His Attendants, a mosaic of richly patterned figures set against a gold background. How does Klimt’s choice to wrap the couple in gold change your sense of where they are?",
   "closingRefs": [
     {
       "link": "Emperor Justinian and His Attendants",
