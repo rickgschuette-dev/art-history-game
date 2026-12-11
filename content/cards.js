@@ -12896,3 +12896,101 @@ var MO30={
   ]
 };
 window.DECKS[5].cards[29]=MO30;
+
+/* MO deck: vocabulary cards (approved by Rick 2026-12-11) */
+(function(){var d=window.DECKS.filter(function(x){return x.id==="modern"})[0];
+d.vocab=[
+ {
+  "id": "VOC-MO-1",
+  "after": 10,
+  "word": "Facture",
+  "pron": "FAK-chur",
+  "think": "What does the facture of this painting tell you about the way Cézanne worked?",
+  "def": "The way an artwork is made, including how its materials are shaped and assembled. In a painting, it is the visible handling of the paint: the size, direction and thickness of the strokes.",
+  "look": [
+   "Can you see separate brushstrokes, or is the paint blended so smoothly that the marks disappear?",
+   "Do the strokes all run the same way, or change direction from one part of the picture to another?",
+   "Is the paint laid on in thin washes, small flat patches or thick ridges?"
+  ],
+  "example": {
+   "id": "MO-10"
+  },
+  "sourceNums": [
+   240
+  ]
+ },
+ {
+  "id": "VOC-MO-2",
+  "after": 24,
+  "word": "Fauvism",
+  "pron": "FOH-viz-um",
+  "think": "How do Matisse’s colors affect the feeling of this dance?",
+  "def": "A style of painting from the early 1900s that used strong, bright colors that did not need to match real life.",
+  "look": [
+   "Are skin, sky, grass or trees painted in colors they never have in real life?",
+   "Is the color laid on in bold, flat areas with little shading?",
+   "Do strong outlines and loose brushstrokes take the place of careful detail?"
+  ],
+  "example": {
+   "id": "MO-22"
+  },
+  "sourceNums": [
+   544
+  ]
+ },
+ {
+  "id": "VOC-MO-3",
+  "after": 26,
+  "word": "Dynamism",
+  "think": "Where on this figure do you sense the most energy?",
+  "def": "A strong feeling of energy and movement in a work of art.",
+  "look": [
+   "Do lines and edges sweep, curve or lean in one direction, as if pushed forward?",
+   "Does the subject seem caught in the middle of a motion rather than at rest?",
+   "Are shapes stretched, repeated or broken apart to suggest speed?"
+  ],
+  "example": {
+   "id": "MO-24"
+  },
+  "sourceNums": [
+   545
+  ]
+ },
+ {
+  "id": "VOC-MO-4",
+  "after": 28,
+  "word": "Functionalism",
+  "think": "What can you tell about what happens inside this building just by looking at the outside?",
+  "def": "The idea that a building’s shape should come from what it is used for, not from decoration.",
+  "look": [
+   "Is the surface plain, without carvings, columns or other added ornament?",
+   "Do different parts of the building have different shapes or windows, as if each part has its own job?",
+   "Are the materials, such as concrete, steel and glass, left plain and easy to see?"
+  ],
+  "example": {
+   "id": "MO-26"
+  },
+  "sourceNums": [
+   546
+  ]
+ },
+ {
+  "id": "VOC-MO-5",
+  "after": 30,
+  "word": "Abstraction",
+  "think": "Without people, places or objects to look at, what holds your attention in this painting?",
+  "def": "Art that does not try to show people, places or objects as they look in the real world.",
+  "look": [
+   "Can you find any person, place or object, or only lines, shapes and colors?",
+   "If you can recognize a subject, has it been simplified, stretched or broken apart until it is hard to read?",
+   "Do color, line and shape seem to be the real subject of the work?"
+  ],
+  "example": {
+   "id": "MO-28"
+  },
+  "sourceNums": [
+   547
+  ]
+ }
+];
+})();

@@ -1,0 +1,18 @@
+{
+ "id": "VOC-MO-5",
+ "after": 30,
+ "word": "Abstraction",
+ "think": "Without people, places or objects to look at, what holds your attention in this painting?",
+ "def": "Art that does not try to show people, places or objects as they look in the real world.",
+ "look": [
+  "Can you find any person, place or object, or only lines, shapes and colors?",
+  "If you can recognize a subject, has it been simplified, stretched or broken apart until it is hard to read?",
+  "Do color, line and shape seem to be the real subject of the work?"
+ ],
+ "example": {
+  "id": "MO-28"
+ },
+ "sourceNums": [
+  547
+ ]
+}

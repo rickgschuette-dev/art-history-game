@@ -1,0 +1,18 @@
+{
+ "id": "VOC-MO-3",
+ "after": 26,
+ "word": "Dynamism",
+ "think": "Where on this figure do you sense the most energy?",
+ "def": "A strong feeling of energy and movement in a work of art.",
+ "look": [
+  "Do lines and edges sweep, curve or lean in one direction, as if pushed forward?",
+  "Does the subject seem caught in the middle of a motion rather than at rest?",
+  "Are shapes stretched, repeated or broken apart to suggest speed?"
+ ],
+ "example": {
+  "id": "MO-24"
+ },
+ "sourceNums": [
+  545
+ ]
+}

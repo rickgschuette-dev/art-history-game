@@ -1,0 +1,19 @@
+{
+ "id": "VOC-MO-2",
+ "after": 24,
+ "word": "Fauvism",
+ "pron": "FOH-viz-um",
+ "think": "How do Matisse’s colors affect the feeling of this dance?",
+ "def": "A style of painting from the early 1900s that used strong, bright colors that did not need to match real life.",
+ "look": [
+  "Are skin, sky, grass or trees painted in colors they never have in real life?",
+  "Is the color laid on in bold, flat areas with little shading?",
+  "Do strong outlines and loose brushstrokes take the place of careful detail?"
+ ],
+ "example": {
+  "id": "MO-22"
+ },
+ "sourceNums": [
+  544
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "VOC-MO-4",
+ "after": 28,
+ "word": "Functionalism",
+ "think": "What can you tell about what happens inside this building just by looking at the outside?",
+ "def": "The idea that a building’s shape should come from what it is used for, not from decoration.",
+ "look": [
+  "Is the surface plain, without carvings, columns or other added ornament?",
+  "Do different parts of the building have different shapes or windows, as if each part has its own job?",
+  "Are the materials, such as concrete, steel and glass, left plain and easy to see?"
+ ],
+ "example": {
+  "id": "MO-26"
+ },
+ "sourceNums": [
+  546
+ ]
+}

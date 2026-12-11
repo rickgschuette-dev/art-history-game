@@ -548,5 +548,9 @@ window.SOURCES=[
 {"n":540,"type":"Museum","cite":"“Marcel Duchamp and the Fountain Scandal.” Philadelphia Museum of Art, press release, 2017.","url":"https://press.philamuseum.org/marcel-duchamp-and-the-fountain-scandal/"},
 {"n":541,"type":"Museum","cite":"Marcel Duchamp, “Fountain,” 1917/1964. San Francisco Museum of Modern Art. Accession 98.291.","url":"https://www.sfmoma.org/artwork/98.291/"},
 {"n":542,"type":"Museum","cite":"Pablo Picasso, “Les Demoiselles d’Avignon,” Paris, June–July 1907. The Museum of Modern Art, New York. Object number 333.1939.","url":"https://www.moma.org/collection/works/79766"},
-{"n":543,"type":"Museum","cite":"“Les Demoiselles d’Avignon: History of the Painting.” The Museum of Modern Art, Conservation.","url":"https://www.moma.org/research/conservation/demoiselles/history.html"}
+{"n":543,"type":"Museum","cite":"“Les Demoiselles d’Avignon: History of the Painting.” The Museum of Modern Art, Conservation.","url":"https://www.moma.org/research/conservation/demoiselles/history.html"},
+{"n":544,"type":"Museum essay","cite":"“Fauvism.” Heilbrunn Timeline of Art History, The Metropolitan Museum of Art.","url":"https://www.metmuseum.org/essays/fauvism"},
+{"n":545,"type":"Museum glossary","cite":"“Futurism.” Art Terms. Tate, London.","url":"https://www.tate.org.uk/art/art-terms/f/futurism"},
+{"n":546,"type":"Art terminology","cite":"“Functionalism.” Getty Art & Architecture Thesaurus.","url":"https://www.getty.edu/vow/AATFullDisplay?subjectid=300056529"},
+{"n":547,"type":"Museum glossary","cite":"“Abstraction.” Glossary of Art Terms, MoMA Learning. The Museum of Modern Art, New York.","url":"https://www.moma.org/learn/moma_learning/glossary/"}
 ];
