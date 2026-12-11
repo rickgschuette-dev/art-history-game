@@ -206,7 +206,7 @@ Case Files is an interactive curriculum, not a game: no points, scores or bonus-
 Supersedes the 'From the story' line above. Vocabulary cards show the definition, Look for, and the example image with its caption only: no 'See the full case' link, no explanation sentences and no story line under the image. Below the example is a box headed 'Think Like An Art Historian' with one open question (field `think`; if missing, the card asks 'What would you say about this [work type] and [term]?'). The student writes at least three words and clicks Save answer; the answer is saved in the browser. Note: the Teacher Review page does not yet receive student work.
 
 ## Compare & Contrast cards (Rick, 2026-12-03)
-Observation only: questions provoke thought but ask for no writing. The bottom shows '← Back to the deck' and 'Open the Case Review →' (the second appears once the deck has a Case Review). The line 'Keep any connections you notice in mind as you open your Case Review.' has been removed from every deck.
+Observation only: questions provoke thought but ask for no writing. The bottom shows '← Back to the deck' and 'Next to the Case Review →' (the second appears once the deck has a Case Review; renamed from 'Open the Case Review →' on 2026-12-11). The line 'Keep any connections you notice in mind as you open your Case Review.' has been removed from every deck.
 
 ## Case Review (Rick, 2026-12-03)
 The final work must be one the student has not seen in the deck and should draw together the period's ideals. The NR review uses the 50-word mini-essay (Submit, then 'Show what an art historian would say'), like Early Medieval, Renaissance and Baroque.
