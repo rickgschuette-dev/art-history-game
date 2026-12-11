@@ -33,7 +33,8 @@ window.DECKS.forEach(d=>{
     const refs=[];
     if(v.example) refs.push(v.example.id);
     if(v.recognize) v.recognize.options.forEach(o=>refs.push(o.case));
-    refs.filter(Boolean).forEach(r=>{if(!seen.includes(r)) fail(v.id,'references',r,'which is not played until later')});
+    // Since 2026-12-11 (Rick): a vocabulary card may show an example the student meets later, so cards can be spread evenly. Reported as a note, not a problem.
+    refs.filter(Boolean).forEach(r=>{if(!seen.includes(r)){if(v.example&&r===v.example.id) console.log('NOTE',v.id,'shows',r,'before the student plays it (allowed)'); else fail(v.id,'references',r,'which is not played until later')}});
     if(v.recognize){
       const ans=v.recognize.options[v.recognize.correct] && v.recognize.options[v.recognize.correct].case;
       if(seenCorrect.has(ans)) fail(v.id,'has the same correct answer as',seenCorrect.get(ans),'-',ans);

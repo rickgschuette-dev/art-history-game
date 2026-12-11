@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><base href="/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundations of Art History</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><span class="photo"><img class="bgimg" src="public/images/banner-gallery.jpg" alt=""><img id="frameart" alt=""><span id="lens" aria-hidden="true"><span class="glass"></span><img class="ring" src="public/images/lens-ring.png" alt=""></span></span><a class="brand" href="#/" title="Home" aria-label="Foundations of Art History — home"><img src="public/images/case-files-logo.png" alt="Foundations of Art History"></a><span class="rt"><button type="button" id="exitgame">Save and Exit</button><a href="#/sources">Sources</a><a href="#/help">Help</a></span></header>
+<nav class="lvls" aria-label="Levels"><a href="#/novice" data-lvl="apprentice">Novice</a><a href="#/level/journeyman" data-lvl="journeyman">Apprentice</a><a href="#/level/scholar" data-lvl="scholar">Artisan</a><a href="#/level/maestro" data-lvl="maestro">Master</a><a href="#/teacher" data-lvl="teacher">Teacher Review</a></nav>
+<div id="student-identity" hidden></div>
+<div id="student-session-status" aria-live="polite" hidden><span id="student-cloud-status"></span></div>
+<main id="app" tabindex="-1"></main>
+<script src="content/cards.js"></script>
+<script src="content/sources.js"></script>
+<script src="content/classical-index.js"></script>
+<script src="public/teacher-identity.js"></script>
+<script src="MO%20Cards/MO-31/card.js"></script>
+<script src="MO%20Cards/MO-32/card.js"></script>
+<script>/* preview only: new sources for MO-31 (approved, not yet wired) and MO-32, added to sources.js when the cards are wired in */
+(function(){var add=[{"n": 548, "type": "Museum record", "cite": "Paul Gauguin, “Vision of the Sermon (Jacob Wrestling with the Angel),” 1888, NG 1643. National Galleries of Scotland, collection record.", "url": "https://www.nationalgalleries.org/art-and-artists/4940"}, {"n": 549, "type": "Artist’s letter", "cite": "Paul Gauguin to Vincent van Gogh, Pont-Aven, on or about 26 September 1888 (letter 688). Vincent van Gogh: The Letters, Van Gogh Museum and Huygens Institute.", "url": "https://vangoghletters.org/vg/letters/let688/letter.html"}, {"n": 550, "type": "Museum essay", "cite": "“Gauguin and the Invention of Synthetism.” Museum of Pont-Aven, on Google Arts & Culture.", "url": "https://artsandculture.google.com/story/3AXB4iaqB_MqNg"}, {"n": 551, "type": "Museum record", "cite": "“Paul Gauguin,” artist biography and glossary (Symbolism). National Galleries of Scotland.", "url": "https://www.nationalgalleries.org/art-and-artists/artists/paul-gauguin"}, {"n": 552, "type": "Museum record", "cite": "Franz Marc, “Die grossen blauen Pferde (The Large Blue Horses),” 1911, 1942.1. Walker Art Center, Minneapolis, collection record.", "url": "https://walkerart.org/collections/artworks/die-grossen-blauen-pferde-the-large-blue-horses"}, {"n": 553, "type": "Museum essay", "cite": "Jill Vuchetich, “A History of The Large Blue Horses at the Walker.” Walker Reader, Walker Art Center.", "url": "https://walkerart.org/magazine/a-history-of-the-large-blue-horses-at-the-walker"}, {"n": 554, "type": "Museum research", "cite": "“Franz Marc 1880–1916,” biography. LeMO (Lebendiges Museum Online), Deutsches Historisches Museum, Berlin.", "url": "https://www.dhm.de/lemo/biografie/franz-marc"}, {"n": 555, "type": "Museum essay", "cite": "“The Blue Rider.” Städtische Galerie im Lenbachhaus und Kunstbau, Munich.", "url": "https://www.lenbachhaus.de/en/discover/the-blue-rider"}, {"n": 556, "type": "Art history education", "cite": "“Franz Marc and the animalization of art.” Smarthistory.", "url": "https://smarthistory.org/franz-marc-animal-art/"}, {"n": 557, "type": "Museum", "cite": "“Franz Marc Museum,” museum history and biography of Franz Marc. Franz Marc Museum, Kochel am See.", "url": "https://franz-marc-museum.de/en/franz-marc-museum/franz-marc-museum/"}];window.SOURCES=window.SOURCES||[];add.forEach(function(s){if(!window.SOURCES.some(function(x){return x&&x.n===s.n}))window.SOURCES.push(s)})})();</script>
+<script src="app.js"></script>
+</body>
+</html>

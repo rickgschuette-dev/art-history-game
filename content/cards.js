@@ -12896,13 +12896,843 @@ var MO30={
   ]
 };
 window.DECKS[5].cards[29]=MO30;
+var MO31={
+  "id": "MO-31",
+  "kind": "Oil painting",
+  "title": "What the Women See",
+  "work": "Vision of the Sermon (Jacob Wrestling with the Angel)",
+  "object": "Vision of the Sermon (Jacob Wrestling with the Angel)",
+  "date": "1888 C.E.",
+  "location": "Scottish National Gallery, Edinburgh, Scotland",
+  "artist": "Paul Gauguin",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO31-Main.jpg",
+  "alt": "A painting with a flat red-orange background. In the foreground, women in black dresses and large white caps bow their heads in prayer; the two nearest, seen from behind, wear tall white caps with wide flaps. A thick tree trunk runs on a slant from the upper left toward the center. Beyond it, at the upper right, a figure with yellow wings wrestles with a man in green. A small cow stands on the red ground at the upper left. At the far right edge, a man with very short hair is seen in profile.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg",
+    "author": "Paul Gauguin (1848–1903)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO31-Detail1.jpg",
+    "alt": "A close view of the upper right: the angel in a deep blue robe with yellow wings, locked in a struggle with Jacob in dark green. Both are barefoot on the red ground.",
+    "caption": "Detail: Jacob wrestling with the angel.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg",
+      "author": "Paul Gauguin (1848–1903)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "72.2 × 91 cm (about 28½ × 36 in).",
+  "intro": "Paul Gauguin was born in Paris in 1848. He worked as a stockbroker until 1883, when he gave up that career to paint full-time. In 1888 he was living in Pont-Aven, a village in Brittany, in the northwest of France, where he painted this work. Gauguin wanted to give the painting to the church at Pont-Aven, but the church would not accept it. The National Gallery of Scotland bought it in 1925.",
+  "context": [
+    {
+      "term": "Synthetism",
+      "pron": "SIN-thuh-tiz-um",
+      "def": "A style of painting from the late 1880s that uses flat areas of strong color, bold outlines and simple shapes. It blends what the artist sees with what the artist imagines and feels."
+    },
+    {
+      "term": "Symbolism",
+      "pron": "",
+      "def": "An art movement of the late 1800s whose artists tried to show ideas, dreams and spiritual experiences, not only the world as it looks."
+    },
+    {
+      "term": "Coif",
+      "pron": "",
+      "def": "A cap that covers a woman’s hair, often made of starched white linen or lace. In parts of France, its shape was part of a region’s traditional dress."
+    }
+  ],
+  "clues": [
+    {
+      "id": "angel",
+      "label": "Jacob and the angel",
+      "def": "An angel with yellow wings wrestles with Jacob on the red ground."
+    },
+    {
+      "id": "trunk",
+      "label": "The tree trunk",
+      "def": "A thick tree trunk crosses the painting at a slant."
+    },
+    {
+      "id": "cow",
+      "label": "The cow",
+      "def": "A small cow stands on the red ground beneath the tree."
+    }
+  ],
+  "zones": {
+    "angel": [
+      {
+        "x0": 64,
+        "y0": 2,
+        "x1": 94,
+        "y1": 42
+      }
+    ],
+    "trunk": [
+      {
+        "x0": 15,
+        "y0": 0,
+        "x1": 46,
+        "y1": 12
+      },
+      {
+        "x0": 27,
+        "y0": 10,
+        "x1": 52,
+        "y1": 22
+      },
+      {
+        "x0": 31,
+        "y0": 20,
+        "x1": 60,
+        "y1": 32
+      },
+      {
+        "x0": 45,
+        "y0": 30,
+        "x1": 68,
+        "y1": 40
+      },
+      {
+        "x0": 55,
+        "y0": 38,
+        "x1": 72,
+        "y1": 47
+      }
+    ],
+    "cow": [
+      {
+        "x0": 15,
+        "y0": 13,
+        "x1": 30,
+        "y1": 31
+      }
+    ]
+  },
+  "closing": "Review The Burial of the Count of Orgaz, where mourners on earth stand below a vision of heaven. How does Gauguin set the women’s vision apart from the world they stand in?",
+  "closingRefs": [
+    {
+      "link": "The Burial of the Count of Orgaz",
+      "id": "RE-38"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Gauguin born here, 1848",
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "side": "right"
+      },
+      {
+        "label": "Pont-Aven",
+        "sub": "Painted here, 1888",
+        "lat": 47.8553,
+        "lon": -3.7472,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-31.svg",
+    "text": "Gauguin was born in Paris. He painted this work in Pont-Aven, in Brittany. It now hangs in the Scottish National Gallery in Edinburgh."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "72.2 × 91 cm (about 28½ × 36 in).",
+      "setting": "In the collection of the National Galleries of Scotland, bought in 1925. It hangs in the Scottish National Gallery, Edinburgh."
+    },
+    "material": {
+      "text": "Oil paint on canvas."
+    },
+    "detailCaption": "Detail: Jacob wrestling with the angel.",
+    "synthesis": {
+      "subhead": "Painting the imagination",
+      "title": "Vision of the Sermon (Jacob Wrestling with the Angel)",
+      "text": [
+        "The women in this painting wear the black dresses and starched white coifs of Brittany’s traditional costume. They have just heard a sermon in church. It told the story from the Bible of Jacob, who wrestled all night with a mysterious angel. Gauguin painted the moment when the story comes alive for them as they pray.",
+        "Gauguin explained his idea in a letter to his friend Vincent van Gogh. For him, he wrote, the landscape and the fight existed only in the imagination of the people praying after the sermon. He believed he had achieved “a great rustic and superstitious simplicity” in the figures.",
+        "In the late summer of 1888, Gauguin worked beside a younger painter, Émile Bernard. Together they developed the style later called Synthetism. The name came the next year, when Gauguin and his friends showed their paintings together at a café in Paris.",
+        "Gauguin used color to express meaning, not just to copy what he saw. Works like this one made him a leading figure in Symbolism, and his ideas shaped many painters of the twentieth century."
+      ]
+    }
+  },
+  "imageNote": "Vision of the Sermon (Jacob Wrestling with the Angel) by Paul Gauguin, 1888, oil on canvas, Scottish National Gallery, Edinburgh.",
+  "sourceNums": [
+    548,
+    549,
+    550,
+    551
+  ]
+};
+window.DECKS[5].cards[30]=MO31;
+var MO32={
+  "id": "MO-32",
+  "kind": "Oil painting",
+  "title": "Three Blue Horses",
+  "work": "The Large Blue Horses (Die grossen blauen Pferde)",
+  "object": "The Large Blue Horses (Die grossen blauen Pferde)",
+  "date": "1911 C.E.",
+  "location": "Walker Art Center, Minneapolis, Minnesota",
+  "artist": "Franz Marc",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO32-Main.jpg",
+  "alt": "A wide painting of three large blue horses standing close together, filling most of the canvas. Their bodies are made of broad, rounded shapes with dark blue-black manes. The horse at the right bends its head down low toward the grass. A pale, curving tree trunk passes in front of the horses on the right, and another rises at the far left. Behind them, rounded red, green and yellow hills rise under a sky of white, blue and yellow. Tall green leaves grow up from the ground in front.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Franz_Marc_005.jpg",
+    "author": "Franz Marc (1880–1916)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO32-Detail1.jpg",
+    "alt": "A close view of the horse at the right with its head bent low. Its dark mane curves over its neck, and a pale tree trunk crosses in front of it.",
+    "caption": "Detail: the bowed head of the horse at the right.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Franz_Marc_005.jpg",
+      "author": "Franz Marc (1880–1916)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "105.7 × 181.1 cm (about 41⅝ × 71¼ in).",
+  "intro": "Franz Marc was born in Munich, Germany, in 1880. His father was a painter. Marc began university studies in philosophy but switched to painting in 1900. By 1908 he was painting mainly animals. In 1911 he and the painter Wassily Kandinsky formed a new artists’ group in Munich, and that same year he painted this work. The Walker Art Center in Minneapolis received it as a gift in 1942.",
+  "context": [
+    {
+      "term": "Der Blaue Reiter",
+      "pron": "dair BLOU-uh RY-tur",
+      "def": "A group of artists formed in Munich in 1911. Its members used bold color and simplified or abstract shapes to express spiritual ideas. The name means “The Blue Rider.”"
+    },
+    {
+      "term": "Saturation",
+      "pron": "",
+      "def": "How strong or pure a color is. A fully saturated color is as bright and intense as it can be, with no gray or white mixed in."
+    },
+    {
+      "term": "Rhythm",
+      "pron": "",
+      "def": "In art, a pattern made by repeating lines, shapes or colors. It leads the eye through a work the way a beat carries music."
+    }
+  ],
+  "clues": [
+    {
+      "id": "head",
+      "label": "A bowed head",
+      "def": "One horse bends its head low, toward the grass."
+    },
+    {
+      "id": "trunk",
+      "label": "The pale tree trunk",
+      "def": "A pale, curving tree trunk passes in front of the horses."
+    },
+    {
+      "id": "hills",
+      "label": "The red hills",
+      "def": "Red hills rise behind the horses."
+    }
+  ],
+  "zones": {
+    "head": [
+      {
+        "x0": 45,
+        "y0": 55,
+        "x1": 70,
+        "y1": 98
+      },
+      {
+        "x0": 0,
+        "y0": 30,
+        "x1": 20,
+        "y1": 66
+      }
+    ],
+    "trunk": [
+      {
+        "x0": 67,
+        "y0": 28,
+        "x1": 79,
+        "y1": 55
+      },
+      {
+        "x0": 73,
+        "y0": 0,
+        "x1": 83,
+        "y1": 30
+      },
+      {
+        "x0": 60,
+        "y0": 52,
+        "x1": 73,
+        "y1": 80
+      },
+      {
+        "x0": 53,
+        "y0": 76,
+        "x1": 67,
+        "y1": 100
+      },
+      {
+        "x0": 1,
+        "y0": 0,
+        "x1": 11,
+        "y1": 30
+      }
+    ],
+    "hills": [
+      {
+        "x0": 30,
+        "y0": 6,
+        "x1": 58,
+        "y1": 22
+      },
+      {
+        "x0": 58,
+        "y0": 4,
+        "x1": 100,
+        "y1": 45
+      },
+      {
+        "x0": 0,
+        "y0": 10,
+        "x1": 10,
+        "y1": 38
+      }
+    ]
+  },
+  "closing": "Review The Horse Fair, where Rosa Bonheur painted horses as they look in life. What idea about these horses does Marc express by painting them blue?",
+  "closingRefs": [
+    {
+      "link": "The Horse Fair",
+      "id": "NR-30"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Munich",
+        "sub": "Marc born here, 1880",
+        "lat": 48.1374,
+        "lon": 11.5755,
+        "side": "right"
+      },
+      {
+        "label": "Sindelsdorf",
+        "sub": "Marc’s home and studio",
+        "lat": 47.7253,
+        "lon": 11.3311,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-32.svg",
+    "text": "Marc was born in Munich. He later settled in Sindelsdorf, a village in the Bavarian countryside south of the city, where he lived and painted in the years of the Blue Rider. The painting now hangs in the Walker Art Center in Minneapolis."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "105.7 × 181.1 cm (about 41⅝ × 71¼ in).",
+      "setting": "In the collection of the Walker Art Center, Minneapolis, a gift of the T. B. Walker Foundation in 1942."
+    },
+    "material": {
+      "text": "Oil paint on canvas."
+    },
+    "detailCaption": "Detail: the bowed head of the horse at the right.",
+    "synthesis": {
+      "subhead": "Color with a meaning",
+      "title": "The Large Blue Horses (Die grossen blauen Pferde)",
+      "text": [
+        "Marc believed that colors carry meanings of their own. In a 1910 letter to his friend, the painter August Macke, he called blue “the male principle, severe and spiritual.” Yellow, he wrote, was gentle and cheerful, and red stood for heavy, brutal matter.",
+        "Marc and Kandinsky called their group Der Blaue Reiter. Its first exhibition opened in Munich in December 1911. Its artists shared a belief that art has a spiritual side, and many of them used color at full saturation to express it.",
+        "Marc knew animal bodies well; as a young artist he earned money drawing animal anatomy. Here he simplified the horses’ forms. He wanted to show animals and the land as one connected world, and he linked them through rhythm and color.",
+        "Marc volunteered for the German army when the First World War began in 1914. He was killed near Verdun, France, in 1916, at age 36. This painting reached Minneapolis in 1942 and quickly became a visitor favorite. The question Walker staff hear most is “Where are the blue horses?”"
+      ]
+    }
+  },
+  "imageNote": "The Large Blue Horses (Die grossen blauen Pferde) by Franz Marc, 1911, oil on canvas, Walker Art Center, Minneapolis.",
+  "sourceNums": [
+    552,
+    553,
+    554,
+    555,
+    556,
+    557
+  ]
+};
+window.DECKS[5].cards[31]=MO32;
+var MO33={
+  "id": "MO-33",
+  "kind": "Oil painting",
+  "title": "A Portrait in Pieces",
+  "work": "Portrait of Pablo Picasso",
+  "object": "Portrait of Pablo Picasso",
+  "date": "1912 C.E.",
+  "location": "Art Institute of Chicago, Chicago, Illinois",
+  "artist": "Juan Gris",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO33-Main.jpg",
+  "alt": "A portrait of a seated man made of many flat, angled shapes in cool blues, grays and browns. His face, at the upper left, is split into light and shadowed pieces, with the eyes, nose and mouth still visible. Round buttons run in a slanting line down the front of his jacket. At the right, his hand holds a painter’s palette with small dabs of red, blue and yellow paint. Words are painted in small letters in the lower right corner.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+    "author": "Juan Gris (1887–1927)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO33-Detail1.jpg",
+    "alt": "A close view of the sitter’s face, built from flat, angled pieces of light and shadow. The eyes, nose, mouth and dark hair can still be picked out.",
+    "caption": "Detail: Picasso’s face.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+      "author": "Juan Gris (1887–1927)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "93.3 × 74.4 cm (about 36¾ × 29¼ in).",
+  "intro": "Juan Gris was born José Victoriano González in Madrid, Spain, in 1887. In 1906 he moved to Paris and settled in the Bateau-Lavoir, a building of artists’ studios where Pablo Picasso also lived. Gris painted this portrait of Picasso early in 1912 and showed it that spring at the Salon des Indépendants, a large exhibition in Paris. Leigh B. Block gave it to the Art Institute of Chicago in 1958.",
+  "context": [
+    {
+      "term": "Analytic Cubism",
+      "pron": "",
+      "def": "An early phase of Cubism, from about 1909 to 1912. Artists broke a subject into many small, flat planes and showed it from several viewpoints at once, often in a few muted colors."
+    },
+    {
+      "term": "Facet",
+      "pron": "",
+      "def": "One of the small, flat, angled surfaces of a cut gem. In painting, a small flat shape into which an artist breaks a form."
+    },
+    {
+      "term": "Hommage",
+      "pron": "oh-MAHZH",
+      "def": "A French word for a work made to honor another artist or person. It often names that person in its title or inscription."
+    }
+  ],
+  "clues": [
+    {
+      "id": "face",
+      "label": "The face",
+      "def": "Picasso’s face is built from flat pieces of light and shadow."
+    },
+    {
+      "id": "palette",
+      "label": "The palette",
+      "def": "Picasso holds a painter’s palette with small dabs of color."
+    },
+    {
+      "id": "words",
+      "label": "The inscription",
+      "def": "Small painted words appear in the lower right corner."
+    }
+  ],
+  "zones": {
+    "face": [
+      {
+        "x0": 7,
+        "y0": 4,
+        "x1": 43,
+        "y1": 38
+      }
+    ],
+    "palette": [
+      {
+        "x0": 58,
+        "y0": 56,
+        "x1": 93,
+        "y1": 80
+      }
+    ],
+    "words": [
+      {
+        "x0": 76,
+        "y0": 88,
+        "x1": 100,
+        "y1": 100
+      }
+    ]
+  },
+  "closing": "Review Les Demoiselles d’Avignon, painted five years earlier by the man in this portrait. What does Gris keep from a traditional portrait, even after breaking his sitter into geometric shapes?",
+  "closingRefs": [
+    {
+      "link": "Les Demoiselles d’Avignon",
+      "id": "MO-30"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Madrid",
+        "sub": "Gris born here, 1887",
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "side": "right"
+      },
+      {
+        "label": "Paris",
+        "sub": "Painted here, 1912",
+        "lat": 48.8867,
+        "lon": 2.3387,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-33.svg",
+    "text": "Gris was born in Madrid. He painted this portrait in Paris, where he lived and worked at the Bateau-Lavoir. It now hangs in the Art Institute of Chicago."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "93.3 × 74.4 cm (about 36¾ × 29¼ in).",
+      "setting": "In the collection of the Art Institute of Chicago, a gift of Leigh B. Block in 1958."
+    },
+    "material": {
+      "text": "Oil paint on canvas."
+    },
+    "detailCaption": "Detail: Picasso’s face.",
+    "synthesis": {
+      "subhead": "A tribute in facets",
+      "title": "Portrait of Pablo Picasso",
+      "text": [
+        "Picasso and Georges Braque began Cubism around 1907. Gris, six years younger than Picasso, watched the style grow from the studio building they shared. By 1912 he was known as a Cubist himself, and one critic called him “Picasso’s disciple.”",
+        "Gris built his early style on Analytic Cubism, in which a subject is taken apart into facets and seen from several sides at once. He had studied engineering and mathematics in Madrid, and his Cubism is more orderly and geometric than that of Picasso and Braque.",
+        "The painting is an hommage, a work of tribute. Gris honored Picasso as a leader of the Paris art world and an inventor of Cubism. Showing the portrait at a large public exhibition in 1912 also helped Gris make a name for himself.",
+        "The painting first belonged to Gris’s dealer, Daniel-Henry Kahnweiler. The French state later seized Kahnweiler’s stock and sold it at auction in Paris in 1921. The portrait passed through dealers in Paris and New York before a Chicago collector, Leigh B. Block, bought it in 1949."
+      ]
+    }
+  },
+  "imageNote": "Portrait of Pablo Picasso by Juan Gris, January–February 1912, oil on canvas, Art Institute of Chicago.",
+  "sourceNums": [
+    558,
+    559,
+    560,
+    561
+  ]
+};
+window.DECKS[5].cards[32]=MO33;
+var MO34={
+  "id": "MO-34",
+  "kind": "Oil painting",
+  "title": "Portrait of a Farm",
+  "work": "American Gothic",
+  "object": "American Gothic",
+  "date": "1930 C.E.",
+  "location": "Art Institute of Chicago, Chicago, Illinois",
+  "artist": "Grant Wood",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO34-Main.jpg",
+  "alt": "A man and a woman stand side by side, facing forward, in front of a small white wooden farmhouse. The bald man at the right wears round glasses, a dark jacket and striped overalls, and holds a three-pronged pitchfork upright. The woman at the left has her hair pulled back and wears a dark dress with a white collar, a round brooch and a brown print apron. Above them, the peak of the house holds a tall pointed window with lace curtains. Trees rise behind the house, and a red barn stands at the far right.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+    "author": "Grant Wood (1891–1942)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO34-Detail1.jpg",
+    "alt": "A close view of the peak of the farmhouse, with its board siding and a tall pointed window hung with lace curtains.",
+    "caption": "Detail: the gable of the farmhouse.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+      "author": "Grant Wood (1891–1942)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "78 × 65.3 cm (about 30¾ × 25¾ in).",
+  "intro": "Grant Wood was born near Anamosa, Iowa, in 1891. He trained as a craftsman and designer as well as a painter, and he studied in Paris in 1923 before returning home to Cedar Rapids, Iowa. In 1930 he painted this work and sent it to the Art Institute of Chicago’s annual exhibition of American paintings. It won a bronze award and a $300 prize, and that November the museum bought it.",
+  "context": [
+    {
+      "term": "Regionalism",
+      "pron": "",
+      "def": "An American art movement of the 1930s. Its painters showed the farms, small towns and people of the Midwest in a clear, realistic style, instead of following modern art from Europe."
+    },
+    {
+      "term": "Carpenter Gothic",
+      "pron": "",
+      "def": "A style of American wooden houses and churches, popular in the 1800s. Carpenters used wood to copy features of Gothic stone churches, such as pointed-arch windows."
+    },
+    {
+      "term": "Gable",
+      "pron": "",
+      "def": "The triangular upper part of a wall at the end of a building with a sloping, two-sided roof."
+    }
+  ],
+  "clues": [
+    {
+      "id": "window",
+      "label": "The pointed window",
+      "def": "A tall window with a pointed top sits high on the house."
+    },
+    {
+      "id": "fork",
+      "label": "The pitchfork",
+      "def": "The man holds a three-pronged pitchfork upright."
+    },
+    {
+      "id": "barn",
+      "label": "The red barn",
+      "def": "A red barn stands at the far right."
+    }
+  ],
+  "zones": {
+    "window": [
+      {
+        "x0": 34,
+        "y0": 6,
+        "x1": 55,
+        "y1": 30
+      }
+    ],
+    "fork": [
+      {
+        "x0": 40,
+        "y0": 40,
+        "x1": 68,
+        "y1": 79
+      },
+      {
+        "x0": 49,
+        "y0": 77,
+        "x1": 63,
+        "y1": 100
+      }
+    ],
+    "barn": [
+      {
+        "x0": 85,
+        "y0": 25,
+        "x1": 100,
+        "y1": 49
+      }
+    ]
+  },
+  "closing": "Review The Arnolfini Portrait, another painting of a man and a woman standing side by side. What does Wood tell you about these two people through their clothes and the objects around them?",
+  "closingRefs": [
+    {
+      "link": "The Arnolfini Portrait",
+      "id": "RE-04"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Cedar Rapids",
+        "sub": "Painted here, 1930",
+        "lat": 41.9779,
+        "lon": -91.6656,
+        "side": "right"
+      },
+      {
+        "label": "Eldon",
+        "sub": "The house Wood saw, 1930",
+        "lat": 40.9175,
+        "lon": -92.216,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-34.svg",
+    "text": "Wood painted this work in Cedar Rapids, Iowa. The house that inspired it is in Eldon, in southern Iowa. The painting hangs in the Art Institute of Chicago."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "78 × 65.3 cm (about 30¾ × 25¾ in).",
+      "setting": "In the collection of the Art Institute of Chicago (Friends of American Art Collection), bought from the artist in November 1930."
+    },
+    "material": {
+      "text": "Oil paint on Beaver Board, a stiff panel made from pressed wood fiber."
+    },
+    "detailCaption": "Detail: the gable of the farmhouse.",
+    "synthesis": {
+      "subhead": "A house and the people in it",
+      "title": "American Gothic",
+      "text": [
+        "In August 1930, Wood saw an old house in the small town of Eldon, Iowa. It was built in the Carpenter Gothic style, popular in the 1880s, and the window in its gable copied the pointed windows of Gothic churches. Wood then imagined the kind of people who might live there.",
+        "He asked his sister, Nan, and his dentist, Dr. Byron McKeeby, to pose. They posed separately and were never in the studio together. Wood said he dressed and posed them like “tintypes from my old family album,” the stiff early photographs of his parents’ time. The museum calls the pair a farmer and his daughter, but Wood left their relationship open, and many viewers have taken them for husband and wife.",
+        "Earlier, a trip to Germany had led Wood to study the sharply detailed paintings of older German and Flemish masters, and he gave up his Impressionist style. With Thomas Hart Benton and John Steuart Curry, he became a leader of Regionalism.",
+        "The painting was an instant sensation. Some critics on the East Coast saw it as a joke about backward country people, and some Iowans protested that they did not look like that. Wood meant it as a positive picture of rural American values, painted just as the Great Depression began."
+      ]
+    }
+  },
+  "imageNote": "American Gothic by Grant Wood, 1930, oil on Beaver Board, Art Institute of Chicago.",
+  "sourceNums": [
+    562,
+    563,
+    564
+  ]
+};
+window.DECKS[5].cards[33]=MO34;
+var MO35={
+  "id": "MO-35",
+  "kind": "Oil painting",
+  "title": "Open All Night",
+  "work": "Nighthawks",
+  "object": "Nighthawks",
+  "date": "1942 C.E.",
+  "location": "Art Institute of Chicago, Chicago, Illinois",
+  "artist": "Edward Hopper",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO35-Main.jpg",
+  "alt": "A city street corner late at night. On the right, a diner with a long, curved glass window glows with pale yellow light. Inside, three customers sit at a wooden counter: a man alone with his back to us, and a man and a red-haired woman in a red dress sitting side by side. A server in a white uniform and cap works behind the counter beside two tall metal coffee urns. A sign across the top of the diner reads PHILLIES. Across the empty street at the left, a row of dark shop windows sits below a red brick building.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg",
+    "author": "Edward Hopper (1882–1967)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "detail": {
+    "image": "public/images/artworks/MO35-Detail1.jpg",
+    "alt": "A close view of the counter: a man in a hat and a red-haired woman in a red dress sit side by side, and a server in a white uniform leans below the counter beside two tall coffee urns.",
+    "caption": "Detail: the couple at the counter and the server.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg",
+      "author": "Edward Hopper (1882–1967)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "size": "84.1 × 152.4 cm (about 33⅛ × 60 in).",
+  "intro": "Edward Hopper was born in Nyack, New York, in 1882. He studied painting in New York City and made three long trips to Paris between 1906 and 1910. From 1913 until his death in 1967, he lived and worked in a studio on Washington Square in New York. He finished this painting in 1942, and by May of that year the Art Institute of Chicago had bought it.",
+  "context": [
+    {
+      "term": "Ash Can School",
+      "pron": "",
+      "def": "A group of American painters of the early 1900s, led by Robert Henri, who painted everyday life in the city, including its crowded streets and ordinary people."
+    },
+    {
+      "term": "Film noir",
+      "pron": "film NWAHR",
+      "def": "A style of American crime movie of the 1940s and 1950s, known for dark city streets at night, sharp contrasts of light and shadow, and lonely, mysterious characters."
+    },
+    {
+      "term": "Ambiguity",
+      "pron": "",
+      "def": "The quality of being open to more than one meaning. An artist may leave out details so that viewers must decide for themselves what is happening."
+    }
+  ],
+  "clues": [
+    {
+      "id": "woman",
+      "label": "The woman in red",
+      "def": "A woman with red hair and a red dress sits at the counter."
+    },
+    {
+      "id": "lone",
+      "label": "The customer alone",
+      "def": "One customer sits by himself, with his back to us."
+    },
+    {
+      "id": "sign",
+      "label": "The sign",
+      "def": "A long sign runs across the top of the diner."
+    }
+  ],
+  "zones": {
+    "woman": [
+      {
+        "x0": 70,
+        "y0": 45,
+        "x1": 81,
+        "y1": 65
+      }
+    ],
+    "lone": [
+      {
+        "x0": 49,
+        "y0": 46,
+        "x1": 61,
+        "y1": 72
+      }
+    ],
+    "sign": [
+      {
+        "x0": 35,
+        "y0": 0,
+        "x1": 90,
+        "y1": 17
+      }
+    ]
+  },
+  "closing": "Review Paris Street; Rainy Day, another painting of strangers in a modern city. What has Hopper left out of this scene that you would expect to find on a real city street at night?",
+  "closingRefs": [
+    {
+      "link": "Paris Street; Rainy Day",
+      "id": "MO-05"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Nyack",
+        "sub": "Hopper born here, 1882",
+        "lat": 41.0907,
+        "lon": -73.9179,
+        "side": "right"
+      },
+      {
+        "label": "New York City",
+        "sub": "Painted here, 1942",
+        "lat": 40.731,
+        "lon": -73.9973,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-35.svg",
+    "text": "Hopper was born in Nyack, less than thirty miles north of Manhattan. He painted Nighthawks in his studio on Washington Square in New York City, in the same neighborhood as the diner that inspired it. It now hangs in the Art Institute of Chicago."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "84.1 × 152.4 cm (about 33⅛ × 60 in).",
+      "setting": "In the collection of the Art Institute of Chicago (Friends of American Art Collection), bought through Hopper’s dealer, Frank Rehn, in 1942."
+    },
+    "material": {
+      "text": "Oil paint on canvas."
+    },
+    "detailCaption": "Detail: the couple at the counter and the server.",
+    "synthesis": {
+      "subhead": "A city at night",
+      "title": "Nighthawks",
+      "text": [
+        "Hopper based the scene on a diner at a wedge-shaped corner of Greenwich Avenue, in his own New York neighborhood. He did not copy it exactly. “I simplified the scene a great deal and made the restaurant bigger,” he said. His wife, the painter Jo Hopper, posed for the woman with red hair.",
+        "As a student, Hopper learned from Robert Henri, the leader of the Ash Can School, who urged young artists to paint the everyday life around them. Hopper kept to that subject all his life, even when many New York artists turned to abstraction. The diner’s fluorescent light was itself something new, a kind of electric lighting only recently in use.",
+        "Hopper said that, “unconsciously, probably,” he was painting the loneliness of a large city. Writers have linked the painting to film noir and to the detective stories of its time. Its ambiguity is part of its power: Hopper gives no clue to who these people are or why they are out so late, so each viewer must decide what story is unfolding.",
+        "Hopper was proud of the work. When the Art Institute bought it, he wrote to the museum’s director that it was “one of the very best things I have painted.”"
+      ]
+    }
+  },
+  "imageNote": "Nighthawks by Edward Hopper, 1942, oil on canvas, Art Institute of Chicago.",
+  "sourceNums": [
+    565,
+    566,
+    567,
+    568,
+    569,
+    570
+  ]
+};
+window.DECKS[5].cards[34]=MO35;
 
 /* MO deck: vocabulary cards (approved by Rick 2026-12-11) */
 (function(){var d=window.DECKS.filter(function(x){return x.id==="modern"})[0];
 d.vocab=[
  {
   "id": "VOC-MO-1",
-  "after": 10,
+  "after": 11,
   "word": "Facture",
   "pron": "FAK-chur",
   "think": "What does the facture of this painting tell you about the way Cézanne worked?",
@@ -12921,7 +13751,7 @@ d.vocab=[
  },
  {
   "id": "VOC-MO-2",
-  "after": 24,
+  "after": 23,
   "word": "Fauvism",
   "pron": "FOH-viz-um",
   "think": "How do Matisse’s colors affect the feeling of this dance?",
@@ -12940,7 +13770,7 @@ d.vocab=[
  },
  {
   "id": "VOC-MO-3",
-  "after": 26,
+  "after": 17,
   "word": "Dynamism",
   "think": "Where on this figure do you sense the most energy?",
   "def": "A strong feeling of energy and movement in a work of art.",
@@ -12958,7 +13788,7 @@ d.vocab=[
  },
  {
   "id": "VOC-MO-4",
-  "after": 28,
+  "after": 5,
   "word": "Functionalism",
   "think": "What can you tell about what happens inside this building just by looking at the outside?",
   "def": "The idea that a building’s shape should come from what it is used for, not from decoration.",
@@ -12976,7 +13806,7 @@ d.vocab=[
  },
  {
   "id": "VOC-MO-5",
-  "after": 30,
+  "after": 29,
   "word": "Abstraction",
   "think": "Without people, places or objects to look at, what holds your attention in this painting?",
   "def": "Art that does not try to show people, places or objects as they look in the real world.",
