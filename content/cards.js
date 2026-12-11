@@ -1032,7 +1032,7 @@ var EM29={id:"EM-29",kind:"Fresco wall painting",wide:true,title:"A Family on th
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A nimbus, a rounded arch and a lead rope are features a detective can carry to the next case.",
  origin:{points:[{"label": "Müstair", "sub": "Monastery of Saint John, Switzerland", "lat": 46.6293, "lon": 10.4479}],map:"public/maps/EM-29.svg",text:"The fresco was painted about 800 C.E. in the monastery church of Saint John at Müstair, in the Alps of eastern Switzerland, where it remains."},
- sourceNums:[70,71,72,171,194],
+ sourceNums:[70,71,72,171],
  credit:{word:"Scan",url:"https://commons.wikimedia.org/wiki/File:Meister_von_M%C3%BCstair_003.jpg",author:"James Steakley (scan of a book plate; painter unknown)",license:"Public domain (flat reproduction of a 9th-century painting)",licenseUrl:"https://commons.wikimedia.org/wiki/File:Meister_von_M%C3%BCstair_003.jpg"}};
 EM29.zones={
  nimbus:[{cx:39.4,cy:17.3,rx:9.7,ry:8.6},{cx:47.9,cy:28.4,rx:5.9,ry:5.8},{cx:89.2,cy:29.8,rx:8.6,ry:9.3}],
@@ -1058,7 +1058,7 @@ var EM30={id:"EM-30",kind:"Architecture",wide:true,title:"Plain Outside, Starry 
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Blind arches, gable ends and a square tower are features a detective can carry to the next case.",
  origin:{points:[{"label": "Ravenna", "sub": "northeastern Italy", "lat": 44.421, "lon": 12.1966}],map:"public/maps/EM-30.svg",text:"The mausoleum was built about 425 C.E. in Ravenna, in northeastern Italy, where it still stands."},
- sourceNums:[73,74,75],
+ sourceNums:[3,73,74],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Mausoleum_of_Galla_Placidia_in_Ravenna.JPG",author:"Petar Milo\u0161evi\u0107",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 EM30.zones={
  blind:[{x0:15.6,y0:64.6,x1:31.3,y1:85.4},{x0:36.3,y0:63.5,x1:62.5,y1:85.4},{x0:67.5,y0:63.8,x1:87.5,y1:84.6}],
@@ -1138,7 +1138,6 @@ EM27.backward={scale:{measurement:'The original chapel forms the central octagon
 EM14.backward={scale:{measurement:'Five ivory panels form a cover meant for a substantial manuscript.',setting:'This back cover of the Lorsch Gospels is kept with the Vatican portion of the manuscript.'},material:{text:'The cover combines carved ivory panels. Carvers shaped figures, architectural frames, and scenes in relief.'},synthesis:{subhead:'How can a book cover show what its makers valued?',title:'A Carolingian Gospel Cover',text:['This cover was made for a Gospel book associated with the Carolingian court. Its central image shows Christ between angels, surrounded by additional scenes.','The makers drew on artistic ideas associated with ancient Rome while creating a Christian object for their own time. The manuscript and its covers are now held in separate collections.']}};
 EM17.backward={scale:{measurement:'This page measures about 26 by 21 cm (10¼ by 8¼ in).',setting:'The Ebbo Gospels are held in Épernay, France, and were made near Reims.'},material:{text:'The image was made with ink and tempera on vellum, a prepared animal skin used for manuscript pages.'},synthesis:{subhead:'How can marks suggest energy?',title:'Saint Matthew in the Ebbo Gospels',text:['This manuscript portrait shows Matthew, one of the Gospel writers. It was made in the early ninth century for Archbishop Ebbo of Reims.','The artist used line and color to give the figure and surrounding landscape a sense of movement. Compare this portrait with earlier manuscript images in the deck.']}};
 EM08.backward={scale:{measurement:'A surviving fragment of figural stained glass, reconstructed for display.',setting:'The fragment was found at Lorsch Abbey and is held in Darmstadt, Germany.'},material:{text:'Pieces of colored glass were joined with lead, and dark painted lines added details to the face.'},detailCaption:'A reconstruction showing the face as a whole.',synthesis:{subhead:'What can a fragment tell us?',title:'A Face Survives in Glass',text:['The so-called Lorscher Kopf is a surviving fragment of a face in stained glass found at Lorsch Abbey. Scholars have proposed different dates for it.','Missing and reconstructed areas remind us that the image has come down to us incomplete. Its glass, painted lines, and lead joins provide evidence of how a figure could be made for a window.']}};
-EM16.sourceNums.push(179);
 EM24.sourceNums.push(180);
 EM28.sourceNums.push(181);
 EM27.sourceNums.push(182);
@@ -1901,7 +1900,7 @@ var LM29={id:"LM-29",kind:"Tapestry",wide:true,title:"A Giant Reader, Two Rows o
  guide:"Evidence filed. A giant reader, two rows of scenes and backgrounds that switch are features a detective can carry to the next case.",
  closingRefs:[{link:"Bayeux Tapestry",id:"LM-02"}],
  origin:{points:[{"label": "Paris", "sub": "weavers’ workshops", "lat": 48.8566, "lon": 2.3522}],map:"public/maps/LM-29.svg",text:"Weavers in Paris made the tapestry for Louis I of Anjou between 1377 and 1382. It is now at the castle of Angers, in western France."},
- sourceNums:[134,149],
+ sourceNums:[134],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:France-001407_-_Apocalypse_Tapestry_(15369796881).jpg", "author": "Dennis G. Jarvis", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"}};
 LM29.zones={
  reader:[{x0:3,y0:39,x1:19,y1:66}],
@@ -2883,7 +2882,7 @@ RE06.context=[{term:'Tempera',pron:'',def:'Paint made by mixing colored powder, 
 RE06.backward.synthesis.text.push('An iconological approach asks how the figures and their relationships might connect to ideas in Renaissance Florence.');
 RE20.context=[{term:'Personification',pron:'',def:'A human figure in art that stands for an idea or a force of nature, such as a winged woman representing Peace.'},{term:'Zephyr',pron:'',def:'The west wind, represented in Greek mythology as a god.'}];
 RE20.backward.synthesis.text.push('Zephyr is a personification of the west wind: Botticelli gives the wind a human form.');
-RE08.sourceNums=[215]; RE19.sourceNums=[216]; RE22.sourceNums=[217,224]; RE16.sourceNums=[218]; RE10.sourceNums=[219]; RE24.sourceNums=[220]; RE11.sourceNums=[221]; RE06.sourceNums=[222,243,244]; RE20.sourceNums=[223];
+RE08.sourceNums=[215]; RE19.sourceNums=[216]; RE22.sourceNums=[217,224]; RE16.sourceNums=[218]; RE10.sourceNums=[219]; RE24.sourceNums=[220]; RE11.sourceNums=[221]; RE06.sourceNums=[222,243]; RE20.sourceNums=[223];
 
 // Renaissance observation-first cards: final ten works in deck order.
 RE28.detail2.alt='A historical page showing the villa’s floor plan above and a cut-through view below.';
@@ -3028,7 +3027,7 @@ renaissanceReview.work={head:'One last look',kicker:'You have seen this work bef
  'The receding architecture and floor help create a sense of depth. Compare this space with the painted architecture in the cases you studied by Masaccio and Perugino.',
  'The round arches, columns, and coffered vault draw on classical forms. Renaissance artists and patrons returned to ancient ideas in many ways: through architecture, sculpture, mythological subjects, and the study of human thought.'
 ],closing:'A case file is not just a list of works. It is evidence you can use to make connections and ask new questions.'};
-renaissanceReview.sourceNums=[219,236];
+renaissanceReview.sourceNums=[219];
 
 // Three late-Renaissance cases introduce Catholic reform before the Baroque.
 var CR_PD={license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'};
@@ -8202,7 +8201,7 @@ var NR30={
     }
   },
   "imageNote": "Rosa Bonheur’s The Horse Fair: a crowd of horses being led to market along a tree-lined road in Paris.",
-  "sourceNums": [450, 451]
+  "sourceNums": [450]
 };
 window.DECKS[4].cards[29]=NR30;
 
