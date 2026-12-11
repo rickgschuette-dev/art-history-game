@@ -1957,3 +1957,83 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 # RE-24 Creation of Adam — detail 3 (added 2026-12-05)
 
 - [Detail 3](https://commons.wikimedia.org/wiki/File:Michelangelo_-_Studies_of_a_reclining_male_nude,_1926,1009.1.jpg): Michelangelo (British Museum, 1926,1009.1), Public domain (PD-Art); cropped to remove the color bar and scale. Saved as Michelangelo-CreationAdam-Study.jpg.
+
+# MO-11 Autumn Landscape
+- [Main](https://commons.wikimedia.org/wiki/File:Tiffany,_autumn_landscape.JPG): Tiffany Studios (The Metropolitan Museum of Art), photograph by Sailko, CC BY-SA 3.0; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Tiffany,_autumn_landscape.JPG): Tiffany Studios (The Metropolitan Museum of Art), photograph by Sailko, CC BY-SA 3.0; cropped from the main image
+
+# MO-12 Teapot
+- [Main](https://commons.wikimedia.org/wiki/File:Teapot_by_Christopher_Dresser,_manufactured_by_James_Dixon_%26_Sons,_Sheffield,_England,_c._1879,_silver_plate,_ebony_-_Montreal_Museum_of_Fine_Arts_-_Montreal,_Canada_-_DSC08961.jpg): Christopher Dresser (Montreal Museum of Fine Arts), photograph by Daderot, Public domain; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Teapot_by_Christopher_Dresser,_manufactured_by_James_Dixon_%26_Sons,_Sheffield,_England,_c._1879,_silver_plate,_ebony_-_Montreal_Museum_of_Fine_Arts_-_Montreal,_Canada_-_DSC08961.jpg): Christopher Dresser (Montreal Museum of Fine Arts), photograph by Daderot, Public domain; cropped from the main image
+
+# MO-13 Strawberry Thief
+- [Main](https://commons.wikimedia.org/wiki/File:Textile,_Strawberry_Thief,_designed_1883,_printed_ca._1934_(CH_18340065).jpg): William Morris for Morris & Co. (Cooper Hewitt, Smithsonian Design Museum), Public domain; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Textile,_Strawberry_Thief,_designed_1883,_printed_ca._1934_(CH_18340065).jpg): William Morris for Morris & Co. (Cooper Hewitt, Smithsonian Design Museum), Public domain; cropped from the main image
+
+# MO-14 Liberty Enlightening the World (the Statue of Liberty)
+- [Main](https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_frontal_2_crop.JPG): Frédéric-Auguste Bartholdi, photograph by Daniel Schwen, Public domain; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_frontal_2_crop.JPG): Frédéric-Auguste Bartholdi, photograph by Daniel Schwen, Public domain; cropped from the main image
+
+# MO-15 Eiffel Tower
+- [Main](https://commons.wikimedia.org/wiki/File:Paris,_Eiffelturm_--_2014_--_1238.jpg): Gustave Eiffel’s company; engineers Maurice Koechlin and Émile Nouguier, architect Stephen Sauvestre (photograph by Dietmar Rabich), CC BY-SA 4.0; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Paris,_Eiffelturm_--_2014_--_1238.jpg): Gustave Eiffel’s company; engineers Maurice Koechlin and Émile Nouguier, architect Stephen Sauvestre (photograph by Dietmar Rabich), CC BY-SA 4.0; cropped from the main image
+
+# MO-16 The Waltz (La Valse)
+- [Main](https://commons.wikimedia.org/wiki/File:La_Valse_de_Camille_Claudel_(Mus%C3%A9e_Rodin,_Paris)_(51246445543).jpg): Camille Claudel (photograph by Jean-Pierre Dalbéra), CC BY 2.0; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:La_Valse_de_Camille_Claudel_(Mus%C3%A9e_Rodin,_Paris)_(51246445543).jpg): Camille Claudel (photograph by Jean-Pierre Dalbéra), CC BY 2.0; cropped from the main image
+
+# MO-17 Coronation Easter Egg
+- [Main](https://commons.wikimedia.org/wiki/File:FabergeCoronationEgg-2.jpg): House of Fabergé (Peter Carl Fabergé); workmaster Mikhail Perkhin; coach by Georg Stein (photograph by Uklondoncom), CC BY-SA 4.0; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:FabergeCoronationEgg-2.jpg): House of Fabergé (Peter Carl Fabergé); workmaster Mikhail Perkhin; coach by Georg Stein (photograph by Uklondoncom), CC BY-SA 4.0; cropped from the main image
+
+# MO-18 Dragonfly Woman corsage ornament
+- [Main](https://commons.wikimedia.org/wiki/File:Gulbenkian-Dragonfly_woman.jpg): René Lalique (photograph by Xauxa), CC BY-SA 3.0; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Gulbenkian-Dragonfly_woman.jpg): René Lalique (photograph by Xauxa), CC BY-SA 3.0; cropped from the main image
+
+# MO-19 The Kiss (Lovers)
+- [Main](https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Der_Kuss_(Liebespaar)_-_912_-_%C3%96sterreichische_Galerie_Belvedere.jpg): Gustav Klimt (painting); photographic reproduction by the Belvedere, Vienna, Public domain; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Der_Kuss_(Liebespaar)_-_912_-_%C3%96sterreichische_Galerie_Belvedere.jpg): Gustav Klimt (painting); photographic reproduction by the Belvedere, Vienna, Public domain; cropped from the main image
+
+# MO-20 High-backed chair for the Argyle Street Tea Rooms
+- [Main](https://commons.wikimedia.org/wiki/File:High-backed_chair_by_Charles_Rennie_Mackintosh,_V%26A_London.jpg): Charles Rennie Mackintosh (photograph by 14GTR), CC0 1.0; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:High-backed_chair_by_Charles_Rennie_Mackintosh,_V%26A_London.jpg): Charles Rennie Mackintosh (photograph by 14GTR), CC0 1.0; cropped from the main image
+
+# MO-21 Casa Milà (La Pedrera)
+- [Main](https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0_-_2026_-_a_01.jpg): Antoni Gaudí (photograph by ProtoplasmaKid), CC BY 4.0; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0_-_2026_-_a_01.jpg): Antoni Gaudí (photograph by ProtoplasmaKid), CC BY 4.0; cropped from the main image
+
+# MO-22 Dance (II)
+- [Main](https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_(Hermitage_Museum).jpg): Henri Matisse (painting); photographic reproduction, Hermitage Museum collection, Public domain; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_(Hermitage_Museum).jpg): Henri Matisse (painting); photographic reproduction, Hermitage Museum collection, Public domain; cropped from the main image
+
+# MO-23 Composition VII
+- [Main](https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg): Wassily Kandinsky (painting); photograph by the State Tretyakov Gallery via Google Arts & Culture, Public domain; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg): Wassily Kandinsky (painting); photograph by the State Tretyakov Gallery via Google Arts & Culture, Public domain; cropped from the main image
+
+# MO-24 Unique Forms of Continuity in Space
+- [Main](https://commons.wikimedia.org/wiki/File:Unique_Forms_of_Continuity_in_Space_MET_DT6411.jpg): Umberto Boccioni (photograph by The Metropolitan Museum of Art, New York, Open Access), CC0 1.0; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Unique_Forms_of_Continuity_in_Space_MET_DT6411.jpg): Umberto Boccioni (photograph by The Metropolitan Museum of Art, New York, Open Access), CC0 1.0; cropped from the main image
+
+# MO-25 Fountain
+- [Main](https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg): Marcel Duchamp (photograph by Alfred Stieglitz, 1917), Public domain; resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg): Marcel Duchamp (photograph by Alfred Stieglitz, 1917), Public domain; cropped from the main image
+
+# MO-26 Bauhaus Building, Dessau
+- [Main](https://commons.wikimedia.org/wiki/File:Bauhaus_Dessau_2018.jpg): Walter Gropius (photograph by Aufbacksalami), CC BY-SA 4.0; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Bauhaus_Dessau_2018.jpg): Walter Gropius (photograph by Aufbacksalami), CC BY-SA 4.0; cropped from the main image
+
+# MO-27 Chrysler Building
+- [Main](https://commons.wikimedia.org/wiki/File:Chrysler_Building_tower_in_Manhattan,_New_York_LCCN2011633195.tif): William Van Alen (photograph by Carol M. Highsmith, Carol M. Highsmith Archive, Library of Congress), Public domain; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Chrysler_Building_tower_in_Manhattan,_New_York_LCCN2011633195.tif): William Van Alen (photograph by Carol M. Highsmith, Carol M. Highsmith Archive, Library of Congress), Public domain; cropped from the main image
+
+# MO-28 Composition with Red, Blue and Yellow
+- [Main](https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg): Piet Mondrian (1872–1944), Public domain; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg): Piet Mondrian (1872–1944), Public domain; cropped from the main image
+
+# MO-29 Fallingwater (Edgar J. Kaufmann Sr. Residence)
+- [Main](https://commons.wikimedia.org/wiki/File:Fallingwater_2007_(cropped).jpg): Frank Lloyd Wright (photograph by Carol M. Highsmith, Carol M. Highsmith Archive, Library of Congress), Public domain; cropped and resized
+- [Detail 1](https://commons.wikimedia.org/wiki/File:Fallingwater_2007_(cropped).jpg): Frank Lloyd Wright (photograph by Carol M. Highsmith, Carol M. Highsmith Archive, Library of Congress), Public domain; cropped from the main image
+
+# MO-30 Les Demoiselles d’Avignon
+- [Main](https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg): Pablo Picasso (painting); reproduction of the painting at the Museum of Modern Art, New York, Public domain in the United States; cropped and resized
+- [Detail 1](https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg): Pablo Picasso (painting); reproduction of the painting at the Museum of Modern Art, New York, Public domain in the United States; cropped from the main image

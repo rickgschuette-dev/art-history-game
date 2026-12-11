@@ -9880,3 +9880,3019 @@ c.backward=c.backward||{};c.backward.detail3Caption=c.detail3.caption;
 if(c.backward.synthesis&&c.backward.synthesis.text)c.backward.synthesis.text.push("Michelangelo worked out each figure on paper before painting it. His red chalk study for Adam, drawn from a live model in about 1511, survives in the British Museum. From studies like this he made full-size cartoons to transfer each design onto the fresh plaster; almost none of the ceiling cartoons survive.");
 if(c.sourceNums.indexOf(473)<0)c.sourceNums.push(473);
 })();
+
+// MO-11 to MO-30, wired in 2026-12-11 (built in Claude Duet, approved by Rick 2026-12-11)
+var MO11={
+  "id": "MO-11",
+  "kind": "Leaded glass window",
+  "title": "An Autumn Day in Glass",
+  "work": "Autumn Landscape",
+  "object": "Autumn Landscape",
+  "date": "1923–1924 C.E.",
+  "location": "The Metropolitan Museum of Art, New York, New York, USA",
+  "artist": "Tiffany Studios; design attributed to Agnes F. Northrop",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the window",
+  "image": "public/images/artworks/MO11-Main.jpg",
+  "alt": "A tall glass window in a dark wooden frame, divided into three tall panels with pointed tops under a row of small round and oval openings. Through the panels the viewer sees an autumn woodland: trees with red, orange, yellow and green leaves at the sides, and in the center a glowing sky, blue mountains and a purple lake. Below, gray rocks and a stream of blue-green water fill the bottom of the center panel, and a tree of red and orange leaves fills the lower right panel.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Tiffany,_autumn_landscape.JPG",
+    "author": "Tiffany Studios (The Metropolitan Museum of Art), photograph by Sailko",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO11-Detail1.jpg",
+    "alt": "A close view of the bottom of the center panel: blue and white water drops between large gray and violet rocks into a bright green pool, then spills down again into the lower edge.",
+    "caption": "Detail: the stream at the bottom of the center panel.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiffany,_autumn_landscape.JPG",
+      "author": "Tiffany Studios (The Metropolitan Museum of Art), photograph by Sailko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height: 335.3 cm / 132 in. Width: 259.1 cm / 102 in.",
+  "intro": "Tiffany Studios in New York made this window in 1923 and 1924. Its design is attributed to Agnes F. Northrop, one of the studio’s leading window designers. Loren D. Towle ordered it for his house in Boston, but it was never installed there. In 1925 Robert W. de Forest, a friend of Louis Comfort Tiffany, gave the window to the Metropolitan Museum of Art.",
+  "context": [
+    {
+      "term": "Opalescent glass",
+      "pron": "",
+      "def": "Milky, cloudy glass that swirls several colors together in one sheet, so it glows softly instead of looking clear when light shines through it."
+    },
+    {
+      "term": "Came",
+      "pron": "",
+      "def": "A thin, grooved strip of lead that holds the cut pieces of glass together in a window and forms the dark lines between them."
+    },
+    {
+      "term": "Lancet",
+      "pron": "",
+      "def": "A tall, narrow window with a pointed top, common in Gothic buildings."
+    }
+  ],
+  "clues": [
+    {
+      "id": "lake",
+      "label": "The far lake",
+      "def": "A purple lake lies below blue mountains in the center panel."
+    },
+    {
+      "id": "falls",
+      "label": "The waterfall",
+      "def": "Blue and white water spills between gray rocks at the bottom of the center panel."
+    },
+    {
+      "id": "tree",
+      "label": "The red tree",
+      "def": "Red and orange leaves crowd the lower part of the right panel."
+    }
+  ],
+  "zones": {
+    "lake": [
+      { "x0": 37, "y0": 45, "x1": 61, "y1": 58 }
+    ],
+    "falls": [
+      { "x0": 39, "y0": 66, "x1": 58, "y1": 96 }
+    ],
+    "tree": [
+      { "x0": 68, "y0": 62, "x1": 92, "y1": 96 }
+    ]
+  },
+  "closing": "Review the Head of a Bearded Saint. How does building the picture out of the glass itself change the way light fills this window?",
+  "closingRefs": [
+    {
+      "link": "Head of a Bearded Saint",
+      "id": "EM-08"
+    }
+  ],
+  "origin": {
+    "points": [
+      { "label": "New York", "sub": "Tiffany Studios, 1923–24", "lat": 40.7128, "lon": -74.006, "side": "left" },
+      { "label": "Boston", "sub": "Ordered for a house here", "lat": 42.3601, "lon": -71.0589, "side": "right" }
+    ],
+    "map": "public/maps/MO-11.svg",
+    "text": "Tiffany Studios made the window in New York City. It was ordered for a house in Boston but never installed there. Since 1925 it has belonged to the Metropolitan Museum of Art in New York."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "335.3 × 259.1 cm (132 × 102 in): about 11 feet tall, nearly twice the height of an adult.",
+      "setting": "The Metropolitan Museum of Art, the American Wing (Gallery 700). Gift of Robert W. de Forest, 1925."
+    },
+    "material": {
+      "text": "Leaded Favrile glass: colored glass made in Tiffany’s own furnaces, cut into shaped pieces and held together with lead, with the color and texture in the glass itself rather than painted on."
+    },
+    "detailCaption": "Detail: the stream at the bottom of the center panel.",
+    "synthesis": {
+      "subhead": "Painting with glass",
+      "title": "Autumn Landscape",
+      "text": [
+        "For centuries, makers of church windows cut flat pieces of colored glass and painted faces and folds on them in dark paint. Strips of lead, called came, joined the pieces. Louis Comfort Tiffany looked for glass that could do more of that work by itself.",
+        "By 1881 Tiffany and his rival, John La Farge, had each patented a new opalescent glass. One sheet could hold several colors that swirl and blend. Tiffany later built his own glass furnaces in Corona, Queens. He called his handmade glass Favrile, after an Old English word for handmade.",
+        "In Autumn Landscape, the color and texture come from the glass, not from paint. The window has the shape of a Gothic church window, with three tall lancets under a row of small openings. Instead of a holy story, though, it shows a quiet scene in nature.",
+        "Women helped design and build Tiffany windows, though many of their names were not recorded. Agnes Northrop was one of the studio’s leading window designers. Several of her designs show gardens and landscapes."
+      ]
+    }
+  },
+  "imageNote": "Tiffany Studios’ Autumn Landscape, in the Metropolitan Museum of Art.",
+  "sourceNums": [488, 489, 490, 491]
+};
+window.DECKS[5].cards[10]=MO11;
+var MO12={
+  "id": "MO-12",
+  "kind": "Teapot",
+  "title": "A Teapot of Squares and Angles",
+  "work": "Teapot",
+  "object": "Teapot",
+  "date": "About 1879 C.E.",
+  "location": "Montreal Museum of Fine Arts, Montreal, Quebec, Canada",
+  "artist": "Christopher Dresser (designer); made by James Dixon & Sons",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the teapot",
+  "image": "public/images/artworks/MO12-Main.jpg",
+  "alt": "A shiny silver-colored teapot seen from the side, standing on a dark table. Its body is a flat square turned on one corner, so it looks like a diamond. A square hole passes through the middle of the body. The lid at the top is shaped like a small pyramid with a pointed knob. A straight, angled spout sticks out to the left. At the right, a long bar of dark wood forms the handle, held away from the pot by bent metal rods. Four thin metal legs angle out beneath the pot.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Teapot_by_Christopher_Dresser,_manufactured_by_James_Dixon_%26_Sons,_Sheffield,_England,_c._1879,_silver_plate,_ebony_-_Montreal_Museum_of_Fine_Arts_-_Montreal,_Canada_-_DSC08961.jpg",
+    "author": "Christopher Dresser (Montreal Museum of Fine Arts), photograph by Daderot",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO12-Detail1.jpg",
+    "alt": "A close view of the middle of the teapot: a smooth, mirror-like metal surface with a small square hole set on its corner. Through the hole the sides of a square metal tube reflect light.",
+    "caption": "Detail: the square hole through the middle of the pot.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Teapot_by_Christopher_Dresser,_manufactured_by_James_Dixon_%26_Sons,_Sheffield,_England,_c._1879,_silver_plate,_ebony_-_Montreal_Museum_of_Fine_Arts_-_Montreal,_Canada_-_DSC08961.jpg",
+      "author": "Christopher Dresser (Montreal Museum of Fine Arts), photograph by Daderot",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height: 16.9 cm / 6.7 in. Width: 25.1 cm / 9.9 in. Depth: 5.4 cm / 2.1 in.",
+  "intro": "Christopher Dresser, a designer born in Glasgow, Scotland, created this teapot around 1879. It was made by James Dixon & Sons, a metalware company in Sheffield, England. A few years earlier, in 1876 and 1877, Dresser had traveled through Japan. The teapot was never put into full production in its own time. The Montreal Museum of Fine Arts bought this example in 2011.",
+  "context": [
+    {
+      "term": "Industrial design",
+      "pron": "",
+      "def": "The planning of objects that factories will make in large numbers, so that each one is useful, looks good and can be produced at a fair price."
+    },
+    {
+      "term": "Electroplate",
+      "pron": "",
+      "def": "To coat a cheaper metal with a thin layer of silver or another metal by passing an electric current through a liquid bath, so the object looks like solid silver for much less money."
+    },
+    {
+      "term": "Aesthetic Movement",
+      "pron": "",
+      "def": "A movement in British and American art and design in the late 1800s that valued beauty for its own sake and borrowed ideas from Japanese and other non-European art."
+    }
+  ],
+  "clues": [
+    {
+      "id": "hole",
+      "label": "The square hole",
+      "def": "A square hole runs straight through the middle of the pot."
+    },
+    {
+      "id": "handle",
+      "label": "The dark handle",
+      "def": "A bar of dark wood forms the handle, held out from the pot by bent metal rods."
+    },
+    {
+      "id": "legs",
+      "label": "The legs",
+      "def": "Four thin metal legs hold the pot up off the table."
+    }
+  ],
+  "zones": {
+    "hole": [
+      {
+        "x0": 38,
+        "y0": 53,
+        "x1": 55,
+        "y1": 74
+      }
+    ],
+    "handle": [
+      {
+        "x0": 66,
+        "y0": 16,
+        "x1": 98,
+        "y1": 64
+      }
+    ],
+    "legs": [
+      {
+        "x0": 28,
+        "y0": 76,
+        "x1": 66,
+        "y1": 97
+      }
+    ]
+  },
+  "closing": "Review the Ardagh Chalice. How does Dresser’s choice to leave the metal plain and smooth change the way you look at his teapot?",
+  "closingRefs": [
+    {
+      "link": "Ardagh Chalice",
+      "id": "EM-15"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Sheffield",
+        "sub": "James Dixon & Sons, about 1879",
+        "lat": 53.3811,
+        "lon": -1.4701,
+        "side": "right"
+      },
+      {
+        "label": "Glasgow",
+        "sub": "Dresser born here, 1834",
+        "lat": 55.8642,
+        "lon": -4.2518,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-12.svg",
+    "text": "James Dixon & Sons made the teapot in Sheffield, England, a city known for its metalworking factories. Its designer, Christopher Dresser, was born in Glasgow, Scotland. The teapot now belongs to the Montreal Museum of Fine Arts in Canada."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "16.9 × 25.1 × 5.4 cm (6.7 × 9.9 × 2.1 in): a little shorter than a school ruler, and only about two inches thick.",
+      "setting": "Montreal Museum of Fine Arts, Decorative Arts and Design collection. Purchased in 2011 (inv. 2011.35)."
+    },
+    "material": {
+      "text": "Silver-plated nickel silver and ebony: the body is a pale alloy of copper, nickel and zinc, coated with a thin layer of real silver, and the handle is a dark, dense tropical wood."
+    },
+    "detailCaption": "Detail: the square hole through the middle of the pot.",
+    "synthesis": {
+      "subhead": "Design for the factory",
+      "title": "Teapot",
+      "text": [
+        "In the 1800s, factories in Britain made more goods than ever before. Many factory-made teapots and vases were covered with patterns copied from older styles. Christopher Dresser took a different path.",
+        "Dresser wanted factory goods to be useful, well made and within reach of ordinary families. Electroplate helped. A thin coat of silver made a cheaper metal shine like the real thing. Today Dresser is often called the father of industrial design.",
+        "In 1876 and 1877 Dresser traveled through Japan. He came home a leading voice for Japanese design in Britain. He became part of the Aesthetic Movement, which looked to Japan and other places for fresh ideas about beauty.",
+        "This teapot was too new for many shoppers of its time, who liked richly decorated things. It was never made in large numbers. Many years later, designers looked back at Dresser’s plain metal designs as an early step toward modern design."
+      ]
+    }
+  },
+  "imageNote": "Christopher Dresser’s teapot, in the Montreal Museum of Fine Arts.",
+  "sourceNums": [
+    492,
+    493
+  ]
+};
+window.DECKS[5].cards[11]=MO12;
+var MO13={
+  "id": "MO-13",
+  "kind": "Printed cotton textile",
+  "title": "Birds in the Strawberry Patch",
+  "work": "Strawberry Thief",
+  "object": "Strawberry Thief",
+  "date": "Designed 1883 C.E.; this piece printed about 1934",
+  "location": "Cooper Hewitt, Smithsonian Design Museum, New York, New York, USA",
+  "artist": "William Morris (designer); Morris & Co. (maker)",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the cloth",
+  "image": "public/images/artworks/MO13-Main.jpg",
+  "alt": "A rectangle of printed cotton cloth with a dark blue background covered edge to edge in a pattern of birds, flowers and leaves in red, pink, yellow, green, light blue and cream. Across the top, four speckled brown birds face each other in pairs, two of them with beaks open. Across the middle, four speckled cream and blue birds stand in pairs among bunches of red strawberries. Light blue leaves, pink and white flowers and curling yellow stems fill the spaces between. A plain dark blue strip runs down each side, with small white letters printed along the edge.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Textile,_Strawberry_Thief,_designed_1883,_printed_ca._1934_(CH_18340065).jpg",
+    "author": "William Morris for Morris & Co. (Cooper Hewitt, Smithsonian Design Museum)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO13-Detail1.jpg",
+    "alt": "A close view of two speckled cream birds with blue wings facing away from each other, their beaks pointing toward bunches of bright red strawberries on green stems, against dark blue leaves and pink flowers.",
+    "caption": "Detail: a pair of birds among the strawberries.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Textile,_Strawberry_Thief,_designed_1883,_printed_ca._1934_(CH_18340065).jpg",
+      "author": "William Morris for Morris & Co. (Cooper Hewitt, Smithsonian Design Museum)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "This piece: Height 69.2 cm / 27 1/4 in. Width 98.5 cm / 38 3/4 in.",
+  "intro": "William Morris designed Strawberry Thief in 1883. His company, Morris & Co., printed it as a furnishing fabric for curtains and chairs at its workshops at Merton Abbey, near London. In May 1883 Morris wrote to his daughter that he was watching over the first printing. The pattern became one of the most expensive printed fabrics the company sold. This piece was printed about 1934, long after Morris died.",
+  "context": [
+    {
+      "term": "Block printing",
+      "pron": "",
+      "def": "A way of printing a pattern on cloth or paper by pressing a carved wooden block covered in dye onto the surface, using a separate block for each color."
+    },
+    {
+      "term": "Indigo discharge",
+      "pron": "",
+      "def": "A printing method in which cloth is first dyed all over with blue indigo, then printed with a chemical that bleaches the blue away wherever lighter colors are wanted."
+    },
+    {
+      "term": "Pattern repeat",
+      "pron": "",
+      "def": "The single unit of a design that is printed over and over, side by side and top to bottom, so that it covers a whole length of cloth or wallpaper."
+    }
+  ],
+  "clues": [
+    {
+      "id": "singer",
+      "label": "The singing bird",
+      "def": "A brown bird near the top left lifts its open beak."
+    },
+    {
+      "id": "thieves",
+      "label": "The strawberry thieves",
+      "def": "Two cream birds with blue wings stand among red strawberries at the left."
+    },
+    {
+      "id": "words",
+      "label": "The printed words",
+      "def": "Small white letters run down the blue strip at the right edge."
+    }
+  ],
+  "zones": {
+    "singer": [
+      {
+        "x0": 5,
+        "y0": 17,
+        "x1": 26,
+        "y1": 38
+      }
+    ],
+    "thieves": [
+      {
+        "x0": 9,
+        "y0": 55,
+        "x1": 44,
+        "y1": 76
+      }
+    ],
+    "words": [
+      {
+        "x0": 92,
+        "y0": 55,
+        "x1": 99,
+        "y1": 90
+      }
+    ]
+  },
+  "closing": "Review the Green Dining Room, which Morris’s firm covered with repeating olive branches and flowers. How does Morris’s choice to repeat the same birds again and again change the way your eye moves across the cloth?",
+  "closingRefs": [
+    {
+      "link": "Green Dining Room",
+      "id": "NR-24"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Merton Abbey",
+        "sub": "Morris & Co. printworks",
+        "lat": 51.4147,
+        "lon": -0.1836,
+        "side": "right"
+      },
+      {
+        "label": "Kelmscott Manor",
+        "sub": "Morris’s country home",
+        "lat": 51.6929,
+        "lon": -1.6355,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-13.svg",
+    "text": "Morris & Co. printed Strawberry Thief at its works at Merton Abbey, on the edge of London. The birds came from the garden at Kelmscott Manor, Morris’s country home in Oxfordshire. This piece belongs to the Cooper Hewitt, Smithsonian Design Museum in New York."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "69.2 × 98.5 cm (27 1/4 × 38 3/4 in): about the size of a bath towel. The full pattern was printed on long lengths of cloth for curtains.",
+      "setting": "Cooper Hewitt, Smithsonian Design Museum, New York, Textiles department. Gift of Cowtan & Tout, Inc. (1935-23-21)."
+    },
+    "material": {
+      "text": "Cotton, dyed with indigo and printed with carved wooden blocks: the blue was bleached away and then red, yellow and other colors were printed on, one block at a time."
+    },
+    "detailCaption": "Detail: a pair of birds among the strawberries.",
+    "synthesis": {
+      "subhead": "Thrushes in the garden",
+      "title": "Strawberry Thief",
+      "text": [
+        "William Morris had a country house called Kelmscott Manor, in Oxfordshire. Thrushes often stole the strawberries in its kitchen garden. Morris turned those birds into one of his best-known patterns.",
+        "Morris liked old ways of making things by hand. Indigo discharge printing had been used for centuries, mostly in Asia. He first tried it in 1875, but it did not work well until he moved his workshops to Merton Abbey in 1881.",
+        "Strawberry Thief took a long time to print. Each color needed its own carved block and its own careful pass over the cloth. That is one reason it cost more than most printed fabrics. Even so, it became a favorite with Morris’s customers.",
+        "Today the pattern is still printed on cloth, wallpaper, mugs and tea towels, more than 140 years after Morris designed it."
+      ]
+    }
+  },
+  "imageNote": "William Morris’s Strawberry Thief, in the Cooper Hewitt, Smithsonian Design Museum.",
+  "sourceNums": [
+    494,
+    495,
+    496
+  ]
+};
+window.DECKS[5].cards[12]=MO13;
+var MO14={
+  "id": "MO-14",
+  "kind": "Copper sculpture",
+  "title": "A Giant Made of Copper",
+  "work": "Liberty Enlightening the World (the Statue of Liberty)",
+  "object": "Statue of Liberty",
+  "date": "1875–1886 C.E.",
+  "location": "Liberty Island, New York Harbor, New York, USA",
+  "artist": "Frédéric-Auguste Bartholdi (sculptor); inner framework by Gustave Eiffel",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the statue",
+  "image": "public/images/artworks/MO14-Main.jpg",
+  "alt": "A giant pale green statue of a woman against a deep blue sky, seen from below. She raises her right arm straight up, holding a torch with a gold flame. A crown with seven long pointed rays sits on her head. She wears a long robe that falls in heavy folds from her shoulders to the bottom of the picture. In her left arm she holds a flat tablet against her side, with words carved on it.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_frontal_2_crop.JPG",
+    "author": "Frédéric-Auguste Bartholdi, photograph by Daniel Schwen",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO14-Detail1.jpg",
+    "alt": "A close view of the flat tablet held in the statue's left hand. Carved letters on its face read JULY, IV and MDCCLXXVI, one line above the other. Green fingers curl around its edge.",
+    "caption": "Detail: the tablet in the statue’s left hand.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_frontal_2_crop.JPG",
+      "author": "Frédéric-Auguste Bartholdi, photograph by Daniel Schwen",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height of the statue (from the top of its base to the torch): 46.05 m / 151 ft 1 in. With its pedestal: 92.99 m / 305 ft 1 in.",
+  "intro": "In 1865 the French scholar Édouard de Laboulaye proposed that France give the United States a statue of Liberty. The sculptor Frédéric-Auguste Bartholdi designed it, and it was built in France between 1875 and 1884. In 1885 it was taken apart and shipped across the Atlantic Ocean in pieces. It was put back together on its new pedestal in New York Harbor and dedicated on October 28, 1886.",
+  "context": [
+    {
+      "term": "Repoussé",
+      "pron": "ruh-poo-SAY",
+      "def": "A way of shaping thin metal by hammering it from the back or over a mold, so that the design stands out on the front."
+    },
+    {
+      "term": "Armature",
+      "pron": "",
+      "def": "An inner framework, often of metal or wood, that holds up a sculpture and gives it its shape from the inside."
+    },
+    {
+      "term": "Patina",
+      "pron": "PAT-in-uh",
+      "def": "A thin layer that slowly forms on the surface of metal such as copper or bronze as it reacts with air and water, often changing its color to green or brown."
+    }
+  ],
+  "clues": [
+    {
+      "id": "torch",
+      "label": "The torch",
+      "def": "A torch with a gold flame rises above the statue’s head."
+    },
+    {
+      "id": "tablet",
+      "label": "The tablet",
+      "def": "A flat tablet with carved letters rests against her left side."
+    },
+    {
+      "id": "rays",
+      "label": "The crown",
+      "def": "Seven long pointed rays stick out from the crown."
+    }
+  ],
+  "zones": {
+    "torch": [
+      {
+        "x0": 15,
+        "y0": 5,
+        "x1": 32,
+        "y1": 23
+      }
+    ],
+    "tablet": [
+      {
+        "x0": 66,
+        "y0": 53,
+        "x1": 88,
+        "y1": 69
+      }
+    ],
+    "rays": [
+      {
+        "x0": 31,
+        "y0": 25,
+        "x1": 65,
+        "y1": 40
+      }
+    ]
+  },
+  "closing": "Review Delacroix’s Liberty Leading the People. How does Bartholdi’s choice to show Liberty standing calm and still change the idea of freedom she stands for?",
+  "closingRefs": [
+    {
+      "link": "Liberty Leading the People",
+      "id": "NR-19"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Built here, 1875–1884",
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "side": "left"
+      },
+      {
+        "label": "New York",
+        "sub": "Liberty Island, dedicated 1886",
+        "lat": 40.6892,
+        "lon": -74.0445,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-14.svg",
+    "text": "The statue was built in Paris, France, and shown there in 1884. In 1885 the French navy ship Isère carried it in pieces across the Atlantic Ocean to New York Harbor, where it was put back together on Liberty Island."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "46.05 m (151 ft 1 in) from the top of its base to the torch: about as tall as a 15-story building. With its pedestal it reaches 92.99 m (305 ft 1 in).",
+      "setting": "Statue of Liberty National Monument, Liberty Island, New York Harbor, cared for by the National Park Service."
+    },
+    "material": {
+      "text": "Copper sheets about 3/32 of an inch thick, about the thickness of two pennies, hammered into shape and fastened to an iron framework inside."
+    },
+    "detailCaption": "Detail: the tablet in the statue’s left hand.",
+    "synthesis": {
+      "subhead": "Built in pieces",
+      "title": "Statue of Liberty",
+      "text": [
+        "Bartholdi began with small study models. Workers then made larger and larger plaster models, section by section. Shaping just one section took about 9,000 measurements.",
+        "Carpenters built a wooden mold for each section. Workers pressed and hammered copper sheets over the molds. This repoussé work used more than 300 copper sheets for the outer skin.",
+        "A thin copper skin cannot hold itself up. Gustave Eiffel, the engineer who later built the Eiffel Tower, designed the iron armature inside. Four big iron posts carry the weight, and smaller bars hold each copper sheet in place.",
+        "The statue was first a shiny copper brown. Over many years, air and sea water turned the copper green. This patina also protects the metal underneath. Near the statue’s feet, hidden under the robe, lies a broken chain. It stands for the end of slavery in the United States."
+      ]
+    }
+  },
+  "imageNote": "Frédéric-Auguste Bartholdi’s Statue of Liberty, on Liberty Island in New York Harbor.",
+  "sourceNums": [
+    497,
+    498,
+    499,
+    500,
+    501
+  ]
+};
+window.DECKS[5].cards[13]=MO14;
+var MO15={
+  "id": "MO-15",
+  "kind": "Architecture",
+  "title": "An Iron Giant for a World’s Fair",
+  "work": "Eiffel Tower",
+  "object": "Eiffel Tower",
+  "date": "1887–1889 C.E.",
+  "location": "Champ de Mars, Paris, France",
+  "artist": "Gustave Eiffel’s company; engineers Maurice Koechlin and Émile Nouguier, architect Stephen Sauvestre",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the tower",
+  "image": "public/images/artworks/MO15-Main.jpg",
+  "alt": "A tall brown iron tower seen straight on from across a wide avenue on a cloudy day. Four curved legs spread wide at the bottom and lean together as they rise into one thin point with a small lookout room and a needle on top. The whole tower is an open crisscross of iron bars, so the sky shows through it. Low down, a broad platform with a row of glass windows crosses between the legs, and below it a great curved arch joins them. Through the arch a long green park stretches into the distance. Cars and buses fill the street in front, and a pool and lawn lie at the bottom of the picture.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Paris,_Eiffelturm_--_2014_--_1238.jpg",
+    "author": "Gustave Eiffel’s company; engineers Maurice Koechlin and Émile Nouguier, architect Stephen Sauvestre (photograph by Dietmar Rabich)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO15-Detail1.jpg",
+    "alt": "A close view of the lower part of the tower: a broad iron platform with a row of glass windows, and under it a wide curved arch made of crisscrossing iron bars that springs from two leaning legs. Trees and a park show through the arch.",
+    "caption": "Detail: the first floor and the arch between the legs.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Paris,_Eiffelturm_--_2014_--_1238.jpg",
+      "author": "Gustave Eiffel’s company; engineers Maurice Koechlin and Émile Nouguier, architect Stephen Sauvestre (photograph by Dietmar Rabich)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height: 312 m / 1,024 ft as built (about 330 m / 1,083 ft today, with antennas). Each side of the base: 125 m / 410 ft.",
+  "intro": "Gustave Eiffel’s engineering company built this tower for the Paris World’s Fair of 1889. The fair marked one hundred years since the start of the French Revolution. Two engineers in the company, Maurice Koechlin and Émile Nouguier, proposed the idea in 1884, and the architect Stephen Sauvestre reshaped its look. Work began on January 26, 1887, and the tower was finished on March 31, 1889. When it opened, it was the tallest structure in the world.",
+  "context": [
+    {
+      "term": "Wrought iron",
+      "pron": "",
+      "def": "A tough form of iron with very little carbon in it, worked and hammered into bars and plates, used for bridges and buildings before steel became common."
+    },
+    {
+      "term": "Prefabrication",
+      "pron": "",
+      "def": "Making the parts of a structure ahead of time in a factory, so that workers only need to fit them together on the building site."
+    },
+    {
+      "term": "Lattice",
+      "pron": "",
+      "def": "A framework of thin strips or bars that cross each other to make a pattern of open spaces."
+    }
+  ],
+  "clues": [
+    {
+      "id": "top",
+      "label": "The lookout",
+      "def": "A small enclosed room sits near the very top, just below the needle."
+    },
+    {
+      "id": "floor",
+      "label": "The glass floor",
+      "def": "A wide platform with a row of glass windows crosses between the legs."
+    },
+    {
+      "id": "arch",
+      "label": "The great arch",
+      "def": "A broad curved arch joins the legs just above the ground."
+    }
+  ],
+  "zones": {
+    "top": [
+      {
+        "x0": 42,
+        "y0": 11,
+        "x1": 57,
+        "y1": 18
+      }
+    ],
+    "floor": [
+      {
+        "x0": 27,
+        "y0": 64,
+        "x1": 72,
+        "y1": 69
+      }
+    ],
+    "arch": [
+      {
+        "x0": 19,
+        "y0": 71,
+        "x1": 81,
+        "y1": 81
+      }
+    ]
+  },
+  "closing": "Review Pisa Cathedral and the Leaning Tower, where tiers of open arches climb the walls. How does leaving the iron framework open to view change the way you experience the Eiffel Tower?",
+  "closingRefs": [
+    {
+      "link": "Pisa Cathedral and the Leaning Tower",
+      "id": "LM-01"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Built on the Champ de Mars, 1887–89",
+        "lat": 48.8584,
+        "lon": 2.2945,
+        "side": "left"
+      },
+      {
+        "label": "Pompey",
+        "sub": "Iron made here",
+        "lat": 48.7711,
+        "lon": 6.1206,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-15.svg",
+    "text": "The tower stands on the Champ de Mars in Paris. Its iron came from the Fould-Dupont forges at Pompey, near Nancy in the Lorraine region of eastern France. The parts were shaped at Eiffel’s factory in Levallois-Perret, just outside Paris."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "312 m (1,024 ft) as built: for about forty years the tallest structure people had ever made. Each side of its square base is 125 m (410 ft), longer than a football field.",
+      "setting": "Champ de Mars, Paris, beside the Seine River. Built for the Exposition Universelle (World’s Fair) of 1889."
+    },
+    "material": {
+      "text": "Puddled wrought iron: about 7,300 tonnes of iron in 18,038 separate parts, joined by about 2,500,000 rivets, and painted to protect it from rust."
+    },
+    "detailCaption": "Detail: the first floor and the arch between the legs.",
+    "synthesis": {
+      "subhead": "A kit of 18,038 parts",
+      "title": "Eiffel Tower",
+      "text": [
+        "Every piece of the tower was planned on paper first. Workers at Eiffel’s factory in Levallois-Perret drew each part to a tenth of a millimeter. Then they made the parts and joined them into sections about five meters long. This prefabrication let the tower rise fast.",
+        "The tower is made of wrought iron, not stone. Iron could be shaped into thin bars and then joined into a lattice. Wind blows through the open spaces instead of pushing against a solid wall. Eiffel said wind resistance shaped the tower’s curves.",
+        "Joining the parts took about 2,500,000 rivets. Each rivet needed a team of four men. Between 150 and 300 workers built the tower on the site, and it was finished in just over two years.",
+        "Not everyone liked it. In 1887 a group of writers and artists called it useless and monstrous in a Paris newspaper. Eiffel answered that the tower would have its own beauty. During the 1889 fair, about two million people visited it."
+      ]
+    }
+  },
+  "imageNote": "The Eiffel Tower, on the Champ de Mars in Paris.",
+  "sourceNums": [
+    502,
+    503,
+    504,
+    505
+  ]
+};
+window.DECKS[5].cards[14]=MO15;
+var MO16={
+  "id": "MO-16",
+  "kind": "Sculpture",
+  "title": "A Dance on the Edge of Balance",
+  "work": "The Waltz (La Valse)",
+  "object": "The Waltz",
+  "date": "Designed 1889–1893 C.E.; versions made until 1905 C.E.",
+  "location": "Musée Rodin, Paris, France",
+  "artist": "Camille Claudel",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the dancers",
+  "image": "public/images/artworks/MO16-Main.jpg",
+  "alt": "A small dark bronze sculpture of a man and a woman dancing, set on a wooden stand in front of a white paneled wall. The whole pair leans hard to the left as if spinning. The man is bare to the waist and bends his head down against the woman’s cheek. His arm wraps around her back, and their other hands clasp out to the side. The woman’s long skirt swirls out behind her in rough, rippling folds and sweeps down to a small, low block that is the base.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Valse_de_Camille_Claudel_(Mus%C3%A9e_Rodin,_Paris)_(51246445543).jpg",
+    "author": "Camille Claudel (photograph by Jean-Pierre Dalbéra)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO16-Detail1.jpg",
+    "alt": "A close view of the two dancers’ heads and arms. The man bends his head down over the woman’s face, his arm curled around her back. Their joined hands reach out to the right.",
+    "caption": "Detail: the dancers’ heads and joined hands.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Valse_de_Camille_Claudel_(Mus%C3%A9e_Rodin,_Paris)_(51246445543).jpg",
+      "author": "Camille Claudel (photograph by Jean-Pierre Dalbéra)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height: 43.2 cm / 17 in. Width: 23 cm / 9 in. Depth: 34.3 cm / 13.5 in.",
+  "intro": "Camille Claudel was born in France in 1864 and came to Paris as a young woman to study sculpture. In 1882 she began working with the sculptor Auguste Rodin, first as his student and then as his assistant. She designed The Waltz between 1889 and 1893. In 1892 she asked the French government to pay for a version in marble. A government inspector of fine arts turned it down because the dancers were fully nude. Claudel covered the figures with flowing cloth, but the marble was never ordered.",
+  "context": [
+    {
+      "term": "Salon",
+      "pron": "sa-LOHN",
+      "def": "A large official art exhibition in Paris, where artists showed new work to critics, buyers and the public."
+    },
+    {
+      "term": "Edition",
+      "pron": "",
+      "def": "A set of copies of one artwork, made from the same model, often so that more than one buyer can own it."
+    },
+    {
+      "term": "Equilibrium",
+      "pron": "",
+      "def": "A state of balance, in which forces pulling in different directions cancel each other out."
+    }
+  ],
+  "clues": [
+    {
+      "id": "heads",
+      "label": "The heads",
+      "def": "The man’s head bends down against the woman’s face."
+    },
+    {
+      "id": "hands",
+      "label": "The joined hands",
+      "def": "The dancers’ hands clasp together out to the side."
+    },
+    {
+      "id": "skirt",
+      "label": "The trailing skirt",
+      "def": "A long skirt sweeps out behind the woman toward the base."
+    }
+  ],
+  "zones": {
+    "heads": [
+      {
+        "x0": 12,
+        "y0": 8,
+        "x1": 32,
+        "y1": 22
+      }
+    ],
+    "hands": [
+      {
+        "x0": 50,
+        "y0": 22,
+        "x1": 62,
+        "y1": 30
+      }
+    ],
+    "skirt": [
+      {
+        "x0": 65,
+        "y0": 50,
+        "x1": 97,
+        "y1": 77
+      }
+    ]
+  },
+  "closing": "Review The Thinker, made by Rodin, Claudel’s teacher. How does Claudel’s choice to tip her dancers off balance change the feeling of the sculpture?",
+  "closingRefs": [
+    {
+      "link": "The Thinker",
+      "id": "MO-02"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Musée Rodin",
+        "lat": 48.8553,
+        "lon": 2.3159,
+        "side": "left"
+      },
+      {
+        "label": "Nogent-sur-Seine",
+        "sub": "Musée Camille Claudel",
+        "lat": 48.4936,
+        "lon": 3.5025,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-16.svg",
+    "text": "Claudel made The Waltz in Paris. This bronze is in the Musée Rodin in Paris. The largest collection of her work is in the Musée Camille Claudel at Nogent-sur-Seine, a town southeast of Paris where her family once lived."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "43.2 cm (17 in) tall: small enough to stand on a table.",
+      "setting": "Musée Rodin, Paris, in the room set aside for Camille Claudel’s work."
+    },
+    "material": {
+      "text": "Bronze. The same design was also made in plaster, and copies were made in bronze and in glazed stoneware."
+    },
+    "detailCaption": "Detail: the dancers’ heads and joined hands.",
+    "synthesis": {
+      "subhead": "One design, many versions",
+      "title": "The Waltz",
+      "text": [
+        "Claudel made The Waltz in several versions. In the first, the dancers wore nothing at all. When the government refused to pay for a marble, she added cloth. Later she made a smaller version with less cloth. That smaller version is the one shown here.",
+        "The Waltz was first shown at the Salon in Paris in 1893. Critics praised it. The writer Léon Daudet said that only a great mind could have imagined it.",
+        "The smaller version became an edition. Copies were made in bronze and in glazed stoneware for collectors to buy. An edition let Claudel earn money from one design more than once.",
+        "A waltz is a turning dance for two partners. It was popular in ballrooms all over Europe in the 1800s. Each dancer leans on the other to keep the pair in equilibrium. Claudel chose a subject about two people who depend on each other."
+      ]
+    }
+  },
+  "imageNote": "The Waltz, by Camille Claudel, in the Musée Rodin, Paris.",
+  "sourceNums": [
+    506,
+    507
+  ]
+};
+window.DECKS[5].cards[15]=MO16;
+var MO17={
+  "id": "MO-17",
+  "kind": "Decorative arts",
+  "title": "A Coronation in Gold and Enamel",
+  "work": "Coronation Easter Egg",
+  "object": "Coronation Egg",
+  "date": "1897 C.E.",
+  "location": "Fabergé Museum, Saint Petersburg, Russia",
+  "artist": "House of Fabergé (Peter Carl Fabergé); workmaster Mikhail Perkhin; coach by Georg Stein",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the egg and the tiny coach",
+  "image": "public/images/artworks/MO17-Main.jpg",
+  "alt": "A large egg glowing yellow, lying on its side on a pale cloth against a dark background. A net of thin gold lines crosses its shell in a diamond pattern, with a small dark ornament where the lines meet. In front of the egg stands a tiny gold coach, small enough to fit in a hand. It has four spoked wheels, red panels, glass windows and a little crown on its roof. One of its doors stands open, and a small red seat sits at the back.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:FabergeCoronationEgg-2.jpg",
+    "author": "House of Fabergé (Peter Carl Fabergé); workmaster Mikhail Perkhin; coach by Georg Stein (photograph by Uklondoncom)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO17-Detail1.jpg",
+    "alt": "A close view of the tiny gold coach: a crown on its roof, glass windows, red diamond-patterned panels, an open door with a little step, and thin gold spoked wheels.",
+    "caption": "Detail: the miniature coach hidden inside the egg.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:FabergeCoronationEgg-2.jpg",
+      "author": "House of Fabergé (Peter Carl Fabergé); workmaster Mikhail Perkhin; coach by Georg Stein (photograph by Uklondoncom)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Egg: about 12.7 cm / 5 in tall. The coach is small enough to fit inside it.",
+  "intro": "Nicholas II was crowned Emperor of Russia in Moscow in May 1896, with his wife, Alexandra Feodorovna, beside him. For Easter in 1897, Nicholas gave Alexandra this egg as a gift. It came from the firm of Peter Carl Fabergé, jeweler to the Russian court in Saint Petersburg. The Fabergé firm made a special Easter egg for the imperial family almost every year. This was the first one made to remember a great public event.",
+  "context": [
+    {
+      "term": "Guilloché",
+      "pron": "ghee-oh-SHAY",
+      "def": "A pattern of fine, repeating lines cut into metal by a machine. When covered with clear enamel, the lines catch the light and shimmer."
+    },
+    {
+      "term": "Workmaster",
+      "pron": "",
+      "def": "A skilled craftsman who ran one of the workshops of a large jewelry firm and was responsible for the pieces made there."
+    },
+    {
+      "term": "Miniature",
+      "pron": "",
+      "def": "A very small copy or model of something larger, made with great care so that every detail matches."
+    }
+  ],
+  "clues": [
+    {
+      "id": "crown",
+      "label": "The crown",
+      "def": "A tiny crown sits on top of the coach’s roof."
+    },
+    {
+      "id": "door",
+      "label": "The open door",
+      "def": "One door of the coach stands open, with a step below it."
+    },
+    {
+      "id": "wheels",
+      "label": "The wheels",
+      "def": "Thin spoked wheels hold the coach up off the cloth."
+    }
+  ],
+  "zones": {
+    "crown": [
+      {
+        "x0": 48,
+        "y0": 45,
+        "x1": 56,
+        "y1": 53
+      }
+    ],
+    "door": [
+      {
+        "x0": 59,
+        "y0": 59,
+        "x1": 68,
+        "y1": 89
+      }
+    ],
+    "wheels": [
+      {
+        "x0": 31,
+        "y0": 74,
+        "x1": 48,
+        "y1": 98
+      },
+      {
+        "x0": 70,
+        "y0": 80,
+        "x1": 80,
+        "y1": 95
+      }
+    ]
+  },
+  "closing": "Review the Verdun Altar, made of enamel on metal. How does Fabergé’s choice to hide a tiny, working coach inside the egg change the way the gift was meant to be enjoyed?",
+  "closingRefs": [
+    {
+      "link": "Verdun Altar",
+      "id": "LM-15"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Saint Petersburg",
+        "sub": "Made by Fabergé, 1897",
+        "lat": 59.9343,
+        "lon": 30.3351,
+        "side": "left"
+      },
+      {
+        "label": "Moscow",
+        "sub": "Coronation, May 1896",
+        "lat": 55.752,
+        "lon": 37.6175,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-17.svg",
+    "text": "The egg was made in the Fabergé workshops in Saint Petersburg, then Russia’s capital. It remembers the coronation in Moscow in 1896. Today it is shown in the Fabergé Museum in Saint Petersburg."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The egg is about 12.7 cm (5 in) tall, about the size of a large goose egg. The coach inside is even smaller.",
+      "setting": "Made as a private Easter gift for the Empress. Now shown in the Blue Room of the Fabergé Museum, Shuvalov Palace, Saint Petersburg."
+    },
+    "material": {
+      "text": "Gold, silver, platinum, rose-cut diamonds, rock crystal and velvet. The yellow shell is gold covered with guilloché enamel."
+    },
+    "detailCaption": "Detail: the miniature coach hidden inside the egg.",
+    "synthesis": {
+      "subhead": "A surprise inside",
+      "title": "Coronation Easter Egg",
+      "text": [
+        "The yellow and gold shell copies the cloth of the robes worn at the coronation. A net of gold lines crosses it. Black enamel eagles sit where the lines meet. Eagles with two heads were a symbol of the Russian emperors.",
+        "The egg opens. Inside was a surprise: a miniature of the coach that carried Alexandra into Moscow for the coronation. Georg Stein made it. He studied the real coach in the royal stables so that every part would match. The tiny wheels turn, and the doors open.",
+        "Many craftsmen worked on one egg. Mikhail Perkhin was the workmaster in charge. Enamelers, stone setters and engravers each did their part. Fabergé’s firm was known for fine guilloché enamel.",
+        "Easter was the most important holiday of the year in Russia. People gave each other eggs as gifts. Fabergé turned this simple custom into works of art for the emperor’s family. The jeweler’s bill for this egg was 5,500 rubles."
+      ]
+    }
+  },
+  "imageNote": "The Coronation Egg and its coach, in the Fabergé Museum, Saint Petersburg.",
+  "sourceNums": [
+    508,
+    509
+  ]
+};
+window.DECKS[5].cards[16]=MO17;
+var MO18={
+  "id": "MO-18",
+  "kind": "Decorative arts",
+  "title": "Half Woman, Half Insect",
+  "work": "Dragonfly Woman corsage ornament",
+  "object": "Dragonfly Woman",
+  "date": "About 1897–1898 C.E.",
+  "location": "Calouste Gulbenkian Museum, Lisbon, Portugal",
+  "artist": "René Lalique",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the jewel",
+  "image": "public/images/artworks/MO18-Main.jpg",
+  "alt": "A large jewel shaped like a dragonfly, shown against a black background. Four long wings spread out to the sides, made of many small pale green and blue panels set in thin gold lines, like the veins of an insect’s wing. Near each wingtip is a dark blue-green stone circled by small white gems. In the middle, a small woman’s head and shoulders in pale green stone rise from the insect’s body. She wears a helmet with two shining beetles on it, and her eyes are closed. Two large gold claws curl out on either side of her, and a long, narrow body set with oval stones runs down below.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Gulbenkian-Dragonfly_woman.jpg",
+    "author": "René Lalique (photograph by Xauxa)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO18-Detail1.jpg",
+    "alt": "A close view of the center of the jewel: a small woman’s head and shoulders in pale green stone, wearing a helmet with two beetles. Gold claws curl out on either side, and the inner ends of the wings rise behind her.",
+    "caption": "Detail: the woman’s head and the gold claws.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Gulbenkian-Dragonfly_woman.jpg",
+      "author": "René Lalique (photograph by Xauxa)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height: 23 cm / 9 in. Width: 26.5 cm / 10.4 in.",
+  "intro": "René Lalique was a French jeweler and, later, a famous glassmaker. He made this ornament around 1897 to 1898, to be pinned to the front of a woman’s dress. It was shown at the World’s Fair in Paris in 1900, where Lalique’s jewelry won wide praise. Calouste Gulbenkian, a wealthy oil businessman and art collector, bought about two hundred works from Lalique. This ornament is now one of the best-known pieces in the museum that holds his collection in Lisbon, Portugal.",
+  "context": [
+    {
+      "term": "Art Nouveau",
+      "pron": "art noo-VOH",
+      "def": "A style of art and design popular around 1890 to 1910, known for long, curving lines and forms taken from plants, insects and other living things."
+    },
+    {
+      "term": "Cabochon",
+      "pron": "KAB-uh-shon",
+      "def": "A gemstone that is shaped and polished into a smooth dome instead of being cut into flat faces."
+    },
+    {
+      "term": "Hybrid",
+      "pron": "",
+      "def": "A creature or thing made by combining parts of two or more different kinds."
+    }
+  ],
+  "clues": [
+    {
+      "id": "head",
+      "label": "The woman’s head",
+      "def": "A small woman’s head wears a helmet with two beetles."
+    },
+    {
+      "id": "claws",
+      "label": "The claws",
+      "def": "Two large gold claws curl out on either side of the body."
+    },
+    {
+      "id": "tips",
+      "label": "The wingtips",
+      "def": "Dark stones circled by small white gems sit near the ends of the wings."
+    }
+  ],
+  "zones": {
+    "head": [
+      {
+        "x0": 45,
+        "y0": 4,
+        "x1": 54,
+        "y1": 17
+      }
+    ],
+    "claws": [
+      {
+        "x0": 29,
+        "y0": 17,
+        "x1": 41,
+        "y1": 33
+      },
+      {
+        "x0": 58,
+        "y0": 17,
+        "x1": 70,
+        "y1": 33
+      }
+    ],
+    "tips": [
+      {
+        "x0": 1,
+        "y0": 63,
+        "x1": 12,
+        "y1": 85
+      },
+      {
+        "x0": 88,
+        "y0": 55,
+        "x1": 98,
+        "y1": 78
+      }
+    ]
+  },
+  "closing": "Review the Sutton Hoo purse lid, another gold ornament that mixes human figures with fierce, hook-beaked birds and beasts. How does Lalique’s choice to join a woman’s body to an insect with claws change the way you feel about this jewel?",
+  "closingRefs": [
+    {
+      "link": "Sutton Hoo purse lid",
+      "id": "EM-20"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Made by Lalique, about 1897–98",
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "side": "left"
+      },
+      {
+        "label": "Lisbon",
+        "sub": "Calouste Gulbenkian Museum",
+        "lat": 38.7376,
+        "lon": -9.1545,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-18.svg",
+    "text": "Lalique made the ornament in Paris and showed it there at the World’s Fair of 1900. Calouste Gulbenkian later settled in Lisbon, Portugal. His collection, including this jewel, is shown today in the museum that bears his name."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "23 cm (9 in) tall and 26.5 cm (10.4 in) wide: wider than an adult’s outspread hand, and very large for a piece of jewelry.",
+      "setting": "Made to be worn pinned to the front of a dress, as a corsage ornament. Now shown in the Calouste Gulbenkian Museum, Lisbon."
+    },
+    "material": {
+      "text": "Gold, enamel, chrysoprase (a green stone) for the woman’s body, a chalcedony cabochon, moonstones and diamonds."
+    },
+    "detailCaption": "Detail: the woman’s head and the gold claws.",
+    "synthesis": {
+      "subhead": "Beautiful and a little frightening",
+      "title": "Dragonfly Woman",
+      "text": [
+        "This jewel is a hybrid. A woman’s body comes out of the mouth of a dragonfly. She wears a helmet decorated with two beetles. Large gold claws, like a griffin’s, reach out beside her.",
+        "Most jewelers of the time cared most about costly gems. Lalique chose stones for their color and glow. The woman is carved from green chrysoprase. A smooth chalcedony cabochon sits in the insect’s body. Enamel fills the wings with soft, milky color.",
+        "Art Nouveau artists loved forms from nature. Insects, flowers and flowing hair appear again and again. Lalique also loved to join opposites. Here, beauty and danger meet in one creature.",
+        "At the Paris World’s Fair of 1900, crowds came to see Lalique’s jewelry. The Dragonfly Woman was one of his most famous pieces. It was so large that it was probably made more for display than for everyday wear."
+      ]
+    }
+  },
+  "imageNote": "The Dragonfly Woman corsage ornament, by René Lalique, in the Calouste Gulbenkian Museum, Lisbon.",
+  "sourceNums": [
+    510,
+    511
+  ]
+};
+window.DECKS[5].cards[17]=MO18;
+var MO19={
+  "id": "MO-19",
+  "kind": "Oil painting with gold leaf",
+  "title": "A Couple Wrapped in Gold",
+  "work": "The Kiss (Lovers)",
+  "object": "The Kiss",
+  "date": "1907–1908 C.E.",
+  "location": "Upper Belvedere, Vienna, Austria (Österreichische Galerie Belvedere)",
+  "artist": "Gustav Klimt",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO19-Main.jpg",
+  "alt": "A square painting of a couple embracing on a meadow of flowers, set against a dark gold, speckled background. A man with dark hair and a crown of leaves bends his head to kiss the cheek of a kneeling woman with red hair and flowers in her curls. Her eyes are closed. Both are wrapped in long robes covered in gold. His robe is filled with black, white and silver rectangles. Her dress is covered in round, colorful flower-like shapes. At the lower right, her bare feet curl over the edge of the meadow.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Der_Kuss_(Liebespaar)_-_912_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "author": "Gustav Klimt (painting); photographic reproduction by the Belvedere, Vienna",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO19-Detail1.jpg",
+    "alt": "A close view of the two faces. The man’s dark head, crowned with green leaves, bends over the woman. Her face turns toward the viewer with closed eyes, and his hands hold her face.",
+    "caption": "Detail: the two faces at the top of the painting.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Der_Kuss_(Liebespaar)_-_912_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+      "author": "Gustav Klimt (painting); photographic reproduction by the Belvedere, Vienna",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "180 × 180 cm (about 5 ft 11 in on each side), taller than most visitors.",
+  "intro": "Gustav Klimt was a painter in Vienna, Austria. In 1897 he helped found the Vienna Secession, a group of artists who broke away from the city’s official art society. Klimt began using real gold leaf in his paintings around 1900. The Kiss comes from the height of what is called his Golden Period. He painted it without anyone asking him to, and he first showed it in Vienna in 1908.",
+  "context": [
+    {
+      "term": "Vienna Secession",
+      "pron": "",
+      "def": "A group of artists in Vienna, Austria, who left the city’s official art society in 1897 to show new kinds of art."
+    },
+    {
+      "term": "Gold leaf",
+      "pron": "",
+      "def": "Gold that has been beaten into sheets thinner than paper, then laid on a surface to cover it."
+    },
+    {
+      "term": "Allegory",
+      "pron": "AL-uh-gor-ee",
+      "def": "A work of art in which figures or a story stand for a larger idea, such as love or justice."
+    }
+  ],
+  "clues": [
+    {
+      "id": "rect",
+      "label": "The rectangles",
+      "def": "The man’s robe is filled with black, white and silver rectangles."
+    },
+    {
+      "id": "circles",
+      "label": "The round flowers",
+      "def": "The woman’s dress is covered in round, colorful flower shapes."
+    },
+    {
+      "id": "feet",
+      "label": "The edge",
+      "def": "The woman’s bare feet curl over the edge of the meadow, as if at the brink of a cliff."
+    }
+  ],
+  "zones": {
+    "rect": [
+      {
+        "x0": 27,
+        "y0": 15,
+        "x1": 46,
+        "y1": 70
+      }
+    ],
+    "circles": [
+      {
+        "x0": 48,
+        "y0": 26,
+        "x1": 63,
+        "y1": 72
+      }
+    ],
+    "feet": [
+      {
+        "x0": 66,
+        "y0": 64,
+        "x1": 83,
+        "y1": 75
+      }
+    ]
+  },
+  "closing": "Review Emperor Justinian and His Attendants, a mosaic of richly patterned figures set against a gold background. How does Klimt’s choice to wrap the couple in gold change the way you feel about their kiss?",
+  "closingRefs": [
+    {
+      "link": "Emperor Justinian and His Attendants",
+      "id": "EM-31"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Vienna",
+        "sub": "Painted and shown, 1907–1908",
+        "lat": 48.2082,
+        "lon": 16.3738,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-19.svg",
+    "text": "Klimt painted The Kiss in Vienna, Austria. It was shown there in 1908, and the Austrian state bought it for its new modern art gallery. It has been in the Belvedere’s collection ever since."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "180 × 180 cm (70 7/8 × 70 7/8 in).",
+      "setting": "The highlight of the Upper Belvedere in Vienna, where it hangs as part of the museum’s permanent collection."
+    },
+    "material": {
+      "text": "Oil paint with gold leaf, silver leaf and platinum leaf on canvas. The background is painted with a gold-colored metal and dusted with flakes of metal leaf."
+    },
+    "detailCaption": "Detail: the two faces at the top of the painting.",
+    "synthesis": {
+      "subhead": "Love wrapped in gold",
+      "title": "The Kiss",
+      "text": [
+        "Klimt was fascinated by gold. He looked closely at old Byzantine mosaics, medieval paintings with gold backgrounds and Japanese lacquer. He used gold leaf, silver, platinum, and gold powder mixed with oil and brushed on like paint.",
+        "Real gold does not make a picture look deep, like a window. Instead it makes the viewer notice the flat surface of the painting. Klimt made some gold areas smooth and shiny, and others grainy, matte or raised.",
+        "Klimt first showed the painting in 1908 under the title Lovers. It was soon known as The Kiss. The Austrian state bought it that same year for its new modern art gallery.",
+        "The Belvedere calls the painting an allegory: a general statement that love is at the heart of human life. Today it is called the most famous Austrian painting."
+      ]
+    }
+  },
+  "imageNote": "The Kiss (Lovers), by Gustav Klimt, 1907–1908, Belvedere, Vienna.",
+  "sourceNums": [
+    537,
+    538,
+    539
+  ]
+};
+window.DECKS[5].cards[18]=MO19;
+var MO20={
+  "id": "MO-20",
+  "kind": "Decorative arts",
+  "title": "A Chair Taller Than Its Sitter",
+  "work": "High-backed chair for the Argyle Street Tea Rooms",
+  "object": "High-backed chair",
+  "date": "Designed 1897–1900 C.E.",
+  "location": "Victoria and Albert Museum, London, England",
+  "artist": "Charles Rennie Mackintosh",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the chair",
+  "image": "public/images/artworks/MO20-Main.jpg",
+  "alt": "A very tall, dark wooden chair standing in a museum case against a pale wall. Its back rises far above the seat. Two thin round posts run up the sides, and two wide flat boards run up the middle. At the top, a large flat oval board rests between the posts, with a thin curved slot cut through it near its upper edge. The square seat is padded with dark blue striped cloth. Below the seat, a curved board and two thin rails join the four straight legs.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:High-backed_chair_by_Charles_Rennie_Mackintosh,_V%26A_London.jpg",
+    "author": "Charles Rennie Mackintosh (photograph by 14GTR)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO20-Detail1.jpg",
+    "alt": "A close view of the top of the chair back: a flat dark oval board with a thin curved slot cut near its upper edge, held between two thin round posts. Two wide flat boards run down below it.",
+    "caption": "Detail: the oval top of the chair back.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:High-backed_chair_by_Charles_Rennie_Mackintosh,_V%26A_London.jpg",
+      "author": "Charles Rennie Mackintosh (photograph by 14GTR)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Height: 136.5 cm / 53.7 in. Width: 50.3 cm / 19.8 in. Depth: 45.5 cm / 17.9 in.",
+  "intro": "Charles Rennie Mackintosh was an architect and designer in Glasgow, Scotland. In 1897 a businesswoman named Kate Cranston asked him and another designer, George Walton, to decorate her new tea rooms on Argyle Street. Mackintosh designed this chair for the Luncheon Room there. When he married the artist Margaret Macdonald in 1900, the couple used the same design for the dining room of their own home. This chair was probably one of theirs.",
+  "context": [
+    {
+      "term": "Splat",
+      "pron": "",
+      "def": "The flat, upright board that forms the center of a chair’s back."
+    },
+    {
+      "term": "Rectilinear",
+      "pron": "",
+      "def": "Made up mainly of straight lines and right angles."
+    },
+    {
+      "term": "Interior design",
+      "pron": "",
+      "def": "The planning of a whole room, including its walls, furniture, lighting and decoration, so that all the parts work together."
+    }
+  ],
+  "clues": [
+    {
+      "id": "oval",
+      "label": "The oval top",
+      "def": "A flat oval board with a curved slot sits at the top of the back."
+    },
+    {
+      "id": "seat",
+      "label": "The seat",
+      "def": "A padded seat covered in striped cloth sits low on the frame."
+    },
+    {
+      "id": "rails",
+      "label": "The rails",
+      "def": "Thin rails join the legs below the seat."
+    }
+  ],
+  "zones": {
+    "oval": [
+      {
+        "x0": 9,
+        "y0": 6,
+        "x1": 70,
+        "y1": 18
+      }
+    ],
+    "seat": [
+      {
+        "x0": 19,
+        "y0": 61,
+        "x1": 65,
+        "y1": 71
+      }
+    ],
+    "rails": [
+      {
+        "x0": 22,
+        "y0": 77,
+        "x1": 85,
+        "y1": 87
+      }
+    ]
+  },
+  "closing": "Review the Madonna of the Long Neck, another work that stretches its shapes taller than life. How does Mackintosh’s choice to stretch the chair back far above the sitter’s head change the feeling of the room it stood in?",
+  "closingRefs": [
+    {
+      "link": "Madonna of the Long Neck",
+      "id": "RE-27"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Glasgow",
+        "sub": "Argyle Street Tea Rooms, 1897",
+        "lat": 55.8592,
+        "lon": -4.2516,
+        "side": "right"
+      },
+      {
+        "label": "London",
+        "sub": "Victoria and Albert Museum",
+        "lat": 51.4966,
+        "lon": -0.1722,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-20.svg",
+    "text": "The chair was designed and made in Glasgow, Scotland, for Miss Cranston’s tea rooms on Argyle Street. Mackintosh and Margaret Macdonald also used the design at their home on Mains Street, Glasgow. The Glasgow School of Art gave this chair to the Victoria and Albert Museum in London in 1958."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "136.5 cm (53.7 in) tall: as tall as a ten-year-old child, and much taller than an ordinary dining chair.",
+      "setting": "Designed for the Luncheon Room of the Argyle Street Tea Rooms, Glasgow, and later used in Mackintosh’s own dining room. Now in the Victoria and Albert Museum, London."
+    },
+    "material": {
+      "text": "Oak, stained dark, with a drop-in padded seat covered in cloth."
+    },
+    "detailCaption": "Detail: the oval top of the chair back.",
+    "synthesis": {
+      "subhead": "A chair as part of a room",
+      "title": "High-backed chair",
+      "text": [
+        "Tea rooms were popular in Glasgow in the 1890s. They gave people a place to meet and eat without drinking alcohol. Kate Cranston wanted her rooms to look new and stylish.",
+        "George Walton divided the long Luncheon Room with tall screens. A historian has suggested that Mackintosh made the chair backs tall so they would not look lost beside those screens. The chairs were part of the interior design of the whole room.",
+        "The chair is mostly rectilinear. The legs, the splats and the seat are straight and square. The oval at the top breaks the pattern. The curved slot cut into it may suggest a bird in flight.",
+        "Mackintosh was praised in Europe in the early 1900s. In Britain he was mostly overlooked until the 1950s. Today this chair is one of his best-known designs."
+      ]
+    }
+  },
+  "imageNote": "High-backed chair by Charles Rennie Mackintosh, in the Victoria and Albert Museum, London.",
+  "sourceNums": [
+    515
+  ]
+};
+window.DECKS[5].cards[19]=MO20;
+var MO21={
+  "id": "MO-21",
+  "kind": "Architecture",
+  "title": "A Building Like a Cliff",
+  "work": "Casa Milà (La Pedrera)",
+  "object": "Casa Milà",
+  "date": "1906–1912 C.E.",
+  "location": "Passeig de Gràcia, Barcelona, Spain",
+  "artist": "Antoni Gaudí",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the building",
+  "image": "public/images/artworks/MO21-Main.jpg",
+  "alt": "A large pale stone apartment building on a street corner under a cloudy sky. Its whole front ripples in and out in soft waves, like a cliff worn by the sea, and there are no straight lines along its edges. Each floor bulges out in a rounded ledge. Dark iron railings twist like seaweed across the balconies. Rows of windows with gray shades sit deep in the stone. At the top, the wavy roofline is crowned by a small pale tower. At street level, thick stone columns hold up the building around a dark arched doorway, and people walk past on the sidewalk. Trees stand at the right.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0_-_2026_-_a_01.jpg",
+    "author": "Antoni Gaudí (photograph by ProtoplasmaKid)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO21-Detail1.jpg",
+    "alt": "A close view of the middle of the front: rounded stone ledges curve around deep windows, and a dark iron railing twists in tangled loops across a balcony.",
+    "caption": "Detail: a wrought-iron balcony on the rippling stone front.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0_-_2026_-_a_01.jpg",
+      "author": "Antoni Gaudí (photograph by ProtoplasmaKid)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "Four floors of apartments above the street floor, with an attic and a rooftop above. The front is made of more than 6,000 stone blocks.",
+  "intro": "Pere Milà and his wife, Roser Segimon, hired the architect Antoni Gaudí to design an apartment building on the main avenue of Barcelona, Spain. Gaudí presented his plans to the city on February 2, 1906, and work began the same year. He declared the building finished on October 31, 1912. The family lived on the main floor and rented out the rest. People in Barcelona soon called it La Pedrera, which means the stone quarry.",
+  "context": [
+    {
+      "term": "Curtain wall",
+      "pron": "",
+      "def": "An outside wall that carries no weight from the floors or roof. It hangs on the building’s frame like a curtain."
+    },
+    {
+      "term": "Load-bearing wall",
+      "pron": "",
+      "def": "A wall that holds up the weight of the floors and roof above it."
+    },
+    {
+      "term": "Catenary arch",
+      "pron": "KAT-uh-nair-ee",
+      "def": "An arch shaped like an upside-down hanging chain. Its shape lets it carry weight without extra supports."
+    }
+  ],
+  "clues": [
+    {
+      "id": "top",
+      "label": "The rooftop tower",
+      "def": "A small pale tower rises above the center of the wavy roofline."
+    },
+    {
+      "id": "balcony",
+      "label": "An iron balcony",
+      "def": "A dark iron railing twists across a balcony in the middle of the front."
+    },
+    {
+      "id": "columns",
+      "label": "The street columns",
+      "def": "Thick stone columns stand around the doorway at street level."
+    }
+  ],
+  "zones": {
+    "top": [
+      {
+        "x0": 44,
+        "y0": 0,
+        "x1": 51,
+        "y1": 7
+      }
+    ],
+    "balcony": [
+      {
+        "x0": 30,
+        "y0": 53,
+        "x1": 51,
+        "y1": 62
+      }
+    ],
+    "columns": [
+      {
+        "x0": 30,
+        "y0": 84,
+        "x1": 50,
+        "y1": 99
+      }
+    ]
+  },
+  "closing": "Review San Carlo alle Quattro Fontane, a church whose front curves in and out. How does Gaudí’s choice to make the outside wall ripple like waves change the way you experience the building from the street?",
+  "closingRefs": [
+    {
+      "link": "San Carlo alle Quattro Fontane",
+      "id": "BA-29"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Barcelona",
+        "sub": "Passeig de Gràcia, 1906–12",
+        "lat": 41.3952,
+        "lon": 2.1618,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-21.svg",
+    "text": "Casa Milà stands on the Passeig de Gràcia, a wide avenue in Barcelona, in the Catalonia region of Spain. Its stone came from quarries nearby, at Garraf and Vilafranca del Penedès, southwest of the city."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "Four floors of apartments, plus a street floor, an attic and a rooftop. The rooftop stairway towers are each about 7 m (23 ft) tall.",
+      "setting": "A corner site on the Passeig de Gràcia, Barcelona. It has been a UNESCO World Heritage Site since 1984 and is now open to visitors as a cultural center."
+    },
+    "material": {
+      "text": "Limestone blocks for the front, stone pillars and brick for the frame, wrought iron for the 32 balconies, and broken tile pieces on parts of the roof."
+    },
+    "detailCaption": "Detail: a wrought-iron balcony on the rippling stone front.",
+    "synthesis": {
+      "subhead": "Pillars instead of walls",
+      "title": "Casa Milà",
+      "text": [
+        "Most apartment buildings of the time were held up by thick load-bearing walls. Gaudí used a frame of stone pillars and brick instead. Because the walls inside carried no weight, each apartment could be laid out freely. Gaudí said the pillars let him make large, bright rooms.",
+        "The stone front is a curtain wall. It is made of more than 6,000 blocks, fixed to the frame with metal pieces. Because it carries no weight, Gaudí could shape it in waves.",
+        "Two open courtyards bring light and air to the middle of the building. Under the roof, the attic rests on 270 brick catenary arches. On the roof stand stairway towers, chimneys and air vents, shaped like sculptures.",
+        "The basement held a garage for carriages and the first automobiles. In 1984 Casa Milà became a UNESCO World Heritage Site. Since 1996 it has been open to the public."
+      ]
+    }
+  },
+  "imageNote": "Casa Milà (La Pedrera), by Antoni Gaudí, on the Passeig de Gràcia in Barcelona.",
+  "sourceNums": [
+    516,
+    517
+  ]
+};
+window.DECKS[5].cards[20]=MO21;
+var MO22={
+  "id": "MO-22",
+  "kind": "Oil painting",
+  "title": "A Ring of Dancers",
+  "work": "Dance (II)",
+  "object": "Dance",
+  "date": "1910 C.E.",
+  "location": "State Hermitage Museum, St. Petersburg, Russia",
+  "artist": "Henri Matisse",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO22-Main.jpg",
+  "alt": "A very large painting of five nude dancers holding hands in a ring. Their bodies are a flat orange-red, outlined in darker red, against a deep blue sky. They stand and leap on a curving green hill that fills the bottom of the picture. Two dancers at the left stretch and bend; one at the top leans forward; one at the right lifts a knee high. At the front, a dancer leans so far forward that their hand has slipped from the next dancer’s hand, leaving a small gap in the ring. Small dark lettering sits in the lower right corner.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_(Hermitage_Museum).jpg",
+    "author": "Henri Matisse (painting); photographic reproduction, Hermitage Museum collection",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO22-Detail1.jpg",
+    "alt": "A close view of the front of the ring: one dancer’s hand reaches toward another’s, but the two hands do not quite meet.",
+    "caption": "Detail: the gap in the ring of hands.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_(Hermitage_Museum).jpg",
+      "author": "Henri Matisse (painting); photographic reproduction, Hermitage Museum collection",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "About 2.6 m tall and 3.9 m wide (8 ft 6 in × 12 ft 10 in), large enough to fill the wall of a staircase.",
+  "intro": "In March 1909, the Russian businessman Sergei Shchukin asked the French painter Henri Matisse for two large panels to hang on the staircase of his mansion in Moscow. One was to show a dance and the other music. Matisse painted a full-size study of the dance that spring, then finished this final version in 1910. Both panels were shown at the Salon d’Automne in Paris in October 1910. Critics attacked them, and at first Shchukin refused them. In the end he changed his mind and had both panels shipped to Moscow.",
+  "context": [
+    {
+      "term": "Fauvism",
+      "pron": "FOH-viz-um",
+      "def": "A style of painting from the early 1900s that used strong, bright colors that did not need to match real life."
+    },
+    {
+      "term": "Pendant",
+      "pron": "",
+      "def": "One of a pair of artworks made to be shown together."
+    },
+    {
+      "term": "Study",
+      "pron": "",
+      "def": "A practice version of an artwork, made to plan or test the final work."
+    }
+  ],
+  "clues": [
+    {
+      "id": "hands",
+      "label": "The broken grip",
+      "def": "Two hands at the front of the ring do not quite meet."
+    },
+    {
+      "id": "hill",
+      "label": "The green hill",
+      "def": "A curving green hill fills the bottom of the picture."
+    },
+    {
+      "id": "signature",
+      "label": "The signature",
+      "def": "The painter signed the canvas in the lower right corner."
+    }
+  ],
+  "zones": {
+    "hands": [
+      {
+        "x0": 34,
+        "y0": 42,
+        "x1": 44,
+        "y1": 54
+      }
+    ],
+    "hill": [
+      {
+        "x0": 26,
+        "y0": 66,
+        "x1": 46,
+        "y1": 92
+      }
+    ],
+    "signature": [
+      {
+        "x0": 89,
+        "y0": 95,
+        "x1": 100,
+        "y1": 100
+      }
+    ]
+  },
+  "closing": "Review La Primavera, where three women in thin white dresses dance in a ring. How does Matisse’s choice to leave a gap in the ring of hands change the way the dance seems to move?",
+  "closingRefs": [
+    {
+      "link": "La Primavera",
+      "id": "RE-06"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Painted, 1909–10",
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "side": "right"
+      },
+      {
+        "label": "Moscow",
+        "sub": "Shchukin’s staircase",
+        "lat": 55.7558,
+        "lon": 37.6173,
+        "side": "left"
+      },
+      {
+        "label": "St. Petersburg",
+        "sub": "Hermitage, since 1948",
+        "lat": 59.9398,
+        "lon": 30.3146,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-22.svg",
+    "text": "Matisse painted the panel in France and showed it in Paris. It then traveled to Shchukin’s mansion in Moscow. Since 1948 it has belonged to the State Hermitage Museum in St. Petersburg."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "260 × 391 cm (about 8 ft 6 in × 12 ft 10 in).",
+      "setting": "Made for the staircase of Shchukin’s mansion in Moscow, where visitors saw it as they climbed to the upper floor. It now hangs in the Hermitage’s galleries in St. Petersburg, near its partner, Music."
+    },
+    "material": {
+      "text": "Oil paint on canvas."
+    },
+    "detailCaption": "Detail: the gap in the ring of hands.",
+    "synthesis": {
+      "subhead": "It took nerve",
+      "title": "Dance",
+      "text": [
+        "A few years earlier, critics had called Matisse and his friends wild beasts because of their loud colors. Their style became known as Fauvism. Shchukin was one of the few collectors who bought Matisse’s work.",
+        "Shchukin ordered the two panels in a letter of March 31, 1909. He wrote that he found Dance so noble that he would brave the opinion of polite society. Music was made as its pendant, to hang beside it on the stairs.",
+        "Matisse painted a full-size study first. It is now at the Museum of Modern Art in New York. He once said that a painter no longer had to worry about details. Critics in Paris called the panels crude. Matisse later said it took nerve to paint this way, and nerve to buy it.",
+        "Shchukin changed his mind after the show and took both panels home. After the Russian Revolution, his collection became state property. In 1948 Dance and Music entered the Hermitage."
+      ]
+    }
+  },
+  "imageNote": "Dance (II), by Henri Matisse, 1910, at the State Hermitage Museum, St. Petersburg.",
+  "sourceNums": [
+    518,
+    519,
+    520
+  ]
+};
+window.DECKS[5].cards[21]=MO22;
+var MO23={
+  "id": "MO-23",
+  "kind": "Oil painting",
+  "title": "A Storm of Color",
+  "work": "Composition VII",
+  "object": "Composition VII",
+  "date": "1913 C.E.",
+  "location": "State Tretyakov Gallery, Moscow, Russia",
+  "artist": "Wassily Kandinsky",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO23-Main.jpg",
+  "alt": "A very large painting crowded with bright shapes, lines and patches of color, with no people, buildings or landscape that can be named. Reds, blues, yellows, greens and purples crash into each other across the canvas. Near the left center, a knot of thick black lines whirls around a small round shape like an eye. Thin lines cross the colors like scratches or threads. A ring of red and blue sits near the top edge. At the right, a pale wedge opens up, and warm orange fills the lower right corner. Small dark lettering sits in the lower left corner.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg",
+    "author": "Wassily Kandinsky (painting); photograph by the State Tretyakov Gallery via Google Arts & Culture",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO23-Detail1.jpg",
+    "alt": "A close view of the left center: thick black lines curve and cross around a small round shape, surrounded by deep blue, yellow, red and green.",
+    "caption": "Detail: the knot of black lines at the left center.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg",
+      "author": "Wassily Kandinsky (painting); photograph by the State Tretyakov Gallery via Google Arts & Culture",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "About 2 m tall and 3 m wide (6 ft 7 in × 9 ft 11 in).",
+  "intro": "Wassily Kandinsky was a Russian painter living in Munich, Germany, in the years before the First World War. In the autumn of 1913 he made more than thirty drawings, watercolors and oil sketches for one large picture. Then he painted the final canvas in only four days, from November 25 to November 28, 1913. It was the seventh large painting he gave the title Composition.",
+  "context": [
+    {
+      "term": "Abstraction",
+      "pron": "",
+      "def": "Art that does not try to show people, places or objects as they look in the real world."
+    },
+    {
+      "term": "Polyphony",
+      "pron": "puh-LIF-uh-nee",
+      "def": "Music in which several separate melodies are played or sung at the same time."
+    },
+    {
+      "term": "Apocalypse",
+      "pron": "",
+      "def": "The end of the world as described in religious writings, often followed by a new beginning."
+    }
+  ],
+  "clues": [
+    {
+      "id": "knot",
+      "label": "The black knot",
+      "def": "Thick black lines whirl around a small round shape at the left center."
+    },
+    {
+      "id": "ring",
+      "label": "The red and blue ring",
+      "def": "A ring of red and blue sits near the top edge."
+    },
+    {
+      "id": "signature",
+      "label": "The signature",
+      "def": "The painter signed the canvas in the lower left corner."
+    }
+  ],
+  "zones": {
+    "knot": [
+      {
+        "x0": 27,
+        "y0": 33,
+        "x1": 47,
+        "y1": 66
+      }
+    ],
+    "ring": [
+      {
+        "x0": 58,
+        "y0": 3,
+        "x1": 66,
+        "y1": 12
+      }
+    ],
+    "signature": [
+      {
+        "x0": 0,
+        "y0": 94,
+        "x1": 6,
+        "y1": 100
+      }
+    ]
+  },
+  "closing": "Review The Starry Night, a landscape painted with swirling strokes. How does Kandinsky’s choice to leave out any place or person you can name change the way you respond to the colors?",
+  "closingRefs": [
+    {
+      "link": "The Starry Night",
+      "id": "MO-07"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Munich",
+        "sub": "Painted, 1913",
+        "lat": 48.1351,
+        "lon": 11.582,
+        "side": "right"
+      },
+      {
+        "label": "Moscow",
+        "sub": "Tretyakov Gallery",
+        "lat": 55.7415,
+        "lon": 37.6208,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-23.svg",
+    "text": "Kandinsky painted Composition VII in Munich, in southern Germany, where he lived and worked before 1914. Today it belongs to the State Tretyakov Gallery in Moscow, in the country where he was born."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "200.7 × 302.3 cm (about 6 ft 7 in × 9 ft 11 in).",
+      "setting": "One of the most important paintings in the modern collection of the State Tretyakov Gallery, Moscow."
+    },
+    "material": {
+      "text": "Oil paint on canvas."
+    },
+    "detailCaption": "Detail: the knot of black lines at the left center.",
+    "synthesis": {
+      "subhead": "Painting without things",
+      "title": "Composition VII",
+      "text": [
+        "By 1913, Kandinsky had moved away from painting things from the real world. He wanted line and color alone to carry the meaning. This approach is called abstraction.",
+        "Kandinsky said the painting did not start from any subject or object. Still, experts trace many of its shapes to his earlier pictures about the apocalypse. Those pictures had titles such as The Last Judgment and Resurrection.",
+        "He left more than thirty studies for the painting. They do not line up in a neat order leading to the final work. The Tretyakov Gallery compares his process to polyphony, with several lines of work growing at the same time.",
+        "Kandinsky wrote very little about this picture. He left the meaning to the viewer. Today it is seen as one of the central works of his career."
+      ]
+    }
+  },
+  "imageNote": "Composition VII, by Wassily Kandinsky, 1913, at the State Tretyakov Gallery, Moscow.",
+  "sourceNums": [
+    521,
+    522
+  ]
+};
+window.DECKS[5].cards[22]=MO23;
+var MO24={
+  "id": "MO-24",
+  "kind": "Bronze sculpture",
+  "title": "A Figure in Motion",
+  "work": "Unique Forms of Continuity in Space",
+  "object": "Unique Forms of Continuity in Space",
+  "date": "1913 C.E. (this bronze cast in 1950)",
+  "location": "The Metropolitan Museum of Art, New York, United States",
+  "artist": "Umberto Boccioni",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the sculpture",
+  "image": "public/images/artworks/MO24-Main.jpg",
+  "alt": "A golden-brown bronze figure striding forward against a plain gray background. It has no arms, and its head is a smooth helmet-like shape with a sharp point jutting forward. Its chest and legs are built from curving, folded planes, as if the body were being pulled out of shape by wind. Flame-like fins flare out behind the calves. Each foot stands on its own small square block, and both blocks sit on a low bronze base on a wooden stand.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Unique_Forms_of_Continuity_in_Space_MET_DT6411.jpg",
+    "author": "Umberto Boccioni (photograph by The Metropolitan Museum of Art, New York, Open Access)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO24-Detail1.jpg",
+    "alt": "A close view of the head and chest: a smooth helmet-like head with a pointed front, above a chest made of folded, overlapping bronze planes.",
+    "caption": "Detail: the head and chest.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Unique_Forms_of_Continuity_in_Space_MET_DT6411.jpg",
+      "author": "Umberto Boccioni (photograph by The Metropolitan Museum of Art, New York, Open Access)",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "About 121 cm tall (47¾ in), about as high as a ten-year-old child, and about 89 cm (35 in) wide.",
+  "intro": "Umberto Boccioni was a painter and sculptor in Milan, Italy, and a leading member of the Futurist movement. In 1913 he modeled this striding figure in plaster. He died in 1916, at age 33, after falling from a horse during cavalry training in the First World War. The bronze casts that museums show today were all made after his death.",
+  "context": [
+    {
+      "term": "Futurism",
+      "pron": "",
+      "def": "An Italian art movement of the early 1900s that celebrated speed, machines and modern city life."
+    },
+    {
+      "term": "Dynamism",
+      "pron": "",
+      "def": "A strong feeling of energy and movement in a work of art."
+    },
+    {
+      "term": "Posthumous cast",
+      "pron": "",
+      "def": "A metal copy of a sculpture made after the artist has died."
+    }
+  ],
+  "clues": [
+    {
+      "id": "head",
+      "label": "The pointed head",
+      "def": "A smooth head with a sharp point thrusts forward at the top."
+    },
+    {
+      "id": "fin",
+      "label": "The flaring fin",
+      "def": "A flame-like fin flares out from the calf of the leg on the right."
+    },
+    {
+      "id": "blocks",
+      "label": "The two blocks",
+      "def": "Each foot stands on its own small square block."
+    }
+  ],
+  "zones": {
+    "head": [
+      {
+        "x0": 21,
+        "y0": 3,
+        "x1": 46,
+        "y1": 18
+      }
+    ],
+    "fin": [
+      {
+        "x0": 72,
+        "y0": 56,
+        "x1": 90,
+        "y1": 67
+      }
+    ],
+    "blocks": [
+      {
+        "x0": 7,
+        "y0": 77,
+        "x1": 35,
+        "y1": 88
+      },
+      {
+        "x0": 60,
+        "y0": 75,
+        "x1": 85,
+        "y1": 85
+      }
+    ]
+  },
+  "closing": "Review Little Dancer Aged Fourteen, a sculpture of a young dancer standing still. How does Boccioni’s choice to stretch the body into flowing planes change the way you sense its movement?",
+  "closingRefs": [
+    {
+      "link": "Little Dancer Aged Fourteen",
+      "id": "MO-03"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Milan",
+        "sub": "Modeled in plaster, 1913",
+        "lat": 45.4642,
+        "lon": 9.19,
+        "side": "left"
+      },
+      {
+        "label": "New York",
+        "sub": "The Met, since 1989",
+        "lat": 40.7794,
+        "lon": -73.9632,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-24.svg",
+    "text": "Boccioni modeled the figure in Milan, Italy. The Met’s bronze was cast in Italy in 1950. It came to New York with the Futurist collection of Harry and Lydia Winston and was given to the museum in 1989."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "121.3 × 88.9 × 40 cm (47¾ × 35 × 15¾ in). It weighs about 90.7 kg (200 lb).",
+      "setting": "Shown in the Met’s galleries of modern art. Other casts are in museums in Milan, New York, London and elsewhere."
+    },
+    "material": {
+      "text": "Bronze, on a wooden stand. The original was made of plaster."
+    },
+    "detailCaption": "Detail: the head and chest.",
+    "synthesis": {
+      "subhead": "Cast against his wishes",
+      "title": "Unique Forms of Continuity in Space",
+      "text": [
+        "The Futurists wanted art to show speed and the energy of modern life. Boccioni tried to capture a body moving through space, not standing still. This sense of dynamism was the goal of his sculpture.",
+        "Boccioni worked in plaster. He opposed bronze, which he linked to old-fashioned monuments. After his death, his plasters were stored by a friend, and some were later thrown away.",
+        "In the 1930s, the Futurist leader F. T. Marinetti began making bronze casts to keep Boccioni’s work alive. In 1950, Marinetti’s widow, Benedetta, had two more casts made. The Met’s bronze is one of these posthumous casts.",
+        "The original plaster is now in São Paulo, Brazil. Since 2002 the figure has appeared on the Italian 20-cent euro coin."
+      ]
+    }
+  },
+  "imageNote": "Unique Forms of Continuity in Space, by Umberto Boccioni, modeled 1913, cast 1950, at The Metropolitan Museum of Art, New York.",
+  "sourceNums": [
+    523,
+    524
+  ]
+};
+window.DECKS[5].cards[23]=MO24;
+var MO25={
+  "id": "MO-25",
+  "kind": "Readymade sculpture",
+  "title": "A Signature on a Store-Bought Object",
+  "work": "Fountain",
+  "object": "Fountain",
+  "date": "1917 C.E. (original lost; replicas made 1950–1964)",
+  "location": "Original lost. Replicas at the Philadelphia Museum of Art, Tate Modern in London, SFMOMA in San Francisco and other museums",
+  "artist": "Marcel Duchamp",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the photograph",
+  "image": "public/images/artworks/MO25-Main.jpg",
+  "alt": "An old brown-toned photograph of a white porcelain urinal set on its back on top of a pale wooden stand. Its curved opening faces the viewer, and a small group of drain holes shows inside the bowl. Rough black letters on the rim read “R. MUTT 1917.” A paper tag hangs from a string at the lower left. Behind it is a painting with dark, swirling shapes.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg",
+    "author": "Marcel Duchamp (photograph by Alfred Stieglitz, 1917)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO25-Detail1.jpg",
+    "alt": "A close view of the rim, with the painted letters “R. MUTT 1917” beside a round hole, and the top of the paper tag at the left.",
+    "caption": "Detail: the signature “R. Mutt 1917.”",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg",
+      "author": "Marcel Duchamp (photograph by Alfred Stieglitz, 1917)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "About the size of a large bathroom sink. The San Francisco replica is about 38 × 49 × 63 cm (15 × 19 × 25 in).",
+  "intro": "Marcel Duchamp was a French artist who moved to New York in 1915. In late 1916 he helped found the Society of Independent Artists. Its members agreed that any artist who paid the fee could show work at its first exhibition, in April 1917, with no one judging the entries. In the spring of 1917, Duchamp tested that promise with an object he had bought, not made.",
+  "context": [
+    {
+      "term": "Readymade",
+      "pron": "",
+      "def": "Duchamp’s name for an everyday, store-bought object that he chose and showed as a work of art."
+    },
+    {
+      "term": "Pseudonym",
+      "pron": "SOO-duh-nim",
+      "def": "A made-up name that a person uses instead of their real name."
+    },
+    {
+      "term": "Jury",
+      "pron": "",
+      "def": "In art, a group of judges who decide which works may enter an exhibition."
+    }
+  ],
+  "clues": [
+    {
+      "id": "signature",
+      "label": "The signature",
+      "def": "The name “R. Mutt” and the year 1917 are painted on the rim."
+    },
+    {
+      "id": "holes",
+      "label": "The drain holes",
+      "def": "The drain holes face the viewer, showing the object has been turned on its back."
+    },
+    {
+      "id": "tag",
+      "label": "The tag",
+      "def": "A paper entry tag from the 1917 exhibition hangs from a string."
+    }
+  ],
+  "zones": {
+    "signature": [
+      {
+        "x0": 16,
+        "y0": 48,
+        "x1": 36,
+        "y1": 57
+      }
+    ],
+    "holes": [
+      {
+        "x0": 45,
+        "y0": 41,
+        "x1": 58,
+        "y1": 48
+      }
+    ],
+    "tag": [
+      {
+        "x0": 0,
+        "y0": 60,
+        "x1": 16,
+        "y1": 84
+      }
+    ]
+  },
+  "closing": "Review the Teapot by Christopher Dresser, another everyday object made in a factory. How does Duchamp’s choice to sign and show an object he did not make change what you think an artist does?",
+  "closingRefs": [
+    {
+      "link": "Teapot",
+      "id": "MO-12"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "New York",
+        "sub": "Submitted and photographed, 1917",
+        "lat": 40.7128,
+        "lon": -74.006,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-25.svg",
+    "text": "Duchamp bought the urinal at a plumbing showroom in New York and submitted it to an exhibition there in 1917. The original was soon lost. The earliest of the full-size replicas, made in 1950, is at the Philadelphia Museum of Art."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The original’s exact size was not recorded. The SFMOMA replica measures 38.1 × 49.0 × 62.5 cm (15 × 19 1/4 × 24 5/8 in).",
+      "setting": "This photograph shows the original on a stand at Alfred Stieglitz’s gallery, called 291, in front of a painting by Marsden Hartley."
+    },
+    "material": {
+      "text": "The original was a glazed porcelain urinal bought from J. L. Mott Iron Works, a New York plumbing company. The later replicas are glazed ceramic, painted to look like the original."
+    },
+    "detailCaption": "Detail: the signature “R. Mutt 1917.”",
+    "synthesis": {
+      "subhead": "Choosing instead of making",
+      "title": "Fountain",
+      "text": [
+        "Duchamp bought the urinal, turned it on its back, signed it with the pseudonym “R. Mutt” and the year, and gave it the title Fountain. He then submitted it to the Society of Independent Artists show, which had promised to have no jury.",
+        "The organizers voted to reject it, and it was not shown. Duchamp and his friend Walter Arensberg resigned from the Society in protest.",
+        "A few days later, Alfred Stieglitz photographed the work at his gallery. The photograph was printed in May 1917 in a small magazine called The Blind Man. Its editorial said of the artist: “He CHOSE it.”",
+        "The original was soon lost. Duchamp later approved replicas, starting in 1950. SFMOMA calls Fountain “arguably the most controversial single work of art in the 20th century,” because it asked whether an idea could matter as much as skill or beauty."
+      ]
+    }
+  },
+  "imageNote": "Fountain, by Marcel Duchamp, 1917, photographed by Alfred Stieglitz at 291 gallery, New York, April 1917. Original lost.",
+  "sourceNums": [
+    540,
+    541
+  ]
+};
+window.DECKS[5].cards[24]=MO25;
+var MO26={
+  "id": "MO-26",
+  "kind": "Architecture",
+  "title": "A School of Glass",
+  "work": "Bauhaus Building, Dessau",
+  "object": "Bauhaus Building",
+  "date": "1925–1926 C.E.",
+  "location": "Dessau, Germany",
+  "artist": "Walter Gropius",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the building",
+  "image": "public/images/artworks/MO26-Main.jpg",
+  "alt": "A long, flat-roofed school building under a blue sky, seen across a green lawn. Its left side is a wall of glass, three stories high, divided into a grid of small dark panes. The glass wing seems to float above a recessed lower floor. In the center, a gray block rises with tall white letters running down it, one above another, spelling BAUHAUS. A red door sits under a thin flat roof at its base. To the right, a white block with rows of windows and small balconies stands farther back. A plain white wing stands at the far left.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Bauhaus_Dessau_2018.jpg",
+    "author": "Walter Gropius (photograph by Aufbacksalami)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO26-Detail1.jpg",
+    "alt": "A close view of the corner of the glass wing: a grid of thin dark window frames wraps around the corner with no column or wall to stop it.",
+    "caption": "Detail: the glass wall wrapping around the corner of the workshop wing.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Bauhaus_Dessau_2018.jpg",
+      "author": "Walter Gropius (photograph by Aufbacksalami)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "The workshop wing is three stories high. The studio building, where students lived, is five stories high with 28 small apartments.",
+  "intro": "The Bauhaus was a German school of art and design founded by the architect Walter Gropius. Under political pressure, it left the city of Weimar in the spring of 1925 and moved to Dessau. Gropius’s own office designed its new building there. More than 1,000 guests came to the opening on December 4, 1926. In 1932, the city of Dessau closed the school at the request of the Nazi Party.",
+  "context": [
+    {
+      "term": "Functionalism",
+      "pron": "",
+      "def": "The idea that a building’s shape should come from what it is used for, not from decoration."
+    },
+    {
+      "term": "Reinforced concrete",
+      "pron": "",
+      "def": "Concrete with steel bars set inside it, which makes it much stronger."
+    },
+    {
+      "term": "Wing",
+      "pron": "",
+      "def": "A part of a building that stretches out from the main part, often with its own use."
+    }
+  ],
+  "clues": [
+    {
+      "id": "glass",
+      "label": "The glass wall",
+      "def": "A grid of glass panes covers the whole side of the long wing."
+    },
+    {
+      "id": "letters",
+      "label": "The name",
+      "def": "Tall letters run down the gray block, one above another."
+    },
+    {
+      "id": "wing",
+      "label": "The balconies",
+      "def": "Small balconies stick out from the white block at the right."
+    }
+  ],
+  "zones": {
+    "glass": [
+      {
+        "x0": 16,
+        "y0": 21,
+        "x1": 41,
+        "y1": 68
+      }
+    ],
+    "letters": [
+      {
+        "x0": 47,
+        "y0": 24,
+        "x1": 52,
+        "y1": 63
+      }
+    ],
+    "wing": [
+      {
+        "x0": 71,
+        "y0": 41,
+        "x1": 88,
+        "y1": 67
+      }
+    ]
+  },
+  "closing": "Review the Ambulatory and Chevet of Saint-Denis, where tall windows of glass fill the spaces between slender stone supports. How does Gropius’s choice to wrap the workshops in flat sheets of glass change the way the building feels?",
+  "closingRefs": [
+    {
+      "link": "Ambulatory and Chevet of Saint-Denis",
+      "id": "LM-33"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Weimar",
+        "sub": "Bauhaus founded, 1919",
+        "lat": 50.9795,
+        "lon": 11.3235,
+        "side": "left"
+      },
+      {
+        "label": "Dessau",
+        "sub": "New building, 1926",
+        "lat": 51.8365,
+        "lon": 12.2266,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-26.svg",
+    "text": "The Bauhaus began in Weimar and moved north to Dessau in 1925. The city of Dessau gave the school an empty site in the west of town for its new building."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "A three-story workshop wing, a two-story bridge, a school wing, a low hall with an auditorium and canteen, and a five-story studio building.",
+      "setting": "On the west side of Dessau, Germany. It has been a UNESCO World Heritage Site since 1996 and is open to visitors."
+    },
+    "material": {
+      "text": "A frame of reinforced concrete with brick, flat roofs, smooth white plaster, and walls of steel and glass."
+    },
+    "detailCaption": "Detail: the glass wall wrapping around the corner of the workshop wing.",
+    "synthesis": {
+      "subhead": "Form follows use",
+      "title": "Bauhaus Building",
+      "text": [
+        "Each wing of the building had its own job. The glass wing held the workshops. A bridge held the offices, including Gropius’s own. Another wing held a technical school, and the studio building held rooms where students lived.",
+        "This approach is called functionalism. The building has no columns, carvings or towers. Its shapes come from the work done inside.",
+        "The workshop wing is wrapped in steel and glass. The wall could be drawn around the building like a curtain, because a frame of reinforced concrete holds up the floors.",
+        "In March 1945 a bombing raid badly damaged the glass wall, and most of it was removed. It was rebuilt in 1976. A full restoration ended in 2006. Since 1996 it has been a UNESCO World Heritage Site."
+      ]
+    }
+  },
+  "imageNote": "The Bauhaus Building in Dessau, Germany, designed by Walter Gropius, 1925–1926.",
+  "sourceNums": [
+    526,
+    527
+  ]
+};
+window.DECKS[5].cards[25]=MO26;
+var MO27={
+  "id": "MO-27",
+  "kind": "Architecture",
+  "title": "The Race to the Sky",
+  "work": "Chrysler Building",
+  "object": "Chrysler Building",
+  "date": "1928–1930 C.E.",
+  "location": "New York City, United States",
+  "artist": "William Van Alen",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the building",
+  "image": "public/images/artworks/MO27-Main.jpg",
+  "alt": "The top of a skyscraper against a deep blue sky. A thin silver needle rises from a rounded crown made of stacked silver arches that get smaller toward the top. Each arch is set with rows of pointed triangular windows. Below the crown, a pale tower with rows of small dark windows has a tall arched window strip in its center. At the bottom of the picture, shining metal birds’ heads stick out from the corners of the tower and look down.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_tower_in_Manhattan,_New_York_LCCN2011633195.tif",
+    "author": "William Van Alen (photograph by Carol M. Highsmith, Carol M. Highsmith Archive, Library of Congress)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO27-Detail1.jpg",
+    "alt": "A close view of the crown: curved bands of polished steel, each one set with a row of pointed triangular windows.",
+    "caption": "Detail: the steel arches and triangular windows of the crown.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_tower_in_Manhattan,_New_York_LCCN2011633195.tif",
+      "author": "William Van Alen (photograph by Carol M. Highsmith, Carol M. Highsmith Archive, Library of Congress)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "The building rises 77 stories. With its spire, it is 1,046 feet tall. The photograph shows only the top of the tower.",
+  "intro": "In October 1928, the car maker Walter P. Chrysler took over plans for a skyscraper on Lexington Avenue in New York City. His architect was William Van Alen, who had studied architecture in Paris. Chrysler paid for the building himself, not with money from his company. When it opened in May 1930, it was the tallest building in the world. It lost that title when the Empire State Building was finished.",
+  "context": [
+    {
+      "term": "Art Deco",
+      "pron": "ahrt DEK-oh",
+      "def": "A style of design from the 1920s and 1930s that uses bold geometric shapes, zigzags and sleek, shiny materials."
+    },
+    {
+      "term": "Setback",
+      "pron": "",
+      "def": "A step back in the outer walls of a tall building, so that its upper floors are narrower than its lower ones."
+    },
+    {
+      "term": "Gargoyle",
+      "pron": "",
+      "def": "A carved or cast figure that sticks out from the upper part of a building. Many old gargoyles also carried rainwater away from the walls."
+    }
+  ],
+  "clues": [
+    {
+      "id": "spire",
+      "label": "The spire",
+      "def": "A thin metal needle rises from the very top of the crown."
+    },
+    {
+      "id": "triangles",
+      "label": "The triangle windows",
+      "def": "Rows of pointed triangular windows are set into the steel arches."
+    },
+    {
+      "id": "eagles",
+      "label": "The eagles",
+      "def": "Shining metal eagle heads stick out from the corners of the tower."
+    }
+  ],
+  "zones": {
+    "spire": [
+      {
+        "x0": 46,
+        "y0": 3,
+        "x1": 55,
+        "y1": 28
+      }
+    ],
+    "triangles": [
+      {
+        "x0": 38,
+        "y0": 52,
+        "x1": 66,
+        "y1": 70
+      }
+    ],
+    "eagles": [
+      {
+        "x0": 24,
+        "y0": 92,
+        "x1": 39,
+        "y1": 99.5
+      },
+      {
+        "x0": 59,
+        "y0": 92,
+        "x1": 77,
+        "y1": 99.5
+      }
+    ]
+  },
+  "closing": "Review the Palace of Westminster, whose towers rise to pointed pinnacles. How does Van Alen’s choice to top the tower with shining steel arches and a needle change the way the building feels?",
+  "closingRefs": [
+    {
+      "link": "Palace of Westminster",
+      "id": "NR-04"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "New York City",
+        "sub": "405 Lexington Avenue",
+        "lat": 40.7516,
+        "lon": -73.9755,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-27.svg",
+    "text": "The Chrysler Building stands on Lexington Avenue in Midtown Manhattan. It is a freestanding tower on about half a block, so it can be seen from all four sides."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "77 stories and 1,046 feet tall, including a spire about 185 feet long. The tower rises in a series of setbacks, as New York’s 1916 zoning law required.",
+      "setting": "At 405 Lexington Avenue in Midtown Manhattan, New York City. It became a New York City Landmark in 1978."
+    },
+    "material": {
+      "text": "A steel frame faced with white and gray brick. The dome, the spire and the eagle-head gargoyles are covered in Nirosta, a rust-resistant steel made with chromium and nickel."
+    },
+    "detailCaption": "Detail: the steel arches and triangular windows of the crown.",
+    "synthesis": {
+      "subhead": "A secret spire",
+      "title": "Chrysler Building",
+      "text": [
+        "The Chrysler Building was in a race. Downtown, a bank tower at 40 Wall Street was also trying to be the tallest in the world. Its builders added a flagpole to reach 927 feet.",
+        "Van Alen answered in secret. A 185-foot spire was made in five pieces and put together inside the top of the tower. In November 1929, a derrick raised it up through the building. It was riveted in place in about 90 minutes.",
+        "The building also honors the car company. On the 31st floor, a frieze of gray and white brick shows racing cars with steel hubcaps. Huge steel radiator caps, about 15 feet wide, stand on the same floor.",
+        "Chrysler dedicated the building to world commerce and industry. In 1978, New York City named it a landmark and called it an outstanding example of Art Deco architecture."
+      ]
+    }
+  },
+  "imageNote": "The top of the Chrysler Building, New York City, designed by William Van Alen, 1928–1930. Photograph by Carol M. Highsmith.",
+  "sourceNums": [
+    528,
+    529,
+    530
+  ]
+};
+window.DECKS[5].cards[26]=MO27;
+var MO28={
+  "id": "MO-28",
+  "kind": "Oil painting",
+  "title": "Lines and Blocks",
+  "work": "Composition with Red, Blue and Yellow",
+  "object": "Composition with Red, Blue and Yellow",
+  "date": "1930 C.E.",
+  "location": "Kunsthaus Zürich, Switzerland",
+  "artist": "Piet Mondrian",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO28-Main.jpg",
+  "alt": "A square painting divided by thick black lines into flat blocks of color. A large red block fills most of the upper right. Narrow white blocks run down the left side, split by a short black bar. A blue block sits in the lower left corner, and a small yellow block sits in the lower right corner. A long white block lies along the bottom between them. There is no picture of any object, only lines, color and white.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+    "author": "Piet Mondrian (1872–1944)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO28-Detail1.jpg",
+    "alt": "A close view of the lower left corner: the flat blue block, the thick black lines around it, and the small letters P M 30 painted near its bottom edge.",
+    "caption": "Detail: the blue block, with the painter’s initials and the year.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+      "author": "Piet Mondrian (1872–1944)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "45 × 45 cm (about 17¾ × 17¾ in). It is smaller than many people expect.",
+  "intro": "Piet Mondrian was born in the Netherlands in 1872. He began as a painter of landscapes. After a period of experiments, around 1920 he settled on a strict new style of his own. He lived in Paris when he made this painting in 1930. The Swiss architect Alfred Roth asked him for it. Roth gave it to the Kunsthaus Zürich in 1987.",
+  "context": [
+    {
+      "term": "Neo-Plasticism",
+      "pron": "NEE-oh-plas-TIS-iz-um",
+      "def": "An art style that uses only straight horizontal and vertical lines, the three primary colors, and black, white and gray."
+    },
+    {
+      "term": "Asymmetry",
+      "pron": "",
+      "def": "An arrangement in which the two sides of a picture do not match, but can still feel balanced."
+    },
+    {
+      "term": "Craquelure",
+      "pron": "KRAK-loor",
+      "def": "A network of fine cracks that forms in the surface of a painting as the paint ages and dries."
+    }
+  ],
+  "clues": [
+    {
+      "id": "blue",
+      "label": "The blue block",
+      "def": "A block of deep blue fills the lower left corner."
+    },
+    {
+      "id": "yellow",
+      "label": "The yellow block",
+      "def": "A small block of yellow sits in the lower right corner."
+    },
+    {
+      "id": "bar",
+      "label": "The short bar",
+      "def": "A short, thick black bar crosses the white strip on the left."
+    }
+  ],
+  "zones": {
+    "blue": [
+      {
+        "x0": 0,
+        "y0": 74,
+        "x1": 22,
+        "y1": 100
+      }
+    ],
+    "yellow": [
+      {
+        "x0": 91,
+        "y0": 88,
+        "x1": 100,
+        "y1": 100
+      }
+    ],
+    "bar": [
+      {
+        "x0": 0,
+        "y0": 29,
+        "x1": 23,
+        "y1": 37
+      }
+    ]
+  },
+  "closing": "Review Composition VII, a large painting full of swirling lines and colors. How does Mondrian’s choice to use only straight lines and a few flat colors change the feeling of the painting?",
+  "closingRefs": [
+    {
+      "link": "Composition VII",
+      "id": "MO-23"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Amersfoort",
+        "sub": "Mondrian born here, 1872",
+        "lat": 52.1561,
+        "lon": 5.3878,
+        "side": "right"
+      },
+      {
+        "label": "Paris",
+        "sub": "Painted here, 1930",
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "side": "left"
+      },
+      {
+        "label": "Zurich",
+        "sub": "Kunsthaus Zürich",
+        "lat": 47.3703,
+        "lon": 8.5481,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-28.svg",
+    "text": "Mondrian was born in Amersfoort in the Netherlands. He painted this work in Paris for Alfred Roth, an architect from Zurich. It now hangs in Zurich’s art museum, the Kunsthaus."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "45 × 45 cm (about 17¾ × 17¾ in).",
+      "setting": "In the collection of the Kunsthaus Zürich, Switzerland, a gift of Alfred Roth in 1987."
+    },
+    "material": {
+      "text": "Oil paint on canvas. Over time, fine craquelure has formed in the white areas."
+    },
+    "detailCaption": "Detail: the blue block, with the painter’s initials and the year.",
+    "synthesis": {
+      "subhead": "Balance without a center",
+      "title": "Composition with Red, Blue and Yellow",
+      "text": [
+        "Mondrian called his style Neo-Plasticism. He used only vertical and horizontal lines and the primary colors: red, blue and yellow. He hoped this would show a kind of harmony that belonged to everyone.",
+        "The black bars do not cross in the middle. They meet far from the center, near the lower left corner. This asymmetry still feels balanced, because the small blue and yellow blocks answer the large red one.",
+        "Mondrian signed the front with his initials and the year, 1930. On the back he wrote a note to Alfred Roth, dated Paris, January 30, 1930.",
+        "Mondrian later painted more versions of this design. Each time he made the canvas five centimeters larger but kept the black lines the same width."
+      ]
+    }
+  },
+  "imageNote": "Composition with Red, Blue and Yellow by Piet Mondrian, 1930, oil on canvas, Kunsthaus Zürich.",
+  "sourceNums": [
+    531,
+    532
+  ]
+};
+window.DECKS[5].cards[27]=MO28;
+var MO29={
+  "id": "MO-29",
+  "kind": "Architecture",
+  "title": "A House over a Waterfall",
+  "work": "Fallingwater (Edgar J. Kaufmann Sr. Residence)",
+  "object": "Fallingwater",
+  "date": "1936–1938 C.E.",
+  "location": "Mill Run, Pennsylvania, United States",
+  "artist": "Frank Lloyd Wright",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the building",
+  "image": "public/images/artworks/MO29-Main.jpg",
+  "alt": "A house in a green forest, seen from below across a rocky stream. Wide, pale yellow concrete platforms stack one above another and stretch out over the stream with nothing holding up their far ends. Long bands of windows with dark red frames run between them. A tall tower of stacked gray stone rises behind the platforms. Below the house, water pours in thin white streams over a ledge of rock into the stream below.",
+  "credit": {
+    "word": "Image",
+    "url": "https://commons.wikimedia.org/wiki/File:Fallingwater_2007_(cropped).jpg",
+    "author": "Frank Lloyd Wright (photograph by Carol M. Highsmith, Carol M. Highsmith Archive, Library of Congress)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO29-Detail1.jpg",
+    "alt": "A closer view of the pale concrete platforms stacked over one another, with long rows of red-framed windows between them and the stone tower behind.",
+    "caption": "Detail: the stacked terraces and red-framed windows.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://commons.wikimedia.org/wiki/File:Fallingwater_2007_(cropped).jpg",
+      "author": "Frank Lloyd Wright (photograph by Carol M. Highsmith, Carol M. Highsmith Archive, Library of Congress)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "The main house covers about 9,300 square feet, including about 4,400 square feet of outdoor terraces.",
+  "intro": "Edgar J. Kaufmann Sr. owned a large department store in Pittsburgh. His family had a weekend property in the woods at Bear Run, Pennsylvania. Their son had studied with the architect Frank Lloyd Wright. In December 1934, Wright visited the site. He designed a weekend house for the family in 1935. The main house was built from 1936 to 1938.",
+  "context": [
+    {
+      "term": "Cantilever",
+      "pron": "",
+      "def": "A beam or slab that is held up at only one end, so the other end sticks out into the air."
+    },
+    {
+      "term": "Terrace",
+      "pron": "",
+      "def": "A flat, open outdoor area attached to a building, used for sitting or walking."
+    },
+    {
+      "term": "Masonry",
+      "pron": "",
+      "def": "Building work made of stone or brick laid in layers and held together, often with mortar."
+    }
+  ],
+  "clues": [
+    {
+      "id": "tower",
+      "label": "The stone tower",
+      "def": "A tall tower of stacked gray stone rises behind the house."
+    },
+    {
+      "id": "terrace",
+      "label": "The lowest terrace",
+      "def": "A wide pale terrace stretches out over the stream."
+    },
+    {
+      "id": "falls",
+      "label": "The waterfall",
+      "def": "Water pours over a rock ledge below the house."
+    }
+  ],
+  "zones": {
+    "tower": [
+      {
+        "x0": 34,
+        "y0": 4,
+        "x1": 46,
+        "y1": 40
+      }
+    ],
+    "terrace": [
+      {
+        "x0": 44,
+        "y0": 44,
+        "x1": 88,
+        "y1": 56
+      }
+    ],
+    "falls": [
+      {
+        "x0": 66,
+        "y0": 70,
+        "x1": 84,
+        "y1": 97
+      }
+    ]
+  },
+  "closing": "Review Monticello, a house set on a smooth, open lawn. How does Wright’s choice to stack flat concrete terraces over the rocks change the way the house fits into the land?",
+  "closingRefs": [
+    {
+      "link": "Monticello",
+      "id": "NR-15"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Mill Run",
+        "sub": "Bear Run, Pennsylvania",
+        "lat": 39.9063,
+        "lon": -79.4679,
+        "side": "right"
+      }
+    ],
+    "map": "public/maps/MO-29.svg",
+    "text": "Fallingwater stands over Bear Run, a stream in the woods of southwestern Pennsylvania. The Kaufmann family drove there from their home in Pittsburgh."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "The main house covers about 9,300 square feet, including about 4,400 square feet of terraces. A guest house was added in 1939.",
+      "setting": "In the 5,100-acre Bear Run Nature Reserve at Mill Run, Pennsylvania. The Western Pennsylvania Conservancy has cared for it since 1963, and it opened to visitors in 1964."
+    },
+    "material": {
+      "text": "Concrete terraces painted a light ochre, steel window frames painted Cherokee red, and walls of stone masonry."
+    },
+    "detailCaption": "Detail: the stacked terraces and red-framed windows.",
+    "synthesis": {
+      "subhead": "Living with the falls",
+      "title": "Fallingwater",
+      "text": [
+        "The Kaufmanns expected a house that faced the waterfall, so they could look at it from a distance. Wright placed the house right over the falls instead. He wanted the family to live in its midst.",
+        "The terraces are cantilevers. Each one reaches out over the stream from supports set back near the rock.",
+        "Wright believed a building should grow easily from its site. Stone floors inside echo the rocks outside, and a stairway leads down from the house toward the water.",
+        "The house cost far more than first planned. By 2002 the long terraces had begun to sag, and engineers strengthened them. More than 6.3 million people have visited since 1964."
+      ]
+    }
+  },
+  "imageNote": "Fallingwater, the Edgar J. Kaufmann Sr. house, Mill Run, Pennsylvania, designed by Frank Lloyd Wright. Photograph by Carol M. Highsmith, 2007.",
+  "sourceNums": [
+    533,
+    534,
+    535
+  ]
+};
+window.DECKS[5].cards[28]=MO29;
+var MO30={
+  "id": "MO-30",
+  "kind": "Oil painting",
+  "title": "Five Figures in Broken Planes",
+  "work": "Les Demoiselles d’Avignon",
+  "object": "Les Demoiselles d’Avignon",
+  "date": "1907 C.E.",
+  "location": "The Museum of Modern Art (MoMA), New York, United States",
+  "artist": "Pablo Picasso",
+  "playable": true,
+  "crumb": "Modern Period, circa 1870 C.E. – 1970 C.E.",
+  "headline": "Look closely at the painting",
+  "image": "public/images/artworks/MO30-Main.jpg",
+  "alt": "A large, nearly square painting of five nude women standing and sitting close together among sharp folds of white, blue and brown cloth. Their pink bodies are made of flat, angular shapes outlined in dark and pale lines. The three women at the left and center have large, staring, almond-shaped eyes. The two women at the right have faces like masks, striped with dark lines and strong colors. One of them sits with her back turned but looks out at the viewer. At the bottom center, a small table holds grapes, a pear and a slice of melon.",
+  "credit": {
+    "word": "Image",
+    "url": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg",
+    "author": "Pablo Picasso (painting); reproduction of the painting at the Museum of Modern Art, New York",
+    "license": "Public domain in the United States",
+    "licenseUrl": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg",
+    "changes": "Cropped and resized."
+  },
+  "detail": {
+    "image": "public/images/artworks/MO30-Detail1.jpg",
+    "alt": "A close view of the seated woman’s face at the lower right. Her face is red-brown and mask-like, with staring eyes set at different heights, a long curved nose and dark striped shading.",
+    "caption": "Detail: the mask-like face of the seated figure.",
+    "credit": {
+      "word": "Detail image",
+      "url": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg",
+      "author": "Pablo Picasso (painting); reproduction of the painting at the Museum of Modern Art, New York",
+      "license": "Public domain in the United States",
+      "licenseUrl": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg",
+      "changes": "Cropped from the main image."
+    }
+  },
+  "size": "About 2.4 m tall and 2.3 m wide (8 ft × 7 ft 8 in), taller than any visitor.",
+  "intro": "Pablo Picasso was a Spanish artist who spent his youth in Barcelona and moved to Paris as a young man. He began this painting in the winter of 1906–1907 in his small studio in Paris and finished it in the summer of 1907. Before he started, he made hundreds of sketches and studies of the poses and faces. Friends who saw the finished canvas that summer were shocked.",
+  "context": [
+    {
+      "term": "Cubism",
+      "pron": "",
+      "def": "A style of art from the early 1900s that breaks objects into flat, angular shapes and shows them from more than one side at once."
+    },
+    {
+      "term": "Plane",
+      "pron": "",
+      "def": "A flat surface or flat area of color in a work of art."
+    },
+    {
+      "term": "Mask",
+      "pron": "",
+      "def": "A covering for the face, often carved or painted, worn in ceremonies or performances."
+    }
+  ],
+  "clues": [
+    {
+      "id": "masks",
+      "label": "The mask faces",
+      "def": "The two figures at the right have faces like carved masks."
+    },
+    {
+      "id": "profile",
+      "label": "The side view",
+      "def": "The figure at the far left turns her face to the side, but her eye looks straight out."
+    },
+    {
+      "id": "fruit",
+      "label": "The fruit",
+      "def": "Grapes, a pear and a slice of melon sit on a small table at the bottom."
+    }
+  ],
+  "zones": {
+    "masks": [
+      {
+        "x0": 73,
+        "y0": 5,
+        "x1": 86,
+        "y1": 22
+      },
+      {
+        "x0": 73,
+        "y0": 35,
+        "x1": 87,
+        "y1": 55
+      }
+    ],
+    "profile": [
+      {
+        "x0": 19,
+        "y0": 13,
+        "x1": 30,
+        "y1": 27
+      }
+    ],
+    "fruit": [
+      {
+        "x0": 46,
+        "y0": 75,
+        "x1": 62,
+        "y1": 97
+      }
+    ]
+  },
+  "closing": "Review Mont Sainte-Victoire, a painting built from flat patches of color. How does Picasso’s choice to break the bodies into sharp, flat planes change the feeling of the group?",
+  "closingRefs": [
+    {
+      "link": "Mont Sainte-Victoire",
+      "id": "MO-10"
+    }
+  ],
+  "origin": {
+    "points": [
+      {
+        "label": "Paris",
+        "sub": "Painted, 1907",
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "side": "right"
+      },
+      {
+        "label": "Barcelona",
+        "sub": "Avinyó Street, named in the title",
+        "lat": 41.3809,
+        "lon": 2.178,
+        "side": "left"
+      }
+    ],
+    "map": "public/maps/MO-30.svg",
+    "text": "Picasso painted the work in Paris. Its title refers to Avignon Street (Carrer d’Avinyó) in Barcelona, Spain, where he spent his youth. The Museum of Modern Art in New York acquired it in 1939."
+  },
+  "backward": {
+    "scale": {
+      "measurement": "243.9 × 233.7 cm (8 ft × 7 ft 8 in).",
+      "setting": "On view at the Museum of Modern Art in New York, where it has been since 1939."
+    },
+    "material": {
+      "text": "Oil paint on canvas."
+    },
+    "detailCaption": "Detail: the mask-like face of the seated figure.",
+    "synthesis": {
+      "subhead": "A shock to modern art",
+      "title": "Les Demoiselles d’Avignon",
+      "text": [
+        "The five figures are pressed together in a shallow space, built from angular lines and flat, splintered planes. Each one seems painted from a different point of view, and in a different style. Three of them stare straight out at the viewer.",
+        "Picasso borrowed from many sources. The pose of the woman at the far left recalls ancient Egyptian sculpture, and the raised elbows of the two middle women come from ancient Greek statues. The faces at the right are linked to African and Oceanic masks that Picasso saw in a Paris museum midway through his work. Many of those objects had come to France from colonized peoples.",
+        "The painting was first shown in public in 1916, and its title dates from about that time. Picasso’s dealer, Daniel-Henry Kahnweiler, called it the “beginning of Cubism.” Others disagree. Picasso himself did not care about labels: “We simply wanted to express what was in us.”",
+        "The Museum of Modern Art says that no other painting in Western art confronts the viewer so boldly. More than a century later, it still has the power to shock."
+      ]
+    }
+  },
+  "imageNote": "Les Demoiselles d’Avignon, by Pablo Picasso, 1907, Museum of Modern Art, New York.",
+  "sourceNums": [
+    542,
+    543
+  ]
+};
+window.DECKS[5].cards[29]=MO30;
