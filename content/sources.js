@@ -575,5 +575,9 @@ window.SOURCES=[
 {"n":567,"type":"Museum research","cite":"“Chronology.” Edward Hopper’s Nighthawks (online catalogue), Art Institute of Chicago.","url":"https://archive.artic.edu/hopper/chronology"},
 {"n":568,"type":"Museum essay","cite":"“Acquiring Nighthawks.” Art Institute of Chicago.","url":"https://www.artic.edu/articles/471/acquiring-nighthawks"},
 {"n":569,"type":"Museum collection","cite":"“Edward Hopper (American, 1882–1967),” artist biography. National Gallery of Art, Washington.","url":"https://www.nga.gov/artists/1404-edward-hopper.html"},
-{"n":570,"type":"Museum collection","cite":"“Edward Hopper,” artist biography. Whitney Museum of American Art, New York.","url":"https://whitney.org/artists/621"}
+{"n":570,"type":"Museum collection","cite":"“Edward Hopper,” artist biography. Whitney Museum of American Art, New York.","url":"https://whitney.org/artists/621"},
+{"n":571,"type":"Museum record","cite":"Robert Delaunay, “L’équipe de Cardiff,” 1912–1913, AMVP 1115. Musée d’Art Moderne de Paris, Paris Musées Collections.","url":"https://www.parismuseescollections.paris.fr/fr/musee-d-art-moderne/oeuvres/l-equipe-de-cardiff"},
+{"n":572,"type":"Museum record","cite":"Robert Delaunay, “L’Équipe de Cardiff [The Cardiff Team],” 1922–1923. National Galleries of Scotland, collection record.","url":"https://www.nationalgalleries.org/art-and-artists/472/l%C3%A9quipe-de-cardiff-cardiff-team"},
+{"n":573,"type":"Museum collection","cite":"Robert Delaunay, “Simultaneous Contrasts: Sun and Moon,” Paris, 1913. The Museum of Modern Art, New York.","url":"https://www.moma.org/collection/works/78302"},
+{"n":574,"type":"Museum record","cite":"Robert Delaunay, “The Eiffel Tower and Curtain,” 1910. The Metropolitan Museum of Art, New York.","url":"https://www.metmuseum.org/art/collection/search/490568"}
 ];
