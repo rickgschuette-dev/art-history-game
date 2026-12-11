@@ -247,7 +247,7 @@ window.DECKS=[
 {id:"renaissance",intro:"public/intro/renaissance.html",title:"Renaissance",span:"",cards:placeholders('RE')},
 {id:"baroque",intro:"public/intro/baroque.html",title:"Baroque",span:"",cards:placeholders('BA')},
 {id:"neoclassical-romantic",intro:"public/intro/neoclassical-romantic.html",title:"Neoclassical/Romantic",span:"circa 1750 C.E. \u2013 1870 C.E.",cards:placeholders('NR')},
-{id:"modern",title:"Modern",span:"circa 1870 C.E. \u2013 1970 C.E.",cards:placeholders('MO')}
+{id:"modern",intro:"public/intro/modern.html",title:"Modern",span:"circa 1870 C.E. \u2013 1970 C.E.",cards:placeholders('MO')}
 ];
 var BA01={id:'BA-01',kind:'Oil painting',title:'A Quiet Moment in a Dutch Kitchen',object:'The Milkmaid',playable:true,
  crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Milkmaid',date:'about 1660 C.E.',location:'Rijksmuseum, Amsterdam',artist:'Johannes Vermeer',headline:'Look closely at the painting',
