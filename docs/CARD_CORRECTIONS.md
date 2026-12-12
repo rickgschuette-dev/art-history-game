@@ -441,6 +441,21 @@ site, and a small block in `primer-footnotes.js` for the primer pages. Storage f
 and ignored: the reader then simply gets no button. The stored origin is discarded whenever the
 Sources page is opened without a number, so a stale button cannot appear.
 
+**Self-referential correction notes removed — 2026-12-12, at Rick’s prompting.** Thirteen footnotes
+across CL-03 to CL-11 ended with a sentence of the form “this card said X until December 2026.” They
+have been rewritten or removed.
+
+The reasoning: a footnote is for the reader, and the editing history of this project is of no use to
+a student learning about Greek vases. The phrasing also dates badly — “until December 2026” will read
+oddly within a year — and it turns the apparatus inward on itself.
+
+Where the mistaken claim is common in the literature, the substance was kept and pointed outward at
+the field instead: that the Herculaneum herm is widely given as Pompeian, that “stylobate” is used
+loosely for the whole platform, that the 515 date belongs to a different Euphronios vase, that
+summaries commonly say the Winged Victory’s arms were never found. Those warn a reader about what
+they will meet elsewhere, which is useful. The rest were deleted outright; the record of every change
+stays here. The standard at `STORY_AND_FOOTNOTE_STANDARD.md` has been amended to say so.
+
 ## Awaiting a decision
 
 **Three dead files.** `CL-15-column-of-trajan.html`, `CL-16-roman-basilica.html` and

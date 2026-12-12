@@ -161,7 +161,11 @@ thing from citing it as a source.
 - **Distinguish the text used from the standard edition.** They are different claims.
 - **Flag reported speech as reported speech.** A biographer quoting an artist decades later is
   testimony, not a document.
-- **Record prior errors in the note** rather than silently correcting them.
+- **Point out a common error where the student will meet it again**, and point it outward at the
+  field rather than inward at this project: “this is often stated, but…”, never “this card used to
+  say…”. A reader wants to know what to watch for in other books, not what the site once had wrong.
+  Where a corrected claim is *not* in general circulation, say nothing in the note at all: the change
+  is recorded in `CARD_CORRECTIONS.md`, which is where the editing history belongs.
 - **State where the evidence stops** — no technical examination possible, no conservation file, no
   surviving original.
 - **Scope notes** close the apparatus: what the card does not claim, which literature it does not
