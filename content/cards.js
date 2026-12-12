@@ -7196,9 +7196,9 @@ var NR23={
       "title": "The Stone Breakers",
       "text": [
         "On 26 November 1849, Gustave Courbet wrote to his friends Francis and Marie Wey that he had taken the family carriage out toward the Château de Saint-Denis, near Maizières, and had stopped to look at two men breaking stones on the road. It is rare, he wrote, to meet a more complete expression of poverty. The idea for a painting came to him on the spot, and he arranged for the two men to come to his studio the next morning.",
-        "Courbet described the two men in that letter, and again in nearly the same words in a letter to the writer Champfleury: an old man of seventy with his hammer raised, his skin burned by the sun and his face shaded by a straw hat; and a young man of about fifteen, dusty-haired, ragged, suffering from scurvy. You will often see more added — stockings that were once blue, cracked wooden clogs, a leather strap holding up the trousers. Those details come from a novel Francis Wey was writing at the time, after the letter reached him, and they should not be quoted as his own words.",
-        "The painting itself no longer exists. The gallery in Dresden that owned it printed a close description in 1908: the older man half-kneeling, turned to the left, raising his hammer in both hands, in a hat, shirtsleeves and a red-and-white striped waistcoat; the younger worker raggedly dressed and seen half from behind, lifting a basket of stones he has already broken; and the workers’ eating dish on the ground at the right. Courbet signed the canvas in the lower left corner.",
-        "Neither man turns to show his face. A dark hill fills the background and leaves only a small patch of sky at the upper right. Courbet painted that patch in cobalt blue, a blue his first biographer said was almost a signature with him, and he said what it was for:",
+        "Courbet named the two men in that letter, and again in nearly the same words to the writer Champfleury: the older was seventy, he said, and the younger about fifteen and suffering from scurvy. You will often see more added — stockings that were once blue, cracked wooden clogs, a leather strap holding up the trousers. Those details come from a novel Francis Wey was writing at the time, after the letter reached him, and they should not be quoted as his own words.",
+        "The painting itself no longer exists, so nothing about it can be checked against the canvas. What is known of it comes from descriptions and photographs made while it still hung in Dresden, the fullest of them the gallery catalogue of 1908.",
+        "Courbet painted the corner of sky in cobalt blue, a blue his first biographer said was almost a signature with him, and he said what it was for:",
         "> Poor people! I wanted to sum up their life in the corner of this frame. Don’t they only ever see a little corner of the sky?"
       ]
     }
@@ -7212,19 +7212,15 @@ var NR23={
     },
     {
       "anchor": "suffering from scurvy",
-      "note": "For the old man of seventy, the raised sledgehammer, the sun-burned skin and the straw hat, and for the young man&rsquo;s dusty hair, dark complexion and tattered shirt: Nochlin (<a href=\"#/sources/413\">413</a>), translating the Wey letter from Courthion (<a href=\"#/sources/578\">578</a>; <span class=\"be-fn-ns\">not seen</span>). The age of about fifteen and the scurvy are not in the Wey letter; Nochlin gives them from Courbet&rsquo;s longer 1850 letter to Champfleury. Riat independently reports that the Champfleury letter was framed <i>&laquo;&#8239;en termes presque identiques&#8239;&raquo;</i> to the Wey letter (<a href=\"#/sources/580\">580</a>, 75)."
+      "note": "The ages are the painter&rsquo;s own. Nochlin (<a href=\"#/sources/413\">413</a>) translates the Wey letter from Courthion (<a href=\"#/sources/578\">578</a>; <span class=\"be-fn-ns\">not seen</span>) for the old man of seventy, and gives the younger worker&rsquo;s age of about fifteen and his scurvy from Courbet&rsquo;s longer 1850 letter to Champfleury. Riat independently reports that the Champfleury letter was framed <i>&laquo;&#8239;en termes presque identiques&#8239;&raquo;</i> to the Wey letter (<a href=\"#/sources/580\">580</a>, 75). An earlier version of this card attributed the age to the Wey letter, which was an error."
     },
     {
       "anchor": "not be quoted as his own words",
       "note": "Riat (<a href=\"#/sources/580\">580</a>, 74) introduces the extended description of the men&rsquo;s clothing as a passage from Francis Wey&rsquo;s novel <cite>Le Biez de Serine</cite> (<span class=\"be-fn-ns\">not seen</span>), written about this time and prompted by Courbet&rsquo;s letter: <i>&laquo;&#8239;Cette lettre frappa vivement Francis Wey&#8239;; on en a la preuve dans un passage de son roman le Biez de Serine&nbsp;&hellip;&#8239;&raquo;</i>. The passage supplies the patched trousers, the stockings <i>&laquo;&#8239;qui furent bleus&#8239;&raquo;</i>, the <i>&laquo;&#8239;sabots f&ecirc;l&eacute;s&#8239;&raquo;</i>, the leather suspender and the mud-colored shoes. These details are widely reproduced as quotations from Courbet&rsquo;s letter; on the evidence available they cannot be assigned to it, and this card does not use them."
     },
     {
-      "anchor": "eating dish on the ground at the right",
-      "note": "Karl Woermann, <cite>Katalog der K&ouml;niglichen Gem&auml;ldegalerie zu Dresden</cite>, Grosse Ausgabe (Dresden, 1908), 822, no. 2522 (<a href=\"#/sources/575\">575</a>): <i>&ldquo;In halbknieender Stellung, nach links gewandt, erhebt der Aeltere im Hut, Hemds&auml;rmeln und rot-weissgestreifter Weste mit beiden H&auml;nden den Hammer&rdquo;</i>; the younger figure <i>&ldquo;zerlumpt gekleidet &hellip; halb vom R&uuml;cken gesehen&rdquo;</i>; and <i>&ldquo;Rechts auf dem Boden steht das Speisegeschirr der Arbeiter&rdquo;</i>. A curatorial description of the canvas in the gallery&rsquo;s own possession, and so the only description on this card made from the object itself."
-    },
-    {
-      "anchor": "in the lower left corner",
-      "note": "Woermann (<a href=\"#/sources/575\">575</a>), no. 2522: <i>&ldquo;Bezeichnet unten links: G. Courbet&rdquo;</i>, read from the digitized copy, where the scan renders the initial as &ldquo;O.&rdquo; Several published accounts place the signature at the lower right; the gallery that held the canvas records it at the lower left."
+      "anchor": "gallery catalogue of 1908",
+      "note": "Karl Woermann, <cite>Katalog der K&ouml;niglichen Gem&auml;ldegalerie zu Dresden</cite>, Grosse Ausgabe (Dresden, 1908), 822, no. 2522 (<a href=\"#/sources/575\">575</a>), a curatorial description of the canvas while the gallery still owned it, and so the only description on this card made from the object itself. It records the pose and dress of both men, the workers&rsquo; <i>Speisegeschirr</i> at the right, blue sky above the sunlit rock, and the signature at the lower left: <i>&ldquo;Bezeichnet unten links: G. Courbet&rdquo;</i>, where the scan renders the initial as &ldquo;O.&rdquo; Several published accounts place the signature at the lower right instead."
     },
     {
       "anchor": "a little corner of the sky?",
@@ -7248,7 +7244,7 @@ var NR23={
     },
     {
       "anchor": "published in Dresden in 1923",
-      "note": "No technical examination, conservation report or pigment analysis of this painting is possible or extant; the cobalt blue of note 6 is a written report, not an analysis. The surviving record consists of descriptions, the gallery&rsquo;s photographic plate credited <i>&ldquo;Phot. Tamme&rdquo;</i> in Woermann (<a href=\"#/sources/575\">575</a>), and Paul Schumann, <cite>Album der Dresdner Galerie: Gem&auml;lde des 19. Jahrhunderts und der Gegenwart</cite>, forty color-faithful reproductions (Leipzig, 1923), no. 3 (<a href=\"#/sources/577\">577</a>; <span class=\"be-fn-ns\">not seen</span>, cited in the Dresden online record). Every color image of the painting, this card&rsquo;s included, descends from reproductions of this kind and not from the canvas."
+      "note": "No technical examination, conservation report or pigment analysis of this painting is possible or extant; the cobalt blue of note 5 is a written report, not an analysis. The surviving record consists of descriptions, the gallery&rsquo;s photographic plate credited <i>&ldquo;Phot. Tamme&rdquo;</i> in Woermann (<a href=\"#/sources/575\">575</a>), and Paul Schumann, <cite>Album der Dresdner Galerie: Gem&auml;lde des 19. Jahrhunderts und der Gegenwart</cite>, forty color-faithful reproductions (Leipzig, 1923), no. 3 (<a href=\"#/sources/577\">577</a>; <span class=\"be-fn-ns\">not seen</span>, cited in the Dresden online record). Every color image of the painting, this card&rsquo;s included, descends from reproductions of this kind and not from the canvas."
     },
     {
       "note": "Scope note on the literature. This card&rsquo;s account rests on Riat&rsquo;s 1906 biography, the Dresden catalogues of 1908 and 1963, and Nochlin&rsquo;s translation of the correspondence. It does not engage the modern scholarship on the painting. A reader going further should begin with Linda Nochlin, <cite>Realism</cite>, Style and Civilization (Harmondsworth: Penguin, 1971); T. J. Clark, <cite>Image of the People: Gustave Courbet and the 1848 Revolution</cite> (London: Thames &amp; Hudson, 1973; later editions from Princeton University Press and the New York Graphic Society, and bibliographies differ on the imprint); Michael Fried, <cite>Courbet&rsquo;s Realism</cite> (Chicago: University of Chicago Press, 1990); and Meyer Schapiro, &ldquo;Courbet and Popular Imagery,&rdquo; reprinted in his <cite>Modern Art: 19th and 20th Centuries</cite>. None was consulted for this card."
@@ -7257,6 +7253,7 @@ var NR23={
       "note": "Scope note on the versions. Courbet painted a second, smaller treatment of this subject, which survives. Published accounts disagree on its dimensions (56 &times; 85 cm, 56 &times; 65 cm and 45 &times; 54.5 cm are all in print), on its owner (the Oskar Reinhart Collection &ldquo;Am R&ouml;merholz&rdquo; in Winterthur, or a private collection) and on whether it shows one worker or two. None of these is the holding institution&rsquo;s own record, so this card does not mention it."
     }
   ],
+
   "sourceNums": [
     412,
     413,
