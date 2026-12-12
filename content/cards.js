@@ -1200,7 +1200,7 @@ var LM01={id:"LM-01",kind:"Architecture",wide:true,title:"A Square of Miracles",
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. Rows of arches, striped marble and diamond shapes are features a detective can carry to the next case.",
  origin:{points:[{"label": "Pisa", "sub": "Piazza del Duomo", "lat": 43.723, "lon": 10.3966}],map:"public/maps/LM-01.svg",text:"The cathedral and tower were built in Pisa, a trading city near the coast of Tuscany, where they still stand."},
- sourceNums:[79,81,82],
+ sourceNums:[79,81],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Cathedral_and_Bell_Tower,_Square_of_Miracles,_Pisa_(29409772904).jpg",author:"Ray in Manila",license:"CC BY 2.0",licenseUrl:"https://creativecommons.org/licenses/by/2.0/"}};
 LM01.zones={
  arches:[{x0:13.4,y0:16.6,x1:26.6,y1:25.8},{x0:12.2,y0:26.3,x1:28.1,y1:35.8},{x0:6.9,y0:36.4,x1:34.7,y1:47.2},{x0:4.7,y0:47.4,x1:35.0,y1:58.4},{x0:4.5,y0:59.0,x1:35.5,y1:70.5},{x0:36.5,y0:59.0,x1:50.0,y1:72.0},{x0:50.0,y0:61.5,x1:67.0,y1:77.0},{x0:67.0,y0:65.0,x1:82.0,y1:73.0},{x0:30.0,y0:28.0,x1:44.0,y1:44.0},{x0:44.0,y0:36.0,x1:57.0,y1:50.0},{x0:62.0,y0:43.0,x1:88.0,y1:60.0},{x0:87.5,y0:26.5,x1:99.5,y1:83.0}],
