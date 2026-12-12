@@ -1,6 +1,6 @@
 /* The Classical Primer uses standalone pages rather than the period-card data. */
 window.CLASSICAL_INDEX=[
- ['Kouros','Artist unknown','circa 600–530 B.C.E.','CL-01-kouros-revision.html'],
+ ['Kouros','Artist unknown','circa 650–480 B.C.E.','CL-01-kouros-revision.html'],
  ['Discobolus','Myron','original circa 460–450 B.C.E.; Roman copies','CL-02-discobolus-revision.html'],
  ['Doryphoros','Polykleitos','original circa 450–440 B.C.E.; Roman copy','CL-03-doryphoros-revision.html'],
  ['Parthenon','Ictinus and Callicrates; sculpture by Phidias','447–432 B.C.E.','CL-04-parthenon-revision.html'],

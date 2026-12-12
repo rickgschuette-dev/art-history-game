@@ -13,7 +13,10 @@
    With no notes defined the file does nothing, so the tag is safe on every page.
    Anchors are matched against the page text after load: choose text without
    apostrophes or typographic quotes. The notes block is inserted above the
-   image-credit section; markers open it and jump to the note. */
+   image-credit section; markers open it and jump to the note.
+
+   List the notes in the order their anchors appear on the page, so the numbers
+   ascend as the reader goes down. The console warns if they do not. */
 (function () {
   'use strict';
 
@@ -93,4 +96,18 @@
   main.querySelectorAll('sup.pf-mark a').forEach(function (link) {
     link.addEventListener('click', function () { box.open = true; });
   });
+
+  /* ---- 4. authoring check: markers should ascend down the page ---- */
+  var seq = [].map.call(main.querySelectorAll('sup.pf-mark'), function (m) {
+    return parseInt(m.textContent, 10);
+  });
+  for (var i = 1; i < seq.length; i++) {
+    if (seq[i] < seq[i - 1]) {
+      if (window.console && console.warn) {
+        console.warn('Primer footnotes: markers are out of order on the page (' +
+          seq.join(',') + '). List the notes in the order their anchors appear.');
+      }
+      break;
+    }
+  }
 }());

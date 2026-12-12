@@ -6,6 +6,11 @@ set `CHROME` at the top of `_serve.py` if yours is not at `/opt/pw-browsers/chro
 
 Output is written to `tools/out/`, which is gitignored.
 
+`tools/package.json` marks this folder as CommonJS. Without it `node tools/check_data.js` fails,
+because the root `package.json` declares `"type": "module"` and the checker uses `require`.
+The one exception is `spell-entry.js`, which is written as an ES module: build it with esbuild
+from an empty folder outside the repository, as its own header describes, not from here.
+
 | Command | What it checks |
 |---|---|
 | `node tools/check_data.js` | Static integrity. Run this first and after every content edit. |

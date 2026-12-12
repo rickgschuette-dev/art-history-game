@@ -52,3 +52,215 @@ which stays inert until a page defines `window.PRIMER_FOOTNOTES`.
 Antikenmuseum Basel, *Skulptur des Monats* June 2006 (Kouros von Tenea); Museum of Classical
 Archaeology, Cambridge, cast records 17 and 33; Staatliche Kunstsammlungen Dresden cast ASN 2645;
 Carter and Steinberg, *AJA* 114 (2010) 103–28; Guralnick, *AJA* 82 (1978) 461–72.
+
+---
+
+### CL-02 Discobolus — 2026-12-12
+
+The two copies in the photograph are the **Lancellotti Discobolus** (Museo Nazionale Romano,
+Palazzo Massimo, inv. 126371; Parian marble, mid-2nd century C.E., H 155 cm, found 1781 on the
+Esquiline at the Villa Palombara) and the **Castelporziano Discobolus** of Lancellotti type
+(Parian marble, Hadrianic, 117–138 C.E., H 148 cm with plinth, found at Castelporziano in 1906,
+recomposed from fourteen fragments). Both are in Sala VI at Palazzo Massimo.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | "Myron **carved** the *Discobolus*… in bronze" | "Myron **cast** the *Discobolus*… in bronze" | Bronze is cast, not carved. The distinction is the whole reason the original is lost and these copies are marble. |
+| 2 | Lancellotti is "the only surviving copy that preserves the correct position of the head" (figcaption) and "as Myron intended" (bullet) | "the most completely preserved of the known copies, with the head turned back over the shoulder" | **"Only" and "as Myron intended" both overreach.** Roughly six copies are known. The Lancellotti was restored by Giuseppe Angelini soon after its discovery in 1781, and sources disagree over how far that restoration moved the head, so its position cannot be presented as untouched evidence of Myron's intention. What can be said is that it matches the ancient description. |
+| 3 | The second copy unnamed; "the left copy is fragmentary" | Named as the Castelporziano Discobolus, headless and armless | CL-01 showed what happens when a card leaves the objects in its own photograph unidentified. |
+| 4 | — | New bullet: the two torsos are not identical copies; the left figure's shoulder drops lower and the chest twists further toward the viewer | The Castelporziano is described in the literature as a version rather than a faithful replica. The difference is visible in the card's own image, so it belongs in the observation exercise. |
+| 5 | "around 460–450 B.C.E." | "around 455 B.C.E." | Three independent sources converge on c. 455. The range was defensible; the figure is better. |
+| 6 | Roman copy defined as made "between about 100 B.C.E. and 200 C.E." | Adds that both copies here are second century C.E., about six hundred years after Myron | The gap between original and copy is the point of the Words to Know entry and was left for the student to work out. |
+
+**Added, approved by Rick 2026-12-12.** Three sentences in the Story section on the statue's modern
+history — the 1938 sale to Nazi Germany over the objections of Italy's education minister and
+scholars, and the return to Rome in November 1948 — with the documented detail carried in the
+footnotes rather than on the card face. Per Rick's instruction, most material of this kind belongs in
+the notes at Novice level and is drawn up into the card text as the levels ascend.
+
+**First page to use the footnote apparatus.** Eight notes, seven anchored plus one scope note, citing
+new Sources entries 582–586. Rendering was verified in a DOM before building further pages on it: the
+block is created and starts collapsed, markers ascend 1–7 down the page, every marker and back-link
+resolves, and the block sits above the image credit.
+
+**Bug found and fixed in `primer-footnotes.js`.** Note numbering follows the order of the
+`PRIMER_FOOTNOTES` array, not the order the anchors appear on the page, so one note listed out of
+sequence produced markers reading 1,2,3,4,7,5,6. The array was reordered and the include now warns in
+the browser console whenever markers fail to ascend. Authoring rule: list notes in the order their
+anchors appear on the page.
+
+**Superseded.** This history was first logged as not changed: sold to
+Nazi Germany in June 1938 for five million lire over the objections of Italy's education minister and
+the scholarly community, displayed in the Glyptothek in Munich — the same museum that holds the two
+kouroi in Case 1 — and returned to Italy in November 1948 after the Allied authorities treated the
+sale as an illegal export. This is history a student cannot see in the object, which is what the Story
+section is for, but it is new content rather than a correction.
+
+**Sources.** Museo Nazionale Romano, *Umano, troppo umano*, section IV "La seconda vita del
+discobolo" (object entries for both statues); ancientrome.ru object records 5105 and 5174 (Palazzo
+Massimo); Museo di Archeologia, Università di Pavia; British Museum Townley Discobolus (head
+restored facing forward).
+
+---
+
+### CL-03 Doryphoros — 2026-12-12
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | "Polykleitos **carved** the *Doryphoros*… in bronze" | "**cast**" | Same error as CL-02. Bronze is cast. |
+| 2 | Contrapposto is "what Polykleitos **invented** here"; Words to Know: "Polykleitos invented it" | He did not invent it; Greek sculptors were working this way a generation earlier, and he made it a system | **The card's central claim was wrong.** The Kritios Boy (Acropolis Museum, Acr. 698) shows the weight shift about 480–470 B.C.E., some forty years before the Doryphoros, and its date is fixed by burial in the Persian destruction debris of 480. Pliny did credit Polykleitos with the invention, which is almost certainly where the card's claim came from at second hand; the footnote now records both the claim and the evidence against it. |
+| 3 | Detail image: "bronze head of the Doryphoros, **Pompeii**" (three places, including the alt text and the image credit) | **Herculaneum** | The bronze herm, Naples inv. 4885, comes from the Villa of the Papyri at Herculaneum, recovered in 1753. Pompeii and Herculaneum are routinely conflated — the English Wikipedia article on the Doryphoros makes the same error, which is a fair illustration of why it is not an acceptable source here. |
+| 4 | "Renaissance sculptors used [the word] **a thousand years later**" (twice) | "nearly two thousand years later" | Arithmetic. Fifth century B.C.E. to the Renaissance is about nineteen centuries. The same error was corrected on CL-01. |
+| 5 | "What survives is **a** Roman marble copy." | "Roman copies: a number in marble, and one in bronze that reproduces only the head" | The card's own detail image shows a second copy, in bronze, so the text contradicted the page. |
+| 6 | "With this single pose, Polykleitos ended the stiff frontality of the kouros." | Replaced with what ancient writers said about him | Frontality had already given way before he began. The replacement is history rather than description, per the Story rule. |
+| 7 | Five sentences of pose description in the Story | Removed | Entirely visible, and the "What to notice" list already said all of it. |
+| 8 | "original circa 450–440 B.C.E." | "circa 440 B.C.E." | The figure the sources converge on. |
+| 9 | — | Detail caption notes the copyist signed the herm | A Greek inscription names Apollonios the Athenian, son of Archias. Signed Roman copies are uncommon; the card had the object but not the fact. |
+
+**Footnotes.** Seven notes, six anchored plus a scope note, citing new Sources entries 587–592
+(two open-access Getty scholarly chapters, Pliny in two editions, Smarthistory on the Kritios Boy,
+and the Villa dei Papiri sculpture catalogue). Rendering verified: markers ascend 1–6, all links
+resolve.
+
+**Also fixed in `content/sources.js`.** Entries 582–586, added for CL-02, had been written with
+spaces after the colons while the other 527 use the compact one-line form the file header
+specifies. All five normalised; the file now has 538 entries, no duplicates, highest number 592.
+
+**Image credit.** The object identifications in the credit line are now correct. The missing
+photographer and licence are not specific to this card; see "Image attribution across the primer"
+below.
+
+---
+
+### CL-04 Parthenon — 2026-12-12
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Columns "stand on a three-step platform called the **stylobate**" | "called the **crepidoma**; its top step… is the stylobate" | Terminology error, and it sat in the observation list where precision matters most. The three-stepped base is the crepidoma; the stylobate is only its uppermost step. |
+| 2 | "built… between 447 and 432 B.C.E." | Built 447–438; sculpture carved on to about 432 | The Acropolis Restoration Service gives the building as raised 447–438. The usual shorthand "447–432" silently merges the building with its sculpture; the card now separates them, in the object line, the caption and the text. |
+| 3 | "a rectangular inner room ringed by a single row of columns" | "a rectangular core… held two rooms that did not connect with one another" | There were two chambers, and they had no door between them. |
+| 4 | "The building is a Doric temple" | "The building is Doric, with Ionic features" | True as far as it goes, but the Parthenon's most famous sculpture is the 160-metre Ionic frieze that ran round the cella, which a Doric temple would not have. |
+| 5 | "The sculpture is mostly in museums now." | "Of the ninety-seven surviving blocks of the inner frieze, fifty-six are in London and forty in Athens." | Evasive about one of the best-known disputes in the field. The figures are the Hellenic Ministry of Culture's. The card states the split and takes no side. |
+| 6 | — | New paragraph: the building was raised to house Phidias's forty-foot gold-and-ivory Athena, which is lost without trace | The card never mentioned the statue the temple was built around — history the student cannot see, which is what the Story section is for. |
+| 7 | — | Pentelic marble named in the caption | The card never said what the building is made of. |
+
+**Footnotes.** Seven notes, six anchored plus a scope note, citing new Sources entries 593–597 — two
+Acropolis Restoration Service publications, the Acropolis Museum, the Hellenic Ministry of Culture,
+and an open-access *Royal Society Open Science* paper.
+
+**A claim deliberately not added.** The Parthenon is famous for having almost no straight lines, and
+the standard explanation is that these refinements correct the way the eye reads long lines. The
+measurements are real, but that explanation was challenged in a 2026 *Royal Society Open Science*
+study arguing no optical correction is involved. The card describes the building without asserting
+why its irregularities are there, and the scope note says so. Had the card already carried the
+standard explanation it would have needed reducing; it did not, so nothing was added.
+
+**The order check earned its keep.** Two notes were listed out of document order and the console
+warning added during CL-02 caught it before the page was finished.
+
+---
+
+### CL-05 Hermes and the Infant Dionysus — 2026-12-12
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | "This is one of the few Greek original sculptures that survives, **not a Roman copy**." | The attribution is disputed; the card sets out the three readings and takes none | **The card's headline claim, and the most consequential error found so far.** Three positions are current: Praxiteles's own work; a later copy of his lost original; or a work by a different sculptor of the same name. The Louvre records the split; the Perseus record calls the question still debated and inclines toward a later copy. The card asserted the minority position as settled fact. |
+| 2 | "dangles **a cluster of grapes** just out of the baby's reach" (and again in the observation list) | The hand held something; grapes are the usual reconstruction, not a known fact | The right forearm is lost. Grapes are described in the literature as likely, not established. The card stated a reconstruction twice as though it were evidence. |
+| 3 | Drapery "carved with the **same melting touch** that softens the figure's skin" | The folds are cut sharply; the back is rougher than the polished front | Contradicted by the card's own detail image, and by the Louvre: the treatment of front and back "differs so greatly that it has sometimes been classified as an unfinished work." That difference is itself one of the grounds of the attribution argument, so the card was erasing its own best evidence. |
+| 4 | "Praxiteles carved this statue" | "This statue was carved" | Follows from 1. |
+| 5 | Object line and caption gave the attribution flat | "Praxiteles, disputed"; caption adds Parian marble and 2.1 m | The card gave neither material nor size. |
+| 6 | "what Praxiteles pioneered **here**" | "the manner this statue represents" | Follows from 1. |
+| 7 | — | Added: traces of red paint survive, so it was never meant to be seen as bare white marble | History the student cannot see, and it corrects the standing assumption that Greek sculpture was white. |
+
+**Footnotes.** Seven notes, six anchored plus a scope note, citing new Sources entries 598–601
+(Museum of Classical Archaeology Cambridge, Perseus, the Louvre's Praxitèle site, and Pausanias
+5.17.3–4 as a print entry — consulted through the Perseus record rather than in an edition, and
+marked as such).
+
+**Worth keeping in view.** The whole attribution rests on one passing sentence by Pausanias, writing
+in the second century C.E. about a statue supposedly made in the fourth century B.C.E., and he is the
+only ancient writer to mention it. That is a thin thread for a claim the card was treating as
+settled, and it is the kind of thread the footnotes exist to expose.
+
+---
+
+### CL-06 Red-figure krater — 2026-12-12
+
+The vase is the Attic red-figure **volute** krater, Museo Archeologico Nazionale, Arezzo, inv. 1465,
+about 52.5 cm high, made in Athens and found near Arezzo. Beazley attributed it to Euphronios at
+ARV² 15 no. 6.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | "**Every** Greek painter whose name we know, we know from vase signatures." | Some painters signed; most are known as hands recognised across many vases, and this krater is attributed, not signed | **False, and self-defeating on this card.** Polygnotos, Zeuxis, Apelles and Parrhasios are known only from ancient writers. And the very vase being discussed carries no painter's signature — the card's own example disproved its rule. |
+| 2 | "They are the **only large-scale Greek paintings** that survive in quantity." | Wall and panel painting has almost all perished; vases carry the largest surviving body of Greek painting | Vases are not large-scale paintings, and Greek wall painting does survive, if rarely. |
+| 3 | "painted by Euphronios" (object line, caption, text, image credit) | "attributed to Euphronios" | The attribution is Beazley's, on style. Stating it as authorship is precisely the error the card's own first paragraph was warning against. |
+| 4 | "circa 515 B.C.E." (three places) | circa 510–500 B.C.E. | 515 is the published date of a *different* Euphronios vase — the Sarpedon calyx krater, the one the Metropolitan bought in 1972 and returned to Italy. The two appear to have been conflated. |
+| 5 | "around 515 B.C.E., **when Athenian painters invented** the red-figure technique" | "a generation after Athenian potters worked out the red-figure technique" | Red-figure appears about 530–525; Euphronios belongs to the second wave, the Pioneers. The card also contradicted its own Words to Know entry, which gave 530. |
+| 6 | "Herakles battling the Amazons, one of his Twelve Labors" | "Herakles **and Telamon** battling the Amazons", with the ninth labour named as the usual reading | Telamon fights beside him and is named in an inscription on the vase. The labour identification is a reading of the scene, not something the vase states. |
+| 7 | "a **dentil** strip" | "a strip of short vertical strokes" | Dentil is architectural vocabulary, not vase-painting vocabulary. Described rather than renamed, since the correct term was not worth asserting without a source. |
+| 8 | Object line gave only "Attica"; no museum anywhere on the card | Names the museum and inventory number | The card never said where the vase is. |
+
+**Footnotes.** Five notes, four anchored plus a scope note, citing new Sources entries 602–604
+(Perseus vase record, Kerameikos.org, and Beazley's *ARV²* as a print entry marked "not seen,"
+consulted through Perseus).
+
+---
+
+## Deck-wide
+
+**Classical Primer navigation — rebuilt 2026-12-12.** The deck was effectively unnavigable. Eighteen
+of the twenty-one pages carried a dead `Next case` link (`href="#" aria-disabled="true"`), and CL-11
+pointed at `CL-12-arch-of-titus.html`, a file that does not exist. Only CL-12 and CL-21 had working
+links. A student finishing Case 1 had nowhere to go.
+
+Every page is now wired to the next in `classical-index.js` order, with CL-21 keeping its link to the
+complete primer. All twenty-one targets verified to exist. The link label now names the next work
+(“Next: Doryphoros →”) rather than reading “Next case →”, and the left-hand span names the current
+work (“Case 13 · Arch of Titus”) in place of repeating the count the header already gives. CL-11 and
+CL-12 already used that pattern; the other nineteen now match them.
+
+**Case numbering — fixed 2026-12-12.** Twenty pages read “Case *n* of 20” while CL-21 read “Case 21
+of 21.” `content/classical-index.js` lists twenty-one cases, The Good Shepherd among them, so the
+twenty were wrong against the project's own data.
+
+Two related items aligned at the same time: CL-01's index entry still carried the old date range
+(circa 600–530 B.C.E.) after the card was corrected to circa 650–480, and CL-02's object line still
+read “circa 460–450 B.C.E.” after the body was corrected to around 455.
+
+
+**Image attribution across the primer — deck-wide, not yet addressed.** Surveyed 2026-12-12.
+
+- **CL-01 and CL-02** credit the photographer and link the licence (Zde, CC BY-SA 3.0; Carole
+  Raddato, CC BY-SA 2.0). These are correct.
+- **CL-03 to CL-10** identify the object but name no photographer and no licence. Eight of them end
+  with a variant of "image credits are provided in the image records." No such records exist: primer
+  pages are standalone HTML and are not entries in `cards.js`, so that sentence points at nothing.
+- **CL-11 onward** carry no photographer or licence either; CL-13's credit section is empty.
+
+So nineteen of twenty-one pages lack attribution. This matters beyond tidiness: the two pages that
+do carry credits both use CC BY-SA photographs, and that licence requires attribution and a licence
+notice wherever the image is published. If the other nineteen use similarly licensed images — which
+the two known cases make likely — the live site is out of compliance with the terms it is relying on.
+
+Fixing it needs the provenance of roughly thirty photographs, which is not recoverable from the
+files: the images carry no author or copyright metadata (only one has any EXIF at all, and that is
+just a camera model). The practical route is to identify each photograph on Wikimedia Commons by
+object and viewpoint and record the author and licence per image. That is a batch job of its own and
+has been deferred at Rick's instruction; it is recorded here so it is not lost.
+
+**`tools/check_data.js` now runs as documented — fixed 2026-12-12.** `tools/README.md` has always
+given `node tools/check_data.js` as the command to run after every content edit, but it could not
+work: the root `package.json` declares `"type": "module"` and the checker uses `require`. Until now
+the only way to run it was to copy it elsewhere as a `.cjs` file. Adding `tools/package.json` with
+`{"type": "commonjs"}` makes the documented command work. `spell-entry.js` in the same folder is an
+ES module, but its own header directs that it be bundled from outside the repository, so nothing in
+the documented workflow is affected; the README now says so.
+
+## Awaiting a decision
+
+**Three dead files.** `CL-15-column-of-trajan.html`, `CL-16-roman-basilica.html` and
+`CL-20-livia-garden-fresco.html` are superseded by their `-revision` versions and are referenced
+nowhere in the project except these notes. They do not load the primer shell, the footnote include,
+or the corrected navigation. They should be deleted; deletion is not permitted from this session, so
+they are left in place and are harmless as long as nothing links to them.
