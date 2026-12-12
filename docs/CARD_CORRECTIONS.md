@@ -285,6 +285,29 @@ staged, rather than the problem being found in a render test afterwards.
 
 ---
 
+### CL-10 Ara Pacis Augustae — 2026-12-12
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | — | A new Story paragraph: the altar stood a Roman mile north of the city beside the Via Flaminia, sank under silt, was recovered in pieces from 1568, excavated properly from 1903, finished in 1937–38 by the Fascist government for the bimillennium of Augustus's birth, opened by Mussolini on 23 September 1938, rebuilt several hundred metres away and **turned ninety degrees** | **The card omitted the most consequential fact about the object.** What a visitor sees is a 1930s reassembly on a different site in a different orientation. The wall now met on the south originally faced west. For a deck that teaches students to look carefully at what is in front of them, saying nothing about this was the largest gap found so far. |
+| 2 | "**The dedication ceremony**… is the very subject the altar's walls depict." | The ceremony is disputed; most scholars now place it in 13 B.C.E. rather than at the dedication in 9 | The card stated the less-favoured reading as fact. The frieze is read either as the *supplicatio* of 13 B.C.E. or as the return ceremony; Billows made the case for 13 at length. |
+| 3 | "Their faces are idealized in the Augustan style." | Adds that many heads are modern restoration rather than Roman carving | The observation exercise invites students to compare faces. A good deal of restoration has been done, especially on the north wall, where many heads were restored or replaced — so a reader may be comparing a modern carver's work with a Roman one. |
+| 4 | "the Parthenon's procession frieze **five centuries** later" | "more than four centuries later" | Arithmetic. The Parthenon frieze is about 440 B.C.E.; the Ara Pacis was voted in 13. |
+| 5 | "commissioned it in 13 B.C.E.… dedicated in 9 B.C.E." | Voted 4 July 13 B.C.E., consecrated 30 January 9 B.C.E. | The dates are recorded; the card gave only the years. |
+| 6 | — | Luna marble named in the caption and credit | The card never said what it is made of. |
+
+**Footnotes.** Five notes, four anchored plus a scope note, citing new Sources entries 617–620: the
+open-access *AJA* article on the monument's recovery and housing, Smarthistory on the extent of
+restoration, Billows on the 13 B.C.E. reading (print, not seen), and a conference paper on the
+procession as a *supplicatio* and on how few figures can claim Julian descent.
+
+**A reading left standing but flagged.** The card's dynastic interpretation is the conventional one
+and is kept, but a note records that Pollini identified most of the figures as priests of the four
+major colleges by the incense boxes they carry, and that on one count only four or five figures on
+the whole monument can claim Julian descent.
+
+---
+
 ## Deck-wide
 
 **Classical Primer navigation — corrected account, 2026-12-12.**
