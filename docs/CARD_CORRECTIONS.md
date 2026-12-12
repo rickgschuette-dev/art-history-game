@@ -207,18 +207,80 @@ consulted through Perseus).
 
 ---
 
+### CL-07 Winged Victory of Samothrace — 2026-12-12
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | "The head **and arms** have never been found." | The head has never been found; the right hand was recovered in 1950 and is displayed in a case in the same room; a piece of an arm survives too | **Wrong about something a visitor can see from where they are standing.** The Louvre catalogues the right hand separately as Ma 2369 bis — palm with thumb and ring finger, Parian marble, on display in Salle 703 — and an arm fragment as Ma 4958 / Ma 2370, complete with the mortise by which the arm was fixed to the body. |
+| 2 | Detail caption and observation bullet: "the farther wing **preserves more of its ancient feather carving**" | That wing is a nineteenth-century plaster cast, mirroring the one surviving marble wing | **The card pointed at the modern plaster and called it the better-preserved ancient carving.** The smooth white wing in the detail photograph is not stone. Only one wing survives in marble, and it is the pitted, patched one in the foreground. |
+| 3 | "part of one wing is reconstruction" | "One whole wing is modern plaster" | Understated the same thing. |
+| 4 | "nearly 18 feet tall" | "about 18½ feet" | The monument is about 5.6 m. |
+| 5 | — | Added: the goddess is Parian marble, the warship grey Lartos marble from Rhodes, which is the main evidence that the monument was made there | The card never said what either part was made of, and the two stones are the reason the Louvre gives the place of creation as "Rhodes (?)". |
+| 6 | — | Added: the figure was built from separately carved blocks | The Louvre records that the bust and wings were worked apart and attached. It explains why those are the pieces that went missing. |
+| 7 | "about 200–190 B.C.E." | "first quarter of the second century B.C.E." | Matches the Louvre's own dating of 200–175; published dates run wider still. |
+
+**Footnotes.** Five notes, four anchored plus a scope note, citing new Sources entries 605–608, all
+four from the Musée du Louvre's own catalogue and galleries.
+
+**A failure mode worth recording.** One anchor was placed in the figure caption, where the script
+deliberately does not look, so its marker silently failed to appear — and the order check did not
+catch it, because the remaining markers still ascended. The claim was moved into the Story text,
+where it belonged anyway, and the authoring note in `primer-footnotes.js` now warns against
+anchoring in captions.
+
+---
+
+### CL-08 Patrician Carrying Portrait Busts of Two Ancestors — 2026-12-12
+
+Centrale Montemartini, Musei Capitolini, Rome, inv. MC 2392. Marble, 165 cm. Body: last decade of
+the first century B.C.E. Head: mid-first century B.C.E., and not original to the statue.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | The head is "a slightly earlier head reattached to the body: **a common Roman practice** of putting portrait heads on standard togate bodies" | The head is ancient but does not belong to this statue; restorers joined it to the body in the seventeenth century | **A true general fact used to explain a false particular.** Romans did fit new heads to standard togate bodies. That is not what happened here: this head was attached while the piece was in the Barberini collection. The card taught a real custom using a case that does not illustrate it. |
+| 2 | "The piece itself is a **near-perfect illustration** of that custom." | "it illustrates it less well than its fame suggests," with the open questions named | Harriet Flower's standard study finds no convincing surviving ancestral mask and treats this statue as weak evidence; the busts are not proven to be *imagines*. A second study argues the statue was substantially altered in Baroque Rome, and that two of the three comparanda usually cited identify freedmen rather than aristocrats, and all show near relatives rather than remote ancestors. |
+| 3 | "A Roman **patrician** stands in his civic toga holding the carved portrait busts of **two ancestors**." | "A Roman stands in his civic toga holding two portrait busts," with status and identification flagged as open | Both halves of the card's own title state as fact things the object does not establish. The title is kept, because that is how the statue is listed in textbooks, and the text now says the name is traditional. |
+| 4 | "Romans kept wax masks of their ancestors in **family shrines**, and at funerals **male relatives** wore those masks" | Images kept in cupboards in the atrium; men chosen for their resemblance carried or wore them, relatives in some accounts and hired actors in others | Three small errors in one sentence. The images were kept in *armaria* in the atrium, not a shrine. And whether they were masks at all is disputed: the word Polybius uses means a face as much as a mask. |
+| 5 | Detail caption: "The **patrician's** head in close-up" | Adds that the face belonged to some other statue | The card's close-up study of "his" face is a close-up of a different man. |
+| 6 | — | Inventory number, 165 cm, and the Barberini inventory of 1692–1704, which lists the piece as a philosopher holding two heads | The card gave no measurements or inventory, and the Baroque misreading is history a student cannot see. |
+
+**Footnotes.** Five notes, four anchored plus a scope note, citing new Sources entries 609–613: the
+Centrale Montemartini record, Motz on the statue's Baroque alteration, Flower's *Ancestor Masks*
+(print, not seen), Polybius 6.53–54 (print, not seen), and an *Opuscula* article on whether the
+*imagines* were masks.
+
+**A repeated mistake, and the fix.** A footnote was again anchored in a figure caption, where the
+marker script deliberately does not look — the same error made on CL-07 one card earlier, despite the
+warning having just been written into `primer-footnotes.js`. The note was re-anchored. A pre-flight
+check now exists, `tools/check_primer_footnotes.cjs`, which fails on an unreachable anchor, on notes
+listed out of document order, and on a cited source number that is not in `sources.js`. It runs over
+the whole primer in one command and should be run before any page is considered finished.
+
+---
+
 ## Deck-wide
 
-**Classical Primer navigation — rebuilt 2026-12-12.** The deck was effectively unnavigable. Eighteen
-of the twenty-one pages carried a dead `Next case` link (`href="#" aria-disabled="true"`), and CL-11
-pointed at `CL-12-arch-of-titus.html`, a file that does not exist. Only CL-12 and CL-21 had working
-links. A student finishing Case 1 had nowhere to go.
+**Classical Primer navigation — corrected account, 2026-12-12.**
 
-Every page is now wired to the next in `classical-index.js` order, with CL-21 keeping its link to the
-complete primer. All twenty-one targets verified to exist. The link label now names the next work
-(“Next: Doryphoros →”) rather than reading “Next case →”, and the left-hand span names the current
-work (“Case 13 · Arch of Titus”) in place of repeating the count the header already gives. CL-11 and
-CL-12 already used that pattern; the other nineteen now match them.
+*What was first written here was wrong, and is restated below so the record is not misleading.*
+
+The original entry claimed that eighteen of twenty-one pages carried a dead `Next case` link and that
+the deck was "effectively unnavigable." That was mistaken. `primer-shell.js` holds its own hardcoded
+sequence of all twenty-one filenames and, at load, rewrites the navigation: it sets the next link's
+href and text, adds a Previous link, and replaces the counter span with "Case *n* · 21". Every page
+navigated correctly for a reader. The `href="#"` values in the HTML were placeholders the shell
+replaced, not broken links.
+
+What the change actually accomplished: the HTML now carries real hrefs, so navigation survives if
+`primer-shell.js` fails to load. That is worth having as a fallback, but it is not the defect that was
+described. The link labels and the work names written into the markup are overwritten by the shell at
+runtime and never appear on screen.
+
+One real defect was found in the same pass and is fixed: `CL-11` pointed at
+`CL-12-arch-of-titus.html`, which does not exist. The shell would have overwritten it in normal
+operation, so it too was invisible to readers.
+
+Lesson recorded: read the scripts a page loads before judging what the page does.
 
 **Case numbering — fixed 2026-12-12.** Twenty pages read “Case *n* of 20” while CL-21 read “Case 21
 of 21.” `content/classical-index.js` lists twenty-one cases, The Good Shepherd among them, so the
@@ -256,6 +318,15 @@ the only way to run it was to copy it elsewhere as a `.cjs` file. Adding `tools/
 `{"type": "commonjs"}` makes the documented command work. `spell-entry.js` in the same folder is an
 ES module, but its own header directs that it be bundled from outside the repository, so nothing in
 the documented workflow is affected; the README now says so.
+
+**Bottom-of-page order — changed 2026-12-12 at Rick's prompting.** The order is now content,
+Footnotes, Previous/Next, image credits. Previously the image credit sat between the Footnotes block
+and the navigation — the least important element on the page interrupting the two a reader acts on.
+Credits are an attribution obligation rather than reading matter, so they now follow the navigation.
+The Previous/Next controls stay last among the interactive elements: anything placed after an exit
+control tends not to be read, and burying the footnotes below them would defeat the point of having
+them. The Footnotes block is also now constrained to the 960px content column; it had been spanning
+the full viewport, which made it read as a section divider rather than a button.
 
 ## Awaiting a decision
 

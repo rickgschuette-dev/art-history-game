@@ -16,7 +16,12 @@
    image-credit section; markers open it and jump to the note.
 
    List the notes in the order their anchors appear on the page, so the numbers
-   ascend as the reader goes down. The console warns if they do not. */
+   ascend as the reader goes down. The console warns if they do not.
+
+   Anchors must sit in the body text. Figure captions, the image-head, the nav and
+   the credit section are skipped, so an anchor placed there is never found; the
+   console warns, but the order check will not catch it. If a claim lives only in a
+   caption and needs a note, move the claim into the text. */
 (function () {
   'use strict';
 
@@ -30,7 +35,7 @@
     'sup.pf-mark{font-size:.62em;line-height:0}' +
     'sup.pf-mark a{text-decoration:none;color:#a7743c;font-weight:700;padding:0 .09em}' +
     'sup.pf-mark a:hover,sup.pf-mark a:focus-visible{text-decoration:underline}' +
-    '.pf-wrap{margin:23px 0 0}' +
+    '.pf-wrap{margin:23px auto 0;max-width:960px}' +
     '.pf-wrap>summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:.45rem;padding:10px 14px;border:1px solid #10364e;border-radius:3px;background:#fff9ee;color:#10364e;font:700 13px Georgia,"Times New Roman",serif;cursor:pointer}' +
     '.pf-wrap>summary::-webkit-details-marker{display:none}' +
     '.pf-wrap>summary::after{content:"\\25BE";font-size:.8em}' +
@@ -63,11 +68,17 @@
   box.innerHTML = '<summary>Footnotes</summary><section class="pf-notes">' +
     (window.PRIMER_FOOTNOTE_NOTE ? '<p class="pf-head">' + window.PRIMER_FOOTNOTE_NOTE + '</p>' : '') +
     '<ol>' + items + '</ol></section>';
-  var credit = main.querySelector('section.sources'),
-      nav = main.querySelector('nav.nav');
+  var credit = main.querySelector('section.sources, div.sources'),
+      nav = main.querySelector('.nav');
   if (credit) main.insertBefore(box, credit);
   else if (nav) main.insertBefore(box, nav);
   else main.appendChild(box);
+
+  /* The image credit is an attribution obligation rather than reading matter, so it is moved
+     below the Previous/Next controls. Those stay last among the things a reader acts on. */
+  if (credit && nav && nav.parentNode === main && credit.parentNode === main) {
+    main.insertBefore(credit, nav.nextSibling);
+  }
 
   /* ---- 2. markers, placed by matching anchor text ---- */
   var SKIP = 'nav, .sources, .pf-wrap, .image-head, figcaption, script, style, .primer-site-banner';

@@ -14,6 +14,7 @@ from an empty folder outside the repository, as its own header describes, not fr
 | Command | What it checks |
 |---|---|
 | `node tools/check_data.js` | Static integrity. Run this first and after every content edit. |
+| `node tools/check_primer_footnotes.cjs` | Classical Primer footnote blocks: unreachable anchors, notes out of document order, source numbers that do not exist. |
 | `python3 tools/test_cases.py [ID ...]` | Plays every case: miss, red X, glow after two misses, mark, write, submit. No argument tests all playable cases. |
 | `python3 tools/test_pages.py [deck-id]` | Vocabulary pages, the locate mechanic, the closing Case File, and the deck list row count. |
 | `python3 tools/render.py ID ...` | Full-page PNGs for review or for Drive. `review:<deck-id>` for the Case File; `--played ID ...` renders as if those cases were finished. |
