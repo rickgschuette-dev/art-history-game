@@ -34,7 +34,13 @@ window.DECKS.forEach(d=>{
     if(v.example) refs.push(v.example.id);
     if(v.recognize) v.recognize.options.forEach(o=>refs.push(o.case));
     // Since 2026-12-11 (Rick): a vocabulary card may show an example the student meets later, so cards can be spread evenly. Reported as a note, not a problem.
-    refs.filter(Boolean).forEach(r=>{if(!seen.includes(r)){if(v.example&&r===v.example.id) console.log('NOTE',v.id,'shows',r,'before the student plays it (allowed)'); else fail(v.id,'references',r,'which is not played until later')}});
+    // Since 2026-12-12 (Rick): the same goes for a wrong choice in the recognize question. What must
+    // already have been played is the CORRECT answer — otherwise the question cannot be answered.
+    const answer=v.recognize&&v.recognize.options[v.recognize.correct]&&v.recognize.options[v.recognize.correct].case;
+    refs.filter(Boolean).forEach(r=>{if(!seen.includes(r)){
+      if(r===answer) fail(v.id,'has a correct answer the student has not played yet -',r);
+      else console.log('NOTE',v.id,'shows',r,'before the student plays it (allowed)');
+    }});
     if(v.recognize){
       const ans=v.recognize.options[v.recognize.correct] && v.recognize.options[v.recognize.correct].case;
       if(seenCorrect.has(ans)) fail(v.id,'has the same correct answer as',seenCorrect.get(ans),'-',ans);

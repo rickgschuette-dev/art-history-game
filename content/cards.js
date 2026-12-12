@@ -7053,7 +7053,7 @@ var NR23={
   "work": "The Stone Breakers",
   "object": "The Stone Breakers",
   "date": "1849 C.E.",
-  "location": "Destroyed in 1945 (formerly in Dresden, Germany)",
+  "location": "Destroyed in the Second World War (formerly in Dresden, Germany)",
   "artist": "Gustave Courbet",
   "playable": true,
   "crumb": "Neoclassical/Romantic Period, circa 1750 C.E. – 1870 C.E.",
@@ -7089,14 +7089,14 @@ var NR23={
       "def": "An art movement of the mid-1800s that showed ordinary, everyday life truthfully, without making it look noble or heroic."
     },
     {
-      "term": "History painting",
+      "term": "Model",
       "pron": "",
-      "def": "A painting that tells a story from history, the Bible, myth or literature, often on a large scale."
+      "def": "A person who poses for an artist. A picture that looks like a scene caught by chance may still have been posed in the studio."
     },
     {
-      "term": "Hierarchy of genres",
+      "term": "Lost work",
       "pron": "",
-      "def": "The ranking of the types of painting set by the French Royal Academy in the 1600s, with history painting at the top and still life at the bottom."
+      "def": "A work of art that no longer exists. It is known only from written descriptions, photographs and copies made while it survived."
     }
   ],
   "clues": [
@@ -7160,7 +7160,7 @@ var NR23={
       }
     ]
   },
-  "closing": "Courbet painted two road workers nearly life-size, on the kind of large canvas usually saved for heroes. What do you think he wanted visitors to feel about these two men?",
+  "closing": "Courbet painted the two common road workers in a scale appropriate for a large canvas usually saved for heroes. What do you think he wanted visitors to feel about these two men?",
   "closingRefs": [],
   "origin": {
     "points": [
@@ -7173,36 +7173,90 @@ var NR23={
       },
       {
         "label": "Dresden",
-        "sub": "Lost in the war, 1945",
+        "sub": "Lost in the war",
         "lat": 51.0504,
         "lon": 13.7373,
         "side": "right"
       }
     ],
     "map": "public/maps/NR-23.svg",
-    "text": "Courbet painted the picture in Ornans, his hometown in eastern France, near the road where he had seen the two workers. It was destroyed near Dresden, Germany, in 1945, during the Second World War."
+    "text": "Courbet painted the picture in Ornans, his hometown in eastern France, near the road where he had seen the two workers. It was destroyed in Dresden, Germany, during the Second World War."
   },
   "backward": {
     "scale": {
-      "measurement": "165 × 257 cm (65 × 101 in): nearly as long as a ping-pong table.",
-      "setting": "Until 1945 the painting belonged to the picture gallery in Dresden, Germany. Because it was destroyed, we know it today only from photographs."
+      "measurement": "159 × 259 cm (63 × 102 in): nearly as long as a ping-pong table.",
+      "setting": "A Paris auction sold the painting in 1904 to the royal picture gallery in Dresden, Germany, where it was catalogued as no. 2522. It was destroyed there in the Second World War, and the gallery’s war-loss catalogue lists it among the works that no longer exist."
     },
     "material": {
-      "text": "Oil paint on canvas. Courbet kept to earthy browns, grays and dull greens, and his brushwork is rough, like the stones themselves."
+      "text": "Oil paint on canvas. Because the painting was destroyed, nothing about its surface can be examined. Its handling and its colors are known only from written descriptions and from photographs, the earliest color plate published in Dresden in 1923."
     },
-    "detailCaption": "Detail: the old man raising his hammer, with the workers’ cooking pot beside him.",
+    "detailCaption": "Detail: the old man raising his hammer, with the workers’ eating dish beside him.",
     "synthesis": {
       "subhead": "Two workers by the road",
       "title": "The Stone Breakers",
       "text": [
-        "In November 1849, Gustave Courbet was on his way to paint a landscape near his hometown of Ornans, in eastern France, when he stopped to watch two men breaking stones on the road. He told a friend that he had rarely seen misery so complete, and that the idea for a painting came to him on the spot.",
-        "Courbet described an old man of seventy, kneeling with his hammer raised and his face shaded by a straw hat, and a boy of about fifteen carrying a basket of broken stones, his shirt torn and his shoes full of holes. One seems too old for such back-breaking work, and the other seems too young. Neither turns to show us his face. Behind them a dark hill fills the canvas, leaving only a small patch of blue sky in the upper right corner, so the two workers seem trapped.",
-        "Since the 1600s, the French Royal Academy had ranked the types of painting in a hierarchy of genres. At the top was history painting, which showed heroes from history, the Bible or myth on large canvases. Scenes of everyday life ranked much lower and were usually small. Courbet ignored the rule. He painted two poor road workers nearly life-size, on a canvas big enough for a history painting.",
-        "When the painting was shown at the Paris Salon of 1850–51, many critics complained that Courbet’s figures were ugly. Courbet believed an artist should paint only real things that he could see. He became the leader of Realism, which showed ordinary life truthfully, without the perfect heroes of Neoclassical art or the dramatic storms and battles of Romantic art. The Stone Breakers later belonged to a museum in Dresden, Germany. It was destroyed in February 1945, near the end of the Second World War, when a truck carrying it and other paintings was bombed."
+        "On 26 November 1849, Gustave Courbet wrote to his friends Francis and Marie Wey that he had taken the family carriage out toward the Château de Saint-Denis, near Maizières, and had stopped to look at two men breaking stones on the road. It is rare, he wrote, to meet a more complete expression of poverty. The idea for a painting came to him on the spot, and he arranged for the two men to come to his studio the next morning.",
+        "Courbet described the two men in that letter, and again in nearly the same words in a letter to the writer Champfleury: an old man of seventy with his hammer raised, his skin burned by the sun and his face shaded by a straw hat; and a young man of about fifteen, dusty-haired, ragged, suffering from scurvy. You will often see more added — stockings that were once blue, cracked wooden clogs, a leather strap holding up the trousers. Those details come from a novel Francis Wey was writing at the time, after the letter reached him, and they should not be quoted as his own words.",
+        "The painting itself no longer exists. The gallery in Dresden that owned it printed a close description in 1908: the older man half-kneeling, turned to the left, raising his hammer in both hands, in a hat, shirtsleeves and a red-and-white striped waistcoat; the younger worker raggedly dressed and seen half from behind, lifting a basket of stones he has already broken; and the workers’ eating dish on the ground at the right. Courbet signed the canvas in the lower left corner.",
+        "Neither man turns to show his face. A dark hill fills the background and leaves only a small patch of sky at the upper right. Courbet painted that patch in cobalt blue, a blue his first biographer said was almost a signature with him, and he said what it was for:",
+        "> Poor people! I wanted to sum up their life in the corner of this frame. Don’t they only ever see a little corner of the sky?"
       ]
     }
   },
   "imageNote": "Courbet’s The Stone Breakers, an old man and a boy in ragged clothes breaking stones beside a road under a dark hillside.",
+  "footnoteNote": "Numbers in parentheses are entries on the Sources page. “Not seen” marks a work cited at second hand: its wording here comes from the source named, not from the work itself. The last two notes record what this card does not claim.",
+  "footnotes": [
+    {
+      "anchor": "studio the next morning",
+      "note": "Courbet to M. and Mme Francis Wey, Ornans, 26 November 1849. French text in Georges Riat, <cite>Gustave Courbet, peintre</cite> (Paris: H. Floury, 1906), 74 (<a href=\"#/sources/580\">580</a>): <i>&laquo;&#8239;J&rsquo;avais pris notre voiture&#8239;: j&rsquo;allais au ch&acirc;teau de Saint-Denis, proche de Maizi&egrave;res. Je m&rsquo;arr&ecirc;te pour consid&eacute;rer deux hommes cassant des pierres sur la route. Il est rare de rencontrer l&rsquo;expression plus compl&egrave;te de la mis&egrave;re.&#8239;&raquo;</i> Riat adds that an appointment was made for the following day in Courbet&rsquo;s studio and that the canvas was finished by the time he wrote. English wording here follows Linda Nochlin, &ldquo;Representing Misery: Courbet&rsquo;s Beggar Woman,&rdquo; <cite>South</cite> 6 / documenta 14 #1 (<a href=\"#/sources/413\">413</a>), who translates from Pierre Courthion, ed., <cite>Courbet racont&eacute; par lui-m&ecirc;me et par ses amis</cite>, vol. 2 (Geneva: Cailler, 1948), 75&ndash;76 (<a href=\"#/sources/578\">578</a>; <span class=\"be-fn-ns\">not seen</span>). The standard modern edition of the correspondence is Petra ten-Doesschate Chu, ed. and trans., <cite>Letters of Gustave Courbet</cite> (Chicago: University of Chicago Press, 1992) (<a href=\"#/sources/579\">579</a>; <span class=\"be-fn-ns\">not consulted</span>)."
+    },
+    {
+      "anchor": "suffering from scurvy",
+      "note": "For the old man of seventy, the raised sledgehammer, the sun-burned skin and the straw hat, and for the young man&rsquo;s dusty hair, dark complexion and tattered shirt: Nochlin (<a href=\"#/sources/413\">413</a>), translating the Wey letter from Courthion (<a href=\"#/sources/578\">578</a>; <span class=\"be-fn-ns\">not seen</span>). The age of about fifteen and the scurvy are not in the Wey letter; Nochlin gives them from Courbet&rsquo;s longer 1850 letter to Champfleury. Riat independently reports that the Champfleury letter was framed <i>&laquo;&#8239;en termes presque identiques&#8239;&raquo;</i> to the Wey letter (<a href=\"#/sources/580\">580</a>, 75)."
+    },
+    {
+      "anchor": "not be quoted as his own words",
+      "note": "Riat (<a href=\"#/sources/580\">580</a>, 74) introduces the extended description of the men&rsquo;s clothing as a passage from Francis Wey&rsquo;s novel <cite>Le Biez de Serine</cite> (<span class=\"be-fn-ns\">not seen</span>), written about this time and prompted by Courbet&rsquo;s letter: <i>&laquo;&#8239;Cette lettre frappa vivement Francis Wey&#8239;; on en a la preuve dans un passage de son roman le Biez de Serine&nbsp;&hellip;&#8239;&raquo;</i>. The passage supplies the patched trousers, the stockings <i>&laquo;&#8239;qui furent bleus&#8239;&raquo;</i>, the <i>&laquo;&#8239;sabots f&ecirc;l&eacute;s&#8239;&raquo;</i>, the leather suspender and the mud-colored shoes. These details are widely reproduced as quotations from Courbet&rsquo;s letter; on the evidence available they cannot be assigned to it, and this card does not use them."
+    },
+    {
+      "anchor": "eating dish on the ground at the right",
+      "note": "Karl Woermann, <cite>Katalog der K&ouml;niglichen Gem&auml;ldegalerie zu Dresden</cite>, Grosse Ausgabe (Dresden, 1908), 822, no. 2522 (<a href=\"#/sources/575\">575</a>): <i>&ldquo;In halbknieender Stellung, nach links gewandt, erhebt der Aeltere im Hut, Hemds&auml;rmeln und rot-weissgestreifter Weste mit beiden H&auml;nden den Hammer&rdquo;</i>; the younger figure <i>&ldquo;zerlumpt gekleidet &hellip; halb vom R&uuml;cken gesehen&rdquo;</i>; and <i>&ldquo;Rechts auf dem Boden steht das Speisegeschirr der Arbeiter&rdquo;</i>. A curatorial description of the canvas in the gallery&rsquo;s own possession, and so the only description on this card made from the object itself."
+    },
+    {
+      "anchor": "in the lower left corner",
+      "note": "Woermann (<a href=\"#/sources/575\">575</a>), no. 2522: <i>&ldquo;Bezeichnet unten links: G. Courbet&rdquo;</i>, read from the digitized copy, where the scan renders the initial as &ldquo;O.&rdquo; Several published accounts place the signature at the lower right; the gallery that held the canvas records it at the lower left."
+    },
+    {
+      "anchor": "a little corner of the sky?",
+      "note": "Riat (<a href=\"#/sources/580\">580</a>, 75): Courbet painted the corner of sky <i>&laquo;&#8239;avec ce bleu de cobalt qu&rsquo;il affectionnait pour cet usage, et qui &eacute;quivaut &agrave; une signature&#8239;&raquo;</i>, and is quoted as saying <i>&laquo;&#8239;Pauvres gens&#8239;! &hellip; j&rsquo;ai voulu r&eacute;sumer leur vie dans l&rsquo;angle de ce cadre&#8239;; n&rsquo;est-ce pas qu&rsquo;ils ne voient jamais qu&rsquo;un petit coin du ciel&#8239;!&#8239;&raquo;</i> The English here is this curriculum&rsquo;s own translation. Riat&rsquo;s is the first substantial critical life of the painter, written with the cooperation of Courbet&rsquo;s family; the remark is reported speech, not a document, and should be read as such."
+    },
+    {
+      "anchor": "159 × 259 cm (63 × 102 in)",
+      "note": "Woermann (<a href=\"#/sources/575\">575</a>), no. 2522: <i>&ldquo;Leinwand; h. 1,59; br. 2,59&rdquo;</i> &mdash; the gallery&rsquo;s measurement of the canvas in its possession, 159 &times; 259 cm, and the figure followed here. Three complications. Courbet himself wrote that the canvas was <i>&laquo;&#8239;de la m&ecirc;me grandeur&#8239;&raquo;</i> as <cite>Une apr&egrave;s-d&icirc;n&eacute;e &agrave; Ornans</cite> (<a href=\"#/sources/580\">580</a>, 74), recorded as 195 &times; 257 cm (<a href=\"#/sources/581\">581</a>): the widths agree within two centimeters but the heights differ by thirty-six, so either Courbet was speaking loosely or the canvas was later altered. Smarthistory gives 165 &times; 257 cm (<a href=\"#/sources/412\">412</a>) and a doctoral thesis 190 &times; 300 cm; neither figure is traced to a measurement of the painting. The 1908 catalogue is preferred because it is the only one of these taken from the object."
+    },
+    {
+      "anchor": "catalogued as no. 2522",
+      "note": "Riat (<a href=\"#/sources/580\">580</a>, 92): <i>&laquo;&#8239;les Casseurs de pierres viennent d&rsquo;&ecirc;tre achet&eacute;s par M. de Seidlitz &agrave; la vente Binant (20 avril 1904) au prix &hellip; de 50&#8239;000 francs, pour le compte du mus&eacute;e royal de Dresde&#8239;&raquo;</i>, written two years after the sale. Woermann (<a href=\"#/sources/575\">575</a>) records the acquisition as 1904, <i>&ldquo;durch Vermittelung des Geh. Regierungsrates von Seidlitz von der Versteigerung Binant in Paris&rdquo;</i>, entered as no. 2522. Published accounts giving 1882 are supported by neither. The Binant sale catalogue has not been consulted, and the ownership of the painting between 1849 and 1904 is not established here."
+    },
+    {
+      "anchor": "works that no longer exist",
+      "note": "Hans Ebert, <cite>Kriegsverluste der Dresdener Gem&auml;ldegalerie: Vernichtete und vermisste Werke</cite> (Dresden, 1963), 25, no. 2522 (<a href=\"#/sources/576\">576</a>; <span class=\"be-fn-ns\">not seen</span>, cited in the Dresden online record), lists the painting among the destroyed works; the museum&rsquo;s own record marks it <i>vernichtet</i> and gives no date and no circumstances (<a href=\"#/sources/420\">420</a>). Published accounts date the loss to February 1945 and tie it to the bombing of Dresden, but they disagree about the circumstances &mdash; variously a convoy bound for the K&ouml;nigstein fortress, a transfer between two other castles, and a trailer burned on the Terrassenufer &mdash; and none is a museum or scholarly record. This card therefore states only that the painting was destroyed in the war."
+    },
+    {
+      "anchor": "Oil paint on canvas.",
+      "note": "<i>Leinwand</i> in Woermann (<a href=\"#/sources/575\">575</a>); <i>&Ouml;l auf Leinwand</i> in the Dresden online record, Gal.-Nr. 2522 (<a href=\"#/sources/420\">420</a>)."
+    },
+    {
+      "anchor": "published in Dresden in 1923",
+      "note": "No technical examination, conservation report or pigment analysis of this painting is possible or extant; the cobalt blue of note 6 is a written report, not an analysis. The surviving record consists of descriptions, the gallery&rsquo;s photographic plate credited <i>&ldquo;Phot. Tamme&rdquo;</i> in Woermann (<a href=\"#/sources/575\">575</a>), and Paul Schumann, <cite>Album der Dresdner Galerie: Gem&auml;lde des 19. Jahrhunderts und der Gegenwart</cite>, forty color-faithful reproductions (Leipzig, 1923), no. 3 (<a href=\"#/sources/577\">577</a>; <span class=\"be-fn-ns\">not seen</span>, cited in the Dresden online record). Every color image of the painting, this card&rsquo;s included, descends from reproductions of this kind and not from the canvas."
+    },
+    {
+      "note": "Scope note on the literature. This card&rsquo;s account rests on Riat&rsquo;s 1906 biography, the Dresden catalogues of 1908 and 1963, and Nochlin&rsquo;s translation of the correspondence. It does not engage the modern scholarship on the painting. A reader going further should begin with Linda Nochlin, <cite>Realism</cite>, Style and Civilization (Harmondsworth: Penguin, 1971); T. J. Clark, <cite>Image of the People: Gustave Courbet and the 1848 Revolution</cite> (London: Thames &amp; Hudson, 1973; later editions from Princeton University Press and the New York Graphic Society, and bibliographies differ on the imprint); Michael Fried, <cite>Courbet&rsquo;s Realism</cite> (Chicago: University of Chicago Press, 1990); and Meyer Schapiro, &ldquo;Courbet and Popular Imagery,&rdquo; reprinted in his <cite>Modern Art: 19th and 20th Centuries</cite>. None was consulted for this card."
+    },
+    {
+      "note": "Scope note on the versions. Courbet painted a second, smaller treatment of this subject, which survives. Published accounts disagree on its dimensions (56 &times; 85 cm, 56 &times; 65 cm and 45 &times; 54.5 cm are all in print), on its owner (the Oskar Reinhart Collection &ldquo;Am R&ouml;merholz&rdquo; in Winterthur, or a private collection) and on whether it shows one worker or two. None of these is the holding institution&rsquo;s own record, so this card does not mention it."
+    }
+  ],
   "sourceNums": [
     412,
     413,
@@ -7212,8 +7266,15 @@ var NR23={
     417,
     418,
     419,
-    420
-  ]
+    420,
+    575,
+    576,
+    577,
+    578,
+    579,
+    580,
+    581
+  ],
 };
 window.DECKS[4].cards[22]=NR23;
 var NR24={

@@ -561,3 +561,28 @@ body[data-view="teacher"] nav.lvls a[data-lvl="teacher"]{display:none}.teacher-l
 .review-nav{margin-top:1.5rem}
 .be-card-nav a.is-disabled{opacity:.45;pointer-events:none;cursor:default}
 .tile.done .tag{background:#28643d;color:#fff}
+
+
+/* ---- Claim-level footnotes (NR-23 onward) ---- */
+sup.be-fn{font-size:.62em;line-height:0}
+sup.be-fn a{text-decoration:none;color:#8c4a27;font-weight:700;padding:0 .09em}
+sup.be-fn a:hover,sup.be-fn a:focus-visible{text-decoration:underline}
+.be-fn-wrap{margin:0}
+.be-fn-wrap>summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:.45rem;padding:.7rem .9rem;border:1px solid #8c4a27;border-radius:9px;background:#fff;color:#4e1d2d;font:700 1rem Inter,sans-serif;cursor:pointer}
+.be-fn-wrap>summary::-webkit-details-marker{display:none}
+.be-fn-wrap>summary::after{content:"\25BE";font-size:.8em;transition:transform .15s ease}
+.be-fn-wrap[open]>summary::after{transform:rotate(180deg)}
+.be-fn-wrap>summary:hover,.be-fn-wrap>summary:focus-visible{background:#4e1d2d;color:#fff}
+.be-fn-wrap[open]>summary{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.be-footnotes{background:#f8f6f1;border:1px solid #ddd7cc;border-top:0;border-radius:0 0 10px 10px;padding:.95rem 1.05rem}
+.be-footnotes .be-fn-head-note{margin:0 0 .75rem;font-size:.76rem;line-height:1.5;color:#625e57}
+.be-footnotes ol{margin:0;padding-left:1.5rem}
+.be-footnotes li{font-size:.83rem;line-height:1.5;color:#403f3c;margin-bottom:.6rem;break-inside:avoid}
+.be-footnotes li::marker{color:#8c4a27;font-weight:700}
+.be-footnotes cite{font-style:italic;color:#1c1e21}
+.be-footnotes a{color:#0000ee;text-underline-offset:2px}
+.be-fn-back{margin-left:.35rem;text-decoration:none;color:#8c4a27;font-weight:700}
+.be-footnotes li:target{background:#fdf3cf;border-radius:4px;box-shadow:0 0 0 .3rem #fdf3cf}
+.be-fn-ns{font-variant:small-caps;letter-spacing:.03em;color:#7a3f22;font-weight:700}
+.be-synthesis blockquote{margin:.8rem 0;padding:.1rem 0 .1rem .9rem;border-left:3px solid #c49e89;font:400 1.05rem/1.55 "Cormorant Garamond",Georgia,serif;color:#4e1d2d}
+@media(min-width:860px){.be-footnotes ol{columns:2;column-gap:2.1rem}}
