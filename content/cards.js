@@ -371,7 +371,7 @@ var BA10={id:'BA-10',kind:'Oil painting',title:'A King in the Countryside',objec
  imageNote:"King Charles I of England stands outdoors in riding clothes, with his horse and two attendants behind him.",
  closing:"Charles wears no crown. How does Van Dyck still show that this man is a king? Point to the choices in his pose and setting.",
  origin:{points:[{"label": "London", "sub": "court of Charles I", "lat": 51.5072, "lon": -0.1276}],map:"public/maps/BA-10.svg",text:"Van Dyck painted this portrait in England, where he was court painter to King Charles I. It is now in the Louvre in Paris."},
- sourceNums:[269,270,271],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Van_Dyck_Charles_I_1635.jpg',author:'Anthony van Dyck',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}};
+ sourceNums:[269,270,241],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Van_Dyck_Charles_I_1635.jpg',author:'Anthony van Dyck',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}};
 window.DECKS[3].cards[9]=BA10;
 var BA11={id:'BA-11',kind:'Oil painting',title:'A Hand Reaches into the Darkness',object:'The Calling of Saint Matthew',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Calling of Saint Matthew',date:'1599–1600 C.E.',location:'San Luigi dei Francesi, Rome',artist:'Caravaggio',headline:'Look closely at the painting',
  alt:'Men sit at a table in a dark room as two figures enter from the right, one extending a hand.',image:'public/images/artworks/Caravaggio-Calling-Matthew.jpg',detail:{image:'public/images/artworks/Caravaggio-Calling-Matthew-Detail1.jpg',alt:'A bearded man at the table turns and points.',caption:'Detail: a bearded man at the table.',credit:{word:'Detail image',url:'https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi_da_Caravaggio_-_The_Calling_of_Saint_Matthew_(detail)_-_WGA04117.jpg',author:'Caravaggio',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}},detail2:{image:'public/images/artworks/Caravaggio-Calling-Matthew-Detail2.jpg',alt:'Two men look down at coins on the table.',caption:'Detail: two men and coins on the table.',credit:{word:'Detail image',url:'https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi_da_Caravaggio_-_The_Calling_of_Saint_Matthew_(detail)_-_WGA04114.jpg',author:'Caravaggio',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}},
@@ -455,7 +455,7 @@ var BA18={id:'BA-18',kind:'Oil painting',title:'Painting Takes a Human Form',obj
  imageNote:"The artist Artemisia Gentileschi leans toward her canvas, brush raised, painting herself as the figure of Painting.",
  closing:"Most allegories of Painting show an imagined woman. Why might Gentileschi put her own working body in that role?",
  origin:{points:[{"label": "London", "sub": "court of Charles I", "lat": 51.5072, "lon": -0.1276}],map:"public/maps/BA-18.svg",text:"Artemisia Gentileschi painted this self-portrait during her stay in London, at the court of King Charles I. It is still in the British Royal Collection."},
- sourceNums:[281,410,411],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_(Rome_1593-Naples_1652)_-_Self-Portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_RCIN_405551_-_Royal_Collection.jpg',author:'Artemisia Gentileschi',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
+ sourceNums:[410],credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_(Rome_1593-Naples_1652)_-_Self-Portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_RCIN_405551_-_Royal_Collection.jpg',author:'Artemisia Gentileschi',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels high.'}};
 window.DECKS[3].cards[17]=BA18;
 var BA19={id:'BA-19',kind:'Gilded bronze',title:'A Canopy Above the Altar',object:'Baldacchino',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Baldacchino',date:'1624–1635 C.E.',location:'St. Peter’s Basilica, Vatican City',artist:'Gian Lorenzo Bernini and collaborators',headline:'Look closely at the baldacchino',
 alt:'A monumental bronze canopy with twisted columns stands above the altar of St. Peter’s Basilica.',image:'public/images/artworks/Bernini-Baldacchino-BA0.jpg',detail:{image:'public/images/artworks/Bernini-Baldacchino-BA1.jpg',alt:'A gilded winged figure on the canopy.',caption:'Detail: a winged figure on the canopy.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Baldachin.jpg',author:'Wilfredor',license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',changes:'Resized.'}},detail2:{image:'public/images/artworks/Bernini-Baldacchino-BA2.jpg',alt:'An upward view of the decorated underside and columns.',caption:'Detail: the decorated underside of the canopy.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica,_St._Peter%27s_Baldachin_(Bronze_Canopy_over_the_High_Altar),_1623-1634_(48466613112).jpg',author:'Gary Todd',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized.'}},
@@ -1007,7 +1007,7 @@ var EM28={id:"EM-28",kind:"Architecture",wide:false,title:"A Hall Built for a Ki
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. An open arcade, buttresses and an outside stairway are features a detective can carry to the next case.",
  origin:{points:[{"label": "Oviedo", "sub": "Asturias, Spain", "lat": 43.3786, "lon": -5.867}],map:"public/maps/EM-28.svg",text:"The hall was built between 842 and 850 C.E. on Mount Naranco, above Oviedo in northern Spain, where it still stands."},
- sourceNums:[67,68],
+ sourceNums:[67],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Maria_de_Naranco_2-501.jpg",author:"Emilio Rubio Villanueva (edited by MenkinAlRire)",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}};
 EM28.zones={
  arches:[{x0:20,y0:39,x1:37.5,y1:65}],
@@ -2960,7 +2960,7 @@ LM29.backward={scale:{measurement:'The surviving tapestry was originally part of
 LM25.backward={scale:{measurement:'The ivory statuette is about 41 centimeters (16 inches) tall.',setting:'It came from the treasury of the Sainte-Chapelle in Paris and is now at the Louvre.'},material:{text:'The figure was carved in ivory and retains traces of color and gilding.'},detailCaption:'A closer view of the figures and surviving decoration.',synthesis:{subhead:'How can a small figure suggest movement?',title:'The Sainte-Chapelle Virgin and Child',text:['This ivory Virgin and Child belonged to the treasury of the Sainte-Chapelle. It was recorded in an early inventory before the end of the thirteenth century.','The small scale encouraged close viewing. The curve of the figure and the exchange between mother and child give the sculpture a sense of movement.']}};
 LM30.backward={scale:{measurement:'The panel is about 115 by 104 centimeters (45 by 41 inches).',setting:'It was made for the Chapel of the Holy Cross at Karlštejn Castle in Bohemia.'},material:{text:'Paint and a gold ground were applied to a wooden panel. The companion image shows another panel from the same chapel.'},detailCaption:'Another panel from the Chapel of the Holy Cross.',synthesis:{subhead:'How can light and shadow give a face weight?',title:'Saint Jerome at Karlštejn',text:['Master Theodoric worked for Emperor Charles IV and created paintings for the Chapel of the Holy Cross at Karlštejn Castle. The chapel contains a large series of his panels.','The figure of Saint Jerome is shown with books and a desk, identifying him as a scholar. Compare the treatment of his face and hands with an earlier painted figure in the deck.']}};
 LM21.sourceNums.push(195); LM23.sourceNums=LM23.sourceNums.filter(function(n){return n!==123}); LM23.sourceNums.push(196);
-LM15.sourceNums.push(197); LM24.sourceNums=LM24.sourceNums.filter(function(n){return n!==125}); LM24.sourceNums.push(198);
+LM24.sourceNums=LM24.sourceNums.filter(function(n){return n!==125}); LM24.sourceNums.push(198);
 LM28.sourceNums=LM28.sourceNums.filter(function(n){return n!==133}); LM29.sourceNums=LM29.sourceNums.filter(function(n){return n!==135}); LM29.sourceNums.push(199);
 LM25.sourceNums=LM25.sourceNums.filter(function(n){return n!==127}); LM30.sourceNums=LM30.sourceNums.filter(function(n){return n!==136}); LM30.sourceNums.push(200);
 
@@ -11823,8 +11823,7 @@ var MO23={
   },
   "imageNote": "Composition VII, by Wassily Kandinsky, 1913, at the State Tretyakov Gallery, Moscow.",
   "sourceNums": [
-    521,
-    522
+    521
   ]
 };
 window.DECKS[5].cards[22]=MO23;
