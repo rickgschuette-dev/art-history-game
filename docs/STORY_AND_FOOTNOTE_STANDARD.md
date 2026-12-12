@@ -1,0 +1,248 @@
+# Card Standard: Story Text and Footnotes
+
+**Project:** Case Files: Art History (arthistorygame.netlify.app)
+**Established:** 2026-12-12, from the NR-23 pilot (Courbet, *The Stone Breakers*)
+**Applies to:** every card in every deck, and to the Classical Primer.
+
+This governs **what a card may claim and how every claim is documented.**
+`DESIGN_RULES.md` remains authoritative for format conventions — intro length, Words to Know
+pronunciation rules, detail-image cropping, zone keys.
+
+---
+
+## 1. The governing principle
+
+> **The Story text carries only what the student cannot see. The footnotes carry the evidence.
+> The observation exercise carries the looking.**
+
+A student spends the first part of every card looking at the image and writing down what they see.
+The Story text must not do that work for them. It supplies what no amount of looking can supply:
+history, circumstance, intention, reception, and the fate of the object.
+
+---
+
+## 2. The level ladder
+
+Footnotes are written **once, at the highest level the sources support** — Master level. Card text is
+drawn upward from them as the decks ascend. Nothing is researched twice.
+
+| Level | What the card text carries |
+|---|---|
+| **Novice** | History and story only. Who made it, when, where, under what circumstances. What the artist or contemporaries said and did. What became of the object. Nothing observable. |
+| **Apprentice** | Adds the documentary record: what catalogues, letters and inventories say about the object; the physical facts attested from the canvas. |
+| **Journeyman / Artisan** | Adds reception, provenance, exhibition history, and the places where accounts conflict. |
+| **Master** | Adds historiography, source criticism, the state of the literature, and what remains unresolved. |
+
+---
+
+## 3. What is forbidden in Novice Story text
+
+Cut anything a student could write down by looking:
+
+- Pose, gesture, direction of gaze, what fills the background, where a figure stands.
+- Colour, light, brushwork, surface, texture.
+- Clothing, objects, inscriptions and their placement.
+- Composition and its effects.
+- Anything beginning "Notice...", "Look at...", "You can see...".
+
+Keep, because none of it is visible:
+
+- Dates, places, names, circumstances of making.
+- What the artist wrote or said, and to whom.
+- Who sat for it, who commissioned it, who paid, how much.
+- How contemporaries reacted, and who disagreed with whom.
+- Where it went afterwards, and what happened to it.
+- Why the artist did something — intention, stated in a document.
+
+**Borderline test:** a physical fact of the object that is *documented* but not legible at the card's
+image resolution (a signature's position, a pigment name, exact dimensions) belongs in the
+object-notes panel or a footnote, not in the Story.
+
+---
+
+## 4. Fixed card structure
+
+Set in `app.js`, applies to all 204 playable cards:
+
+1. Story paragraphs
+2. **Be An Art Historian** — always the last element of the Story section
+3. "Click here for more notes about the work" dropdown
+
+**Nothing is ever placed between Be An Art Historian and the dropdown.** New material goes above it.
+
+Below the card navigation sits the **Footnotes** button — a collapsed `<details>` block. It appears
+only once the three observations are complete. Clicking any superscript marker opens the box and
+jumps to that note; each note carries a back-arrow to its sentence.
+
+### Mechanism (cards)
+
+- Card data: a `footnotes` array of `{anchor, note}` objects, plus an optional `footnoteNote` header.
+- `anchor` is exact text from the Story or the object notes; the renderer finds it after the page is
+  drawn and inserts the marker. Choose anchors without apostrophes or typographic quotes.
+- `note` is authored HTML — italics, `<cite>`, source links as `<a href="#/sources/N">N</a>`.
+- A note with no `anchor` is a scope note: no marker, listed at the end.
+- A Story paragraph beginning `> ` renders as a pull quote.
+
+### Mechanism (Classical Primer)
+
+Primer pages are standalone files in `public/classical/`, not entries in `content/cards.js`.
+They share `primer-footnotes.js`, which is loaded by all 21 shelled pages. A page supplies its own
+notes immediately before that script tag:
+
+```html
+<script>
+  window.PRIMER_FOOTNOTE_NOTE = 'Optional header line.';
+  window.PRIMER_FOOTNOTES = [
+    { anchor: 'exact text from the page',
+      note: 'Authored HTML. Source links: <a href="../../index.html#/sources/123">123</a>.' },
+    { note: 'A note with no anchor is a scope note.' }
+  ];
+</script>
+<script src="primer-footnotes.js"></script>
+```
+
+With no notes defined the file does nothing, so the tag is harmless on a page not yet done.
+The notes block is inserted above the image-credit section. Note the source-link path differs from
+the cards: `../../index.html#/sources/N`.
+
+Four files in `public/classical/` do not load the shell and are not wired:
+`CL-15-column-of-trajan.html`, `CL-16-roman-basilica.html`, `CL-20-livia-garden-fresco.html`
+(all superseded by `-revision` versions) and `classical-primer-complete.html`.
+
+---
+
+## 5. Which claims must carry a note
+
+- Dates and date ranges
+- Dimensions
+- Material and support
+- Attribution
+- Inscriptions and signatures
+- Location, provenance, ownership
+- Destruction, loss, damage, restoration
+- **Anything an artist or a contemporary said, wrote or did**
+
+Interpretation does not take a note. Neither does anything the student can see.
+
+---
+
+## 6. Source hierarchy
+
+Work down this list. Never skip a tier because a lower one is easier to reach.
+
+1. **The holding institution's own record of the object** — its catalogue, its collection entry, its
+   measurement. A gallery's catalogue of a work it owned outranks every secondary source.
+2. **National heritage registers** — Historic England, Merimee/POP, UNESCO documents.
+3. **Peer-reviewed scholarship and scholarly monographs.**
+4. **Digitized period catalogues and biographies** from library or archive scans — Getty, Internet
+   Archive, Gallica, university repositories. Often the only route to a lost or early-documented work.
+5. **Museum teaching resources** — Smarthistory, the Met's Heilbrunn Timeline, Tate art terms.
+   Correct for pedagogy and terminology, not for the facts of an object.
+
+**Never cite as a source of fact:** Wikipedia, Wikimedia Commons, WikiArt, Google Arts & Culture
+standing in for the holding museum, tourism and tour-operator pages, auction-house lot essays, blogs,
+content farms, AI-written pages, or open-course adaptations of a source that can be cited directly.
+
+Wikimedia Commons is acceptable **only** as the location of an image's licence. That is a different
+thing from citing it as a source.
+
+---
+
+## 7. Footnote craft
+
+- **Resolve conflicts; do not merely report them.** Establish which source measured or examined the
+  object and prefer it. Say plainly which figures are not traceable to any measurement.
+- **State what remains unresolved.** A note that honestly leaves a question open is good. One that
+  hides it is not.
+- **Mark every work not personally opened.** `not seen` for a work cited at second hand, naming the
+  source it came through. `not consulted` for a standard edition identified but not used. Put the
+  same marking in the Sources page entry.
+- **Quote primary documents in the original language**, with the translation attributed.
+- **Distinguish the text used from the standard edition.** They are different claims.
+- **Flag reported speech as reported speech.** A biographer quoting an artist decades later is
+  testimony, not a document.
+- **Record prior errors in the note** rather than silently correcting them.
+- **State where the evidence stops** — no technical examination possible, no conservation file, no
+  surviving original.
+- **Scope notes** close the apparatus: what the card does not claim, which literature it does not
+  engage, which variants it leaves out, and why.
+
+---
+
+## 8. The reduction rule
+
+> **If a claim cannot be documented to this standard, reduce it or remove it.**
+
+Never keep an undocumented claim because it is vivid, familiar or widely repeated. Prefer a smaller
+true statement to a larger unsupported one. When a famous detail turns out to be unsupported, saying
+so on the card is better than dropping it silently — the student learns something about evidence.
+
+---
+
+## 9. Source entries in `content/sources.js`
+
+- **Never renumber.** New entries append at the end. Gaps from removed entries stay.
+- Check for an existing entry before adding a duplicate.
+- Print-only sources carry no `url` field.
+- Author surname first for new entries.
+- "Not seen" and "not consulted" are stated in the `cite` text itself.
+- A card's Sources line keeps its general entries even when no footnote cites them. The two tiers are
+  deliberate: the line is for general lookup, the notes are for specific claims.
+
+---
+
+## 10. Words to Know
+
+- Three terms.
+- **Check every candidate against all 204 cards before adding it.** Do not define a term already
+  defined on an earlier card in play order.
+- Each term must be demonstrable from this card.
+- `pron` empty unless the pronunciation rules in `DESIGN_RULES.md` call for a guide.
+
+---
+
+## 11. Consistency sweep — required before every handoff
+
+When a claim changes, the same claim is often asserted elsewhere on the card. Search all of these:
+
+- the tombstone (`date`, `location`)
+- `intro`
+- `imageNote`
+- `alt` text, main and detail
+- `detailCaption`, `detail2Caption`
+- `origin.text` and `origin.points[].sub` (the map labels)
+- `clues[].def`
+- `closing`
+- Words to Know definitions
+
+This is where the NR-23 failure happened: February 1945 was removed from the Story and left standing
+in the tombstone, the map pin and the map caption.
+
+---
+
+## 12. Verification before handing a card back
+
+1. `node --check app.js` if `app.js` changed; same for `primer-footnotes.js`.
+2. Both data files parse under `vm`.
+3. No dangling `sourceNums` anywhere in the project.
+4. Every footnote anchor is found in the card's rendered text.
+5. Every source number linked inside a note exists and is on the card's Sources line.
+6. `tools/check_data.js` reports no new problems. **It must be run as CommonJS** — copy it to a
+   scratch folder as `.cjs` with `{"type":"commonjs"}`, because `package.json` declares
+   `"type": "module"`.
+
+---
+
+## 13. Cautions learned on the pilot
+
+- **NR-23 is an outlier and a bad basis for estimating effort.** It is the only lost work among 204
+  cards. The median card cites two sources; NR-23 cites sixteen and is the only card above twelve.
+  A typical card will need four to six notes from sources already cited.
+- **Famous quotations are sometimes misattributed across the entire literature.** The vivid
+  description of the stone breakers' clothing, quoted everywhere as Courbet's letter, is a passage
+  from Francis Wey's novel. Check a celebrated quotation against the earliest source that prints it,
+  not against the sites that repeat it.
+- **A painting's "colour" may be the colour of a reproduction.** For a destroyed or heavily restored
+  work, say so.
+- **A checker rule stricter than the content requires trains you to ignore it.** Fix the rule, not the
+  data, when the rule is wrong — but only when you can show the rule is wrong.

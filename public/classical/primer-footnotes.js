@@ -1,0 +1,96 @@
+/* Classical Primer — claim-level footnotes.
+   Shared by every primer page. A page supplies its own notes before loading this file:
+
+     <script>
+       window.PRIMER_FOOTNOTE_NOTE = 'Optional header line.';
+       window.PRIMER_FOOTNOTES = [
+         { anchor: 'exact text from the page', note: 'Authored HTML. Source links: <a href="../../index.html#/sources/123">123</a>.' },
+         { note: 'A note with no anchor is a scope note and carries no marker.' }
+       ];
+     </script>
+     <script src="primer-footnotes.js"></script>
+
+   With no notes defined the file does nothing, so the tag is safe on every page.
+   Anchors are matched against the page text after load: choose text without
+   apostrophes or typographic quotes. The notes block is inserted above the
+   image-credit section; markers open it and jump to the note. */
+(function () {
+  'use strict';
+
+  var fns = window.PRIMER_FOOTNOTES;
+  if (!fns || !fns.length) return;
+  var main = document.querySelector('body > main');
+  if (!main) return;
+
+  var style = document.createElement('style');
+  style.textContent =
+    'sup.pf-mark{font-size:.62em;line-height:0}' +
+    'sup.pf-mark a{text-decoration:none;color:#a7743c;font-weight:700;padding:0 .09em}' +
+    'sup.pf-mark a:hover,sup.pf-mark a:focus-visible{text-decoration:underline}' +
+    '.pf-wrap{margin:23px 0 0}' +
+    '.pf-wrap>summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:.45rem;padding:10px 14px;border:1px solid #10364e;border-radius:3px;background:#fff9ee;color:#10364e;font:700 13px Georgia,"Times New Roman",serif;cursor:pointer}' +
+    '.pf-wrap>summary::-webkit-details-marker{display:none}' +
+    '.pf-wrap>summary::after{content:"\\25BE";font-size:.8em}' +
+    '.pf-wrap[open]>summary::after{content:"\\25B4"}' +
+    '.pf-wrap>summary:hover,.pf-wrap>summary:focus-visible{background:#10364e;color:#fff9ee}' +
+    '.pf-wrap[open]>summary{border-bottom-left-radius:0;border-bottom-right-radius:0}' +
+    '.pf-notes{background:#fff9ee;border:1px solid #dfd2bb;border-top:0;border-radius:0 0 3px 3px;padding:14px 16px}' +
+    '.pf-head{margin:0 0 10px;font-size:11px;line-height:1.5;color:#6b5c47}' +
+    '.pf-notes ol{margin:0;padding-left:20px}' +
+    '.pf-notes li{font-size:11.5px;line-height:1.5;color:#2b3b47;margin-bottom:9px;break-inside:avoid}' +
+    '.pf-notes li::marker{color:#a7743c;font-weight:700}' +
+    '.pf-notes cite{font-style:italic;color:#102f45}' +
+    '.pf-notes a{color:#0000ee;text-underline-offset:2px}' +
+    '.pf-back{margin-left:.35rem;text-decoration:none;color:#a7743c;font-weight:700}' +
+    '.pf-notes li:target{background:#fdf3cf;border-radius:3px;box-shadow:0 0 0 5px #fdf3cf}' +
+    '.pf-ns{font-variant:small-caps;letter-spacing:.03em;color:#8a5f2c;font-weight:700}' +
+    '@media(min-width:760px){.pf-notes ol{columns:2;column-gap:28px}}';
+  document.head.appendChild(style);
+
+  /* ---- 1. the notes block, above the image credit ---- */
+  var box = document.createElement('details');
+  box.className = 'pf-wrap';
+  box.id = 'pf-box';
+  var items = fns.map(function (fn, i) {
+    var n = i + 1;
+    return '<li id="pf-' + n + '">' + fn.note +
+      (fn.anchor ? ' <a class="pf-back" href="#pf-ref-' + n + '" aria-label="Back to the text">↩</a>' : '') +
+      '</li>';
+  }).join('');
+  box.innerHTML = '<summary>Footnotes</summary><section class="pf-notes">' +
+    (window.PRIMER_FOOTNOTE_NOTE ? '<p class="pf-head">' + window.PRIMER_FOOTNOTE_NOTE + '</p>' : '') +
+    '<ol>' + items + '</ol></section>';
+  var credit = main.querySelector('section.sources'),
+      nav = main.querySelector('nav.nav');
+  if (credit) main.insertBefore(box, credit);
+  else if (nav) main.insertBefore(box, nav);
+  else main.appendChild(box);
+
+  /* ---- 2. markers, placed by matching anchor text ---- */
+  var SKIP = 'nav, .sources, .pf-wrap, .image-head, figcaption, script, style, .primer-site-banner';
+  var walk = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, null, false), nodes = [], node;
+  while ((node = walk.nextNode())) {
+    if (node.parentElement && node.parentElement.closest(SKIP)) continue;
+    nodes.push(node);
+  }
+  fns.forEach(function (fn, i) {
+    var n = i + 1, anchor = fn.anchor;
+    if (!anchor) return;
+    for (var k = 0; k < nodes.length; k++) {
+      var t = nodes[k], at = t.nodeValue.indexOf(anchor);
+      if (at < 0) continue;
+      var rest = t.splitText(at + anchor.length), sup = document.createElement('sup');
+      sup.className = 'pf-mark';
+      sup.innerHTML = '<a href="#pf-' + n + '" id="pf-ref-' + n + '">' + n + '</a>';
+      rest.parentNode.insertBefore(sup, rest);
+      nodes.splice(k + 1, 0, rest);
+      return;
+    }
+    if (window.console && console.warn) console.warn('Primer footnote ' + n + ': anchor not found — ' + anchor);
+  });
+
+  /* ---- 3. a marker opens the block before jumping ---- */
+  main.querySelectorAll('sup.pf-mark a').forEach(function (link) {
+    link.addEventListener('click', function () { box.open = true; });
+  });
+}());
