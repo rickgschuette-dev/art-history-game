@@ -584,5 +584,5 @@ sup.be-fn a:hover,sup.be-fn a:focus-visible{text-decoration:underline}
 .be-fn-back{margin-left:.35rem;text-decoration:none;color:#8c4a27;font-weight:700}
 .be-footnotes li:target{background:#fdf3cf;border-radius:4px;box-shadow:0 0 0 .3rem #fdf3cf}
 .be-fn-ns{font-variant:small-caps;letter-spacing:.03em;color:#7a3f22;font-weight:700}
-.be-synthesis blockquote{margin:.8rem 0;padding:.1rem 0 .1rem .9rem;border-left:3px solid #c49e89;font:400 1.05rem/1.55 "Cormorant Garamond",Georgia,serif;color:#4e1d2d}
+.be-synthesis blockquote{margin:1rem 0;padding:.15rem 0 .15rem 1rem;border-left:3px solid #c49e89;font:400 1.35rem/1.45 "Cormorant Garamond",Georgia,serif;color:#4e1d2d}
 @media(min-width:860px){.be-footnotes ol{columns:2;column-gap:2.1rem}}
