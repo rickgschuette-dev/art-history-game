@@ -177,7 +177,7 @@ var EM11={id:"EM-11",kind:"Architecture",wide:true,title:"Plain Outside, Bright 
  bonus:{points:5,prompt:"For 5 bonus points, add any additional observations about the work in general, or question(s) you would like to pursue later.",placeholder:""},
  guide:"Evidence filed. A tall middle with low sides, windows up high and a curved end are features a detective can carry to the next case.",
  origin:{points:[{"label": "Rome", "sub": "Aventine Hill", "lat": 41.8845, "lon": 12.4797}],map:"public/maps/EM-11.svg",text:"Santa Sabina was built between 422 and 432 C.E. on the Aventine Hill in Rome, where it still stands."},
- sourceNums:[16,17],
+ sourceNums:[16],
  credit:{word:"Photo",url:"https://commons.wikimedia.org/wiki/File:Rom,_Basilika_Santa_Sabina,_Au%C3%9Fenansicht.jpg",author:"Dnalor 01",license:"CC BY-SA 3.0 Austria",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/at/"}};
 var EM12={id:"EM-12",kind:"Architecture",wide:true,title:"A Dome That Floats",object:"Hagia Sophia",playable:true,
  crumb:"Early Medieval Period, circa 300 C.E. \u2013 900 C.E.",
@@ -1623,7 +1623,7 @@ var LM18={id:"LM-18",kind:"Stone relief",wide:true,title:"Long Bodies, an Almond
  guide:"Evidence filed. Stretched bodies, an almond frame around the main figure and figures in bands are features a detective can carry to the next case.",
  closingRefs:[{link:"Taüll painting",id:"LM-06"}],
  origin:{points:[{"label": "Autun", "sub": "Burgundy, France", "lat": 46.9452, "lon": 4.299}],map:"public/maps/LM-18.svg",text:"The tympanum was carved above the main door of the cathedral at Autun, in Burgundy, France, where it remains."},
- sourceNums:[112,160,161],
+ sourceNums:[112,160],
  credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Portail_principal_-_01.jpg", "author": "Benjamin Smith", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM18.zones={
  stretch:[{x0:28,y0:52,x1:50,y1:57.2},{x0:50,y0:52,x1:73,y1:57.2},{x0:44,y0:29,x1:55.5,y1:51}],
@@ -5236,7 +5236,6 @@ var NR11={
   "imageNote": "Carpeaux’s marble group of Ugolino and his sons in The Metropolitan Museum of Art.",
   "sourceNums": [
     356,
-    357,
     358
   ]
 };
