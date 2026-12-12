@@ -590,3 +590,5 @@ sup.be-fn a:hover,sup.be-fn a:focus-visible{text-decoration:underline}
 /* A source arrived at from a card's Sources line or a primer footnote (Rick, 2026-12-12):
    mark it, because the Sources page is long and the entry is otherwise hard to find. */
 .src li.src-hit{background:#fdf3cf;border-radius:4px;box-shadow:0 0 0 8px #fdf3cf;scroll-margin-top:1rem}
+/* Way back to the card a source number was clicked from (Rick, 2026-12-12). */
+.src li .src-back{display:inline-block;margin:.5rem 0 .15rem;font-size:.82rem;padding:.4rem .8rem}

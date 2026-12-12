@@ -375,6 +375,22 @@ gives that class a pale highlight, because an entry reached in a list of several
 pick out even when the page has scrolled to it. Verified by rendering the list at entry 592: the
 anchor exists, displays as 592, and is the only one marked.
 
+**A way back from a source to the card — added 2026-12-12 at Rick's request.** Following the
+pattern of the Case Review back button, but by a different mechanism: the in-memory `JUMP` variable
+the rest of the site uses cannot work here, because the Classical Primer pages are separate
+documents and an in-memory value does not survive the navigation to `index.html`.
+
+When a reader clicks a source number, the page they were on is recorded in session storage, which
+does survive moving between documents on the same site. The Sources page reads it and puts a
+"← Back to Card" button on the entry the reader was sent to — not at the top of the page, since a
+reader who has been scrolled six hundred entries down would never see it there. From a primer
+footnote the button returns to the exact note; from a card's Sources line it returns to the card.
+
+The recording is a single delegated click handler in `app.js`, so it covers every source link on the
+site, and a small block in `primer-footnotes.js` for the primer pages. Storage failures are caught
+and ignored: the reader then simply gets no button. The stored origin is discarded whenever the
+Sources page is opened without a number, so a stale button cannot appear.
+
 ## Awaiting a decision
 
 **Three dead files.** `CL-15-column-of-trajan.html`, `CL-16-roman-basilica.html` and

@@ -108,7 +108,21 @@
     link.addEventListener('click', function () { box.open = true; });
   });
 
-  /* ---- 4. authoring check: markers should ascend down the page ---- */
+  /* ---- 4. a source link remembers which note it was clicked from, so the Sources
+         page can offer a way back to this page and this note ---- */
+  box.querySelectorAll('.pf-notes a[href*="#/sources/"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var li = link.closest('li'), h1 = document.querySelector('body > main h1');
+      try {
+        sessionStorage.setItem('ahg_src_from', JSON.stringify({
+          url: location.pathname + (li && li.id ? '#' + li.id : '#pf-box'),
+          label: (h1 && h1.textContent || '').trim().slice(0, 60)
+        }));
+      } catch (e) { /* storage unavailable; the reader simply gets no back link */ }
+    });
+  });
+
+  /* ---- 5. authoring check: markers should ascend down the page ---- */
   var seq = [].map.call(main.querySelectorAll('sup.pf-mark'), function (m) {
     return parseInt(m.textContent, 10);
   });
