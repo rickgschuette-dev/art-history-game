@@ -29,6 +29,8 @@ for (const f of files) {
                  .replace(/<figcaption[\s\S]*?<\/figcaption>/g, '')
                  .replace(/<nav[\s\S]*?<\/nav>/g, '')
                  .replace(/<section class="sources"[\s\S]*?<\/section>/g, '')
+                 .replace(/<div class="sources"[\s\S]*?<\/div>/g, '')
+                 .replace(/<div class="nav"[\s\S]*?<\/div>/g, '')
                  .replace(/<div class="image-head"[\s\S]*?<\/div>/g, '');
   const text = body.replace(/<[^>]+>/g, ' ')
                    .replace(/&ldquo;/g, '“').replace(/&rdquo;/g, '”')
@@ -37,6 +39,7 @@ for (const f of files) {
   let last = -1;
   notes.forEach((n, i) => {
     if (!n.anchor) return;
+    if (/[<>]/.test(n.anchor)) { fail(f, 'note ' + (i + 1) + ' anchor contains markup; anchors are matched against plain text nodes and must not span a tag - "' + n.anchor.slice(0, 60) + '"'); return; }
     const at = text.indexOf(n.anchor);
     if (at < 0) fail(f, 'note ' + (i + 1) + ' anchor is not in reachable body text - "' + n.anchor.slice(0, 60) + '"');
     else if (at < last) fail(f, 'note ' + (i + 1) + ' is listed out of document order - "' + n.anchor.slice(0, 60) + '"');

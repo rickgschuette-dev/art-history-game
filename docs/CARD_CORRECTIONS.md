@@ -308,6 +308,33 @@ the whole monument can claim Julian descent.
 
 ---
 
+### CL-11 Villa of the Mysteries — 2026-12-12
+
+This card is structurally unlike CL-01 to CL-10: it uses `div` rather than `section` for its
+navigation and credits, its Words to Know are `div.word` rather than `article.word`, and its three
+"What to notice" entries are questions rather than observations. None of that was changed.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | The Story carried **no history at all** — both paragraphs explained how the illusionism works | A new paragraph: the villa stood outside the walls about 400 m beyond the Herculaneum Gate; Vesuvius buried it in 79 C.E. when the paintings were already some 150 years old; it surfaced only in 1909 under a private digging licence held by Aurelio Item, whence its first name Villa Item; proper excavation followed in 1929–30 under Maiuri | **The whole Story section described what a student is meant to observe.** Under the rule that the Story carries only what cannot be seen, the card had nothing in it that belonged there. The excavation history is good material and was entirely absent. |
+| 2 | "circa 60 B.C.E." (object line and caption) | "circa 80–70 B.C.E." | The Archaeological Park of Pompeii dates the villa's present shape to 80–70 B.C.E., the same period as the frieze. |
+| 3 | Detail: "This **opening** is painted… to make the wall seem to continue into another space." | "This doorway is painted, not real. It is also **shut**… the room beyond is suggested rather than shown." | The painted door in the card's own detail image is a closed double door with grilles. It implies a space beyond; it does not show one. |
+| 4 | "The famous red room… also has life-size figures" | Names the treatment *megalography* and notes the frieze is what gave the villa its modern name | The card used the room without naming what makes it famous. |
+
+**Footnotes.** Five notes, four anchored plus a scope note, citing new Sources entries 621–623: the
+Archaeological Park's own guide to the excavations, Pompeii Online on the Villa Item naming, and
+Maiuri's 1931 excavation report (print, not seen).
+
+**Two gaps in my own checking, found and closed.**
+`tools/check_primer_footnotes.cjs` did not strip `div.sources` or `div.nav`, which CL-11 and CL-12
+use instead of sections — so an anchor placed there would have passed the check and then failed
+silently in the browser. It now strips both. The checker also now rejects an anchor containing
+markup: one was written here as `a treatment called <em>megalography</em>`, which can never match,
+because markers are placed by searching inside text nodes and an anchor cannot span a tag. The
+authoring notes in `primer-footnotes.js` record both rules.
+
+---
+
 ## Deck-wide
 
 **Classical Primer navigation — corrected account, 2026-12-12.**

@@ -21,7 +21,10 @@
    Anchors must sit in the body text. Figure captions, the image-head, the nav and
    the credit section are skipped, so an anchor placed there is never found; the
    console warns, but the order check will not catch it. If a claim lives only in a
-   caption and needs a note, move the claim into the text. */
+   caption and needs a note, move the claim into the text.
+
+   An anchor must also be plain text from a single text node: it cannot contain or span
+   a tag such as <em>, because the marker is placed by matching inside text nodes. */
 (function () {
   'use strict';
 
