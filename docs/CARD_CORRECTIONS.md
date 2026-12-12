@@ -258,6 +258,33 @@ the whole primer in one command and should be run before any page is considered 
 
 ---
 
+### CL-09 Augustus of Primaporta — 2026-12-12
+
+Vatican Museums, Braccio Nuovo, inv. 2290. Found 20 April 1863 in the villa of Livia known as
+*ad gallinas albas*, on the via Flaminia near Prima Porta.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | "circa 15 B.C.E." (object line, caption, image credit) | "early 1st century C.E." | **The Vatican dates the statue to the beginning of the first century C.E.** The card was a generation early, and on the wrong side of Augustus's death in 14 C.E. Livia retired to the Prima Porta villa only after he died, which is part of the argument for the later date. |
+| 2 | "**Carved for** the private villa of Augustus's wife Livia" (twice) | Found there in 1863 | It was excavated there. Where it was carved for is not known. |
+| 3 | "the Greek contrapposto Polykleitos **invented** on the *Doryphoros*" | "modelled on the *Doryphoros* of Polykleitos" | **The same error corrected on CL-03, repeated here**, so the two cards contradicted each other. The footnote now points back to CL-03. |
+| 4 | "Augustus was actually **in his forties** when this statue was carved." | He was in his forties when the standards came back; the marble was probably carved when he was much older or already dead | Followed from the wrong date. |
+| 5 | — | The marble is generally taken to copy a lost bronze set up in Rome | The deck makes the original-versus-copy distinction a teaching point on CL-02 and CL-03, then dropped it here, where it applies again. |
+| 6 | "a captured Roman military standard" | The standards taken from Crassus at Carrhae in 53 B.C.E. | The card gave the diplomatic return without the defeat that made it matter. |
+| 7 | — | He is barefoot, which no general would be on campaign | Supports the card's own argument about divinity, and was sitting unremarked in the image. |
+| 8 | — | Originally painted; traces confirmed in the 1999 cleaning, and the Vatican's painted replica is itself disputed | History a student cannot see. |
+
+**Footnotes.** Six notes, five anchored plus a scope note, citing new Sources entries 614–616: the
+Vatican Museums' own page for the statue, a catalogue record reproducing the Vatican data with the
+Phraates IV and Tiberius identifications marked as proposals, and the Fondazione Zeri catalogue for
+the findspot and date of discovery.
+
+**The pre-flight check earned its keep immediately.** An anchor was again placed in the figure
+caption — the third time — but `tools/check_primer_footnotes.cjs` failed the page before it was
+staged, rather than the problem being found in a render test afterwards.
+
+---
+
 ## Deck-wide
 
 **Classical Primer navigation — corrected account, 2026-12-12.**
@@ -327,6 +354,26 @@ The Previous/Next controls stay last among the interactive elements: anything pl
 control tends not to be read, and burying the footnotes below them would defeat the point of having
 them. The Footnotes block is also now constrained to the 960px content column; it had been spanning
 the full viewport, which made it read as a section divider rather than a button.
+
+**Source links never went to the source — fixed 2026-12-12.** Found when Rick clicked a footnote
+number and landed on a Sources page showing entries 1 to 7.
+
+The Sources page does number its entries by their stored number: the list item carries
+`value="s.n"`, so entry 592 displays as 592, and it carries `id="src-592"` as an anchor. The failure
+was in navigation. `sources(n)` in `app.js` took the number clicked and never used it, and `route()`
+then ended with `window.scrollTo(0,0)`. Every source link on the site therefore opened the Sources
+page at the top of a list now 562 entries long, whatever number had been clicked.
+
+This was not introduced by the footnote work. It affected every "Sources:" line on every card in
+every deck, and had done so for as long as those links existed. The footnotes only made it visible,
+because they cite entries near the end of the list where the gap between where you land and where
+you meant to go is greatest.
+
+Two changes. `route()` now calls `landOn('#src-' + n)` for a numbered sources link instead of
+scrolling to the top. `sources(n)` marks the cited entry with a `src-hit` class, and `styles.css`
+gives that class a pale highlight, because an entry reached in a list of several hundred is hard to
+pick out even when the page has scrolled to it. Verified by rendering the list at entry 592: the
+anchor exists, displays as 592, and is the only one marked.
 
 ## Awaiting a decision
 
