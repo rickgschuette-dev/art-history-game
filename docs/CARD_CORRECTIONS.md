@@ -335,6 +335,42 @@ authoring notes in `primer-footnotes.js` record both rules.
 
 ---
 
+### CL-12 Alexander Mosaic — 2026-12-13
+
+Museo Archeologico Nazionale di Napoli, inv. 10020. Floor mosaic in *opus vermiculatum*, about
+5.8 × 3.1–3.3 m, from the exedra of the House of the Faun, Pompeii (VI 12, 2). Found 1831, detached
+1843, set on a wall in 1916, under restoration since 2021.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | "uses about 1.5 million pieces" | "nearly two million of them, most only a few millimetres across" | **The commonly repeated figure is not the museum's.** The museum gives "nearly two million"; the 2025 *PLoS ONE* study by the museum's own team estimates about 1.9 million. Neither is a count, and the note says so. |
+| 2 | Story: Alexander "charging from the left on horseback," Darius "on the right, looks back from his chariot in fear" | Removed | Entirely visible, and the "What to notice" list already asks the student to look at Darius's face and hand. "In fear" was also an interpretation stated as fact. |
+| 3 | Figcaption: "It shows the Battle of Issus (333 B.C.E.)" | "usually identified as the Battle of Issus"; the Story adds that some scholars prefer Gaugamela | The identification is not settled. The 2025 study gives Gaugamela as the alternative, and the museum's own 2023 exhibition material uses both names. Nothing on the mosaic names the battle. |
+| 4 | Object line and index: "Roman copy, circa 100 B.C.E." | "Floor mosaic, circa 100 B.C.E." | Two claims stated flat. "Copy" is a hypothesis about a lost model, discussed in the Story where it can be qualified. "Roman" is loose: the mosaic was laid in the Samnite town, before Pompeii became a Roman colony in 80 B.C.E. The note keeps the common label and explains it. |
+| 5 | "probably copied from a famous Greek painting that is now lost" (no painter, no source) | Adds Pliny's mention of Philoxenos of Eretria's painting for King Cassander, as the usual but disputed candidate | The model was the card's main teaching point and had no documentation. The note quotes Pliny 35.110 in Latin and records that the museum's 2023 material names Apelles instead. |
+| 6 | — | New Story paragraph: laid about 100 B.C.E. in the House of the Faun; Pompeii a Roman colony only from 80 B.C.E.; buried 79 C.E.; found 1831; lifted and taken to Naples 1843 | The card had no history of the object at all. One press report gives the move as 16 November 1844; the national catalogue (ICCD) and the museum's team give 1843, which is preferred. |
+| 7 | — | New Story paragraph: hung on a wall for most of the twentieth century; restoration since 2021; taken down and laid flat in 2023 | The present state of the object is history the student cannot see. The note stops at the reported 2024 phase and says it does not record completion. |
+| 8 | "Why this matters later": "The **gold-ground** mosaics… at the Mausoleum of Galla Placidia, in the apse of San Vitale, **and in the dome of Hagia Sophia**" | Galla Placidia's gold stars on deep blue, San Vitale's gold background; Hagia Sophia dropped; adds that these are mostly glass, on walls and vaults rather than floors | **Contradicted the project's own EM-30 card**, which describes Galla Placidia as gold stars on deep blue — not a gold ground. Hagia Sophia's dome mosaic could not be documented as it stands, and the EM-12 card treats the building's structure, not its mosaics; reduced under the reduction rule. The glass-versus-stone point is the real difference a student will meet. |
+| 9 | Detail caption: "the tiny stone pieces" | "the tiny pieces, most of them stone" | The 2025 study found glass tesserae among the stone ones. |
+| 10 | Figcaption: "Naples National Archaeological Museum" | "National Archaeological Museum of Naples, inv. 10020" | Inventory number added. |
+
+**Footnotes.** Eight notes, seven anchored plus a scope note, citing Sources entry 621 (already in
+the file, for the House of the Faun and the date of the Roman colony) and new entries 624–630: the
+*PLoS ONE* study of 2025, the museum's 2023 exhibition press kit, the ICCD catalogue record, three
+press reports on the restoration (2021, 2023, 2024), and Pliny 35.110 from the LacusCurtius Latin
+text (unrevised, edition not named there). The press reports are used only for the dates of the
+restoration, which the museum has published no other way that could be found.
+
+**Bug found and fixed in `primer-footnotes.js`.** On pages built with `div.nav` before
+`div.sources` — CL-11 and CL-12 — the Footnotes block was inserted above the credit and the credit
+was then moved below the navigation, which left the Footnotes block *last*, below both. CL-11 has
+been showing it there since it was finished. The script now inserts the block above whichever of
+the navigation and the credit comes first. Verified in a DOM render on CL-02, CL-10, CL-11 and
+CL-12: all four now read content, Footnotes, Previous/Next, credit; pages with no notes are
+unaffected, because the script exits before this step.
+
+---
+
 ## Deck-wide
 
 **Classical Primer navigation — corrected account, 2026-12-12.**
@@ -463,3 +499,21 @@ stays here. The standard at `STORY_AND_FOOTNOTE_STANDARD.md` has been amended to
 nowhere in the project except these notes. They do not load the primer shell, the footnote include,
 or the corrected navigation. They should be deleted; deletion is not permitted from this session, so
 they are left in place and are harmless as long as nothing links to them.
+
+## 2026-12-13 — Classical index synced to corrected cards (CL-02 to CL-11)
+
+Decided by Rick on 2026-12-13. `content/classical-index.js` feeds the primer list in `app.js`, and its
+entries for CL-02 to CL-11 still carried pre-correction figures although each card's own page had been
+corrected. Each entry now matches the object line of its own card page; no new research was involved.
+
+- CL-02: "original circa 460–450 B.C.E.; Roman copies" → "original circa 455 B.C.E.; Roman marble copies"
+- CL-03: "original circa 450–440 B.C.E.; Roman copy" → "original circa 440 B.C.E.; Roman copies"
+- CL-04: "447–432 B.C.E." → "built 447–438 B.C.E.; sculpture to 432 B.C.E."
+- CL-05: artist "Praxiteles" → "Praxiteles (disputed)"
+- CL-06: "Euphronios, painter", "circa 515 B.C.E." → "Attributed to Euphronios", "circa 510–500 B.C.E."
+- CL-08: "late 1st century B.C.E." → "body late 1st century B.C.E.; head mid-1st century B.C.E."
+- CL-09: "circa 15 B.C.E." → "early 1st century C.E."
+- CL-11: "circa 60 B.C.E." → "circa 80–70 B.C.E."
+
+CL-07 and CL-10 already matched. Rule from here on: when a card is corrected, its line in
+`content/classical-index.js` is changed in the same commit.

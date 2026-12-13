@@ -73,7 +73,10 @@
     '<ol>' + items + '</ol></section>';
   var credit = main.querySelector('section.sources, div.sources'),
       nav = main.querySelector('.nav');
-  if (credit) main.insertBefore(box, credit);
+  /* Go above whichever of the two comes first. Pages built with div.nav before div.sources
+     (CL-11, CL-12) otherwise put the notes below the navigation and the credit. */
+  var navFirst = credit && nav && (nav.compareDocumentPosition(credit) & Node.DOCUMENT_POSITION_FOLLOWING);
+  if (credit && !navFirst) main.insertBefore(box, credit);
   else if (nav) main.insertBefore(box, nav);
   else main.appendChild(box);
 
