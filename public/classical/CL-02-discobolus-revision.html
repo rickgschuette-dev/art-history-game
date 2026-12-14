@@ -58,7 +58,7 @@
     const stage=document.getElementById('stage'),image=document.getElementById('mainImage'),lens=document.getElementById('lens'),on=document.getElementById('on'),off=document.getElementById('off');let enabled=false;function setMagnifier(value){enabled=value;on.classList.toggle('active',value);off.classList.toggle('active',!value);lens.classList.toggle('show',value)}on.addEventListener('click',()=>setMagnifier(true));off.addEventListener('click',()=>setMagnifier(false));stage.addEventListener('pointermove',event=>{if(!enabled)return;const rect=stage.getBoundingClientRect(),x=event.clientX-rect.left,y=event.clientY-rect.top,scale=2.5;lens.style.left=x+'px';lens.style.top=y+'px';lens.style.backgroundImage=`url(${image.currentSrc})`;lens.style.backgroundSize=`${rect.width*scale}px ${rect.height*scale}px`;lens.style.backgroundPosition=`${-(x*scale-90)}px ${-(y*scale-90)}px`});stage.addEventListener('pointerleave',()=>lens.classList.remove('show'));stage.addEventListener('pointerenter',()=>{if(enabled)lens.classList.add('show')});
   </script>
 <script src="primer-shell.js"></script><script>
-window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page. The last note gathers open questions and related topics.';
+window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page.';
 window.PRIMER_FOOTNOTES = [
  {
   "anchor": "in bronze around 455 B.C.E.",
@@ -66,7 +66,7 @@ window.PRIMER_FOOTNOTES = [
  },
  {
   "anchor": "The original bronze is lost.",
-  "note": "Roughly six Roman copies of the type are known, every one of them damaged to some degree. The two on this card are displayed together in Sala VI at Palazzo Massimo alle Terme, Rome (<a href=\"../../index.html#/sources/582\">582</a>)."
+  "note": "Roughly six Roman copies of the type are known, every one of them damaged to some degree. Two of them are displayed together in Sala VI at Palazzo Massimo alle Terme, Rome (<a href=\"../../index.html#/sources/582\">582</a>)."
  },
  {
   "anchor": "five million lire",

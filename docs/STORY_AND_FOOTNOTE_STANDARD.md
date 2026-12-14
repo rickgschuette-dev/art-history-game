@@ -158,6 +158,7 @@ thing from citing it as a source.
   object and prefer it. Say plainly which figures are not traceable to any measurement.
 - **State what remains unresolved.** A note that honestly leaves a question open is good. One that
   hides it is not.
+- **No self-reference, at any level of the game** (Rick, 2026-12-14). Notes meet the standard of a professionally published book or journal, and no such work describes itself. Never write “this card”, “this page”, “this note”, “the notes above”, “the sources cited here”, “shown here” or “this curriculum”, and never announce what is not said or covered. The same holds for Sources entries. Referring to a page of a manuscript, or to another case by number, is not self-reference. **Allowed in the main text** (Rick, 2026-12-14): telling the student what to expect across the decks (“Every classical pose you will meet in this deck…”), and referring in the Story to other cards in the deck. Both are part of the course of study; do not remove them.
 - **Write about the history, never about the card or its checking** (Rick, 2026-12-13). A note
   reports what the sources say about the object. It never says what the card does or does not give,
   what could not be reached or checked, or that a translation was made for the card. Remarks of that
@@ -165,9 +166,9 @@ thing from citing it as a source.
   disagreeing sources the card follows) go in `CARD_CORRECTIONS.md`. The closing scope note follows
   the same rule.
 - **Mark every work not personally opened**, in ordinary scholarly form inside the note: “cited in
-  Winter (643)”, “text as printed in Galinier (650)”. In the Sources page entry, write `not seen` for
-  a work cited at second hand, naming the source it came through, and `not consulted` for a standard
-  edition identified but not used.
+  Winter (643)”, “text as printed in Galinier (650)”. The Sources page entry names the source it came
+  through in the same form: “Cited in the Perseus record (no. 602).” Never write “not seen”, “not
+  consulted” or “summary seen” where a reader can see it (Rick, 2026-12-14). Record which works were not opened in `CARD_CORRECTIONS.md`. Keep a citation only when the work is confirmed to exist and the claim is supported by the source named.
 - **Quote primary documents in the original language**, with the translation attributed when it is
   someone else’s (“Loeb translation, 1921”). A translation with no translator named is the card’s own.
 - **Distinguish the text used from the standard edition.** They are different claims.
@@ -181,12 +182,12 @@ thing from citing it as a source.
 - **State where the evidence stops** — no technical examination possible, no conservation file, no
   surviving original.
 - **Scope notes** close the apparatus, written as plain statements about the history (Rick,
-  2026-12-13). Open with “Unresolved:” for questions the evidence does not settle, say “The sources
-  cited here do not give…” where the notes’ sources are silent, and list “Related topics:” for
-  matters the notes do not take up. Never “This card does not claim…”. Call a question unresolved
+  2026-12-13, revised 2026-12-14). Open with “Unresolved:” for questions the evidence does not settle,
+  and list “Related topics:” for further subjects. Where scholars or records disagree, write “Accounts differ on…”. Where the sources consulted merely lack a detail, such as a measurement, leave it out and record the gap in `CARD_CORRECTIONS.md`; do not call it unknown. Related topics are
+  subjects the notes do not take up. Never “This card does not claim…”. Call a question unresolved
   only when it is: a matter that is documented but not covered goes under Related topics. The page’s
-  `PRIMER_FOOTNOTE_NOTE` reads: “Numbers in parentheses are entries on the Sources page. The last note
-  gathers open questions and related topics.”
+  `PRIMER_FOOTNOTE_NOTE` reads: “Numbers in parentheses are entries on the Sources page.”
+
 
 ---
 
@@ -206,7 +207,7 @@ so on the card is better than dropping it silently — the student learns someth
 - Check for an existing entry before adding a duplicate.
 - Print-only sources carry no `url` field.
 - Author surname first for new entries.
-- "Not seen" and "not consulted" are stated in the `cite` text itself.
+- “Not seen” and “not consulted” are never stated in the `cite` text; a work known through another source reads “Cited in … (no. N).” (Rick, 2026-12-14).
 - A card's Sources line keeps its general entries even when no footnote cites them. The two tiers are
   deliberate: the line is for general lookup, the notes are for specific claims.
 

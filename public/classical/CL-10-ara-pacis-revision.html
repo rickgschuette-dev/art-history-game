@@ -13,7 +13,7 @@
 <section class="later"><h2>Why this matters later</h2><p>The Ara Pacis is a model for carved historical friezes that follow. In the Renaissance deck, you will meet Ghiberti’s <em>Gates of Paradise</em> and Donatello’s storytelling reliefs, which return to its combination of history and allegory in sculpted programs. The idea that a public ruler commissions a monument mixing mythological ancestors, idealized family portraits, and specific historical events begins here.</p></section>
 <section class="sources"><strong>Image credits.</strong> Ara Pacis Augustae, Luna marble, voted 13 B.C.E. and consecrated 9 B.C.E., reassembled 1937–38, Museo dell’Ara Pacis, Rome; main and imperial procession detail image credits are provided in the image records.</section><nav class="nav"><span>Case 10 · Ara Pacis Augustae</span><a href="CL-11-villa-of-mysteries-revision.html">Next: Villa of the Mysteries wall paintings →</a></nav>
 </main><script>const stage=document.getElementById('stage'),image=document.getElementById('mainImage'),lens=document.getElementById('lens'),on=document.getElementById('on'),off=document.getElementById('off');let enabled=false;function setMagnifier(value){enabled=value;on.classList.toggle('active',value);off.classList.toggle('active',!value);lens.classList.toggle('show',value)}on.addEventListener('click',()=>setMagnifier(true));off.addEventListener('click',()=>setMagnifier(false));stage.addEventListener('pointermove',event=>{if(!enabled)return;const rect=stage.getBoundingClientRect(),x=event.clientX-rect.left,y=event.clientY-rect.top,scale=2.5;lens.style.left=x+'px';lens.style.top=y+'px';lens.style.backgroundImage=`url(${image.currentSrc})`;lens.style.backgroundSize=`${rect.width*scale}px ${rect.height*scale}px`;lens.style.backgroundPosition=`${-(x*scale-90)}px ${-(y*scale-90)}px`});stage.addEventListener('pointerleave',()=>lens.classList.remove('show'));stage.addEventListener('pointerenter',()=>{if(enabled)lens.classList.add('show')});</script><script src="primer-shell.js"></script><script>
-window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page. The last note gathers open questions and related topics.';
+window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page.';
 window.PRIMER_FOOTNOTES = [
  {
   "anchor": "most scholars now place it in 13 B.C.E. rather than at the dedication six years later",
@@ -21,7 +21,7 @@ window.PRIMER_FOOTNOTES = [
  },
  {
   "anchor": "surrounded by his family and children",
-  "note": "Who is who on the friezes is not settled. The identification of individual figures has been argued over for more than a century (<a href=\"../../index.html#/sources/618\">618</a>); a child long called Lucius Caesar is now generally thought too young for that identification, and the figure usually named Livia is read by many as Julia (<a href=\"../../index.html#/sources/620\">620</a>). Pollini showed that most of the figures are priests of the four major colleges, identified by the incense boxes they carry, and on one count only four or five figures on the whole monument can claim Julian descent — which complicates the dynastic reading this card gives (<a href=\"../../index.html#/sources/620\">620</a>)."
+  "note": "Who is who on the friezes is not settled. The identification of individual figures has been argued over for more than a century (<a href=\"../../index.html#/sources/618\">618</a>); a child long called Lucius Caesar is now generally thought too young for that identification, and the figure usually named Livia is read by many as Julia (<a href=\"../../index.html#/sources/620\">620</a>). Pollini showed that most of the figures are priests of the four major colleges, identified by the incense boxes they carry, and on one count only four or five figures on the whole monument can claim Julian descent — which complicates the reading of the procession as a display of Augustus’s dynasty (<a href=\"../../index.html#/sources/620\">620</a>)."
  },
  {
   "anchor": "turned ninety degrees, so the wall a visitor meets today on the south side is the one that originally faced west",
@@ -29,7 +29,7 @@ window.PRIMER_FOOTNOTES = [
  },
  {
   "anchor": "a good many of the heads on these friezes are modern restoration rather than Roman carving",
-  "note": "Modern restoration is extensive, particularly on the north wall, where many heads were restored or replaced (<a href=\"../../index.html#/sources/618\">618</a>). This matters for an exercise in looking: a reader comparing faces may be comparing a nineteenth- or twentieth-century carver’s work with a Roman one."
+  "note": "Modern restoration is extensive, particularly on the north wall, where many heads were restored or replaced (<a href=\"../../index.html#/sources/618\">618</a>). This matters in any comparison of the faces: some may be the work of a nineteenth- or twentieth-century carver rather than a Roman one."
  },
  {
   "note": "Unresolved: what the four mythological panels on the short walls show, which individuals the processional figures represent, and how the monument’s Fascist-era reconstruction should be judged. The dynastic reading is the conventional one, and it is contested."

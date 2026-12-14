@@ -1333,3 +1333,69 @@ Rick (Dec 14): "We need to change this to reading order throughout all the cards
 - Rick (Dec 14): the question about the man carrying the bundle needed knowledge of the Bible story that the Story does not explain. Replaced with a production-process question: "Some of the top layers of paint on these scenes came away, but the red sketch and the first colors remain. What does that tell you about how the painters worked?"
 - Checked against the card's sources: GSK art guide (743) gives the order of work as red underdrawing, colors laid in fresco, then covering colors, modeling and highlights a secco; Lazzarini, Cavallo and Cassitti (744, p. 408) report that uncovering the paintings caused the loss of the uppermost paint layers. "The first colors" matches the Story's own wording ("laid in the colors as fresco. Then they added the top colors").
 - Two rules added to DESIGN_RULES.md: religious background only when the Story explains it as history; look for a production-process question before dropping a question.
+
+## 2026-12-14 — “Not seen” taken off the Sources page and out of the footnotes
+
+Decided by Rick on 2026-12-14: the reader is not told which works were not opened, because that
+describes how the cards were built and checked. The citation stays when the work is confirmed to exist
+and the source it came through is named (“Cited in the Perseus record (no. 602)”). No source number
+and no date, name or finding changed. `STORY_AND_FOOTNOTE_STANDARD.md` now says the same.
+
+- Sources page, 21 entries reworded: 576, 577, 578, 579, 604, 611, 612, 619, 623, 634, 637, 641, 644,
+  646, 649, 650, 656, 657, 700, 706, 732.
+- Footnotes reworded on EM-01, EM-04, EM-05, EM-10, EM-11, EM-13, EM-25, EM-26, EM-29, EM-30 and NR-23,
+  and the explanation of “Not seen” removed from the line above the notes on every card that had it.
+- NR-23: sentences about an earlier error on the card and about works not consulted were removed; the
+  two closing notes now read as “Further reading” and “The other version”.
+- CL-06: the sentence about the card’s earlier date for the invention of red-figure was removed. (The
+  card once gave 515; the notes give about 530–525.)
+
+Works not opened, kept here for the record: 576 Ebert; 577 Schumann; 578 Courthion; 579 Chu;
+604 Beazley; 611 Flower; 612 Polybius (printed edition); 619 Billows; 623 Maiuri; 634 Fine; 637 Josephus
+(Greek text); 641 Marder and Wilson Jones; 644 Terenzio; 646 Lancaster; 649 (text of CIL VI 960);
+650 Galinier (print edition) and Coarelli 1994; 656 Bosman and others (publisher’s excerpt only);
+657 De Angeli; 700 Duchesne’s Liber Pontificalis; 706 Barclay Lloyd (notes and summary only);
+732 Chatzidakis and Walters (published summary only). In footnotes only: Verzone; Parastaseis;
+Weitzmann 1976; Muscolino and others 2002; Krautheimer; Westall 2015; Cameron 2002; Malbon 1990;
+Oakeshott 1967; Cannon; Muñoz 1938; Mazal; Maskarinec; Emmenegger; Wey, Le Biez de Serine; the Binant
+sale catalogue; and the four works listed as further reading on NR-23 (Nochlin 1971, Clark, Fried, Schapiro).
+
+Looked up in Open Library and Crossref on 2026-12-14 and found: 576, 579, 604, 611, 619, 623, 634, 641,
+646, 656, 706, 732, Weitzmann, Malbon, Oakeshott, Muñoz, Westall, Cameron. Looked up and not found there:
+577, 578 and 644, which rest on the Dresden record (420), Nochlin (413) and Winter (643). The others were
+not looked up.
+
+## 2026-12-14 — Primer footnotes no longer refer to the card
+
+Decided by Rick on 2026-12-14: a footnote is about the work and never mentions the card. Wording such as
+“This card does not assert…” was replaced with a plain statement about the work on CL-04, CL-05, CL-08,
+CL-10 and CL-11. On CL-02, CL-03, CL-04, CL-05 and CL-13, “on this card” used to point to a picture became
+“shown here”, “the main image” or similar. Two such mentions on NR-23 were reworded the same way. No date, attribution or source number changed.
+
+- **CL-04, corrected.** The note called Iktinos and Kallikrates “the Latinised spellings used throughout
+  this deck”. They are the Greek forms; Ictinus and Callicrates, the spellings in the card’s text, are the
+  Latinised ones. The note now says so.
+
+## 2026-12-14 — No self-reference in notes or text, every level
+
+Decided by Rick on 2026-12-14: notes meet the standard of a professionally published book or paper, which
+never describes itself. This replaces the 2026-12-13 wording “The sources cited here do not give…”. The
+rule is in `STORY_AND_FOOTNOTE_STANDARD.md`, section 7.
+
+- The line above the notes now reads only “Numbers in parentheses are entries on the Sources page.”
+- Real disagreements are stated directly (“Accounts differ on…”, “scholars divide between…”).
+- NR-23: phrases about the translation, the figure followed and the notes themselves were removed, and
+  the closing note is now a plain “Further reading” list.
+- Main text: CL-04 (“The building is the container…”), CL-21 (“Both pictures are watercolour copies…”)
+  and the Olympia card (“This detail shows only Olympia’s head”).
+
+Gaps in the sources consulted, taken out of the notes and kept here. These are not known to be unknown;
+they were simply not found in the works used: EM-01 height of the figures; EM-02 measurements of the apse;
+EM-04 who drew the reconstruction printed in 1901; EM-05 how the icon came to Sinai; EM-10 when Bassus
+became a Christian; EM-11 whether today’s window screens are the ones Muñoz found, and the height of the
+nave; EM-12 height of the dome, and the number and names of the roundels; EM-13 identity of the woman in
+yellow beside Jacob; EM-19 the cup’s measurements, exact findspot and workshop; EM-25 measurements of the
+wall; EM-26 where the icon was made; EM-29 size of the scene; EM-30 the building’s measurements; NR-23
+ownership of the painting from 1849 to 1904; CL-14 cause of the damage of 80 and 110; CL-16 year of
+completion, use of the hall, purpose of the marble block, and whether any church was modelled on it; CL-17
+why the general’s face was left unfinished; CL-21 name of the woman in the Cubicle of the Veiled Woman.

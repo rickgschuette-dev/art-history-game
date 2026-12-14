@@ -12,7 +12,7 @@
 <section class="later"><h2>Why this matters later</h2><p>Praxiteles’s soft surface treatment becomes one of the most copied features of Greek sculpture in later ages. In the Renaissance deck, you will meet Leonardo’s <em>Mona Lisa</em>, where dissolving edges around the mouth and eyes have a name: <em>sfumato</em>, or “like smoke.” You will also meet Michelangelo’s <em>Pietà</em>, which chases the same gentle quality in marble. Every later European sculpture that returns to this soft Greek manner traces back to the style this statue represents.</p></section>
 <section class="sources"><strong>Image credits.</strong> Praxiteles, Hermes and the Infant Dionysus, marble, Archaeological Museum of Olympia; main and detail image credits are provided in the image records.</section><nav class="nav"><span>Case 5 · Hermes and the Infant Dionysus</span><a href="CL-06-red-figure-krater-revision.html">Next: Red-figure krater →</a></nav>
 </main><script>const stage=document.getElementById('stage'),image=document.getElementById('mainImage'),lens=document.getElementById('lens'),on=document.getElementById('on'),off=document.getElementById('off');let enabled=false;function setMagnifier(value){enabled=value;on.classList.toggle('active',value);off.classList.toggle('active',!value);lens.classList.toggle('show',value)}on.addEventListener('click',()=>setMagnifier(true));off.addEventListener('click',()=>setMagnifier(false));stage.addEventListener('pointermove',event=>{if(!enabled)return;const rect=stage.getBoundingClientRect(),x=event.clientX-rect.left,y=event.clientY-rect.top,scale=2.5;lens.style.left=x+'px';lens.style.top=y+'px';lens.style.backgroundImage=`url(${image.currentSrc})`;lens.style.backgroundSize=`${rect.width*scale}px ${rect.height*scale}px`;lens.style.backgroundPosition=`${-(x*scale-90)}px ${-(y*scale-90)}px`});stage.addEventListener('pointerleave',()=>lens.classList.remove('show'));stage.addEventListener('pointerenter',()=>{if(enabled)lens.classList.add('show')});</script><script src="primer-shell.js"></script><script>
-window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page. The last note gathers open questions and related topics.';
+window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page.';
 window.PRIMER_FOOTNOTES = [
  {
   "anchor": "around 340 B.C.E.",
@@ -20,11 +20,11 @@ window.PRIMER_FOOTNOTES = [
  },
  {
   "anchor": "a bunch of grapes is the usual reconstruction rather than a known fact",
-  "note": "The right forearm is lost. Grapes — the sign of Dionysus — are the common proposal and are described in the literature as likely rather than established (<a href=\"../../index.html#/sources/598\">598</a>). Other reconstructions have been offered. The card shows the gesture and leaves the object open."
+  "note": "The right forearm is lost. Grapes — the sign of Dionysus — are the common proposal and are described in the literature as likely rather than established (<a href=\"../../index.html#/sources/598\">598</a>). Other reconstructions have been offered, and what the hand held remains unknown."
  },
  {
   "anchor": "has been since it came out of the ground",
-  "note": "Three readings are current: that the statue is Praxiteles’s own work; that it is a later copy of his lost original; and that it is by a different, lesser-known sculptor of the same name (<a href=\"../../index.html#/sources/598\">598</a>). The Louvre records that many experts call it an original while others place it in the late Hellenistic period (<a href=\"../../index.html#/sources/600\">600</a>); the Perseus record states the question is still debated and inclines toward a later copy (<a href=\"../../index.html#/sources/599\">599</a>). This card therefore does not assert that it is an original."
+  "note": "Three readings are current: that the statue is Praxiteles’s own work; that it is a later copy of his lost original; and that it is by a different, lesser-known sculptor of the same name (<a href=\"../../index.html#/sources/598\">598</a>). The Louvre records that many experts call it an original while others place it in the late Hellenistic period (<a href=\"../../index.html#/sources/600\">600</a>); the Perseus record states the question is still debated and inclines toward a later copy (<a href=\"../../index.html#/sources/599\">599</a>). Whether the statue is an original by Praxiteles therefore remains an open question."
  },
  {
   "anchor": "a single sentence by the traveller Pausanias",
@@ -36,7 +36,7 @@ window.PRIMER_FOOTNOTES = [
  },
  {
   "anchor": "The two sides of this statue were not finished to the same standard.",
-  "note": "“The treatment of the front and back of the statue differs so greatly that it has sometimes been classified as an unfinished work” (<a href=\"../../index.html#/sources/600\">600</a>). The difference is one of the grounds on which the statue has been argued about: an unfinished original, a workshop piece and a copy made to stand in a temple niche would each explain it differently. The difference is plain in the detail image on this card."
+  "note": "“The treatment of the front and back of the statue differs so greatly that it has sometimes been classified as an unfinished work” (<a href=\"../../index.html#/sources/600\">600</a>). The difference is one of the grounds on which the statue has been argued about: an unfinished original, a workshop piece and a copy made to stand in a temple niche would each explain it differently. The difference is plain when the statue is seen from the right-rear."
  },
  {
   "note": "Unresolved: the attribution, the date, and whether the composition derives from an earlier type, the <cite>Eirene and the Infant Ploutos</cite> of Kephisodotos, as has been proposed. The conventional name and date are both contested."

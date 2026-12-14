@@ -11,7 +11,7 @@
 <section class="later"><h2>Why this matters later</h2><p>Greek vase painting is where the Western tradition of drawing from mythology begins. In the Renaissance deck, you will meet Botticelli’s <em>Primavera</em> and <em>The Birth of Venus</em>, large paintings of classical gods made nearly two thousand years later. They are among the first major Renaissance works to take their subjects from Greek and Roman myth rather than the Bible. That long story begins on painted vases like this one.</p></section>
 <section class="sources"><strong>Image credits.</strong> Attic red-figure volute krater attributed to Euphronios, circa 510–500 B.C.E., Museo Archeologico Nazionale, Arezzo, inv. 1465; main scene of Herakles and Telamon fighting the Amazons; main and detail image credits are provided in the image records.</section><nav class="nav"><span>Case 6 · Red-figure krater</span><a href="CL-07-winged-victory-of-samothrace-revision.html">Next: Winged Victory of Samothrace →</a></nav>
 </main><script>const stage=document.getElementById('stage'),image=document.getElementById('mainImage'),lens=document.getElementById('lens'),on=document.getElementById('on'),off=document.getElementById('off');let enabled=false;function setMagnifier(value){enabled=value;on.classList.toggle('active',value);off.classList.toggle('active',!value);lens.classList.toggle('show',value)}on.addEventListener('click',()=>setMagnifier(true));off.addEventListener('click',()=>setMagnifier(false));stage.addEventListener('pointermove',event=>{if(!enabled)return;const rect=stage.getBoundingClientRect(),x=event.clientX-rect.left,y=event.clientY-rect.top,scale=2.5;lens.style.left=x+'px';lens.style.top=y+'px';lens.style.backgroundImage=`url(${image.currentSrc})`;lens.style.backgroundSize=`${rect.width*scale}px ${rect.height*scale}px`;lens.style.backgroundPosition=`${-(x*scale-90)}px ${-(y*scale-90)}px`});stage.addEventListener('pointerleave',()=>lens.classList.remove('show'));stage.addEventListener('pointerenter',()=>{if(enabled)lens.classList.add('show')});</script><script src="primer-shell.js"></script><script>
-window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page. The last note gathers open questions and related topics.';
+window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page.';
 window.PRIMER_FOOTNOTES = [
  {
   "anchor": "it is attributed to Euphronios on the evidence of its drawing",
@@ -23,7 +23,7 @@ window.PRIMER_FOOTNOTES = [
  },
  {
   "anchor": "a generation after Athenian potters worked out the red-figure technique",
-  "note": "Red-figure appears in Athens about 530–525 B.C.E. Euphronios was active about 520–505 and belongs to the second wave, the group of painters Beazley called the Pioneers, with Euthymides and Phintias (<a href=\"../../index.html#/sources/603\">603</a>). This card previously placed the invention of the technique at 515, which conflicted with its own Words to Know entry."
+  "note": "Red-figure appears in Athens about 530–525 B.C.E. Euphronios was active about 520–505 and belongs to the second wave, the group of painters Beazley called the Pioneers, with Euthymides and Phintias (<a href=\"../../index.html#/sources/603\">603</a>)."
  },
  {
   "anchor": "Herakles and Telamon battling the Amazons",

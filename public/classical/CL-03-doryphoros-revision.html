@@ -48,7 +48,7 @@
   </main>
   <script>const stage=document.getElementById('stage'),image=document.getElementById('mainImage'),lens=document.getElementById('lens'),on=document.getElementById('on'),off=document.getElementById('off');let enabled=false;function setMagnifier(value){enabled=value;on.classList.toggle('active',value);off.classList.toggle('active',!value);lens.classList.toggle('show',value)}on.addEventListener('click',()=>setMagnifier(true));off.addEventListener('click',()=>setMagnifier(false));stage.addEventListener('pointermove',event=>{if(!enabled)return;const rect=stage.getBoundingClientRect(),x=event.clientX-rect.left,y=event.clientY-rect.top,scale=2.5;lens.style.left=x+'px';lens.style.top=y+'px';lens.style.backgroundImage=`url(${image.currentSrc})`;lens.style.backgroundSize=`${rect.width*scale}px ${rect.height*scale}px`;lens.style.backgroundPosition=`${-(x*scale-90)}px ${-(y*scale-90)}px`});stage.addEventListener('pointerleave',()=>lens.classList.remove('show'));stage.addEventListener('pointerenter',()=>{if(enabled)lens.classList.add('show')});</script>
 <script src="primer-shell.js"></script><script>
-window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page. The last note gathers open questions and related topics.';
+window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page.';
 window.PRIMER_FOOTNOTES = [
  {
   "anchor": "a different Roman copy made in bronze",
@@ -60,7 +60,7 @@ window.PRIMER_FOOTNOTES = [
  },
  {
   "anchor": "What survives are Roman copies",
-  "note": "The best known is the marble from the Palaestra at Pompeii, now in the Museo Archeologico Nazionale, Naples, about 2.12 m high — the statue in this card’s main image. Several other marble copies survive, along with at least four copied heads (<a href=\"../../index.html#/sources/587\">587</a>). A copyist working in marble had to add supports the bronze never needed: the tree stump behind the right leg and the strut at the wrist are the copyist’s engineering, not Polykleitos’s design."
+  "note": "The best known is the marble from the Palaestra at Pompeii, now in the Museo Archeologico Nazionale, Naples, about 2.12 m high. Several other marble copies survive, along with at least four copied heads (<a href=\"../../index.html#/sources/587\">587</a>). A copyist working in marble had to add supports the bronze never needed: the tree stump behind the right leg and the strut at the wrist are the copyist’s engineering, not Polykleitos’s design."
  },
  {
   "anchor": "Polykleitos did not invent it",
