@@ -105,6 +105,10 @@ With no notes defined the file does nothing, so the tag is harmless on a page no
 The notes block is inserted above the image-credit section. Note the source-link path differs from
 the cards: `../../index.html#/sources/N`.
 
+The line at the foot of a primer page holds image credits only, headed **Image credits.** (Rick,
+2026-12-13). Every source of fact goes in a footnote, attached to the claim it supports and entered
+in `content/sources.js`. A source that supports no claim on the card is not listed on the page.
+
 Four files in `public/classical/` do not load the shell and are not wired:
 `CL-15-column-of-trajan.html`, `CL-16-roman-basilica.html`, `CL-20-livia-garden-fresco.html`
 (all superseded by `-revision` versions) and `classical-primer-complete.html`.
@@ -154,10 +158,18 @@ thing from citing it as a source.
   object and prefer it. Say plainly which figures are not traceable to any measurement.
 - **State what remains unresolved.** A note that honestly leaves a question open is good. One that
   hides it is not.
-- **Mark every work not personally opened.** `not seen` for a work cited at second hand, naming the
-  source it came through. `not consulted` for a standard edition identified but not used. Put the
-  same marking in the Sources page entry.
-- **Quote primary documents in the original language**, with the translation attributed.
+- **Write about the history, never about the card or its checking** (Rick, 2026-12-13). A note
+  reports what the sources say about the object. It never says what the card does or does not give,
+  what could not be reached or checked, or that a translation was made for the card. Remarks of that
+  kind (a database that did not respond, a figure not checked against a survey, which of two
+  disagreeing sources the card follows) go in `CARD_CORRECTIONS.md`. The closing scope note follows
+  the same rule.
+- **Mark every work not personally opened**, in ordinary scholarly form inside the note: “cited in
+  Winter (643)”, “text as printed in Galinier (650)”. In the Sources page entry, write `not seen` for
+  a work cited at second hand, naming the source it came through, and `not consulted` for a standard
+  edition identified but not used.
+- **Quote primary documents in the original language**, with the translation attributed when it is
+  someone else’s (“Loeb translation, 1921”). A translation with no translator named is the card’s own.
 - **Distinguish the text used from the standard edition.** They are different claims.
 - **Flag reported speech as reported speech.** A biographer quoting an artist decades later is
   testimony, not a document.
@@ -168,8 +180,13 @@ thing from citing it as a source.
   is recorded in `CARD_CORRECTIONS.md`, which is where the editing history belongs.
 - **State where the evidence stops** — no technical examination possible, no conservation file, no
   surviving original.
-- **Scope notes** close the apparatus: what the card does not claim, which literature it does not
-  engage, which variants it leaves out, and why.
+- **Scope notes** close the apparatus, written as plain statements about the history (Rick,
+  2026-12-13). Open with “Unresolved:” for questions the evidence does not settle, say “The sources
+  cited here do not give…” where the notes’ sources are silent, and list “Related topics:” for
+  matters the notes do not take up. Never “This card does not claim…”. Call a question unresolved
+  only when it is: a matter that is documented but not covered goes under Related topics. The page’s
+  `PRIMER_FOOTNOTE_NOTE` reads: “Numbers in parentheses are entries on the Sources page. The last note
+  gathers open questions and related topics.”
 
 ---
 
@@ -202,6 +219,12 @@ so on the card is better than dropping it silently — the student learns someth
   defined on an earlier card in play order.
 - Each term must be demonstrable from this card.
 - `pron` empty unless the pronunciation rules in `DESIGN_RULES.md` call for a guide.
+- **No guide for an everyday English word (Rick, 2026-12-13).** The audience is 14 to 17 years old.
+  A word that a student of that age has heard and probably used (for example Colossal, Stylization,
+  Canon, Mosaic, Dome, Relief, Column) gets no pronunciation guide, even when the card uses it in an
+  art-historical sense. Keep the guide for foreign words and for terms used only in art and
+  architecture that are hard to say (for example Caryatid, Kore, Contrapposto, Oculus, Tesserae).
+  When unsure, keep the guide and list the term for Rick.
 
 ---
 

@@ -13,7 +13,7 @@
 <body>
   <main>
     <header>
-      <div class="period">Classical Period, circa 600 B.C.E. – 300 C.E.</div>
+      <div class="period">Classical Period, circa 650 B.C.E. – 300 C.E.</div>
       <div class="foundation">Foundations of Western Art</div>
       <span class="case-number">Case 2 of 21</span>
       <h1>Discobolus</h1>
@@ -50,7 +50,7 @@
         <li>Both statues are Roman marble copies of Myron’s lost bronze, and both are carved in marble from the island of Paros. The right figure, the Lancellotti Discobolus, is the most completely preserved copy known; its head turns back over the shoulder, matching the way an ancient writer described the lost original. The left figure has lost its head and arms.</li>
       </ul>
     </section>
-<section class="later"><h2>Why this matters later</h2><p>Myron’s discovery that one frozen moment can hold a whole action becomes an engine of later sculpture. Within this deck, <em>Doryphoros</em> shows the body at rest and introduces contrapposto. Much later, you will meet Michelangelo’s Sistine Chapel ceiling in the Renaissance deck and Bernini’s dramatic sculptures in the Baroque deck. Both push this sense of movement even further.</p></section>
+<section class="later"><h2>Why this matters later</h2><p>Myron’s discovery that one frozen moment can hold a whole action becomes an engine of later sculpture. Within this deck, <em>Doryphoros</em> shows the body at rest and introduces a relaxed pose, with the weight on one leg. Much later, you will meet Michelangelo’s Sistine Chapel ceiling in the Renaissance deck and Bernini’s dramatic sculptures in the Baroque deck. Both push this sense of movement even further.</p></section>
     <section class="sources"><strong>Image credit.</strong> Carole Raddato, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</section>
     <nav class="nav"><span>Case 2 · Discobolus</span><a href="CL-03-doryphoros-revision.html">Next: Doryphoros →</a></nav>
   </main>
@@ -58,7 +58,7 @@
     const stage=document.getElementById('stage'),image=document.getElementById('mainImage'),lens=document.getElementById('lens'),on=document.getElementById('on'),off=document.getElementById('off');let enabled=false;function setMagnifier(value){enabled=value;on.classList.toggle('active',value);off.classList.toggle('active',!value);lens.classList.toggle('show',value)}on.addEventListener('click',()=>setMagnifier(true));off.addEventListener('click',()=>setMagnifier(false));stage.addEventListener('pointermove',event=>{if(!enabled)return;const rect=stage.getBoundingClientRect(),x=event.clientX-rect.left,y=event.clientY-rect.top,scale=2.5;lens.style.left=x+'px';lens.style.top=y+'px';lens.style.backgroundImage=`url(${image.currentSrc})`;lens.style.backgroundSize=`${rect.width*scale}px ${rect.height*scale}px`;lens.style.backgroundPosition=`${-(x*scale-90)}px ${-(y*scale-90)}px`});stage.addEventListener('pointerleave',()=>lens.classList.remove('show'));stage.addEventListener('pointerenter',()=>{if(enabled)lens.classList.add('show')});
   </script>
 <script src="primer-shell.js"></script><script>
-window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page. The last note records what this card does not claim.';
+window.PRIMER_FOOTNOTE_NOTE = 'Numbers in parentheses are entries on the Sources page. The last note gathers open questions and related topics.';
 window.PRIMER_FOOTNOTES = [
  {
   "anchor": "in bronze around 455 B.C.E.",
@@ -89,7 +89,7 @@ window.PRIMER_FOOTNOTES = [
   "note": "Lucian, <cite>Philopseudes</cite> (The Lover of Lies) 18, where a speaker identifies a statue as the discus-thrower, “his head turned back toward the hand that holds the discus” (Loeb translation, <a href=\"../../index.html#/sources/584\">584</a>; public-domain Fowler translation at <a href=\"../../index.html#/sources/583\">583</a>). Two cautions. The Lancellotti was restored by Giuseppe Angelini soon after its discovery, and how far that work altered the head is not settled, so the position should not be treated as untouched ancient evidence. The British Museum’s Townley copy was restored with the head turned the wrong way, and its head was not original to that statue in any case (<a href=\"../../index.html#/sources/585\">585</a>)."
  },
  {
-  "note": "This card takes no position on where Myron’s original stood, on whether the pose would actually work as a discus throw — a question raised often since the nineteenth century — or on how the surviving copies relate to one another. It treats the attribution to Myron as the standard one, which rests on Lucian rather than on any signature."
+  "note": "Unresolved: where Myron’s original stood; whether the pose would actually work as a discus throw, a question raised often since the nineteenth century; and how the surviving copies relate to one another. The attribution to Myron is the standard one, and it rests on Lucian rather than on any signature."
  }
 ];
 </script>

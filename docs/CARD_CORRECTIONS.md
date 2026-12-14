@@ -10,6 +10,402 @@ Each card commits on its own, so any single correction can be reverted without d
 
 ---
 
+## Early Medieval
+
+### Be An Art Historian questions, EM play cards 1–12, keep or drop — 2026-12-13
+
+- Rick chose the "middle course": a card keeps its question only when a strong one exists (real reasoning, no description of what the student can see, not answerable by a bright 4th grader in five words); otherwise the card shows the heading and the observations box only. Rule added to DESIGN_RULES.md.
+- Kept unchanged: card 2 (EM-03), card 3 (EM-04), card 4 (EM-10), card 5 (EM-11), card 11 (EM-13).
+- Kept, description removed: card 7 (EM-12) Hagia Sophia now reads "Look back at the Pantheon (CL-14). What did Hagia Sophia's builders gain, and what did they risk, with their dome?" (Rick: "Keep both").
+- Replaced: card 12 (EM-09) Bawit now asks "Scholars disagree about whether the upper half shows the Ascension or the Second Coming. What evidence can you find in the niche that might help you decide?"
+- Heading and box only (closing emptied): card 1 (EM-01), card 6 (EM-30, review link to CL-21 removed), card 8 (EM-02), card 9 (EM-26), card 10 (EM-05).
+- app.js: the Be An Art Historian heading now shows even when a card has no question, with the observations box directly under it.
+
+### EM Card 12 in play order (data id EM-09) Painted niche from Bawit, Room 6 — 2026-12-13
+
+- Words to Know: Nimbus removed (now defined on EM Card 10); Frontal removed (CL-01 already defines Frontality; the feature label keeps "Frontal poses"). Mandorla and Tempera added. Niche kept (its pronunciation stays hidden by the familiar-words list).
+- Work line now names Room 6 and both zones. Intro wording tightened ("ring of light"; Mary "holds" the child). Origin text names the assembly room.
+- Story rewritten from Art and Architecture of the Middle Ages (12), Thelma K. Thomas's Dumbarton Oaks essay (11), the University of Bologna record (178) and Weshahy and others 2018 (737): the monastery and its excavation; Room 6 as an assembly room for visitors; the upper zone (mandorla, wheeled throne with flames, four living creatures among many-eyed wings, archangels) with the Ascension and Second Coming readings both given; the lower zone (Mary and child, apostles with books, Peter's key, Greek labels, two local saints, Thomas's monks-as-apostles reading); the painters' and plasterers' inscriptions at the site.
+- Size 220 x 170 cm and tempera technique from (12) and (737); (178) catalogues it as fresco, noted. Room and inventory numbers differ among the sources (Room 6 / inv. 7118 in 11 and 12; chapel VI / inv. 1220 in 178; inv. 7118 / chapel 28 or 29 in 737); set out in the scope note.
+- Source 737 added. creditsOnly set; the separate sourceNums.push(178) line folded into the card's list.
+- Closing question replaced under the 2026-12-13 rule: "The upper half shows Christ enthroned in heaven, and the lower half shows him again as a small child on Mary's lap. Why might the painter have shown Christ twice, in two such different forms, in one niche?" No review link. Background for teachers, kept off the card so the question does not answer itself: Art and Architecture of the Middle Ages (12) reads the placement of Christ above and Mary with the child below as stressing Christ's divine and human natures, in line with the Miaphysite position of the Egyptian church.
+
+### EM Card 11 in play order (data id EM-13) Vienna Genesis, folio 15v — 2026-12-13
+
+- Scene identified from the Austrian National Library's conservation volume (source 176, p. 318, fig. 30: folio 15, page 30) and Henry Maguire's commentary (source 736): Jacob sends Joseph to Shechem, Joseph parts from Benjamin, an angel leads Joseph, a man in the field directs him, and the brothers see him coming at Dothan. Folio 15v confirmed.
+- Detail photo caption and alt text corrected. They described an old man "receiving two small children"; the crop shows Jacob holding the young Benjamin while Joseph bends to kiss him goodbye. Additional detail alt text made more specific.
+- Words to Know: Continuous narrative removed (already defined on CL-15; the feature label keeps the term). Miniature added. Parchment definition shortened; the unsourced "rare and costly treatment" removed. Register not used (defined on EM-10).
+- Removed undocumented claim from the intro: "The painter scraped and dyed the animal skin." The parchment maker, dyer, scribe and painters were not the same person, and the sources do not say who did which job.
+- Feature "Continuous narrative" redefined for this page; click areas for it moved onto the four places Joseph appears (the old areas fell on Benjamin and on unrelated figures).
+- Story rewritten from the conservation studies: 24 surviving leaves and 48 miniatures, Mazal's estimate of 96 leaves (not seen); date and possible places of origin; private owner; sheepskin parchment dyed with orchil, now faded, and darkened silver ink (source 735); seven painters' palettes labeled A to G, with this page by painter D, and no underdrawings (source 734); the scenes on the page.
+- Sources 734 (Hofmann and others, the miniatures chapter), 735 (Restaurator 2022) and 736 (Maguire, Visual Commentary on Scripture) added. Source 176's citation completed with editor, publisher and year (number unchanged). Source 22 (publisher's facsimile page) dropped from this card's list; its claims about Justinian and Antioch are stronger than the scholarly sources support. creditsOnly set.
+- Closing question replaced under the 2026-12-13 rule (Rick chose this option on 2026-12-13): "This painter worked straight onto the purple parchment, with no drawing underneath to guide them. What does that suggest about how the painter learned the craft and prepared to paint a page like this?" No review link. "Costly" left out because the cited sources do not state the cost of purple parchment.
+- docs/IMAGE_CREDITS.md: detail photo 2 entry now matches the file the card shows (the building crop); the folio 17v musicians file is kept but marked as not shown on the card.
+
+### EM Card 10 in play order (data id EM-05) Saint Peter icon, Sinai — 2026-12-13
+
+- Words to Know: Icon and Encaustic removed (now defined on EM Card 09, the Christ Pantocrator icon); Roundel removed (already defined on CL-21; the feature label keeps the word). Nimbus kept with a shorter definition (the square-nimbus sentence was unsourced and does not apply here). Attribute added, with the definition already used on the Late Medieval cards.
+- Removed undocumented claims: "for about 1,400 years" and "sent there" (origin text); "so the panel seems to look back at you" (intro).
+- Story rewritten: Peter's keys as his attribute (Matthew 16:19); Christ with a cross in his nimbus in the center roundel; the two side figures named as the Virgin and Saint John the Evangelist by the Foundation of the Hellenic World but called uncertain in Art and Architecture of the Middle Ages, and both views given; date about 600 with Levine's caution; Constantinople attribution given as some scholars' view; survival through Iconoclasm.
+- Size 93.4 x 53.7 cm from Art and Architecture of the Middle Ages. Weitzmann's 1976 catalogue cited as not seen.
+- Source 733 added (Foundation of the Hellenic World). Sources 30 and 31 dropped from this card's list (neither discusses this icon); 728 and 731 added; creditsOnly set.
+- Closing question replaced under the 2026-12-13 rule: "Three small portraits sit in a row above Peter. Why might the painter have placed these figures above the saint instead of beside him?" No review link.
+
+### Be An Art Historian questions, EM play cards 3, 5, 6 and Classical Primer CL-11, CL-12, second revision — 2026-12-13
+
+- Rick asked for questions with art-historical substance that push students to reason beyond the Story, not preference or "where does your eye go" questions ("this isn't an art appreciation course"). Approved replacements:
+  - EM-11 Santa Sabina: "These columns were taken from older Roman buildings. What would the builders have had to do to make reused columns work together in one long row?" (no review link)
+  - EM-04 Old Saint Peter's: "Look back at the Roman Basilica (CL-16). Why might Christians have chosen a Roman meeting hall, rather than a temple, as the model for their great church?"
+  - EM-30 Galla Placidia: "Look back at the Good Shepherd (CL-21). That shepherd is painted on plaster; this one is set in glass and gold. What could the mosaic makers show that the catacomb painter could not?"
+  - CL-11 What to notice: "Imagine standing in this room..." replaced by "Find the painted ledge at the bottom of the wall. What did the painter do to make it look solid?"
+  - CL-12 What to notice: "Follow the diagonal line of spears. Where does it lead your eye?" replaced by "Follow the diagonal line of spears. How does the mosaic maker use it to organize a crowded battle?"
+
+### EM Card 07 in play order (data id EM-12) Hagia Sophia: closing question — 2026-12-13
+
+- Rick chose a question that asks students to reason beyond the Story: "Look back at the Pantheon (CL-14). The Pantheon’s dome sits on a solid round wall, while Hagia Sophia’s has a ring of windows at its base. What did the builders gain, and what did they risk?" It replaces "Does Hagia Sophia’s dome look as heavy to you as the Pantheon’s?" The review link to CL-14 stays.
+
+### EM Card 08 in play order (data id EM-02) San Vitale apse: closing question — 2026-12-13
+
+- Rick judged "Which figure in this mosaic seems most important to you?" too weak for high-school students ("this isn't an art appreciation course") and chose a question about how the mosaic was made: "Look at the detail photo of the tesserae. How did the mosaic makers use the direction of the rows to shape the figures and their robes?" No review link.
+
+### EM Card 09 in play order (data id EM-26) Christ Pantocrator icon, Sinai — 2026-12-13
+
+- Date: "6th century C.E. (about 600)" became "6th century C.E." The sources disagree (first half of the 6th century in Aspra-Vardavaki 2002 and Smarthistory; 6th century at Harvard; about 600 in Art and Architecture of the Middle Ages; 7th century in the University of Michigan image record), and Levine 2009 cautions that a 6th-century date has not been proved. The range is given in a footnote and the scope note.
+- Removed undocumented claims: that the icon was made "at the monastery" (it conflicted with the card's own origin text and no source records where it was made); that the wax "has preserved the surface for about 1,400 years"; that it has been at Sinai "for about 1,400 years"; "judge and savior" (Pantocrator definition and intro); "mercy and judgment" (face clue); "a convention persisting across centuries" (hand clue); "teacher and source of divine law" (book clue); "jeweled" book (now "decorated").
+- Pantocrator now defined from Harvard's gloss ("All-Powerful") and the image type. Words to Know "Symmetry and asymmetry" dropped as everyday vocabulary for the age group; Icon and Encaustic added here because this is the first icon in play order. EM-05 (card 10) currently defines Icon and Encaustic too and must drop them when it is reviewed.
+- Story rewritten from the monastery's own site, the Michigan record, Aspra-Vardavaki 2002, Levine 2009 and the published summary of Chatzidakis and Walters 1967; the two-natures reading of the face is attributed to Harvard's record and Art and Architecture of the Middle Ages. Weitzmann's 1976 catalogue (no. B.1) is cited as not seen.
+- Size 84 x 45.5 cm confirmed by the Michigan record (84 x 45.5 x 1.2 cm). imageNote gives the height.
+- Sources 728-732 added. Source 31 (Britannica, encaustic) dropped from this card's list; creditsOnly set.
+- Closing question replaced: the old one gave the observation and asked "why". The new one asks how the painter handled the wax differently in the face and in the hair and beard, with no review link (no Classical Primer card offers a real comparison).
+- Detail caption no longer interprets the face ("differ in shape and expression").
+
+### EM Card 08 in play order (data id EM-02) Apse mosaic, San Vitale — 2026-12-13
+- Date: "circa 547 C.E." changed to "about 540–547 C.E.", the dating of the Museum of Ravenna's BYZART record (725); 547 is the consecration recorded by Agnellus (722, chapter 77). Other dates given by the sources are gathered in a footnote and the scope note.
+- Alt text: Christ holds a rolled scroll, not a book, and holds out a crown; the bishop's model of the church, the name labels, the clouds and the four streams added.
+- Intro and feature C: the old wording said the figures float with "almost no ... solid ground", but they stand on a strip of flowering ground. Feature C relabelled "Little sense of weight" (id unchanged). Feature B no longer says every figure faces the viewer directly. Feature A no longer claims the gold pieces are set at different angles (not in the sources cited).
+- Words to Know: Tesserae (defined as Tessera on CL-12) replaced by Patron; Hieratic and Apse kept.
+- Detail caption: the close-up is described as a mosaic at San Vitale, since its place in the church is not confirmed.
+- Be An Art Historian: "Which figure in this mosaic seems most important to you?" with no review link (Rick's Novice rule, 2026-12-13).
+- Story rewritten with 16 footnotes and a scope note; sources 722–727 added; credits only at the foot.
+
+### Be An Art Historian questions, EM play cards 3, 5, 6, 7 and Classical Primer CL-11, CL-12 — 2026-12-13
+Rick's rule: a closing question must not contain or hint at its own answer, and a review link appears only for a real compare-or-contrast (now in DESIGN_RULES.md). Applied on Rick's word ("Apply all"):
+- EM-11 Santa Sabina: review link to CL-14 removed; question now "Where does your eye go first when you look down the length of this church?" (the old question gave the answer: "where light can pour down into the room").
+- EM-04 Old Saint Peter's: keeps CL-16; question now "Where in Old Saint Peter's does the building lead your eye?" (the old question said the hall "leads people toward one end").
+- EM-30 Galla Placidia: keeps CL-21; question now asks what is the biggest change in how the shepherd is shown (the old question listed the gold, purple and cross).
+- EM-12 Hagia Sophia: keeps CL-14; question now "Does Hagia Sophia's dome look as heavy to you as the Pantheon's?" (the old question named the four arches and windows and said the dome looks lighter).
+- CL-11 prompt "Look for columns, ledges, and shadows. Which simple tools make the painting look three-dimensional?" now "Which details make the flat wall look as if it has depth?"
+- CL-12 prompt "How does it push your eyes toward Darius and his chariot?" now "Where does it lead your eye?"
+- EM-03 Arch of Constantine and EM-10 Junius Bassus questions unchanged (Rick).
+
+
+### EM Card 06 in play order (data id EM-30) Mausoleum of Galla Placidia — 2026-12-13
+
+This card is sixth in the deck's play order; it was reviewed after Hagia Sophia (seventh), which had
+been labelled "EM Card 06" in the review log by mistake.
+
+The card cited UNESCO (3), the City of Ravenna (73) and Art and Architecture of the Middle Ages (74),
+which stay. Added: the Emilia-Romagna regional heritage catalogue (715, 716), the University of
+Sussex database of Byzantine mosaics (717), Italy's ICCD photographic catalogue (718), Alwis and
+Swift's PBSR article (719, record seen), Susanna Elm's Berkeley essay (720) and Mackie's Byzantion
+article (721, record seen).
+
+1. **Date.** "About 425 C.E." gave one end of a range. The sources give 425–450 (regional catalogue),
+   about 430–50 (Sussex), about 425–30 (74) and 425 or 426 (73). Header, intro and origin now say
+   about 425–450; the footnote gives each.
+2. **Image description and clue.** The alt text said most arches hold "a narrow slit"; in the
+   photograph most are blind and a few frame narrow windows. The alt text and the Blind arches
+   clue now say so.
+3. **Intro.** "Its likely patron" is replaced by what the sources say she built (the church of
+   Santa Croce and two chapels in front of it). "Tiny glass pieces" was not documented; the
+   material note now says colored and gold pieces (717).
+4. **Story.** The general Story is replaced by four paragraphs: Galla Placidia, Santa Croce and the
+   narthex; the uncertain burial and purpose; the dome, the Good Shepherd and Saint Lawrence
+   lunettes; the restorations.
+5. **Words to Know.** Mosaic is already defined on the Alexander Mosaic card (CL-12); it is
+   replaced with Lunette (with a pronunciation guide).
+6. **Be An Art Historian.** One question, with a review link to the Good Shepherd (CL-21).
+7. **Credits.** creditsOnly; source notes are in the footnotes.
+
+Less sure:
+- Elm (720) is a short essay on a university blog, used for the death in 450, the son's name and
+  the sarcophagi.
+- Alwis and Swift (719) and Mackie (721) were seen as records only.
+- The ICCD record (718) is for a photograph of the lunette, used for its location and the Kibel
+  restoration.
+
+### EM Card 06 (data id EM-12) Hagia Sophia — 2026-12-13
+
+The card cited Smarthistory (18), the Met essay (19), Britannica (20) and PBS Building Big (173).
+Smarthistory and the Met stay; Britannica and PBS were not needed for any footnote and were
+dropped from the card. Procopius (708), Mango's translations of Agathias, Theophanes and Malalas
+(709), UNESCO (710), Diker et al. (711), Neumeier and Anderson (712), Çelebi (713) and Eldem (714)
+were added.
+
+1. **Dome size.** The scale line said "more than 31 m (about 101 ft)" while BUILD_STATUS recorded a
+   correction to about 32 m. Diker et al. measure the dome as 31.19 m one way and 32.55 m the
+   other; the line now gives about 31 to 32.5 m and says it is not a perfect circle.
+2. **Intro.** "Its great innovation was a huge dome carried on pendentives" overstated the claim
+   (no source cited here calls the pendentive Hagia Sophia's invention) and was reduced to a
+   description. "Seems to float" moved into the Story as Procopius's own words.
+3. **Roundels.** "Added during a nineteenth-century restoration" and "two of eight disks" were not
+   supported by the sources found; the Story now says they were hung in the 1800s and names the
+   calligrapher. The count is left to the scope note.
+4. **Story.** Now gives the Nika fire and rebuilding from Procopius, his description of arches,
+   pendentives and light, the fall of the first dome in 558 and the higher second dome dedicated
+   in 562, later partial collapses (989, 1346), the mosque of 1453, the museum of 1934 and the
+   return to a mosque.
+5. **Be An Art Historian.** One question with one review link, to the Pantheon (CL-14), comparing
+   a dome on four arches with one on a solid wall.
+
+Notes on sources:
+
+- Agathias, Theophanes and Malalas are quoted in Cyril Mango's translations as reproduced on
+  Columbia's Medieval Architecture site; Mango's book was not seen directly.
+- The 1940 Loeb translation of Procopius is read in Bill Thayer's transcription.
+- Rededication date: Mango's note gives 24 December 562, Diker et al. 24 December 563; the card
+  keeps 562 and the footnote gives both.
+- Neumeier and Anderson (712) were seen as front matter and list of figures only; Çelebi (713) as
+  abstract; Eldem (714) as record only, so no year is given for the return to use as a mosque.
+- "In Justinian's lifetime" for Procopius rests on the text's own praise of the living emperor.
+
+Words to Know changed 2026-12-13, at Rick's request: Dome is already defined on the Pantheon
+card (CL-14), which this card's closing question sends students to. It was removed; Byzantine and
+Pendentive stay, so the box has two entries.
+
+### EM Card 05 (data id EM-11) Santa Sabina — 2026-12-13
+
+The card cited only the Lumen Learning page (16), which stays. Grove Art Online's entry as held in
+MIT's DOME record (705), Joan Barclay Lloyd's PBSR article (706) and Alberto Virdis's 2025 article
+(707) were added.
+
+1. **"Rounded east end."** No cited source gives the church's compass orientation; the clue is
+   now "Rounded end (apse)". The image note's "right side" was also unsupported and now reads
+   "long side".
+2. **Intro.** "One of the best-preserved early Christian basilicas" and "almost no windows at
+   ground level" were undocumented and were removed. The intro now says that much of the
+   fifth-century church still stands (Lumen 16; Grove 705).
+3. **Story.** The Story held a general account of the basilica type. It now gives the founding
+   under Celestine I and the inscription naming Peter of Illyria, the Liber Pontificalis's
+   "bishop" Peter, the two personified Churches beside the inscription, the reused columns and
+   surviving marble revetment, the 1222 grant to the Dominicans, and Muñoz's restorations
+   (1914–19, 1936–38) with the stucco window screens he found.
+4. **Scale, material.** "A full-sized church" replaced with Grove's nave measurement (48.0 x
+   13.5 m); the material note now gives the 24 Corinthian columns, the marble revetment and the
+   window count.
+5. **Be An Art Historian.** One question with one review link, to the Pantheon (CL-14), on light
+   from above. CL-16 was not used because Old St. Peter's already sends students there.
+6. **Map text.** "Built" changed to "founded", matching the inscription; "on the top of" from Grove.
+
+Notes on sources:
+
+- Barclay Lloyd (706) was seen as its notes and Italian summary, not its body text. Oakeshott's
+  transcription of the inscription and Duchesne's Liber Pontificalis are cited through her notes.
+- The English translation of the inscription in note 2 was made for this card from the Latin.
+- The inscription's place on the inner entrance wall rests on Barclay Lloyd's mention of the
+  facade windows above it.
+- Who Sabina was, and the wooden doors, are left to the scope note: no source above treats them.
+
+Words to Know changed 2026-12-13, at Rick's request: Basilica is already defined on the Roman
+Basilica card (CL-16). It was replaced, on Rick's choice, with Corinthian order, which the card names in its
+material note ("Corinthian capitals") and shows in the interior photograph. It completes the set
+with Doric order (CL-04) and Ionic order (CL-19), and like them has no pronunciation guide.
+Apse was not used because EM-02 (San Vitale) already defines it.
+Clerestory and Nave stay.
+
+### EM Card 04 (data id EM-10) Sarcophagus of Junius Bassus — 2026-12-13
+
+The card cited Smarthistory (13), the Judaism and Rome record (14) and the Museo della Civiltà
+Romana's cast record (15). All three stay; 698 and 702–704 were added.
+
+1. **Find place.** The map text said the coffin "was found in 1597 beneath Old Saint Peter's
+   Basilica". It was found in 1597 beneath the pavement of the Cappella Clementina of the new
+   basilica (703, 451); it had been buried near Peter's shrine in the old church (698, 702). Now
+   "buried in Old Saint Peter's, near the apostle's shrine. It came to light beneath the floor of
+   Saint Peter's in 1597."
+2. **"Became a Christian shortly before he died"** (intro). The inscription says only *neofitus*,
+   newly baptized (14, 702, 704). Now "newly baptized as a Christian", with a note on the common
+   deathbed-convert reading.
+3. **Date.** Tombstone "359 C.E." is the date of Bassus's death, not a recorded date of carving.
+   Now "circa 359 C.E."; intro and map text no longer say "carved in 359".
+4. **Story.** The second paragraph ("The familiar Roman columns and carefully draped figures frame
+   stories") described what the student can see and was replaced. The Story now covers Bassus's
+   office and death (14, 702), his baptism (14, 702, 704), the funeral poem on the lid and the
+   Cameron–Mondin disagreement (703), the burial and the finds of 1597 and the 1940s (698, 702,
+   703).
+5. **Scale.** "A sarcophagus is a full-sized stone coffin" gave no measurement. Now about 141 ×
+   243 × 144 cm (702, agreeing with the cast, 15). The Judaism and Rome record gives c. 182 × 234
+   × 152 cm (14); no holding-museum measurement was found.
+6. **Setting.** Kept as the Treasury Museum (14, 702). The cast record (15) gives the Vatican
+   Grottoes, apparently the earlier location; noted in the footnote.
+7. **Material.** The old text described the carving's light and shadow (observable). Now states
+   the marble, the two rows, the Seasons on the ends and the lid poem (14, 702, 703).
+8. **Be An Art Historian.** One high-school question with one review link, to the Portonaccio
+   Sarcophagus (CL-17).
+
+Notes on sources:
+
+- The inscription's Latin is quoted from the Judaism and Rome edition (14); Nasscal's transcription
+  (702) gives the day as VII rather than VIII Kal. Sept., which does not give 25 August, and was not
+  followed.
+- Cameron (ZPE 139, 2002) and Malbon (1990) were not opened; cited through Mondin and Nasscal.
+- Rutgers (704) was seen as a summary only.
+- No source opened says whether the figure of Daniel is a modern restoration; the card says
+  nothing about it.
+- Words to Know: Sarcophagus and High relief are also defined on the Classical Primer card CL-17.
+  Left unchanged for Rick to decide, since the primer is not one of the 204 deck cards.
+
+Words to Know changed 2026-12-13, at Rick's request: Sarcophagus and High relief already appear
+on the Portonaccio Sarcophagus card (CL-17), which this card's closing question sends students to.
+They were replaced with Neophyte (with a pronunciation guide) and Prefect, both tied to this card.
+Register stays.
+
+### EM Card 03 (data id EM-04) Old St. Peter's Basilica — 2026-12-13
+
+The card cited Kinney (6), Britannica (7) and Smarthistory (175). Britannica supported no claim
+that survives and was dropped from `sourceNums`; Kinney stays, and Smarthistory stays as the
+general entry. Sources 695–701 were added.
+
+1. **Demolition date.** The intro, `imageNote` and map text said the church was "torn down in the
+   early 1500s". Julius II laid the first stone of the new church on 18 April 1506 (696); a wall of
+   1538 kept the old nave in use until the early 1600s (701); the rest was cleared under Paul V,
+   elected 1605 (696). All three places now say "taken down in stages between 1506 and the early
+   1600s".
+2. **Founding date.** The tombstone's "begun circa 330 C.E." and the intro's "built around 330" are
+   not supported: the attribution to Constantine rests on the Liber Pontificalis, and recent
+   scholarship divides between Constantine and his sons (695, 697, 698). Now "built in the 300s
+   C.E.", with the debate set out in the Story and footnotes.
+3. **Story.** The second paragraph ("The long church, crossing space, and courtyard organized the
+   approach") described what the student can see and was replaced. The Story now covers the shrine
+   and Gaius's "trophies" (695, 699), the founding debate (695–698), Charlemagne's coronation (700)
+   and the century-long demolition (696, 701).
+4. **Scale.** "The drawing shows a large church complex rather than a single object" gave no
+   measurement. Now about 120 m by 64 m with 88 columns (696, 6).
+5. **Material note.** Rewritten to say when the drawing was printed and to name Alfarano and
+   Grimaldi, who recorded the old church (695, 6).
+6. **Map heading** set to "Where the Church Stood", since the map marks where the building stood, not where the drawing was made.
+7. **Be An Art Historian.** The old question was replaced by one high-school-level question with
+   one review link, to the Roman Basilica (CL-16), which already points students forward to this
+   card.
+
+Notes on sources:
+
+- Liverani (697) was seen as abstract only; his position is described from the abstract and from
+  Logan's account of it (698).
+- Westall (Historia 64, 2015) and Krautheimer were not opened and are cited through Logan (698).
+- The Liber Pontificalis text for 800 is quoted from Brackmann (700), not from Duchesne's edition.
+- Who drew the 1901 reconstruction in Lowrie's book was not established; the credit is unchanged.
+- Zander's essay (696) gives no date or catalogue title on its face; the entry gives none.
+
+
+### EM Card 02 (data id EM-03) Arch of Constantine — 2026-12-13
+
+The card's sources were World History Encyclopedia (4), a Lumen Learning open-course chapter (5) and
+Smarthistory (174). Under §6 the first two may not be cited for facts and the third is pedagogy
+only. Sources 4 and 5 were removed from the card's `sourceNums` (no other card cites them; their
+entries stay on the Sources page, never renumbered). Smarthistory (174) stays as the general entry
+the card was built from. New sources 691–694. The foot shows image credits only (`creditsOnly:true`).
+
+Corrections:
+
+1. **Story.** The second paragraph ("Their different styles help us see…") described what the
+   student can see and was replaced. The Story now covers the victory of 28 October 312, the
+   Senate's dedication in 315 at the decennalia (691, 692), the inscription (CIL VI 1139, 692), the
+   reuse and recutting of older reliefs (691, 694), and the Constantinian frieze (693, 694).
+2. **Intro.** "built … in 315 C.E. to celebrate a military victory in Rome": the arch was dedicated in
+   315 for a victory won in 312 outside the city. Now "dedicated … in 315 C.E. to celebrate his
+   victory over a rival emperor three years earlier." The map text "built in Rome in 315" became
+   "dedicated in Rome in 315".
+3. **Dimensions.** "About 20 m (66 ft) high and 25 m (82 ft) wide" is now "About 21 m (69 ft) high,
+   25 m (82 ft) wide and 7.4 m (24 ft) deep" (693). Published widths vary between about 25 and
+   26 m; none was checked against a survey.
+4. **Setting.** "between the Colosseum and the Roman Forum, along a route used for public
+   processions" is now the Park's wording: on the triumphal route between the Circus Maximus and
+   the Arch of Titus (691).
+5. **Material.** "combines stone and marble" was not documented and was removed; the reused reliefs
+   and the Constantinian parts are now listed and footnoted (693, 694).
+6. **Detail caption.** Now names the scene. The photograph shows the frieze section with the speaker's
+   platform, the section Fowler (693) places on the left of the north face ("the emperor addressing
+   the Forum"); the identification of the photograph with that section is this project's, made by
+   comparing the scene with that description.
+
+Notes on sources:
+
+- The 25 July date is the Park's (691); Gregori and Filippini (692) give 315 without a day.
+- The Park says every emperor's head was recut as Constantine; The Art of Making (694) says some of
+  the round panels' heads were recut as Licinius. Left as unresolved in the scope note.
+- Elsner (PBSR 68, 2000), Wilson Jones (JSAH 59, 2000) and Pensabene and Panella (1999) are the
+  standard studies; none was open to this pass, and none is cited.
+
+Be An Art Historian (Rick, 2026-12-13): the closing question was rewritten at high-school level
+and now sends students back to the Column of Trajan (CL-15), the one review link. A second step
+comparing the arch with the Arch of Titus (CL-13) was removed at Rick's direction: at Novice level
+the closing holds one review link and one question only (recorded in the standard).
+
+Words to Know changed 2026-12-13, at Rick's request: Triumphal arch and Spolia are already
+defined on the Arch of Titus card (CL-13). They were replaced with Tondo (with a pronunciation
+guide, an Italian word), shown by the two Hadrianic roundels in the photograph, and
+Naturalistic, which the intro uses. Classical stays.
+
+### EM-01 The Four Tetrarchs — 2026-12-13
+
+The card rested on one source, Smarthistory (1), which the standard treats as pedagogy only. The
+Story's second paragraph described what the student can see (blocky bodies, matching caps,
+embracing arms), which §3 forbids in Novice Story text. It was replaced, and the Story now tells
+the history of the group in five paragraphs with ten footnotes and a closing scope note.
+
+Corrections:
+
+1. **"Crusaders carried them to Venice in 1204"** (map text). Constantinople fell to the Fourth
+   Crusade in 1204, but the group was taken to Venice later in the 1200s and set into the treasury
+   corner after 1231 (Klein 687, 210; Peschlow in 686, 344; Berger 685, 18). Now "Venetians took
+   the group to Venice in the 1200s, after crusaders captured Constantinople in 1204."
+2. **Place of origin.** The map was headed "Where the Work Was Made" with its pin on Constantinople.
+   The group was made around 300, before Constantinople was founded, probably for a tetrarchic
+   residence at Nicomedia or Thessalonica (686, 345; 685, 19), and only later stood in Constantinople.
+   The pin stays on Constantinople, where the group is documented, and the map layer is now headed
+   "Before Venice / Where the Work Stood". This needed a small change to `app.js`: the origin map
+   layer now takes optional `origin.layerTitle`, `origin.heading` and `origin.altWhere`, with the old
+   wording as the default, so no other card changes.
+3. **"a missing piece of their base was found in the 1960s."** The piece is the right side of a
+   bracket with the heel of a foot, found in 1965 at the Myrelaion and now in the Archaeological
+   Museum in Istanbul (686, 342 n. 3, 345, 349). Now dated 1965.
+4. **Setting.** "Installed on the outside corner of St. Mark's Basilica" is now the south-west corner
+   of the treasury, one pair on each face (686, 354; 687, 210). The interpretive clause about how
+   viewers meet the group was removed.
+5. **Material.** "Its resistance to carving favors bold planes, deep grooves, and simplified facial
+   features" and the Words to Know line "Its hardness limits fine detail and favors simplified
+   forms" are not documented for this object and were removed. What stays is documented: Mons
+   Porphyrites in Egypt, an imperial monopoly (688, 690), very hard and difficult to cut (689).
+   "Rare" was removed from the intro and from Words to Know; the intro's "so hard that fine detail is
+   nearly impossible to cut" is now "very hard and difficult to cut" (689).
+6. **Tetrarch** (Words to Know). "Each governing a different region" was replaced by the documented
+   system of 293: two senior emperors and two junior partners (Waldron 684).
+7. **Clue "Identical figures."** One figure of each pair is bearded, so the four are not identical
+   and the definition's "same pose" is not exact. The label is now "Matching figures" and the
+   definition "Four figures carved at about the same size, in matching clothing, armor and caps, so
+   that each pair repeats the other." The clue id (`identical`) and its zones are unchanged.
+
+Notes on sources:
+
+- Niewöhner and Peschlow (686) and Berger (685) were read through the publishers' open-access
+  pages; quotations were taken from those pages. The Lodz and DAI servers refuse this project's
+  download tool, so page references come from the web reader and should be checked against the PDFs.
+- Verzone, the *Parastaseis* and the *Patria* are cited through Berger and Niewöhner (not seen).
+- The Cambridge Museum of Classical Archaeology cast page (cast 638) dates the Tetrarchy "from 282";
+  it was not used.
+- The height of the figures is not given by any source consulted. The `backwardCard()` template in
+  `app.js` hardcodes "Height: 130 cm / 51 in"; that template is not used by EM-01 and was not
+  changed.
+- Foot of the card: image credits only (Rick, 2026-12-13). EM-01 carries `creditsOnly:true`; `app.js`
+  skips the "Sources:" line for such cards. `sourceNums` is unchanged, so the Sources page still lists
+  EM-01 under every source it cites, including Smarthistory (1) as the general entry the card was built from.
+- Pronunciation (Rick, 2026-12-13): Porphyry was taken off the site-wide `familiarEnglishPronunciations`
+  list in `content/cards.js`, so its guide (POR-fuh-ree) shows again. Tetrarch stays on the list, so its
+  guide stays hidden. The rest of the list is unchanged.
+
+---
+
 ## Classical Primer
 
 ### CL-01 Kouros — 2026-12-12
@@ -371,6 +767,309 @@ unaffected, because the script exits before this step.
 
 ---
 
+### CL-13 Arch of Titus — 2026-12-13
+
+Parco archeologico del Colosseo, Via Sacra on the Velia, Rome. Single-passage arch of Pentelic and
+Luna marble, dedicated to the deified Titus (*CIL* VI 945) after his death on 13 September 81 C.E.
+Built into the Frangipane fortress in the Middle Ages; dismantled and rebuilt 1817–1824 by Raffaele
+Stern and Giuseppe Valadier, with the missing outer parts in travertine.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Figcaption: "The high rectangular attic carries the monument’s dedication"; observation bullet: "The inscription calls Titus *divus*" | The inscription in the photograph is Pius VII’s restoration inscription of 1823, on the Forum face; the Roman dedication is on the far side, toward the Colosseum | **The card pointed the student at an inscription that is not in its own photograph.** The main image is taken from the Forum (west) side, and the attic there reads INSIGNE RELIGIONIS ATQVE ARTIS MONVMENTVM … PIVS SEPTIMVS PONTIFEX MAX. The park places *CIL* VI 945 on the east face. The bullet was replaced with one the student can answer from the image. |
+| 2 | — | New Story paragraph: Frangipane fortress; dismantled and rebuilt 1817–1824 by Stern and Valadier in travertine so that new could be told from old | **The card omitted that much of what is seen is a nineteenth-century rebuilding**, the same gap found on CL-10. The outer piers in the main image, with their smooth columns, are Valadier’s travertine. |
+| 3 | Alt text: "Attached fluted columns stand at the corners" | Smooth columns at the corners, fluted ones beside the opening | The corner columns are the restorers’ plain travertine; only those beside the opening are fluted. Visible in the card’s own image. |
+| 4 | "his brother and successor Domitian completed this arch" | Finished after Titus’s death, "most likely early in the reign" of Domitian; designer and start date not recorded | The park dates it after 81, *probably* early in Domitian’s reign, and names only the Senate and People of Rome as dedicators. "Completed" implied a start under Titus, which one database suggests but no document attests. |
+| 5 | "The arch marks the Roman victory over Jerusalem in 70 C.E." | Titus took Jerusalem in 70 and celebrated the triumph in 71; the reliefs show the triumph; a second, lost arch of 81 in the Circus Maximus carried the inscription about Jerusalem | The surviving inscription says nothing about Jerusalem. The arch whose inscription did (*CIL* VI 944, known only from the *Codex Einsiedlensis*) is a different monument, and the park states that this one never had a triumphal function. |
+| 6 | — | Josephus’s account of the Temple spoils in the triumph of 71 | The card’s reading of the spoils relief had no primary source. |
+| 7 | Third Story paragraph: one opening, attached columns, horizontal beam, attic; "the passage becomes a carved theater…" | Removed | Entirely observational, and largely repeated in the "What to notice" list. |
+| 8 | "Why this matters later": the Arch of Constantine repeats "attached columns" | Columns dropped from the list | The Arch of Constantine’s columns are generally described as standing free of the wall rather than attached, but no holding-institution source for them was found, so the claim was reduced rather than replaced. |
+| 9 | Object line and index: "after 81 C.E." | "after 81 C.E.; restored 1817–1824" | Follows from 2. |
+
+**Footnotes.** Nine notes, eight anchored plus a scope note, citing new Sources entries 631–637: the
+Colosseum Archaeological Park’s own page, Valenti and Porfiri’s 2023 study of the arch, Wander’s
+*BMCR* review of Fine’s *The Arch of Titus* (2022), Fine 2021 itself (print, not seen), two records
+of the *Judaism and Rome* database (the Forum arch and the lost Circus Maximus arch), and Josephus
+*Jewish War* 7.148–152 in Whiston’s translation (Greek not consulted).
+
+**Conflicts resolved in the notes.** The face carrying *CIL* VI 945: the park and the review give the
+east, one database record the west; the park is followed. The restoration dates: 1817–1824, 1818–1823
+and Stern 1817 / Valadier 1821 are all published; the card uses 1817–1824 and the note states that
+the papal inscription’s regnal year fixes its own carving in 1823.
+
+**Correction to this log.** The deck-wide attribution note below says CL-13’s credit section is
+empty. It is not: CL-13 credits all three photographs by author and licence (Jebulon, CC0; Carole
+Raddato, CC BY-SA 2.0; Yooga, CC BY 3.0). The credits were not checked against Commons in this pass.
+
+---
+
+### CL-14 Pantheon — 2026-12-13
+
+Piazza della Rotonda, Rome; managed by the Direzione Musei nazionali della città di Roma (Ministry of
+Culture). Basilica of Santa Maria ad Martyres since 609. Agrippa’s first building 27–25 B.C.E.; the
+present building begun under Trajan about 112–114 C.E. and finished under Hadrian.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Second detail, "Dome, coffers, and oculus"; alt text: coffers "rise … toward a bright circular oculus"; caption on the oculus | Retitled "Apse, attic, and the lowest coffers"; alt and caption describe what the photograph shows, and say the oculus is out of frame | **The photograph shows no oculus.** It faces the apse of the main altar: columns, the attic band and the two lowest rings of coffers. The text described a different view. See "Awaiting a decision" for the consequence. |
+| 2 | "rebuilt during the reign of Hadrian, probably between 118 and 128 C.E." (object line, caption, index) | Begun under Trajan about 112–114, finished under Hadrian; "circa 112–125 C.E." | Hetland’s brickstamp dating puts the start under Trajan, and a 2017 *AJA* review reports it accepted by every author of the standard volume. The Ministry still gives 118–125; the note sets out both and why the brickstamps are preferred. |
+| 3 | First Story paragraph: walking through the porch, the room’s size, "a complete sphere set inside a cylinder" | Removed; dimensions moved to a footnote | Observational. The measurements are documented but not legible in the images, so they belong in the notes under the borderline rule. |
+| 4 | Third Story paragraph: "Look up and the dome becomes a careful pattern…" | Removed | Entirely observational, and repeated in the "What to notice" list. |
+| 5 | "That choice connects Hadrian’s new building to Rome’s older past — and lets the emperor borrow some of its authority." | The *Historia Augusta*’s report that Hadrian dedicated his restorations in the original builders’ names, flagged as a late source | The motive was stated as fact with no source. The one ancient statement of the practice is now quoted, and its limits noted. |
+| 6 | — | Agrippa’s building dated 27–25 B.C.E.; damage in 80 and 110 | The card named Agrippa without saying when he built. |
+| 7 | — | New paragraph: consecrated as Santa Maria ad Martyres in 609 by Boniface IV, the gift of Phocas; three porch columns replaced in the seventeenth century; attic remodelled by Paolo Posi | The reason the building survives, and the later changes a visitor is looking at, were absent. The Ministry dates Posi’s attic to 1757; the card says only "the eighteenth century." |
+| 8 | Words to Know: "a huge **concrete** dome"; coffers "take away some of its weight" | "a huge dome"; coffers "make the dome’s shape easier to see" | Material and structural claims need a note, and no holding-institution or peer-reviewed source that could be opened was found for either. The Ministry calls the dome the largest vault built in masonry. Reduced, not judged wrong. *"Concrete" restored; see row 11.* |
+| 9 | Main caption: "Hadrian, who rebuilt the present structure" | "the emperors who built the present one" | Follows from 2. |
+| 10 | No image of the oculus; "What to notice" bullet: "a bright circle travels across walls and floor … rain can fall inside" | New third detail, "The oculus" (`Pantheon-Detail3-oculus.jpg`, looking straight up into the dome), placed at Rick's request in the left column under the main image, beside the apse detail (it sits inside the main-image section, which the primer shell puts in the left column); bullet now starts from what that detail shows; Detail 2 caption points to it; credit added, and Detail 2’s credit relabelled "Apse and attic detail" | Rick kept *Oculus* as a Word to Know (portico and rotunda come later in the decks) and asked for an oculus image, 2026-12-13. Photo: Livioandronico2013, Wikimedia Commons, CC BY-SA 4.0, a Commons Quality Image candidate; resized to 1338 px wide and lightly cropped. The rain is supported by the Ministry’s note of drainage holes in the floor (in the dome note). |
+| 11 | — (the concrete claim had been removed, row 8) | Story, paragraph 1: the builders changed the stone mixed into the concrete as the walls and dome rose, so it grew lighter toward the top; Dome Word to Know says "a huge concrete dome" again. The footnote carries the zone-by-zone detail (travertine foundation; travertine and tufa, then tufa and brick, in the wall; brick, then tufa and brick, then tufa and pumice in the dome) | Restored at Rick’s request, 2026-12-13, with the detail kept in the footnote as a possible topic for upper levels of the curriculum. Sources 643–646: Winter 1979 (opened), reporting Terenzio’s 1932 restoration account (not seen); Packer’s *BMCR* review of Lancaster 2005 (opened) for the purpose, lower thrust; Lancaster (not seen). The weight-saving claim for the coffers and Winter’s weight figures are not restored. |
+
+**Footnotes.** Nine notes, eight anchored plus a scope note, citing new Sources entries 638–646 (643–646 added with row 11):
+the Ministry’s Direzione Musei page and its national heritage record, Taylor’s 2017 *AJA* review of
+Marder and Wilson Jones, the 2015 volume itself (print, not seen), and *Historia Augusta*,
+*Hadrian* 19.9–10 in Latin with the 1921 Loeb translation.
+
+---
+
+### CL-15 Column of Trajan — 2026-12-13
+
+Forum of Trajan, Rome; managed by the Parco archeologico del Colosseo (Ministry of Culture).
+Inaugurated 12 May 113 C.E.; frieze of the Dacian campaigns of 101–102 and 105–106.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Detail image `Column-Trajan-Detail1.jpg` (Commons `Damp_Column_02.jpg`, MumblerJamie, CC BY-SA 2.0), captioned as the lower part of the Column of Trajan | Replaced in place, same file name, with a crop of Matthias Kabel’s 2008 view of the foot of the shaft from the east (Commons `01_colonna_traiana_da_est_01.jpg`, CC BY-SA 3.0): the laurel torus, the first turns of the frieze and two stair windows. Heading, alt text, caption and credit rewritten to match | **The old photograph shows the Column of Marcus Aurelius in Piazza Colonna, not Trajan’s Column.** It was taken minutes after the same photographer’s `Damp_Column_01.jpg`, which shows the whole column with its tall plain base and the statue of Saint Paul on top, and both share the same orange palazzo and street lamp. Commons files both under Trajan’s Column in error. Escalated under "the image is wrong for the card"; Rick confirmed the swap on 2026-12-13. |
+| 2 | Second Story paragraph: Trajan "speaks to soldiers, leads religious ceremonies…"; "The carving does show battles, but it also shows soldiers marching…" | Removed. Replaced with what cannot be seen: the base inscription says the column marks the height of the hill cut away for the forum; the urns of Trajan and Plotina in the base; the gilded bronze Trajan on top, replaced by Saint Peter in the sixteenth century | Observational, and repeated in the "What to notice" list. The battle-versus-work balance has no source that could be opened, so no proportion is claimed. |
+| 3 | "The message is clear: Rome wins because its army is organized…" (paragraph 2) | Kept as interpretation, moved into paragraph 3 | Interpretation needs no note; it no longer rests on the removed description. |
+| 4 | "Trajan’s two wars against the Dacians, people who lived in an area that is now part of Romania" | Wars dated 101–102 and 105–106; "now mostly part of Romania" | Dates added from the holding institution; the Ministry says Dacia corresponds *largely* to present-day Romania. |
+| 5 | Detail caption: "The curving bands separate moments in the story while also pulling your eye upward" | Caption describes the new photograph and says "the narrow openings in the carving" are windows for the inner spiral stair | The stair and its windows are documented. The caption names only the narrow openings, because the rounded opening lower in the photograph may be damage rather than a window. |
+| 6 | — | The base inscription’s last line quoted in Latin with a translation, from Galinier’s text of *CIL* VI 960 | Second-reader check, 13 Dec. The card’s paraphrase agrees with the Latin. The Epigraphic Database Roma did not respond, so the text is taken from Galinier 2007, a peer-reviewed monograph read online. |
+
+**Footnotes.** Nine notes, eight anchored plus a scope note, citing new Sources entries 647–650:
+the Parco archeologico del Colosseo’s page on the column, the Ministry’s heritage record, the
+University of St Andrews Trajan’s Column project, and Martin Galinier’s *La Colonne Trajane et les
+Forums impériaux* (2007) for the Latin of *CIL* VI 960. The Park gives the inner stair as 185 steps
+and 40 windows; late Roman lists cited by Galinier give 180 and 45. The card gives no count. The Park dates the column to 113 and the
+Ministry dates the forum to 112; the note gives both and the card follows the column’s date.
+
+
+### CL-16 Roman Basilica (Basilica of Maxentius and Constantine) — 2026-12-13
+
+Roman Forum, on the Velia; managed by the Parco archeologico del Colosseo (Ministry of Culture).
+Begun by Maxentius in 308; finished with changes by Constantine after 28 October 312.
+
+Vitruvius translator: the LacusCurtius Vitruvius home page (https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/home.html) states that the English text entered there is Gwilt’s 1826 translation, with Thayer’s later readings added as footnotes. Note 1 and source 658 now credit Gwilt.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Object line, caption and index: "308–312 C.E." | "built from 308 C.E., completed by Constantine" (second reader’s wording, approved by Rick 13 Dec 2026; note 2 now quotes the Park’s Italian) | The Park gives 308 as the start and says Constantine finished the building, with no completion year. 312 is the year of Maxentius’s defeat, not of completion. |
+| 2 | "Instead of a light wooden roof, the main hall was covered by massive concrete groin vaults. Lower side spaces had barrel vaults. Thick brick-faced concrete walls carried the weight… more like Rome’s huge bath halls" | Three groin vaults over the central hall on eight marble columns; side aisles of three bays with coffered barrel vaults; only the north aisle stands; one column survives, set up by Paul V at Santa Maria Maggiore in 1614 | The Park describes the vaults and columns. "Concrete", the wooden-roof contrast and the bath-hall comparison had no source that could be opened. "Lower" was dropped for the same reason. |
+| 3 | "Soon after Christianity became legal in 313 C.E., Christian builders adapted the basilica form for churches" | The 313 agreement of Constantine and Licinius on freedom of religion for Christians and everyone else; Constantine’s gift of the guard barracks’ land for the Lateran, entered at one short end toward a single apse | "Became legal in 313" is a common error: Galerius’s edict of 311 had already allowed Christian worship. The note points the error outward. The card no longer says that churches were modelled on this building. |
+| 4 | Paragraph 1: "used for law courts, business, and public meetings"; "around 308"; Constantine "connected it to his own rule" | "used for business and law courts" (Vitruvius 5.1); 308 (Park); the Milvian Bridge, 28 October 312; Constantine’s south entrance and colossal statue, with fragments on the Capitoline | "Meetings" has no source. Vitruvius gives merchants and a tribunal. The Park’s account of this building says nothing about its use, so the card speaks of basilicas in general. |
+| 5 | Caption: "Its surviving concrete vaults still show the scale…"; detail heading "Concrete vault and coffers"; detail caption on "brick-faced concrete arch and giant wall support" | Caption names the three arches as the north aisle’s bays; heading "Coffered vault"; detail caption names a north-aisle vault and a carved white marble block | Concrete cannot be seen in either photograph. The marble block’s purpose is not documented in any tier-1 source, so it is described, not explained. |
+| 6 | Bullets: "Roman concrete and brick made it possible to carry the heavy vaults"; coffers "remove some material from the vault"; "Courts, business, and public life happened here" | Brick walls carry the vaults; coffers give the ceiling its pattern; Roman basilicas in general held business and law courts; the middle bay’s niched apse | The weight claim was dropped to match CL-14. The use of this building is not documented. |
+| 7 | Words to Know, Basilica: "business, meetings, and law courts" | "business and law courts" | Consistency with the Story and with Vitruvius. |
+
+The h1 stays "Roman Basilica" because the card teaches the building type, as CL-20’s h1 does; the object
+line, nav and index give the building’s name. Both photographs were checked against their Commons pages:
+Hiro-o (CC BY-SA 3.0, also GFDL) and Nicholas Hartmann (CC BY-SA 4.0); both show the right building.
+
+**Footnotes.** Ten notes, nine anchored plus a closing note, citing new Sources entries 651–658: the Park’s
+pages on the basilica and on the Arch of Constantine, Lactantius (Fordham’s Sourcebook for the
+Pennsylvania translation, the Bibliothek der Kirchenväter for the Latin of chapter 48), the Lateran’s own
+page, the Cambridge volume on the Lateran (publisher’s excerpt read; the full book not seen), the Senate
+Library’s exhibition on the column at Santa Maria Maggiore (de Angeli 1621 quoted from it, not seen), and
+Vitruvius 5.1 at LacusCurtius (Gwilt’s 1826 translation). The English of de Angeli is the card’s own.
+The epigraphic and topographical databases were not used for this card.
+
+---
+
+### CL-17 Portonaccio Sarcophagus — 2026-12-13
+
+Museo Nazionale Romano, Palazzo Massimo alle Terme, inv. 112327; Rooms XI–XII, first floor. Found in 1931 in the
+Portonaccio district of Rome, near the Via Tiburtina. Dated 180–190 C.E.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Object line, caption and index: "c. 190 C.E." | "c. 180–190 C.E." | The Judaism and Rome database gives 180–190; Zanchetta gives the last quarter of the second century. No source read gives 190 alone. |
+| 2 | Paragraph 1: sarcophagi with "mythology, daily life, hunting, or war"; "probably an important Roman military leader" | Popular under Hadrian, many with Greek myths; this one biographical; found in 1931 at Portonaccio; a general believed to have served in Marcus Aurelius’s wars, on stylistic grounds | The list of subjects had no source. The database gives the Hadrianic rise and the myth majority, and the reason for the Marcus Aurelius link. |
+| 3 | Paragraph 2: observation of the crowded front, deep cutting and shadow | Moved out of the Story (the caption, detail caption and bullets already carry it). Story now gives the general on horseback, his unfinished face, the bound captive pairs with trophies, and Zanchetta’s point that the Romans are never in danger | Observational content belongs outside the Story. The unfinished face was missing and is the best-documented fact about the central figure. |
+| 4 | Paragraph 3: "The defeated enemies are shown as crushed, frightened, or dying. The owner’s identity and status were connected to Rome’s success in war." | The lid’s four scenes (birth, education, wedding, clemency); the two short sides (bridge of boats; kneeling enemies before an officer); virtus, clementia, concordia and family | The lid and short sides were not described at all. Their content is in both sources. |
+| 5 | Main alt: "a large bearded head appears at the right end" | "a large carved head at its end" | Zanchetta identifies the lid-end heads as barbarians; the alt now describes without identifying. |
+| 6 | Caption: "Deep carving… a powerful image of Roman victory" | Holding museum named; chest and lid described | Caption now carries the museum, which the card did not give anywhere. |
+| 7 | Bullets 3 and 5 | General on horseback with uncarved face; captured pairs at the corners and the calmer lid figures | Consistency with the Story. |
+| 8 | Foot line: Met essay and Smarthistory link with "Unknown photographer" credits | Image credits only: Folegandros (CC BY-SA 3.0) and Jastrow (public domain), both from their Commons pages; neither file resized | Rick’s rule of 13 Dec. The Commons pages name both photographers. |
+
+**Footnotes.** Eleven notes, ten anchored plus a closing note, citing new Sources entries 659–661: the
+Judaism and Rome database entry by Samuele Rocca and Caroline Barron (read in full), Laura Zanchetta’s
+article in La Rivista di Engramma 65 (2008; read in full), and the museum’s own floor plan of Palazzo
+Massimo. The museum’s website could not be reached on 13 Dec 2026 (connection refused in both the fetch
+tool and the browser), so no object page from the holding institution was read. Ambrogi’s catalogue entry
+(2013), Tuck, Kleiner and Elsner are cited only as summarized or quoted by Rocca and Barron. Pardyová’s
+article on the battle composition (Eirene 42, 2006) sits behind a human check on Masaryk University’s
+library and was not read.
+
+The database’s commentary places Portonaccio “near the Etruscan city of Veii”; that is the sanctuary of
+Portonaccio at Veii, a different place. Its own findspot field and Zanchetta both put this Portonaccio in
+Rome, and the card follows them. The name Aulus Iulius Pompilius, which the database gives with a question
+mark and no evidence, is kept to the closing note as unresolved. The h1, the detail photo and the Words
+to Know are unchanged; "High relief" builds on "Relief" (CL-10, CL-13, CL-15) rather than repeating it.
+
+---
+
+### CL-18 Colossal Head of Constantine — 2026-12-13
+
+Musei Capitolini, Palazzo dei Conservatori, courtyard. Head inv. MC0757 (260 cm); right hand inv. MC0786
+(166 cm). Dated 313–324 C.E. by the holding museum. From the western apse of the Basilica of Maxentius;
+moved to the Capitoline Hill in 1486.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Object line, caption and index: "c. 315 C.E." | "313–324 C.E." | The Capitoline Museums’ object records give 313–324; their information sheet places the work in the first years after 312. No source read gives 315. |
+| 2 | Paragraph 1: "The head is taller than a person, and the hand is nearly as large as a human body. The statue was probably seated" | Find-spot in the basilica, the move to the Capitol in 1486, the museum’s measurements (head 2.6 m; hand 1.66 m, dimension not stated) and its 10–12 m estimate | The comparisons are replaced by the museum’s figures, given as it records them (it does not say which dimension was measured). The find-spot ties the card to CL-16. |
+| 3 | (absent) | Paragraph 2: a seated acrolith with marble head and bare parts and a cloak of another material, likened to the seated Jupiter of the Capitoline temple | The holding museum’s description of how the statue was made and what it meant; "probably seated" is confirmed as seated. |
+| 4 | (absent) | Paragraph 3: the statue was recut from an older bearded figure | The museum reports sure signs of rework at the chin; Pollini agrees it was recut. This was the largest fact missing from the card. |
+| 5 | Paragraph 2: clean-shaven, neat hair, calm expression, "not a realistic snapshot", huge eyes | Paragraph 4: the features the museum uses to identify the official (quinquennalia) portrait type, shared with the Arch of Constantine; the link to Trajan from the Met | The museum gives the identifying features; the Trajan link is the Met’s, stated for its own head of Constantine. |
+| 6 | Paragraph 3: "This new style fits a changing empire… between the natural-looking portraits of earlier Rome and the more simplified art of the Late Antique period" | Removed | A broad interpretive claim with no source on the card; the Tetrarch link stays in "Why this matters later". |
+| 7 | Detail caption: "the head was designed to be viewed from far below" | "the head once sat high above the floor, where people saw it from far below" | States the documented height rather than the sculptors’ intent. |
+| 8 | Bullet 5: "upward gaze" | "steady forward gaze" | The museum describes this head’s gaze as "fixed forward". |
+| 9 | Bullets 1 and 4 | The raised finger noted as a modern repair; the fringe of hair named | The museum records the finger as a modern integration. |
+| 10 | Foot line: Met and Smarthistory links; both images "resized" | Image credits only; main image not resized; detail resized to 1,920 px | Rick’s rule of 13 Dec; sizes checked against the Commons pages. |
+
+**Footnotes.** Ten notes, nine anchored plus a closing note, citing Sources 651 and 652 and new entries
+662–668: four object or exhibition pages and the information sheet of the Capitoline Museums (the holding
+institution), the abstract of John Pollini’s 2026 article in Studies in Digital Heritage, and the Met’s
+object page for its own head of Constantine. The head and hand records, the information sheet (PDF) and
+Pollini’s abstract were read in the browser; the reconstruction page, the epigraph page and the Met page
+were read with the fetch tool (the Met page blocked the browser at a check). Pollini’s full text was not
+read. The museum’s information sheet names no author for the Jupiter hypothesis; Pollini’s bibliography
+lists Claudio Parisi Presicce’s studies of 2006 and 2022 on it, which were not seen.
+
+The museum’s own texts differ on the lost cloak (gilded bronze foil; gilded bronze or coloured marble;
+metal or gilded stucco) and on the height (10–12 m estimated; the reconstruction about 13 m). The card
+says "probably gilded bronze" and "10 to 12 metres", and the footnotes give the alternatives. The Met
+page’s audio remark that Constantine’s portraits gaze "up to heaven" is about the Met head and conflicts
+with the Capitoline description of this head, so it is not used. The h1, the Words to Know and "Why this
+matters later" are unchanged.
+
+---
+
+### CL-19 Erechtheion Caryatids — 2026-12-13
+
+Five korai in the Acropolis Museum, Athens (Kore A inv. Akr. 15000, 2.313 m; Kore D inv. Akr. 15002,
+2.321 m; dated 420–415 B.C.E. and attributed to Alcamenes and his circle); the sixth (Kore C) in the
+British Museum, 1816,0610.128 (421–406 B.C.E., about 2.28 m, no sculptor named). Pentelic marble.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Object line "Architects unknown"; index "Artists unknown" | "Attributed to Alcamenes and his circle" in both | The two disagreed. The card is about the figures, not the building; the holding museum attributes them to Alcamenes and his circle. The British Museum names no sculptor, so the attribution is stated as such and the difference goes to the closing note. |
+| 2 | Object line and index "421–406 B.C.E."; caption date | "circa 420–415 B.C.E." (object line and index); date removed from the caption | The Acropolis Museum, which holds five of the six, dates the korai 420–415. 421–406 is the British Museum’s range and is given in a footnote with the museum’s "last twenty years of the 5th century" for the building. |
+| 3 | Caption: "most originals are protected in the Acropolis Museum" | Five in the Acropolis Museum, one in the British Museum | States the actual division. |
+| 4 | Paragraph 1: definition and "each one helps hold up the porch roof" | Date, architect (Mnesikles), south porch, roof resting on the heads, height about 2.3 m | The Acropolis Museum’s building and object pages. |
+| 5 | (absent) | Paragraph 2: the building inscriptions call the figures korai; "caryatid" comes from Vitruvius | The holding museum’s account; the inscriptions and Vitruvius are given as summarized by it. "Kore" added to Words to Know because the Story now uses it. |
+| 6 | Paragraph 2: "the architects turned that idea into something more surprising… making her body feel both human and column-like" | Paragraphs 3 and 4: peplos, cloak, braid supporting the neck, the phiale, the basket-shaped capital directing the weight down | Observational and interpretive sentences replaced by the museums’ descriptions; the observations remain in What to Notice. |
+| 7 | Paragraph 3: "The porch belongs to the Ionic style… add grace without losing strength… gentle movement… balanced, dependable support" | The main building and north porch "were finished with an Ionic frieze"; some figures stand on the right leg and some on the left | The museum describes only the Ionic frieze of the main building and north porch, so the card says that rather than calling the whole building Ionic (second reader’s wording, approved by Rick 13 Dec). The stance is from the Kore A, Kore D and British Museum records. Interpretive phrases removed. |
+| 8 | (absent) | Paragraph 5: Elgin, 1804; removal of the five in 1979 and replacement with copies | The Acropolis Museum’s Kore A page; the British Museum’s acquisition record. |
+| 9 | Detail caption and alt text: "One original caryatid… supports an Ionic capital" | Kore D, standing on her left leg; "basket-shaped capital" | The photograph is filed on Commons as Caryatid D, and the stance matches the museum’s description of Kore D. The capital is not an Ionic volute capital. |
+| 10 | Foot line: Britannica and Met links; image credits | Image credits only; sizes in IMAGE_CREDITS corrected (1,920 px, not 1,600) | Rick’s rule of 13 Dec; sizes checked against the Commons pages and the files. |
+
+**Footnotes.** Twelve notes, eleven anchored plus a closing note, citing new entries 669–672: three
+pages of the Acropolis Museum (Kore A, Kore D, the Erechtheion) and the British Museum’s object record.
+The Kore A and Erechtheion pages were read in the browser; the Kore D page and the British Museum
+record were read with the fetch tool. The building inscriptions, Vitruvius and Lucian were not read in
+the original and are cited as summarized by the Acropolis Museum. The Britannica and Met links of the
+old foot line are dropped: Britannica is not in the source hierarchy, and the Met object is not part of
+this porch. The h1, the bullets and "Why this matters later" are unchanged.
+
+---
+
+### CL-20 Garden Room Fresco — 2026-12-13
+
+Painted garden room of the Villa of Livia (ad gallinas albas), Prima Porta, ninth mile of the via
+Flaminia; found 30 April 1863; detached by the Istituto Centrale per il Restauro in 1951; Museo
+Nazionale Romano, Palazzo Massimo alle Terme, since 1998.
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Object line "Villa of Livia, Rome, c. 30–20 B.C.E." | "Villa of Livia, Prima Porta, near Rome, circa 30–20 B.C.E." | Place given as the Ministry of Culture gives it. The date 30–20 is kept as Giannini and Baratta give it; Castaldi and Giusto give only the first century B.C.E., so the difference goes to the closing note. Index line unchanged. |
+| 2 | Caption and Story: "underground", "had no windows"; bullet 5 "windowless underground room" | Partly below ground; "is thought to have been lit only by a small skylight" high in a short wall | Castaldi and Giusto (p. 293) and Giannini and Baratta describe a skylight in a lunette on a short side; Castaldi and Giusto (p. 292) also report light from the ceiling as a hypothesis, so the Story hedges it (second reader, approved by Rick 13 Dec). The Ministry calls it a half-buried room. |
+| 3 | Story: "A low wall stands closest to us"; Detail 1 caption "The low painted wall, middle row of plants…"; bullet 1 "Find the low wall" | Two fences: a lattice fence in front, a strip of grass, then a low marble wall with square recesses, each holding a tree | Castaldi and Giusto, pp. 296–297 ("light-coloured brick or, more probably, marble"; "marble" on the second reader's advice, approved by Rick 13 Dec). The Detail 1 photograph shows the lattice, the grass, the wall and one recess with its tree. Heading changed to "Two fences and a tree"; alt text corrected. |
+| 4 | Story: "The painters did not use one-point perspective…"; "Overlapping leaves and softer colors help our eyes…" | Removed | Observational and comparative statements with no source given; the depth observation remains in What to Notice and the Detail 2 caption. |
+| 5 | Story: "There is no main character or story… an imagined place—a calm garden…" | 23 kinds of tree and 69 kinds of bird; plants of different seasons in bloom together; Settis's "botanical catalogue" | Castaldi and Giusto, pp. 294 and 298; Settis given as quoted by them. |
+| 6 | (absent) | Ad Gallinas Albas, Pliny's white hen and laurel, the laurel grove and triumphal crowns, laurel the commonest plant | Ministry of Culture (Pliny as summarized by it); National Roman Museum; Castaldi and Giusto, p. 298. |
+| 7 | (absent) | Room's possible use: a dining room for the hot months | National Roman Museum and Giannini and Baratta call it a triclinium; Castaldi and Giusto leave its use open (nymphaeum or summer triclinium), so the Story says "may have been". |
+| 8 | (absent) | Found 30 April 1863, ten days after the Augustus of Primaporta; detached 1951; at Palazzo Massimo since 1998 | Castaldi and Giusto; Ministry of Culture; Giannini and Baratta. Agrees with the CL-09 note (statue found 20 April 1863). |
+| 9 | Foot line: "Sources and image credits", Met "Roman Painting" essay | Image credits only; sizes in IMAGE_CREDITS corrected (1,920 px, not 1,600) | Rick's rule of 13 Dec; the Met essay is pedagogy, not a source for this room. Detail 2 photographer and licence checked on Commons. |
+
+**Footnotes.** Thirteen notes, twelve anchored plus a closing note, citing new entries 673–676: the
+National Roman Museum's gallery page, the Ministry of Culture's page on the villa, Castaldi and Giusto
+(2024) and Giannini and Baratta (Finestre sull'Arte, 2022). The Ministry page and the museum page were
+read in the browser or with the fetch tool; Castaldi and Giusto were read with the fetch tool only.
+Pliny, Settis and Caneva were not read in the original and are cited as summarized or quoted by these
+sources. Giannini and Baratta is an art magazine and is used for the date, the display history since
+1998 and the species note only. A Ministry press release of 2014 says a painting "Fu realizzato nel
+38 a.C."; its subject is unclear, so it is not used.
+
+**Words to Know.** "Illusionistic (ih-LOO-zhuh-NISS-tik)" guide removed on Rick's decision, 13 Dec
+("remove the pronunciation guide throughout the deck for the word illusionistic"); this card is its only
+live use. "Receding space" and "Landscape" have no guide. The h1, bullets 2 to 4, the
+Detail 2 caption and "Why this matters later" are unchanged.
+
+---
+
+### CL-21 The Good Shepherd — 2026-12-13
+
+Good Shepherd in the Cubicle of the Veiled Woman (Velata), Catacomb of Priscilla, via Salaria, second half
+of the third century; second image the Good Shepherd of the Crypt of Lucina, Catacomb of Callixtus, first
+half of the third century. Both images are Tabanelli's watercolours in Wilpert's plates of 1903 (plate 66).
+
+| # | Was | Now | Why |
+|---|---|---|---|
+| 1 | Story paragraph 1: burial chamber, "an underground burial place", date | Adds the via Salaria and the span of the catacomb (end of the second to the fifth century) | The catacomb's own site; the Pontifical Commission for Priscilla and the Acilii (footnote). |
+| 2 | Paragraph 3: "Other paintings in the chamber show a woman at different moments in her life" | The praying veiled woman on the end wall; scenes read as her marriage, motherhood and death; Jonah, the three young men, the sacrifice of Isaac | The Pontifical Commission and the catacomb's site; the two readings of the last scene go to the footnote and closing note. |
+| 3 | Paragraph 2: "to suggest Christ's care for his followers"; "familiar in earlier Greek and Roman art" | The roundel described; the kriophoros as a pre-Christian image and in pastoral funerary scenes; John 10:11 and the lost sheep; the Callixtus site's reading (Christ and the saved soul) | Vatican Museums (two Pio Christian Museum records) and the Catacombs of St. Callixtus. |
+| 4 | "The second image shows another Good Shepherd from a different Roman catacomb" | Crypt of Lucina, Catacomb of Callixtus, first half of the third century, with the pail | Wilpert's plate 66 ("in Lucina, erste Haelfte 3. Jht."); Hassett 1910 for Lucina as the oldest part of Callixtus. |
+| 5 | Captions and alt text did not say the images are copies | Both captions and the Story say they are watercolour copies made for Wilpert's plates of 1903 | Wilpert's plate 66 is signed "Tabanelli acquarello". Students should know they are looking at copies, not photographs. |
+| 6 | Foot line: catacomb site, Smarthistory, International Catacomb Society; image links | Image credits only, with the plate and the painter; new IMAGE_CREDITS entry (none existed) | Rick's rule of 13 Dec. Smarthistory is pedagogy; the International Catacomb Society link is a general collection page. |
+| 7 | Words to Know: "Pastoral (PAS-tuh-rul)" and "Catacomb (KAT-uh-kohm)" | "Pastoral" and "Catacomb", no guide | Rule of 13 Dec: everyday English words. Catacomb was first kept as borderline; Rick approved its removal. "Pastoral" and "Roundel" are now used in the Story. |
+| 8 | Footnote on Jonah, the three young men and Isaac paraphrased the catacomb's site | The footnote quotes the site's own words for each scene | Second reader asked for a source that names the scenes; source 677 names all three, now quoted. |
+
+**Images.** The Commons file of the second image is named "Priscilla Catacomb", but its own description
+and Wilpert's plate place the painting in the Crypt of Lucina; the card's caption was already right.
+Neither image is a photograph; no current photograph was substituted.
+
+**Footnotes.** Twelve notes, eleven anchored plus a closing note, citing new entries 677–683: the
+Priscilla catacomb's site, the Pontifical Commission's visitor page, Wilpert's plate 66 (read in the
+Heidelberg facsimile), two Vatican Museums records, the Catacombs of St. Callixtus' page on symbols, and
+Hassett in the Catholic Encyclopedia (1910). The location of the roundel on the ceiling rests on the plate
+and the image; none of the pages read states it. The object line, index line, bullets and "Why this
+matters later" are unchanged.
+
+---
+
+### Words to Know pronunciation sweep, CL-01 to CL-19 — 2026-12-13
+
+Rick: no pronunciation guide for words a 14 to 17 year old already knows (rule added to
+STORY_AND_FOOTNOTE_STANDARD.md, section 10, and DESIGN_RULES.md). All Words to Know terms on CL-01 to
+CL-19 were checked.
+
+| Card | Term | Guide removed | Why |
+|---|---|---|---|
+| CL-03 | Canon | (KAN-un) | Everyday English word, same pronunciation in every sense. |
+| CL-12 | Mosaic | (moh-ZAY-ik) | Everyday English word. |
+| CL-18 | Colossal | (kuh-LAH-suhl) | Everyday English word; Rick named it. |
+| CL-18 | Stylization | (sty-luh-ZAY-shun) | Everyday English word; Rick named it. |
+| CL-19 | Ionic order | (eye-ON-ik) | Said the same way as "ionic" in school chemistry. |
+| CL-11 | Fresco | (FRESS-koh) | Borderline; removed on Rick's decision, 2026-12-13 ("Remove all three"). |
+| CL-16 | Basilica | (buh-SIL-ih-kuh) | Borderline; removed on Rick's decision, 2026-12-13. |
+| CL-17 | Iconography | (eye-kuh-NOG-ruh-fee) | Borderline; removed on Rick's decision, 2026-12-13. |
+| CL-20 | Illusionistic | (ih-LOO-zhuh-NISS-tik) | Borderline; removed on Rick's decision, 2026-12-13 ("throughout the deck"). |
+
+
+Kept, foreign or specialist: Kouros, Discobolus, Contrapposto, Krater, Tessera, Spolia, Oculus,
+Frieze, Sarcophagus, Caryatid, Kore. CL-20 and CL-21 are left for their own correction passes.
+
+---
+
 ## Deck-wide
 
 **Classical Primer navigation — corrected account, 2026-12-12.**
@@ -411,7 +1110,7 @@ read “circa 460–450 B.C.E.” after the body was corrected to around 455.
 - **CL-03 to CL-10** identify the object but name no photographer and no licence. Eight of them end
   with a variant of "image credits are provided in the image records." No such records exist: primer
   pages are standalone HTML and are not entries in `cards.js`, so that sentence points at nothing.
-- **CL-11 onward** carry no photographer or licence either; CL-13's credit section is empty.
+- **CL-11 onward** carry no photographer or licence either; CL-13's credit section is empty. *(Corrected 2026-12-13: CL-13 does credit all three photographs; see its entry.)*
 
 So nineteen of twenty-one pages lack attribution. This matters beyond tidiness: the two pages that
 do carry credits both use CC BY-SA photographs, and that licence requires attribution and a licence
@@ -494,6 +1193,17 @@ stays here. The standard at `STORY_AND_FOOTNOTE_STANDARD.md` has been amended to
 
 ## Awaiting a decision
 
+**CL-14 has no picture of the oculus.** *Resolved 2026-12-13:* Rick kept the term and an oculus
+image was added; see CL-14, row 10.
+
+**CL-15 Detail 1 replaced.** The old detail photograph showed the Column of Marcus Aurelius
+(CL-15, row 1). A photograph of Trajan’s frieze was put in its place under the same file name. *Resolved
+2026-12-13:* Rick confirmed the replacement.
+
+**"Relief" is defined three times.** CL-10, CL-13 and CL-15 each define Relief in Words to Know,
+against the standard’s rule not to repeat a term defined on an earlier card. This runs across the
+deck, so it is left unchanged until Rick decides which card keeps it.
+
 **Three dead files.** `CL-15-column-of-trajan.html`, `CL-16-roman-basilica.html` and
 `CL-20-livia-garden-fresco.html` are superseded by their `-revision` versions and are referenced
 nowhere in the project except these notes. They do not load the primer shell, the footnote include,
@@ -517,3 +1227,109 @@ corrected. Each entry now matches the object line of its own card page; no new r
 
 CL-07 and CL-10 already matched. Rule from here on: when a card is corrected, its line in
 `content/classical-index.js` is changed in the same commit.
+
+## 2026-12-13 — Footnotes limited to historical findings (CL-12 to CL-15)
+
+Decided by Rick on 2026-12-13: a footnote is a note on the historical findings, not on the checking
+of the card. Wording about the review was taken out of the notes of CL-12 to CL-15 and the standard
+(§7) now says so. CL-01 to CL-11 were scanned for the same wording and none was found. The remarks
+removed from the notes are kept here.
+
+- **CL-12.** The Latin of Pliny, *NH* 35.110, is LacusCurtius’s unrevised text (630); the English is
+  the card’s own. The 1843 date for the move to Naples is preferred over the press account’s 1844
+  because the catalogue record and the museum’s team give it. The notes do not record whether the
+  2021– restoration has finished or how the mosaic is now displayed; that was not established. The
+  dimensions and tesserae count come from the museum and its team, not from any new measurement.
+- **CL-13.** The card dates the arch only “after 81” because neither 82 nor a start under Titus is
+  documented. Where sources disagree on the face of the attic, the Park’s account (east face) is
+  followed. Josephus was read in Whiston’s English; the Greek text was not consulted. The Pius VII
+  inscription was transcribed from the card’s own photograph. The English of *CIL* VI 944, VI 945 and
+  the Pius VII inscription is the card’s own. The start and end of the 1817–1824 restoration are not
+  settled by the sources found.
+- **CL-14.** The card follows the brickstamps and gives about 112–125. Lancaster’s section drawing
+  of the Pantheon’s materials was not seen. Winter’s weights for each zone are not repeated. The
+  Ministry’s dimensions were not checked against a published survey. The cause of the damage in 80
+  and 110 is not claimed (now said in the scope note).
+- **CL-15.** The card gives no count of steps or windows (the Park and the late Roman lists
+  disagree). It follows the column’s inauguration date, 113, not the forum’s, 112. The Epigraphic
+  Database Roma did not respond, so the Latin of *CIL* VI 960 is taken from Galinier (650); the English
+  is the card’s own, made from the Latin with Galinier’s French after Coarelli. No date is given for
+  the placing of the urns or the year of the statue of Saint Peter, because the Park gives none.
+
+## 2026-12-13 — Closing notes reworded as plain history (CL-02 to CL-16)
+
+Decided by Rick on 2026-12-13 ("Reword scope notes"). Each card’s closing note keeps its content but
+no longer speaks of the card: "This card takes no position on…" and "This card does not claim…" became
+"Unresolved:", "The sources cited here do not give…" and "Related topics:". The line above the notes
+changed on every card from "The last note records what this card does not claim." to "The last note
+gathers open questions and related topics." CL-01 has no footnotes yet, so it has no closing note.
+
+Items were sorted so that nothing documented is called unresolved:
+- **CL-14.** The cause of the damage of 80 and 110 is not given by the sources cited (Ministry pages);
+  it is stated as such, not as unresolved. Structural weight, the attic before remodelling, the tombs,
+  the bronze and the date debate are listed as related topics.
+- **CL-15.** The count of fighting scenes is a related topic, not an open question.
+- **CL-16.** The completion year, the hall’s use and the marble block’s purpose are stated as not given
+  by the sources cited; dimensions and construction are related topics.
+- **CL-04.** The closing caution now opens "A caution on a common claim" and ends "Why the building
+  departs from strict geometry is therefore disputed." The note on the sculptures in London ended
+  "…and this card takes no position on it"; that clause was removed.
+
+## 2026-12-13 — Foot of the page holds image credits only (CL-11 to CL-16)
+
+Decided by Rick on 2026-12-13. The line at the foot of each primer page now holds only image credits,
+headed "Image credits." Every source of fact belongs in the footnotes. CL-01 to CL-10 already carried
+image credits alone. The sources taken off the line, and why none was moved into a footnote:
+
+- **CL-11.** "Card research: The Metropolitan Museum of Art, ‘Roman Painting’; Archaeological Park of
+  Pompeii." The Park is already cited in the notes (621). The Met essay supports no claim that is not
+  footnoted to the Park or to Pompeii Online (622), so it was dropped. The line was also headed
+  "Image credits." in place of "Images:".
+- **CL-12.** No source was on the line; it was headed "Image credits." in place of "Images:".
+- **CL-13.** Smarthistory, "The Arch of Titus" and "The Spoils of Jerusalem Being Brought into Rome".
+- **CL-14.** Smarthistory, "The Pantheon"; the Met's Heilbrunn Timeline, "Italian Peninsula, 1–500 A.D."
+- **CL-15.** Smarthistory, "Column of Trajan" and "Imperial fora".
+- **CL-16.** Smarthistory, "Basilica of Maxentius and Constantine" and "Medieval churches: sources and
+  forms".
+
+For CL-13 to CL-16 every factual claim is footnoted to the holding institution, a heritage record,
+scholarship or a primary text. Under the standard (§6) museum teaching resources are for pedagogy, not
+for the facts of an object, so none of these pages had a claim that needed them.
+- Reworded (Dec 14): card 12 (EM-09) Bawit question second sentence now "What evidence can you find in the niche that might help you decide?" Novice questions use plain high-school wording; academic phrasing such as "evidence for one reading" is kept for the next level.
+- Reworded (Dec 14): EM-01 Four Tetrarchs Story sentence now "A description of the city written centuries later incorrectly declared that the four were the sons of Constantine the Great." (Rick: clearer at Novice level). "Byzantine" dropped because no card defines it before EM-12 (play card 7). Footnote 5 now gives Berger's eighth- or ninth-century date for the Parastaseis (685, p. 14) and his finding that the statues do not depict Constantine's sons (p. 18).
+- Reworded (Dec 14): CL-14 Pantheon now says "In 609 the emperor Phocas, who ruled the Roman Empire from Constantinople, gave it to Pope Boniface IV". "Byzantine" is not defined until EM-12 (EM play card 7). The Ministry account (638) calls Phocas "the Byzantine emperor"; the new wording says the same thing in plain terms.
+- Added (Dec 14): "(modern Istanbul)" after the first "Constantinople" on CL-14 Pantheon and on EM-01 Four Tetrarchs, so students can connect it with the later mention of Istanbul.
+- Plain wording for terms used before they are taught (Rick, Dec 14, "Go with your changes"): EM-01 "lifelike detail"; EM-04 "long main hall", "long central hall and four side aisles"; EM-11 "pierced plaster screens" (Virdis, 707, describes the screens as stucco pierced with openings); EM-26 picture description "gold halo"; EM-09 "on a throne"; CL-01, CL-02 "a relaxed pose, with the weight on one leg"; CL-03, CL-04, CL-05 "later return to Greek and Roman forms"; CL-04 "the 1700s and 1800s"; CL-07 "metal frame", "dramatic sculpture in the Baroque deck"; CL-08 "main hall of the house", "later Roman and early Christian tomb sculpture"; CL-09 "set of carved scenes", "figures standing for conquered provinces"; CL-10 "storytelling reliefs"; CL-11 "a drawing system for showing depth"; CL-13 "sunken square panels", "simpler tops"; CL-14 "Porch and round hall", "round Roman hall, an enormous cylinder". Kept as ordinary English: patron, manuscript, prow, niche. Apse, vault and frieze await a decision on where each is taught.
+- Where three terms are taught (Rick, Dec 14, "Approve both"): Apse is now taught on CL-14 Pantheon (fourth term; the apse detail shows it) and removed from EM-02 San Vitale; CL-14 Coffers definition no longer says "vault". Vault counts as taught on CL-16 (Barrel vault, Groin vault); CL-12 now says "ceiling" for its two earlier uses and "curved end wall of San Vitale" for its one earlier apse. Frieze is now taught on CL-04 Parthenon (fourth term, FREEZ) and removed from CL-15. CL-04 rewritten in plain words: detail caption, Story paragraph 3, Doric order and Pediment definitions, three What to notice points, Why this matters later. The old Story sentence presented the ring of columns as the Ionic feature; the card's own sources (593, 594) give the continuous carved frieze round the cella wall as the Ionic element, and the sentence now says so. Note for the Late Medieval review: LM-06 also defines Apse.
+- EM-25 Santa Maria Antiqua (EM play card 13), Dec 14: footnote pass. Date and artist hedged to "probably" (Grafova 739: the aisle cannot be dated precisely; proposals run from the mid-8th to the 9th century). Both detail captions said the eastern bishops stand "to the right of Christ"; they stand at Christ's left (the viewer's right), corrected. Intro: "buried in 847 after an earthquake" restated as a landslide burial per WMF 740. Story rewritten from sources 58, 59, 738-741 (burial and transfer to Santa Maria Nova, excavation 1900-1901, Paul I and Iconoclasm, the twenty-two saints and their grouping, Greek names, Old Testament scenes); 18 footnotes. Iconoclasm added as a third Words to Know term (explained in place on EM-26 and EM-05, first taught here). Old question (row facing forward) described the image; replaced with a question on what the gathering of Roman and eastern saints meant during Iconoclasm. No review link (no real CL compare). creditsOnly set.
+- EM-25, Dec 14 (Rick, "Yes, all three"): the saints at Christ's left are now described as coming mostly from the Greek-speaking churches of the eastern Roman Empire, in cities such as Constantinople and Alexandria (Vatican News 742; Grafova 739); "mostly" kept because Grafova calls Erasmus a legendary Italian saint. Inscription replaced as a Words to Know term by Velum (Grafova 739, p. 4), used in the Story. EM-26 and EM-05 Story sentences reworded without "Iconoclasm" and "Iconoclast", now taught on EM-25; footnote anchors updated to match.
+- EM-25, Dec 14 (Rick, "Use your wording"): question reworded so the audience of the message is left open; "officially" rests on the Santa Maria Antiqua project (59): the council of 754 made iconoclasm official church teaching under Constantine V.
+- EM-29 Müstair Flight into Egypt (EM play card 14), Dec 14: footnote pass. Intro said the fresco "fills a wall"; it is one of an original 82 framed scenes (GSK 743), corrected. Date changed from "about 800" to "probably about 785-800" (GSK 743: probably 785-795; UNESCO 70: about 800 or first half of the 9th century). "North wall of the nave" kept as north wall (Art Resource record 745). Technique rewritten from GSK 743 (red underdrawing, fresco, then a secco lime paints) in place of an unverified claim credited to source 71, which could not be opened; 71 and 171 dropped from the card. Fresco dropped from Words to Know (taught on CL-11); Cycle added. Old question ("what did the painter want you to notice first") was a preference question; replaced with one on the extra traveler, whom Matthew does not name (Pseudo-Matthew 746, 747). Alt text now says Mary is seated on the animal. creditsOnly set. Later repeats to raise: Carolingian is also defined on EM-27 and EM-14; Fresco on LM-20 and RE-08.
+
+## 2026-12-14 — Footnotes numbered in reading order (all cards and the Classical Primer)
+
+Rick (Dec 14): "We need to change this to reading order throughout all the cards."
+
+- Footnote numbers are now assigned by where each marker falls on the page, not by the order of the entries in content/cards.js or a primer page's PRIMER_FOOTNOTES list. The first marker in the Story is 1, later markers follow in page order, notes whose anchor text is not found come next, and notes with no anchor (the closing scope note) come last.
+- The footnote list is reordered to match, and each note's back link returns to its own marker.
+- Done in app.js (placeFootnoteMarkers) and public/classical/primer-footnotes.js. No card data was reordered, and no source numbers changed; the Sources page "Cited on" links are unaffected.
+- Checked in a scripted browser: EM play-order cards 1 to 14 and NR-23, and the 21 Classical Primer pages. Numbers run 1, 2, 3 down every page. Seven cards were renumbered by this change (EM-02, EM-26, EM-05, EM-13, EM-09, EM-25, EM-29); the rest already matched. Previews published before this change show the old numbering.
+- Writers can now list footnotes in any order in the data; check_primer_footnotes.cjs still asks primer notes to be listed in page order, which keeps the source files tidy.
+
+## 2026-12-14 — EM card 15 (EM-19), Roselle cup with an emperor in a quadriga: footnote pass
+
+- Source 45 pointed to Room 12, Showcase A of the Grosseto museum, which does not list this cup (its only African-type piece there is an imitation cup of 330–400). The cup is item 8 of Room 12, Showcase B. Entry 45 corrected in place (same number; it is cited only by EM-19).
+- Story rewritten for the Novice level: the old text described what the student can see (red surface, raised design) and drew an unsupported comparison with the Arch of Constantine. New Story: date and North African (Tunisian) production, export across the Mediterranean, how appliqués were made and repeated from moulds, the range of subjects, the find at the Roselle forum, and the later history of Roselle (Etruscan city, Roman conquest per Livy, bishop's seat in the 400s, see moved to Grosseto 1138). 12 notes plus a scope note.
+- The cup's own measurements were not found; the scale panel gives the measured size of the comparable Boston bowl (source 46) instead, and the scope note says so.
+- The museum describes the cup's decoration as "relief decoration"; the appliqué technique is documented for the class (Thiery and others 2023) and for a catalogued comparable bowl (MFA 1981.658), not for this cup individually.
+- Words to Know: Relief dropped (taught on CL-10, CL-13, CL-15); Appliqué added (ap-lee-KAY, French). Slip definition now names African Red Slip ware.
+- Intro no longer describes the image; alt text "dish" corrected to "cup" to match the museum record; alt "low relief" and clue "ribs" reworded (terms taught later in play order).
+- New question with a review link to the Arch of Titus (CL-13), a real compare: the same subject, an emperor in a four-horse chariot, on a fixed stone monument and on a portable, repeatable cup.
+- Sources added: 750 Thiery and others 2023; 751 Möller and others 2025; 752 Ministero della Cultura, Area archeologica di Roselle; 753 MFA Boston 1981.658. Tried and unreachable: Mackensen and Schneider 2002 (JRA, publisher page refused), Panella and Bonifay (HAL, bot protection), Reichert publisher page.
+- creditsOnly set.
+
+## 2026-12-14 — EM card 14 (EM-29) question replaced
+
+- Rick (Dec 14): the question about the man carrying the bundle needed knowledge of the Bible story that the Story does not explain. Replaced with a production-process question: "Some of the top layers of paint on these scenes came away, but the red sketch and the first colors remain. What does that tell you about how the painters worked?"
+- Checked against the card's sources: GSK art guide (743) gives the order of work as red underdrawing, colors laid in fresco, then covering colors, modeling and highlights a secco; Lazzarini, Cavallo and Cassitti (744, p. 408) report that uncovering the paintings caused the loss of the uppermost paint layers. "The first colors" matches the Story's own wording ("laid in the colors as fresco. Then they added the top colors").
+- Two rules added to DESIGN_RULES.md: religious background only when the Story explains it as history; look for a production-process question before dropping a question.

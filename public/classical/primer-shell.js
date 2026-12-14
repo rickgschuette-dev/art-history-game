@@ -21,7 +21,7 @@
       '<img src="../images/case-files-logo.png" alt="Case Files: Art History">' +
     '</a>' +
     '<nav class="primer-tools" aria-label="Classical Primer links">' +
-      '<span>Classical Primer</span><a href="../../index.html#/novice">Novice</a>' +
+      '<span>Classical Primer</span><a href="../../index.html#/classical-primer">Card index</a><a href="../../index.html#/novice">Novice</a>' +
       '<a class="primer-exit" href="../../index.html#/goodbye">Save and Exit</a><a href="../../index.html#/sources">Sources</a><a href="../../index.html#/help">Help</a>' +
     '</nav>';
   document.body.insertBefore(shell, main);

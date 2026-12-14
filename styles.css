@@ -592,3 +592,5 @@ sup.be-fn a:hover,sup.be-fn a:focus-visible{text-decoration:underline}
 .src li.src-hit{background:#fdf3cf;border-radius:4px;box-shadow:0 0 0 8px #fdf3cf;scroll-margin-top:1rem}
 /* Way back to the card a source number was clicked from (Rick, 2026-12-12). */
 .src li .src-back{display:inline-block;margin:.5rem 0 .15rem;font-size:.82rem;padding:.4rem .8rem}
+/* Classical Primer card index: no checkbox column */
+.cases.primer-list li:not(.vocab)>a{grid-template-columns:6.5rem minmax(0,1fr) auto}

@@ -191,13 +191,20 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Changes: 
 
 ## EM-13 Words Above, Story Below: detail photo 1 (folio 15v crop)
-- File: public/images/artworks/Vienna-Genesis-Joseph-detail.jpg (930 x 660 px)
+- File: public/images/artworks/Vienna-Genesis-Joseph-detail.jpg (540 x 380 px)
 - Source: https://commons.wikimedia.org/wiki/File:Miniatuur_van_Jozef_en_zijn_broers.jpg
 - Author: Emmelinebq
 - License: CC0 1.0 (public domain dedication) (https://creativecommons.org/publicdomain/zero/1.0/)
 - Changes: Cropped from the main image (upper-left scene) and resized.
 
-## EM-13 Words Above, Story Below: detail photo 2 (folio 17v)
+## EM-13 Words Above, Story Below: detail photo 2 (folio 15v crop)
+- File: public/images/artworks/Vienna-Genesis-Joseph-building-detail.png (252 x 219 px)
+- Source: https://commons.wikimedia.org/wiki/File:Miniatuur_van_Jozef_en_zijn_broers.jpg
+- Author: Emmelinebq
+- License: CC0 1.0 (public domain dedication) (https://creativecommons.org/publicdomain/zero/1.0/)
+- Changes: Cropped from the main image (lower-right scene).
+
+## EM-13 Words Above, Story Below: folio 17v image (kept in the repository, not shown on the card)
 - File: public/images/artworks/Vienna-Genesis-musicians.jpg (1,490 x 1,600 px)
 - Source: https://commons.wikimedia.org/wiki/File:Double_aulos_and_the_oksivafon,_detail_from_Vienna,_%C3%96sterreichische_Nationalbibliothek,_Theol_Greek_31,_folio_17v,_6th_century.jpg
 - Author: Unknown artist (page reproduced by the Austrian National Library)
@@ -1566,11 +1573,12 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - Main image: Rabax63, “Pantheon Rom 1 cropped” (2018), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pantheon_Rom_1_cropped.jpg), CC BY-SA 4.0. Resized to 1,600 px wide.
 - Detail 1: Yair Haklai, “Pantheon-Exterior-Front-Rome” (2009), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pantheon-Exterior-Front-Rome.jpg), CC BY-SA 3.0. Resized to 1,600 px wide.
 - Detail 2: John Samuel, “Pantheon (Rome) - Interior 07” (2016), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Interior_07.jpg), CC BY-SA 4.0. Resized to 1,600 px wide.
+- Detail 3 (oculus, `Pantheon-Detail3-oculus.jpg`, added 2026-12-13): Livioandronico2013, “Dome of Pantheon (Rome) - interior,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dome_of_Pantheon_(Rome)_-_interior.jpg), CC BY-SA 4.0. Resized and lightly cropped to 1,338 px wide.
 
 ## CL-15 Column of Trajan
 
 - Main image: Jean-Pol GRANDMONT, “Colonne de Trajan - Rome (1)” (2011), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colonne_de_Trajan_-_Rome_(1).JPG), CC BY 4.0. Resized to 1,600 px wide.
-- Detail 1: MumblerJamie, “Damp Column 02” (2018), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Damp_Column_02.jpg), CC BY-SA 2.0. Resized to 1,600 px wide.
+- Detail 1 (replaced 2026-12-13, same file name `Column-Trajan-Detail1.jpg`): Matthias Kabel, “01 colonna traiana da est 01” (2008), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:01_colonna_traiana_da_est_01.jpg), CC BY-SA 3.0. Cropped and resized to 1,261 px wide. The earlier photo, MumblerJamie’s “Damp Column 02,” showed the Column of Marcus Aurelius and was removed (see `CARD_CORRECTIONS.md`, CL-15 row 1).
 
 ## CL-16 Roman Basilica
 
@@ -1579,24 +1587,29 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 
 ## CL-17 Portonaccio Sarcophagus
 
-- Main image: Unknown photographer, “Sarcofago di portonaccio, 01,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sarcofago_di_portonaccio,_01.jpg), CC BY-SA 3.0. Resized to 1,600 px wide.
-- Detail 1: Unknown photographer, “Sarcophagus Portonaccio Massimo2,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sarcophagus_Portonaccio_Massimo2.jpg), public domain. Resized to 1,600 px wide.
+- Main image: Folegandros, “Sarcofago di portonaccio, 01” (2010), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sarcofago_di_portonaccio,_01.jpg), CC BY-SA 3.0. Full size as uploaded (1,914 × 1,590 px); not resized. (Corrected 2026-12-13: the photographer is named on the Commons page, and the file was never resized.)
+- Detail 1: Jastrow, “Sarcophagus Portonaccio Massimo2” (2006), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sarcophagus_Portonaccio_Massimo2.jpg), public domain (released by the author). Full size as uploaded (751 × 501 px); not resized. (Corrected 2026-12-13, as above. The file is small; a sharper detail could be found later.)
 
 ## CL-18 Colossal Head of Constantine
 
-- Main image: MCAD Library / Allan T. Kohl, “Emperor Constantine, head and fragments from a colossal statue,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emperor_Constantine,_head_and_fragments_from_a_colossal_statue_(11970811516).jpg), CC BY 2.0. Resized to 1,600 px wide.
-- Detail 1: Jonas Wegener, “Konstantin Kapitolinischen Museen,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konstantin_Kapitolinischen_Museen.JPG), CC BY-SA 2.5. Resized to 1,600 px wide.
+- Main image: Allan T. Kohl (photograph, 1993), posted by MCAD Library to Flickr, “Emperor Constantine, head and fragments from a colossal statue,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emperor_Constantine,_head_and_fragments_from_a_colossal_statue_(11970811516).jpg), CC BY 2.0. 1,024 × 676 px, used at full size (not resized).
+- Detail 1: Jonas Wegener (photograph, July 2006), “Konstantin Kapitolinischen Museen,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konstantin_Kapitolinischen_Museen.JPG), CC BY-SA 2.5. Original 2,592 × 1,944 px; resized to 1,920 × 1,440 px.
 
 ## CL-19 Erechtheion Caryatids
 
-- Main image: Tomi Mäkitalo, “The Porch of the Caryatids, Erechtheion,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Porch_of_the_Caryatids,_Erechtheion_-_panoramio.jpg), CC BY-SA 3.0. Resized to 1,600 px wide.
-- Detail 1: Gary Todd, “Athens Acropolis Museum Caryatid from South Porch of the Erechtheion,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Museum_Caryatid_from_South_Porch_of_the_Erechtheion,_c._415_BC_(27825915434).jpg), CC0. Resized to 1,600 px wide.
+- Main image: Tomi Mäkitalo, “The Porch of the Caryatids, Erechtheion,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Porch_of_the_Caryatids,_Erechtheion_-_panoramio.jpg), CC BY-SA 3.0. Taken 7 August 2013; original 4,651 × 3,080 px, resized to 1,920 × 1,271 px.
+- Detail 1: Gary Todd, “Athens Acropolis Museum Caryatid from South Porch of the Erechtheion,” [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Museum_Caryatid_from_South_Porch_of_the_Erechtheion,_c._415_BC_(27825915434).jpg), CC0. Kore D (Commons category “Caryatid D (Erechtheum)”), taken 19 July 2016; original 3,456 × 5,184 px, resized to 1,920 × 2,880 px.
 
 ## CL-20 Garden Room Fresco
 
-- Main image: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (17), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(17).jpg), CC BY 2.0. Resized to 1,600 px wide.
-- Detail 1: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (19), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(19).jpg), CC BY 2.0. Resized to 1,600 px wide.
-- Detail 2: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (2), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(2).jpg), CC BY 2.0. Resized to 1,600 px wide.
+- Main image: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (17), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(17).jpg), CC BY 2.0. Taken 16 June 2019; original 5,472 × 3,648 px, resized to 1,920 × 1,280 px.
+- Detail 1: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (19), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(19).jpg), CC BY 2.0. Taken 16 June 2019; original 5,392 × 3,524 px, resized to 1,920 × 1,255 px.
+- Detail 2: Richard Mortel, “Fresco from the triclinium of the villa of Livia, wife of the Emperor Augustus” (2), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fresco_from_the_triclinium_of_the_villa_of_Livia,_wife_of_the_Emperor_Augustus,_30-20_BCE;_Palazzo_Massimo_alle_Terme,_Rome_(2).jpg), CC BY 2.0. Taken 16 June 2019; original 5,472 × 3,648 px, resized to 1,920 × 1,280 px.
+## CL-21 The Good Shepherd
+
+- Main image: watercolour copy by Tabanelli of the Good Shepherd in the Cubicle of the Veiled Woman, Catacomb of Priscilla, from Joseph Wilpert, Die Malereien der Katakomben Roms (Freiburg, 1903), plate 66, no. 1, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Good_shepherd_01_small.jpg), public domain. 726 × 728 px, as on Commons (not resized).
+- Detail: watercolour copy by Tabanelli of the Good Shepherd in the Crypt of Lucina, Catacomb of Callixtus, from the same plate, no. 2, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Good_Shepherd,_Priscilla_Catacomb,from_the_1903_book_Die_Malereien_der_Katakomben_Roms_(Tafeln)_by_Wilpert,_Joseph.jpg), public domain. 670 × 723 px, as on Commons (not resized). The Commons file name says Priscilla; its description and Wilpert's plate place the painting in Lucina.
+
 # BA-01 The Milkmaid
 
 - Main: [Vermeer The Milkmaid 1660 ca.jpg](https://commons.wikimedia.org/wiki/File:Vermeer_The_Milkmaid_1660_ca.jpg), Johannes Vermeer, public domain. Resized to 1600 pixels high.

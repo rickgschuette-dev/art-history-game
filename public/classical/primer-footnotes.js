@@ -15,8 +15,9 @@
    apostrophes or typographic quotes. The notes block is inserted above the
    image-credit section; markers open it and jump to the note.
 
-   List the notes in the order their anchors appear on the page, so the numbers
-   ascend as the reader goes down. The console warns if they do not.
+   Notes are numbered in reading order: each anchored note takes its number from where
+   its anchor first appears on the page, whatever its place in the list. Notes whose
+   anchor is not found, then notes with no anchor, follow in list order.
 
    Anchors must sit in the body text. Figure captions, the image-head, the nav and
    the credit section are skipped, so an anchor placed there is never found; the
@@ -64,7 +65,7 @@
   box.id = 'pf-box';
   var items = fns.map(function (fn, i) {
     var n = i + 1;
-    return '<li id="pf-' + n + '">' + fn.note +
+    return '<li id="pf-' + n + '" data-fn="' + i + '">' + fn.note +
       (fn.anchor ? ' <a class="pf-back" href="#pf-ref-' + n + '" aria-label="Back to the text">↩</a>' : '') +
       '</li>';
   }).join('');
@@ -93,20 +94,39 @@
     if (node.parentElement && node.parentElement.closest(SKIP)) continue;
     nodes.push(node);
   }
+  var found = [], missing = [], loose = [];
   fns.forEach(function (fn, i) {
-    var n = i + 1, anchor = fn.anchor;
-    if (!anchor) return;
+    if (!fn.anchor) { loose.push(i); return; }
     for (var k = 0; k < nodes.length; k++) {
-      var t = nodes[k], at = t.nodeValue.indexOf(anchor);
-      if (at < 0) continue;
-      var rest = t.splitText(at + anchor.length), sup = document.createElement('sup');
-      sup.className = 'pf-mark';
-      sup.innerHTML = '<a href="#pf-' + n + '" id="pf-ref-' + n + '">' + n + '</a>';
-      rest.parentNode.insertBefore(sup, rest);
-      nodes.splice(k + 1, 0, rest);
-      return;
+      var at = nodes[k].nodeValue.indexOf(fn.anchor);
+      if (at >= 0) { found.push({ i: i, k: k, at: at }); return; }
     }
-    if (window.console && console.warn) console.warn('Primer footnote ' + n + ': anchor not found — ' + anchor);
+    missing.push(i);
+  });
+  found.sort(function (a, b) { return a.k - b.k || a.at - b.at || a.i - b.i; });
+  var order = found.map(function (x) { return x.i; }).concat(missing, loose), num = {};
+  order.forEach(function (i, pos) { num[i] = pos + 1; });
+  /* place from the end of the page backwards, so earlier offsets stay valid */
+  found.slice().sort(function (a, b) {
+    return b.k - a.k || (b.at + fns[b.i].anchor.length) - (a.at + fns[a.i].anchor.length);
+  }).forEach(function (x) {
+    var t = nodes[x.k], n = num[x.i], rest = t.splitText(x.at + fns[x.i].anchor.length),
+        sup = document.createElement('sup');
+    sup.className = 'pf-mark';
+    sup.innerHTML = '<a href="#pf-' + n + '" id="pf-ref-' + n + '">' + n + '</a>';
+    rest.parentNode.insertBefore(sup, rest);
+  });
+  missing.forEach(function (i) {
+    if (window.console && console.warn) console.warn('Primer footnote ' + num[i] + ': anchor not found — ' + fns[i].anchor);
+  });
+  var ol = box.querySelector('.pf-notes ol'), lis = {};
+  [].forEach.call(ol.children, function (li) { lis[li.getAttribute('data-fn')] = li; });
+  order.forEach(function (i) {
+    var li = lis[i], n = num[i];
+    li.id = 'pf-' + n;
+    var back = li.querySelector('.pf-back');
+    if (back) back.setAttribute('href', '#pf-ref-' + n);
+    ol.appendChild(li);
   });
 
   /* ---- 3. a marker opens the block before jumping ---- */
