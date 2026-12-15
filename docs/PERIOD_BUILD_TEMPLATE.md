@@ -208,7 +208,7 @@ Minimum before any card is approved:
 
 Play order: EM-19, 18, 24, 22, 05, 29 | 30, 06, 12, 21, 28, 07 | 09, 25, 10, 01 | 02, 08, 20, 26 | 15, 13, 11, 04, 14, 17, 16, 23, 27, 03.
 
-Vocabulary (2026-12-15, current order of 31 cases): Aisle after 5, Half-dome after 8, Folio after 11, Colophon after 19, Chi Rho after 23.
+Vocabulary (2026-12-15, current order of 31 cases): Aisle after 5, Half-dome after 12, Colophon after 19, Chi Rho after 23, Folio after 29 (spread evenly at Rick's request).
 
 The seven traits in the Case File: pattern is the thing; gold replaces space; the round arch travels everywhere; figures face front; bodies are signs not studies; a nimbus marks the holy; artists kept looking back to Rome.
 
