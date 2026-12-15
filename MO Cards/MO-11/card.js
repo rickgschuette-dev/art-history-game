@@ -84,7 +84,7 @@ var MO11={
   "closingRefs": [
     {
       "link": "Head of a Bearded Saint",
-      "id": "EM-08"
+      "id": "LM-35"
     }
   ],
   "origin": {

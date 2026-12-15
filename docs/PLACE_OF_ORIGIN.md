@@ -11,7 +11,7 @@ Where each work was made or first set up (shown on the map in More Notes), with 
 | EM-05 | Mount Sinai (Saint Catherine’s Monastery, Egypt) | medium | Same question as EM-26: painted at Sinai or in Constantinople. |
 | EM-06 | Lindisfarne (island off northeast England) | high |  |
 | EM-07 | Bewcastle (Cumbria, England) | high |  |
-| EM-08 | Lorsch (Lorsch Abbey, Germany) | medium | Marks the findspot; scholars disagree on its date and maker. |
+| LM-35 | Lorsch (Lorsch Abbey, Germany) | medium | Marks the findspot; scholars disagree on its date and maker. |
 | EM-09 | Bawit (Monastery of Apa Apollo, Egypt) | high |  |
 | EM-10 | Rome (Vatican Hill) | high |  |
 | EM-11 | Rome (Aventine Hill) | high |  |

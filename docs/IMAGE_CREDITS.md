@@ -103,14 +103,14 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - License: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
 - Changes: Resized from the Commons file.
 
-## EM-08 Pieces of a Face: main photo
+## LM-35 (formerly EM-08) Pieces of a Face: main photo
 - File: public/images/artworks/Lorscher-Kopf.jpg
 - Source: https://commons.wikimedia.org/wiki/File:Lorscher_Kopf.JPG
 - Author: Fotoabteilung-HLMD (Hessisches Landesmuseum Darmstadt)
 - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 - Changes: Resized from the Commons file.
 
-## EM-08 Pieces of a Face: detail image (reconstruction)
+## LM-35 (formerly EM-08) Pieces of a Face: detail image (reconstruction)
 - File: public/images/artworks/Lorscher-Kopf-detail.jpg
 - Source: https://commons.wikimedia.org/wiki/File:GN-F2632a-Kg-35-28a.jpg
 - Author: Fotoabteilung-HLMD (Hessisches Landesmuseum Darmstadt)

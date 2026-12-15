@@ -63,6 +63,8 @@ phrasing of the same kind. Say plainly who thinks what: "Some scholars think…"
 
 **Write Novice Stories at a 9th to 11th grade level of sentence structure, not only vocabulary (Rick, 2026-12-15).** Avoid strings of short, simple sentences, which read at a 7th or 8th grade level. Vary sentence length, join related ideas with subordinate clauses and transitions (although, when, while, because), and let each paragraph build from one point to the next. Keep the words plain and the Story short.
 
+**Each Novice deck ascends, and brings the student along (Rick, 2026-12-15).** In Rick's words: "I want these decks at the Novice level to ascend in intellectual observation... Each deck has been built to 'bring the student along' to a higher level, including the WTK vocabulary." Earlier cards describe a practice or feature in plain words and leave its term for the card that teaches it (for example, Santa Sabina, EM card 5, says the columns were "taken from older buildings and reused," and the word spolia waits for EM card 27). The card that teaches a term uses it in its Story. Later cards in a deck may carry harder terms and more demanding questions than earlier ones.
+
 **Borderline test:** a physical fact of the object that is *documented* but not legible at the card's
 image resolution (a signature's position, a pigment name, exact dimensions) belongs in the
 object-notes panel or a footnote, not in the Story.
@@ -245,7 +247,13 @@ so on the card is better than dropping it silently — the student learns someth
 
 ## 10. Words to Know
 
-- Three terms.
+- **Authentic terms only (Rick, 2026-12-15):** "I don't approve of made up "descriptive" words or
+  phrases that are not authentic terms or phrases used in art history academia. In card cases where
+  we cannot come up with legitimate words for the WTK section, we will reduce the number of WTK to
+  only include legitimate words or phrases. There is no rule that we require 3 words."
+  Before adding a term, confirm that art-historical scholarship (a museum, library or peer-reviewed
+  source) uses it as a term. A phrase made up to describe what the card shows does not qualify.
+- Up to three terms. Fewer is correct when fewer legitimate terms fit the card.
 - **Check every candidate against all 204 cards before adding it.** Do not define a term already
   defined on an earlier card in play order.
 - Each term must be demonstrable from this card.

@@ -474,7 +474,7 @@ function observationCard(id,f){
    if(detailFigure.parentNode!==detailParent){if(detailRow)detailRow.insertBefore(detailFigure,detailRow.firstChild);else visual.appendChild(detailFigure)}
    if(detailRow)detailRow.hidden=false;if(companionCredit)companionCredit.hidden=false;
    detailFigure.classList.remove('is-inset');
-   if(c.id==='EM-08'){detailFigure.classList.add('is-inset','is-reconstruction');if(caption)caption.textContent='Reconstruction';stage.appendChild(detailFigure);return}
+   if(c.id==='LM-35'){detailFigure.classList.add('is-inset','is-reconstruction');if(caption)caption.textContent='Reconstruction';stage.appendChild(detailFigure);return}
    if(detailCaption||c.detail2||window.innerWidth<=640)return;
    var workspace=app.querySelector('.be-workspace'),width=stage.clientWidth,height=stage.clientHeight;
    if(!workspace||(visual.offsetHeight<=workspace.offsetHeight&&visual.offsetHeight<=window.innerHeight-32)||width<400||height<350)return;
