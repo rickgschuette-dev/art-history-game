@@ -40,6 +40,8 @@ Two rules override pure difficulty:
 
 ## 3. Vocabulary cards
 
+**Superseded in part (2026-12-15):** the word rule is now the one in DESIGN_RULES.md, "Vocabulary card words": a word used somewhere in the deck's cards but not taught in any Words to Know box in that deck or on the Classical Primer. The ascending rule does not apply, spacing comes first, and recognize questions and points are no longer shown. The placement and "which words earn a card" notes below are kept as history.
+
 ### Placement
 **A word arrives immediately after its second encounter.** First case plants the thing, second confirms a pattern, the word names it, every later case pays the player back. A word that arrives after the pattern is over teaches nothing. Early Medieval originally had all three words trailing their examples by ten cases or more; fixing that was the single largest improvement to the deck.
 
@@ -206,7 +208,7 @@ Minimum before any card is approved:
 
 Play order: EM-19, 18, 24, 22, 05, 29 | 30, 06, 12, 21, 28, 07 | 09, 25, 10, 01 | 02, 08, 20, 26 | 15, 13, 11, 04, 14, 17, 16, 23, 27, 03.
 
-Vocabulary: Nimbus after 6, Interlace after 12, Composition after 16, Attribute after 20, Nave/Transept/Apse after 24.
+Vocabulary (2026-12-15, current order of 31 cases): Aisle after 5, Half-dome after 8, Folio after 11, Colophon after 19, Chi Rho after 23.
 
 The seven traits in the Case File: pattern is the thing; gold replaces space; the round arch travels everywhere; figures face front; bodies are signs not studies; a nimbus marks the holy; artists kept looking back to Rome.
 

@@ -148,6 +148,16 @@
     });
   });
 
+  /* ---- 4b. arriving back from the Sources page (Rick, 2026-12-15): the return address
+         names the note (#pf-N), so open the block and bring that note into view, where the
+         page's :target style highlights it. Without this the note would sit in a closed block. */
+  var back = /^#pf-(\d+|box)$/.test(location.hash) && document.getElementById(location.hash.slice(1));
+  if (back) {
+    box.open = true;
+    var land = function () { if (back.scrollIntoView) back.scrollIntoView({ block: 'center' }); };
+    land(); setTimeout(land, 200);
+  }
+
   /* ---- 5. authoring check: markers should ascend down the page ---- */
   var seq = [].map.call(main.querySelectorAll('sup.pf-mark'), function (m) {
     return parseInt(m.textContent, 10);

@@ -25,6 +25,8 @@ textarea{width:100%;font:inherit;padding:.5rem;border:1px solid var(--line);bord
 .how{list-style:none;padding:0;margin:1rem 0;display:grid;gap:1.4rem}.how li{display:grid;grid-template-columns:2rem 1fr;gap:.7rem;align-items:start}.how .n{background:var(--gold);color:#fff;width:2rem;height:2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold}.how li>div{padding-top:.2rem}
 .chips{margin-top:.5rem}.chips button{border-left:10px solid var(--cc,var(--navy))}.chips button[aria-pressed=true]{background:var(--ct,#fff);border-color:var(--cc,var(--navy));box-shadow:0 0 0 2px var(--cc,var(--navy));color:var(--navy)}
 .mark{background:var(--cc,var(--navy))}
+.mark.mlabel{width:auto;height:auto;border:0;border-radius:0;padding:0;background:none;color:#111;font-size:.8rem;font-weight:400;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff;pointer-events:none}
+@media (max-width:600px){.mark.mlabel{font-size:.65rem}}
 .ans{background:#fff;border:2px solid var(--navy);border-left:10px solid var(--cc,var(--navy));border-radius:10px;padding:.6rem .8rem;margin:.7rem 0}.ans strong{color:var(--navy);font-weight:normal}.ans strong b{color:var(--cc);font-weight:bold}.ans textarea{background:#fff}.ans textarea:disabled{background:#f6f3ec}
 .bonus{display:block;background:#fbf1d6;border:2px solid var(--gold);border-radius:10px;padding:.6rem .8rem;margin:.9rem 0}.bonus strong{color:#7a5520}.bonus textarea{background:#fff}
 .closing{background:#e8eef3;border-left:4px solid var(--navy);border-radius:6px;padding:.6rem .9rem}
@@ -582,7 +584,7 @@ sup.be-fn a:hover,sup.be-fn a:focus-visible{text-decoration:underline}
 .be-footnotes cite{font-style:italic;color:#1c1e21}
 .be-footnotes a{color:#0000ee;text-underline-offset:2px}
 .be-fn-back{margin-left:.35rem;text-decoration:none;color:#8c4a27;font-weight:700}
-.be-footnotes li:target{background:#fdf3cf;border-radius:4px;box-shadow:0 0 0 .3rem #fdf3cf}
+.be-footnotes li:target,.be-footnotes li.fn-return{background:#fdf3cf;border-radius:4px;box-shadow:0 0 0 .3rem #fdf3cf}
 .be-fn-ns{font-variant:small-caps;letter-spacing:.03em;color:#7a3f22;font-weight:700}
 .be-synthesis blockquote{margin:1rem 0;padding:.15rem 0 .15rem 1rem;border-left:3px solid #c49e89;font:400 1.35rem/1.45 "Cormorant Garamond",Georgia,serif;color:#4e1d2d}
 @media(min-width:860px){.be-footnotes ol{columns:2;column-gap:2.1rem}}
