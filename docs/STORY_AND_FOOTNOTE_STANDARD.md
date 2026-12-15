@@ -70,6 +70,18 @@ Set in `app.js`, applies to all 204 playable cards:
 
 **Nothing is ever placed between Be An Art Historian and the dropdown.** New material goes above it.
 
+**Be An Art Historian at Novice level (Rick, 2026-12-13, updated 2026-12-14).** The closing
+(`closing`) holds one question only, in plain high-school wording (ages 14 to 17), with at most one
+review link to an earlier card through `closingRefs`. A link is added only where the earlier card
+offers a real compare-or-contrast; early in the Early Medieval deck, links go to Classical Primer
+cards only. The question asks about real art-historical substance (how the work was made, what the
+evidence shows), never preference or appreciation, and it must not open by describing what the
+student can already see. It may rely on religious or Bible knowledge only when the Story explains
+that background as history. Where no strong question about the composition exists, look for one
+about the production process grounded in the Story's facts before dropping the question. A card
+with no strong question drops the Be An Art Historian heading but always keeps the optional
+observations box, which sits directly under the question.
+
 Below the card navigation sits the **Footnotes** button — a collapsed `<details>` block. It appears
 only once the three observations are complete. Clicking any superscript marker opens the box and
 jumps to that note; each note carries a back-arrow to its sentence.
@@ -208,8 +220,12 @@ so on the card is better than dropping it silently — the student learns someth
 - Print-only sources carry no `url` field.
 - Author surname first for new entries.
 - “Not seen” and “not consulted” are never stated in the `cite` text; a work known through another source reads “Cited in … (no. N).” (Rick, 2026-12-14).
-- A card's Sources line keeps its general entries even when no footnote cites them. The two tiers are
-  deliberate: the line is for general lookup, the notes are for specific claims.
+- **Cards show image credits only at the foot (Rick, 2026-12-13).** A card that has been through the
+  footnote pass carries `creditsOnly:true`, which stops `app.js` from drawing the "Sources:" line.
+  The card's `sourceNums` stays in the data: it must list every source linked in a footnote, and it
+  keeps the general entries the card was built from even when no footnote cites them. `sourceNums`
+  feeds the "Cited on" lists on the Sources page, so no citation is lost when the line is hidden.
+  Cards not yet through the pass still show the line.
 
 ---
 
@@ -254,7 +270,7 @@ in the tombstone, the map pin and the map caption.
 2. Both data files parse under `vm`.
 3. No dangling `sourceNums` anywhere in the project.
 4. Every footnote anchor is found in the card's rendered text.
-5. Every source number linked inside a note exists and is on the card's Sources line.
+5. Every source number linked inside a note exists and is in the card's `sourceNums`.
 6. `tools/check_data.js` reports no new problems. **It must be run as CommonJS** — copy it to a
    scratch folder as `.cjs` with `{"type":"commonjs"}`, because `package.json` declares
    `"type": "module"`.

@@ -1399,3 +1399,90 @@ wall; EM-26 where the icon was made; EM-29 size of the scene; EM-30 the building
 ownership of the painting from 1849 to 1904; CL-14 cause of the damage of 80 and 110; CL-16 year of
 completion, use of the hall, purpose of the marble block, and whether any church was modelled on it; CL-17
 why the general’s face was left unfinished; CL-21 name of the woman in the Cubicle of the Veiled Woman.
+
+## 2026-12-14 — EM card 16 (EM-18), Spong Man: footnote pass
+
+- Date: the card gave "about 450–550". The holding museum's record (NWHCM : 1994.192.1, source 754) says "?6th century AD" (500–599); Current Archaeology (44, 2018) dates it early/mid-5th century, following the revised cemetery chronology of Hills and Lucy 2013 (756), which places Spong Hill largely in the 5th century. Tombstone now "400s or 500s C.E."; the Story states that accounts differ and why.
+- Intro claimed Norwich Castle calls it "the only three-dimensional human figure of its period found in England". The museum's gallery page (43) now says "the earliest known three-dimensional depiction of an Anglo-Saxon person"; Current Archaeology says very few such figures are known. Corrected.
+- Find year 1979 removed from intro and imageNote: the only trace of it found was a reader's comment on a British Library blog. The Norfolk HER (755) records the find in a rabbit burrow during the 1972–84 excavations; Hills published it in Antiquity 54 (1980), known here through the HER's source list (not opened).
+- Source 169 (Teaching History 100) now resolves to an unrelated gambling/streaming site. Its url was removed from the Sources entry and 169 dropped from EM-18's sourceNums (cited nowhere else).
+- Source 44 given its author and issue (Carly Hilts, Current Archaeology 346, 2018).
+- Hills and Lucy 2013 (756) known from the Cambridge repository record and summary only; the book was not opened.
+- Old Story described the pose and invited open speculation; replaced with history (cemetery, excavation, find, publication, date question, rarity, German parallels, nickname). Alt text: "bald" head corrected to a possible flat cap, per the museum record. Tombstone artist "Anglo-Saxon potter" changed to "potter in eastern England" (the term is taught on EM-23; the Story explains it in place).
+- Words to Know: Incised dropped (taught on EM-01); Burnished added (in the museum record).
+- New production-process question (Rick's 2026-12-14 rule). No review link: no earlier Primer card offers a real compare.
+- Gap in the sources consulted (not stated on the card): which dimension the museum's 143 mm measures.
+
+## 2026-12-14 — EM-19 scale panel: self-reference removed
+
+- The object-notes panel still read "The sources cited here do not give the size of this cup." Removed under Rick's no-self-reference rule (2026-12-14); the gap is already recorded above. EM-02's panel has the same phrase ("The sources cited here do not give its measurements"); left for Rick, since card 8 is on hold.
+
+## 2026-12-14 — Standards document: two rules restored
+
+- 4644d6a's STORY_AND_FOOTNOTE_STANDARD.md lacked two of Rick's rules, which had never reached the batch. Restored on Rick's word (2026-12-14), brought up to date: the Novice Be An Art Historian paragraph (one question, one review link only for a real compare, no preference questions, religious background only when the Story explains it, production-process questions before dropping a question, observations box always kept) and the image-credits-only rule (`creditsOnly`, with `sourceNums` keeping every linked source). Check 5 in the checklist now reads `sourceNums`.
+
+## 2026-12-14 — EM card 17 (EM-20), Sutton Hoo purse lid: footnote pass
+
+- Date: tombstone "early 7th century" kept as "early 600s C.E." The intro and map caption said "around 625"; the British Museum (758) dates the coins' deposit after about 610 and before about 635, so both now say "early 600s". Accounts of the coins' own dates differ (Current Archaeology, 761: 575–625); stated in the notes.
+- Clue "Man between beasts" said the scene is found "across many cultures from ancient Mesopotamia to early medieval Europe". No source found in the works used; removed. The documented parallel (the Torslunda die, 761) is in the Story instead.
+- Intro "mirrored exactly" reduced to "set as a mirrored pair". "Precisely cut" dropped.
+- Alt text: "interlaced animals" rewritten in plain words (Interlace is taught on EM-06); "fine gold patterns" on the hexagonal mounts corrected to small red cells (BM record, 48: geometric garnet pattern).
+- Old Story had no sources for the purse being worn from a belt; now sourced (757), with the lost whalebone lid, the coins, the burial date, the absent body, the Rædwald question, Hicks's falcon and the museum's statement that the images cannot be interpreted.
+- Words to Know: Inlay dropped (ordinary English, explained by Cloisonné); Facture (a later push, source 240) removed from EM-20 — it is taught on the MO vocabulary card VOC-MO-1, where 240 stays cited; Millefiori added (BM record lists millefiori; visible in the border and on the birds).
+- creditsOnly set; sources 757–762 added.
+- Hicks 1986 (762) known from the Cambridge Core abstract and notes page; the full article was not opened. The quotation in the note is from her n. 59. The British Museum's "Death and memory" page (760) was read from a stored copy.
+- Question replaced with a production/reconstruction question under Rick's 2026-12-14 rule. No review link: no Primer card offers a real compare.
+- Gaps in the sources consulted (not stated on the card): who first arranged the plaques on the modern backing, and on what evidence; where the garnets came from.
+
+## 2026-12-14 — EM card 18 (EM-22), Oseberg ship: footnote pass
+
+- Length: imageNote said "about 21 m (70 ft)", the object notes 21.5 m. Both now 21.5 m (71 ft), per the Museum of Cultural History (177); Store norske leksikon (763) gives about 22 m by 5.10 m.
+- Intro said the ship was buried "under a mound of clay and stone". Per 763, the ship was dug halfway into blue clay, filled with stone and covered by a turf mound; corrected in the Story, intro now just "a mound".
+- imageNote said the view "looks along the ship from its prow"; the photograph shows the ship from the side of the prow. Corrected; it was taken in the former hall.
+- Location: holder named as the University of Oslo's Museum of the Viking Age. The ship moved into the new building on September 10, 2025 (765); the museum opens in 2027 (177).
+- Not visible on the card and now in the Story: the serpent's head on the prow is a copy (177).
+- Accounts differ, stated in the notes: older woman's age (763: about 80; National Geographic 54: about 70); date of the robbery (177: about 970; 763: spades dated shortly after 953); share of original timber (764: almost 95 percent survived; 765: about 90 percent original).
+- Words to Know: Prow and Hull dropped as ordinary English (Rick, 2026-12-14: prow stays ordinary English); Dendrochronology and Grave goods added, both used in the Story. Clinker-built kept, defined from UNESCO (766).
+- Question replaced with a production/evidence question (Rick's 2026-12-14 rule). No review link: CL-07's prow is no real compare.
+- Bonde and Christensen 1993 (Antiquity 67: 575–583) known from the Cambridge Core abstract only; the dates 820 and 834 are taken from 763 and 177.
+- Sources 763–766 added; creditsOnly set.
+- Gaps in the sources consulted (not stated on the card): which carved object the detail photograph shows; who rebuilt the ship and in which years.
+
+## 2026-12-14 — EM card 19 (EM-06), Lindisfarne Gospels, Matthew incipit: footnote pass
+
+- Date: "about 700" is the British Library's date (catalogue 32: 695–705). Michelle Brown (2011) argues for 715–20 (known through Graham's review, 768; Brown's book not opened). Tombstone now "about 700–720 C.E."; intro and map caption "about 700 C.E. or a little later"; the Story states that accounts differ.
+- Intro said Eadfrith was "working to honor God and Saint Cuthbert". That wording rests on Aldred's tenth-century colophon, written some 250 years later; moved into the Story with its source (767) and date.
+- Words to Know: Manuscript dropped (taught on EM-13, card 11); Incipit added (BL catalogue names f. 27r Matthew's incipit page). Illuminated and Interlace kept; both used on the card.
+- imageNote gave the height only; it now names the folio, and the full leaf size (365 × 275 mm, BL catalogue) is in the object notes.
+- Old Story said only that the BL "identifies it as one of the manuscript's decorated opening pages"; replaced with history (colophon, gloss, scribe, date question, drafting on the backs of leaves, unfinished state, provenance).
+- Relic, Old English and scribe explained in place (Relic is taught on LM-31).
+- Question replaced with a production-process question (Rick's 2026-12-14 rule). No review link.
+- Sources 767–768 added; creditsOnly set.
+- Gaps in the sources consulted (not stated on the card): the pigments used (a Raman study by Brown and Clark exists but was not reached); which page is the fifth incipit.
+
+## 2026-12-14 — Library search additions to approved EM cards 6 and 7 (Rick: "Do both")
+
+- EM-12 (card 7), note on the second dedication: added Lethaby and Swainson 1894 (source 769), pp. 29 and 34, checked against the page images of the Internet Archive scan (Harvard copy). They give Eutychius, the thirty-sixth year of Justinian and 24 December (citing the Paschal Chronicle and Zonaras), and judge Paul the Silentiary's poem to have been recited at the rededication of 24 December 563. The 562-or-563 disagreement stays open on the card. Their book is from 1894; used only for the dedication and the poem's occasion.
+- EM-30 (card 6), note on the burial: added Agnellus, chapter 42, from the Holder-Egger edition already cited (source 722; p. 307), and added 722 to the card's sources. Ghigi, Il mausoleo di Galla Placidia in Ravenna (1910; Getty Research Institute scan), where the quotation was first found, is not cited: his text differs from the 1878 edition in wording ("S. Nazaria", "ajunt", "qui erunt aerei, et qui nunc lapidei esse videntur"), and he is outdated on the building's date (440) and on the burial. Source 722's citation now lists chapter 42.
+- Search limits for the record: the Getty Research Portal's search could not be reached; HathiTrust full-text search is closed to automated readers; modern books on the Internet Archive are borrow-only; the page reader takes only the first 120,000 characters of a scan's text.
+
+## 2026-12-14 — Library search additions to approved Classical cards (Rick: "Add your recommended additions or revisions")
+
+All from Internet Archive scans; every quotation checked against the printed page image. Sources 770–774 added.
+
+- CL-02, note on the ancient description: added Quintilian, Institutio oratoria 2.13.10 (Jones numbers it ii.13.8), Latin and Jones's translation, from Jones 1895 (772), p. 69. Scope note now says the attribution rests on ancient writers, chiefly Lucian, since Quintilian also names Myron.
+- CL-03, note on the Kanon: the note cited no source. Added Galen, De placitis Hippocratis et Platonis 5, and Philon, Belopoeica 4.2 (Jones's numbering), from Jones 1895 (772), pp. 128–129. Modern numbering of the Philon passage not checked.
+- CL-04, note 1: added Plutarch, Pericles 13, from Jones 1895 (772), pp. 73–74.
+- CL-08, note on Polybius: added Pliny, Naturalis historia 35.6, Bostock and Riley vol. 6, 1857 (774), p. 225. The 1857 translation's "each in its separate niche" is left out of the quotation by ellipsis; the card follows the modern reading, cupboards (613). Pliny's Latin not read.
+- CL-10: new first note on the Senate's vote, from Res gestae 12 in Diehl's 1908 edition (770), p. 14; the Latin there is largely restored from the Greek. The Res gestae gives no day; 4 July is from 620. Gap: the consecration date, 30 January 9 B.C.E., in the Story and tombstone still has no source on the card (Ovid, Fasti 1.709–722 and the Roman calendars are the usual sources; not yet read). "Three years of campaigning" is also not in the Res gestae.
+- CL-19, note on Vitruvius: the note rested only on the Acropolis Museum's summary. Now quotes Vitruvius 1.1.5 in Morgan's 1914 translation (771), pp. 6–7. The story is commonly treated as an aetiology rather than history; the Story already gives it as Vitruvius's account.
+- CL-20, note on Pliny: the note rested only on the Ministry's summary. Now quotes Pliny, Naturalis historia 15.136–137, Bostock and Riley vol. 3, 1855 (773), p. 336. The translation says "eight miles from the City"; the card's note 1 has the Ministry's "ninth mile". Both can be true (the ninth milestone lies past the eighth mile), but Pliny's Latin was not read, so the distance is not quoted.
+- Not added: Sellers's 1896 suggestion (Jex-Blake and Sellers, The Elder Pliny's Chapters on the History of Art, p. 147) that the garden room shows the style of the painter Studius. Rick chose to leave it out.
+- Nothing found for CL-05, 06, 07, 09, 11, 12, 13, 14, 15, 16, 17, 18 and 21. CL-01 has no footnotes.
+
+## 2026-12-14 — CL-10 dedication date (Rick: "Approve CL-10")
+
+- Closes the gap logged above for CL-10. New note on "dedicated on 30 January 9 B.C.E." quotes Ovid, Fasti 1.709–710, in Riley's 1851 translation (775), p. 44; Ovid gives the day, not the year. The year rests on Platner and Ashby 1929 (776), pp. 30–31, who cite the calendars of Caere, Praeneste and Verulae, the Arval Acts and Ovid. The calendars themselves were not read. The book's addendum to this entry (p. 602) concerns Horace only.
+- Story and image credits: "consecrated" changed to "dedicated", the term the calendars use for 30 January. "Consecrated" stays in note 1, where it renders the Res gestae's consacrari for the Senate's decree.
+- Note 1: 4 July 13 B.C.E. now also cites the Fasti Amiternini as given by Platner and Ashby (776), p. 30, alongside 620.
+- "Three years of campaigning" remains without a source on the card.
