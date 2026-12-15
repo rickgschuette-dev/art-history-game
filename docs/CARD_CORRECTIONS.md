@@ -1486,3 +1486,98 @@ All from Internet Archive scans; every quotation checked against the printed pag
 - Story and image credits: "consecrated" changed to "dedicated", the term the calendars use for 30 January. "Consecrated" stays in note 1, where it renders the Res gestae's consacrari for the Senate's decree.
 - Note 1: 4 July 13 B.C.E. now also cites the Fasti Amiternini as given by Platner and Ashby (776), p. 30, alongside 620.
 - "Three years of campaigning" remains without a source on the card.
+
+## 2026-12-15 — EM card 20 (EM-07), Bewcastle Cross: footnote pass
+
+- Date: tombstone "late 7th or early 8th century" now "early 700s C.E.", following Historic England (777, early eighth century) and the Text and Image record (780, first half of the eighth century, after Bailey and Cramp 1988). The older date of 670 and Cook's case for the early 1100s are given in the date footnote as history of the question (779, p. 3, checked against the page image).
+- Intro said each of the four faces carries vine scroll, interlace and figures. Per Historic England, only the west face has figures, and it has no vine scroll. Corrected. "Has stood … for about 1,300 years" reduced: nothing found shows the cross has always stood on this spot.
+- Origin text said the cross "was carved for the churchyard". Not documented; now says only where it stands.
+- imageNote now names the south face (the sundial is visible, and the photograph's file name says south). Detail caption names the lowest panel of the west face.
+- Old Story described the panels; replaced with history (Northumbria and the border with the Britons, the fort, the possible monastery, the sundial, the west-face figures and runes, the first record, the lost head, the date question).
+- Words to Know: Interlace dropped (taught on EM-06, card 19); Gnomon added (Historic England). "Runes" is taught on EM-23, the next card, so it is explained in place in the Story. "Anglo-Saxon" (taught on EM-23) is kept out of the card text.
+- Question replaced with a production question about the sundial (Rick's 2026-12-14 rule). No review link: no earlier Primer card offers a real compare.
+- Sources 777–781 added; creditsOnly set.
+- Not opened: Bailey and Cramp, Corpus of Anglo-Saxon Stone Sculpture vol. 2 (1988), known through Hepple (778, n. 44) and the Text and Image record (780). The Corpus website now redirects to an unfamiliar domain and was not followed. Hepple's article was read as text without printed page numbers, so note 44 is cited by number; the volume year is taken from the article's statement that 1999 marked the 400th anniversary of Camden's and Cotton's tour. Cook's printing year [1913] is from the preface date, not seen on the title page. Cramp 2011 is a two-page excerpt; no page numbers are given in the note.
+- Historic England calls the uppermost west-face figure St John the Evangelist; the Oxford course pack and the Text and Image record describe a figure with a lamb (John the Baptist). Stated in the scope note as a difference between accounts.
+- Gaps in the sources consulted (not stated on the card): the readings of the shorter inscriptions; whether the cross was carved where it stands; the date of Lord William Howard's stone.
+- Plain wording (Rick, 2026-12-15: no "reading" or similar academic phrasing in Novice Story text). The Alcfrith sentences now read "Some scholars think they name Alcfrith… If they are right, the cross was set up in his memory, but no one can be sure." "Usually identified as" became "most experts think he is". Rule added to the standard, section 3. Approved Story blocks that use "read as" in this sense were listed for Rick and left unchanged: EM-30 (card 6), EM-26 (card 9), EM-09 (card 12), CL-21; CL-09, CL-11 and CL-13 use "reads as" for how a design looks.
+- Story shortened (Rick, 2026-12-15: the Story "got into the weeds with the provenance" for a 9th to 11th grade student). It now has three short paragraphs: where and when the cross was set up and why it matters, the sundial, and the west-face figures and runes. Nothing was cut from the record: the first written record (Bainbrigg, Camden), the Cotton stone and the lost head are in the footnote on "The cross head is lost" (material panel); the 670 date and Cook's 1100s argument are in the date footnote; Alcfrith and Cyniburh stay in the runes footnote; the falconer description and Christ over the beasts stay in the figures footnote. Story subhead changed to "What makes this cross special?". Rule added to the standard, section 3.
+- Question shortened at Rick's request (2026-12-15): "The carvers cut a sundial into the south face of the cross. What would they have needed to decide about the cross before they carved the block?"
+
+## 2026-12-15 — EM card 21 (EM-23), Franks Casket: footnote pass
+
+- Origin: "was carved in the Anglo-Saxon kingdom of Northumbria" reduced to "probably carved in Northumbria". The British Museum (55) calls a Northumbrian origin probable, not certain. Intro now says the same.
+- Intro and imageNote: "three kings" replaced by "the Magi" (the museum's label is 'mægi'); "the riddle itself is about the whale" now "its answer is the whale", following the museum's description and Karkov's translation (782).
+- Scale panel said the box was "intended to be examined at close range". Not documented; replaced by the museum's measurements. Robinson (783) gives a larger height (13 cm), probably with the lid; noted in the footnote.
+- Setting panel now records that the right end panel is a replica and the original is in the Bargello, Florence (55).
+- Material panel: the riddle sentence (repeated in the Story) replaced by the museum's note on scars from lost metal fittings.
+- Story rewritten short and plain for Novice students (Rick's 2026-12-15 rules): the scenes on the sides, the two front stories, the whale riddle, and one sentence on the sewing box at Auzon. Ownership history (Mathieu, the Paris sale, Franks, the 1867 gift, Barrois) and the dating evidence are in the footnotes, kept complete.
+- Words to Know: Low relief dropped (Relief and low relief are taught on CL-10 and CL-13). Magi added, because the front scene and the Story depend on it and no earlier card defines it. Runes definition no longer claims the letters were "designed" for carving (not documented in the sources consulted). Anglo-Saxon definition no longer says Anglo-Saxon artists "often blended" traditions, which would answer the question for the student.
+- Question kept: it needs no Bible knowledge beyond what the Story and Words to Know explain, and it has no one-line answer. No review link added.
+- Sources 782–784 added; creditsOnly set.
+- Not opened: Webster, The Franks Casket (British Museum, 2012), and Wood 1990 (known through the museum record); Napier 1900. Karkov was read as the accepted manuscript on White Rose Research Online, so no page numbers are given. Robinson's entry is undated on the site.
+- Accounts differ (stated in footnotes): the Paris seller, a dealer (55) or the collector Jean-Baptiste Barrois (782); the height (55, 783); the translation of the verse (782, 783, 784).
+
+## 2026-12-15 — EM card 22 (EM-15), Ardagh Chalice (copy): footnote pass
+
+- Date: "about 750" now "700s", following the National Museum of Ireland (34, eighth century). The Met's "ca. 750" (35) and the older debate recorded by Coffey (786, p. 39: Dunraven, Stokes, Allen) are in the date footnote.
+- Intro: "one of the finest surviving examples" and "the design balances rich decoration against smooth, undecorated metal" removed (not documented in the sources consulted; the second also answered the old question).
+- Clues: the plain-silver clue no longer calls the plain areas "a deliberate design contrast" (an interpretation). Studs are described as glass and enamel (34, 787).
+- Detail photo licence link corrected from CC BY-SA 4.0 to CC0, matching the main photo and the Met's open-access release.
+- Origin text names the findspot, Reerasta, near Ardagh (785, 786).
+- Story rewritten short and plain for Novice students (Rick's 2026-12-15 rules): what the picture shows (a copy) and where the original is; one short paragraph on the 1868 find; the 354 pieces and the decoration. Ownership in the 1870s (Hansard, 788) and the dating debate are in the footnotes.
+- Question replaced with a production question on the 354 pieces (Rick's 2026-12-14 rule). The old question about plain and decorated areas could be answered in one line. The MO-deck review question on Dresser still works, because the plain-silver clue is unchanged.
+- Sources 785–788 added; Britannica (36) no longer cited on this card; creditsOnly set.
+- Not opened: Organ, "Examination of the Ardagh Chalice — A Case History" (1973), whose scan on the Smithsonian repository has no readable text; the Met's 1977 catalogue Treasures of Early Irish Art (download blocked). Coffey 1909 was read as OCR text; page numbers are taken from the running headers.
+- Accounts differ (stated in footnotes): the finder, a boy (785) or a young man (34).
+- Gaps (not stated on the card): who made the Met copy and how; when and how the original entered the national collection.
+- EM card 21 revision (Rick, 2026-12-15): the dating evidence from the first footnote (the Old English of the inscriptions in a northern dialect of the early eighth century, and the shapes of the runes) moved into the Story as one plain sentence. Its footnote (55, 784, 782) now sits on that sentence.
+- EM card 22 revision (Rick, 2026-12-15: the Story read at a 7th or 8th grade level because of its sentence construction). Sentences combined and connected with subordinate clauses and transitions; same facts and footnotes. Rule added to the standard, section 3.
+
+## 2026-12-15 — EM card 23 (EM-16), Book of Kells, Chi Rho page: footnote pass
+
+- Image descriptions: "purple and gold bands" and "red and gold bands" now read "yellow". The yellow on the page is orpiment, a mineral pigment (37, 790, 791).
+- Clue: the monogram fills most of the page, not "the entire page".
+- Artist and photo credit: "unknown Irish or Scottish monks" now "unknown monks of Iona or Kells", which states where they worked without guessing their origins.
+- Origin text now adds "or partly at each", following Trinity College Dublin (37).
+- Scale panel: the page size is the library's present measurement (37); 340 leaves, four volumes since 1953. Setting panel adds when the book came to Trinity (37).
+- Material panel: the general sentence on "intricate patterns" replaced by the pigments identified by Raman analysis (790) and described by Moss (791). Lapis lazuli, once assumed, is noted in the footnote as probably not used (37).
+- Story rewritten short and plain for Novice students (Rick's 2026-12-15 rules): the name of Christ turned into a picture; the hidden animals and figures; the uncertain place of origin, the move to Kells and the theft. The old Story said only that the place of origin "remains debated" and that the decoration "invites readers to look closely" (an opinion). Title changed to "A Name Turned Into a Picture".
+- Question replaced with a production question on the pin-prick grids found beneath complex pages (791), following Rick's 2026-12-14 rule. The old question asked why the makers hid figures; its answer is a guess rather than evidence.
+- Words to Know kept (Monogram, Insular, Scriptorium); none is defined on an earlier card. Flag for later: EM-33 defines Scriptorium again later in the deck.
+- Sources 789–794 added; Britannica (39) no longer cited on this card; creditsOnly set.
+- Accounts differ (stated in footnotes): the year of the theft (1006 in 37; the annals' entry "1006 alias 1007" in 792); whether the cats watch the mice (38) or have caught them (793); whether the animals are mice, rats or kittens (789).
+- Not opened: Meehan, The Book of Kells (Thames & Hudson, 2012); the facsimile commentary volume (Fox, 1990). Lewis (789) was read from the publisher's abstract and visible notes; the full article is behind a paywall, so no page numbers are given beyond the article range. The identification of the stolen "Great Gospel of Colum Cille" with the Book of Kells rests on Lewis (789) and Trinity (37).
+
+## 2026-12-15 — EM card 24 (EM-24), Dome of the Rock: footnote pass
+
+- Words to Know: Mosaic dropped (defined on CL-12); Sheathed dropped (everyday English). Caliph and Ambulatory added, because the Story uses both and no earlier card defines them. Octagonal kept. Flag for later: LM-03 defines Mosaic again.
+- Clue: "sheathed" now "covered" in the dome clue. Second instruction step brought into line with the other cards ("Choose two.").
+- imageNote reworded in plain sentences; the tile dates are unchanged and now footnoted (57, 180).
+- Scale panel said only that a shrine surrounds a rock; it now gives the dome's width (56). Material panel said that the interior mosaics "preserve earlier decorative traditions" (vague); it now gives the tile history (57, 180) and the 1990s regilding (180).
+- Story rewritten short and plain for Novice students (Rick's 2026-12-15 rules): the rock and the plan; the borrowing from Byzantine Christian buildings after the conquest of 637; the mosaics; the inscription and al-Ma'mun's substitution of his own name. Dating and interpretation debates are in the footnotes.
+- Question replaced. The old question (why no people or animals) needs religious knowledge that the Story does not give (Rick's 2026-12-14 rule). The new question, revised at Rick's request (2026-12-15) to include a review link to the Pantheon (CL-14), compares the two domes over round central spaces and asks why a Muslim ruler chose this Roman and Byzantine way of building, which the Story sets up without answering.
+- Sources 795–797 added; the SUNY/Lumen chapter (170), which repeats the Smarthistory text, is no longer cited on this card; the separate sourceNums.push(180) line folded into the card; creditsOnly set.
+- Accounts differ (stated in footnotes): when work began (180; 56; 795); the meaning of the crowns and jewels (795); the dome covering (180; 56).
+- Not opened: Grabar, The Shape of the Holy (1996); Milwright, The Dome of the Rock and its Umayyad Mosaic Inscriptions (2016); Kessler 1970 beyond its first page (paywalled). Grabar's chapter was read in the Internet Medieval Sourcebook reproduction, which gives the book's page range but not the edition year.
+
+### EM card 24 (EM-24) revision, 2026-12-15
+
+- At Rick's request, Words to Know now teaches Martyria (Christian shrines raised over holy places; singular martyrium) in place of Octagonal. The Story's second paragraph now says the building "follows the plan of martyria, the Christian shrines raised over holy places." The footnote on that sentence (Grabar, source 795; The Metropolitan Museum of Art, source 180) is unchanged apart from its anchor.
+- The Story still describes the building as eight-sided in plain words. EM-27 (Aachen) uses "octagonal" in its notes panel as an ordinary English word.
+
+### EM card 25 (EM-21, Great Mosque of Córdoba, Puerta de San Esteban), 2026-12-15
+
+- Date line: "doorway remodeled 855 C.E." replaced with "inscription of 855–856 C.E." The inscription, as reported by Caskey, Cohen and Safran (798), records that Muhammad I ordered the restoration of the mosque in 855/6; it does not by itself show that the doorway was remodeled. Fernández-Puertas (799) treats the gate as part of the mosque of 785, while Caskey, Cohen and Safran date the gate to 855/56; the question is footnoted and listed as unresolved. Intro reworded to match.
+- Founding date kept as "about 785"; sources give 784/5, 785 and 786 (footnoted).
+- Horseshoe arch definition: the unsourced claim that it is "a signature form of Islamic architecture in Spain" removed; the definition now describes the shape only.
+- "Emir" removed from the intro and Story at Novice level (no card teaches it); footnote quotations keep it.
+- Story rewritten in three short paragraphs: Abd al-Rahman I's escape and the founding; reused columns and the two-level striped arches; the doorway, its carved stone voussoirs and the 855/856 inscription. Notes panel given a scale fact (some 600 columns), the 1236 change to a cathedral, and the materials of the arch. Twelve footnotes plus scope note.
+- Be An Art Historian: production question with a review link to the Roman Basilica (CL-16), contrasting giant vaults on thick walls with a hall of reused columns and two levels of arches. Revised the same day to a single question at Rick's request (no two-part questions at Novice level): "What might the builders at Córdoba have gained by holding up their roof this way instead?"
+- Sources added: 798–802. Source 52 (Fernández-Puertas 2008, on the proportions of this doorway) stays on the card's source list; its repository blocked automated access during this pass, so no footnote quotes it.
+
+### Two-part questions made single (Rick, 2026-12-15)
+
+- EM card 7 (EM-12, Hagia Sophia): "What did Hagia Sophia’s builders gain, and what did they risk, with their dome?" now reads "What did Hagia Sophia’s builders risk by resting their dome on four arches over a square, rather than on a solid round wall like the Pantheon’s?" Review link to CL-14 kept.
+- EM card 7 (EM-12), same day, at Rick's request ("gets into the weeds too much"): the Story's last two paragraphs (the fall and rebuilding of the dome; the later history as mosque, museum and mosque again) are summarized. Dates (558, 562, 989, 1346, 1453, 1934), the names Isidore the Younger, Mehmed II and Kazasker Mustafa İzzet Efendi, and the note that the two roundels in the photograph name Ali and Husayn now sit in the footnotes; the dedication note was merged into the rebuilding note and the calligrapher note into the roundel note (15 notes, was 17).
+- CL-12 (Alexander Mosaic), first What to notice question: "When does the mosaic look like a painting, and when can you see the separate pieces?" now reads "How close do you need to get before the mosaic stops looking like a painting?"

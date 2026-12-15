@@ -54,6 +54,15 @@ Keep, because none of it is visible:
 - Where it went afterwards, and what happened to it.
 - Why the artist did something — intention, stated in a document.
 
+**No academic phrasing in Novice Story text (Rick, 2026-12-15).** Do not write that a work or a
+scene "is read as", "has been read as", or that a "reading" of it is uncertain, and avoid academic
+phrasing of the same kind. Say plainly who thinks what: "Some scholars think…", "Most experts think…",
+"No one can be sure." Footnotes may keep the scholarly wording, because they are written at Master level.
+
+**Keep the Novice Story short; provenance and dating debates go in the footnotes (Rick, 2026-12-15).** Write the Story for a 9th to 11th grade student: what the work is, where it is, what is unusual about how it was made, and why it matters, in a few short paragraphs. Who first recorded a work, how it changed hands, and arguments over its date or inscriptions go in the footnotes, kept complete with their sources, so they can be used as student expectations rise at the higher levels.
+
+**Write Novice Stories at a 9th to 11th grade level of sentence structure, not only vocabulary (Rick, 2026-12-15).** Avoid strings of short, simple sentences, which read at a 7th or 8th grade level. Vary sentence length, join related ideas with subordinate clauses and transitions (although, when, while, because), and let each paragraph build from one point to the next. Keep the words plain and the Story short.
+
 **Borderline test:** a physical fact of the object that is *documented* but not legible at the card's
 image resolution (a signature's position, a pigment name, exact dimensions) belongs in the
 object-notes panel or a footnote, not in the Story.
@@ -81,6 +90,11 @@ that background as history. Where no strong question about the composition exist
 about the production process grounded in the Story's facts before dropping the question. A card
 with no strong question drops the Be An Art Historian heading but always keeps the optional
 observations box, which sits directly under the question.
+
+**No two-part questions at Novice level (Rick, 2026-12-15).** The question asks one thing. Do not
+join two questions with "and" or "or" (for example, "What did they gain, and what did they risk?" or
+"What problems did each solve, and what new problems did each create?"), and do not ask for an
+answer plus a reason ("Which ..., and why?"). Two-part questions are saved for the higher levels.
 
 Below the card navigation sits the **Footnotes** button — a collapsed `<details>` block. It appears
 only once the three observations are complete. Clicking any superscript marker opens the box and
