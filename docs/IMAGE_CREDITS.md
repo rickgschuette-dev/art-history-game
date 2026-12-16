@@ -503,9 +503,9 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Changes: Resized from the Commons file.
 
 ## LM-01 source notes
-- Date line: cathedral begun 1064 and consecrated 1118 (sources 79, 80); bell tower begun August 1173 (source 81). Finish date is not on the card: source 81 gives the bell chamber as built about 1360-1370; popular sources give 1372; source 82 gives "14th century".
-- Not on the card: the tower's height and lean. Published figures conflict (53.3 m above ground in source 81; about 56 m elsewhere; inclination quoted as about 4 degrees and as 5.1 degrees). Size line left empty.
-- Builders: source 80 (Buscheto directed the cathedral until 1100, Rainaldo the final stages); source 82 lists Bonanno Pisano, Gherardo di Gherardo, Giovanni Pisano, Giovanni di Simone and Tommaso Pisano for the tower. Source 81 names no tower builders.
+- Date line: cathedral begun 1064 (Donato, source 843; UNESCO, source 79; 1063 in Belli Barsali, source 842, and Reilly, source 844) and consecrated 1118 (842; 843); bell tower begun August 1173 (Burland, source 81). Finish date is not on the card: source 81 gives the bell chamber as begun about 1360 and completed about 1370.
+- Height and weight in the notes panel: 53.3 m above ground and 14,500 metric tonnes (source 81). Size line left empty.
+- Builders: Buscheto (842; 843) and his successor Rainaldo (842; 843). No source on the current list names the tower's builders.
 
 ## LM-02 Stitched in Wool: main photo (shield wall and horsemen)
 - File: public/images/artworks/Bayeux-Hastings-Band.jpg (1,024 x 470 px)
@@ -523,10 +523,10 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Changes: resized from the Commons file (1,256 x 1,780 px).
 
 ## LM-02 source notes
-- Date line: "made in the 1070s" per source 83 (museum press kit: most probably the 1070s, likely made for the consecration of Bayeux Cathedral in 1077). Commons gives c. 1051-1100.
-- Size line: about 70 m long (source 83 also gives 68.58 m for the nine linen pieces joined) and about 50 cm high.
+- Date line: "probably made in the 1070s" per sources 83 and 184 (most probably made for the consecration of Bayeux Cathedral on 14 July 1077). Commons gives c. 1051-1100.
+- Size: about 68 m long (68.3 m, source 184; 68.58 m for the joined linen and 70 m overall, source 83; 70 m, source 858); embroidered band about 50 cm high on linen about 70 cm wide (184). Given in the image note and notes panel; size line left empty.
 - Medium: wool yarn embroidered on linen; source 83 says it is an embroidery, not a woven tapestry.
-- Artist: source 83 names no workshop or maker; Bishop Odo most probably commissioned it. Not stated on the card.
+- Artist: no source names the makers (184). English embroiderers, probably at Canterbury (859; 858); Bishop Odo most probably the patron (83; 184). "Artists unknown" kept.
 - Photo order: the main image (marked by the player) is the shield-wall photo; scene 55 is the detail below it (Rick, 2026-10-25). Features: outlined shapes, border bands, ring pattern. "Stitched letters" was dropped because only one short word, EXERCITV, shows on the main photo.
 
 ## LM-03 Gold All Around: main photo
@@ -546,6 +546,7 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 ## LM-03 source notes
 - Date line "late 12th century": source 84 (UNESCO) places the cathedral's stylistic maturity in the second half of the 12th century under William II (reigned 1166-1189) and gives no mosaic date; source 85 gives construction as 1174-1176. Wikipedia (orientation only, not listed) gives mosaics 1183-1189, and a personal website gives 1180-1190, so a narrower date is not on the card.
 - Size line left empty: figures conflict (source 86 gives about 11 m across the apse; Wikipedia, orientation only, gives about 13.3 m wide and 7 m high; source 85 gives the right hand as 2 m long).
+- 2026-12-15: the old detail (Monreale-Arch-Saint-Detail.jpg, a 490 x 478 crop of the main photo showing the apostle James below Christ) was replaced by the face close-up listed above (Monreale-Pantocrator-Face.jpg). The crop stays in the repository, unused. Date line now c. 1180–1190 (source 865); artist line "Unknown mosaic artists, probably Greek" (865). The notes panel gives the 11 m figure as source 86's description of Christ's outstretched arms.
 - Artists: source 85 says Byzantine workers made the mosaics; the origin of the artists is disputed elsewhere. The card says only "Artists unknown".
 - Gold ground: source 84 describes mosaic scenes "on a background of gold tesserae"; source 86 describes a golden background.
 - Pantocrator: the card's word-to-know defines the Greek word as "ruler of all"; the card's definition is general knowledge, not sourced above.
@@ -575,13 +576,14 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 
 ## LM-04 source notes
 - Date line "begun 1093 C.E., with later additions": source 88 and source 89 say the cathedral was built between 1093 and 1133; source 87 gives the main body as 1093-1130 and lists later work (Galilee 1189; west tower tops, east bay and Chapel of Nine Altars 1242 to about 1280; a top tower stage 1464-88). The two sources disagree on the end of the first campaign, so the card gives only the start and "later additions".
-- The photo shows a mix of periods: the round-arched tower bands belong to the first campaign; the pointed spires, pinnacles and the large pointed west window were not dated individually in the sources fetched. The card makes no date claim for them.
+- The photo shows a mix of periods: source 87 dates the tops of the west towers to 1242 to about 1280 and the top stage of the central tower to 1464-88, and source 849 dates the rebuilding of the central tower to about 1470-1490. The pinnacles and the large pointed west window are not dated individually in the sources fetched; the card says only that the west towers "are now topped with pinnacles".
 - Ribbed vault: source 88 says the cathedral has the earliest surviving ribbed stone vault in England. The ceiling detail photo does not say which part of the building it shows; the caption makes no location claim.
 - Nave columns: source 89 describes diamond, chevron (zigzag), spiral and vertical-fluting patterns and calls the pillars more decorative than structural. The card caption says "grooves and zigzags", which matches what the photo shows (grooved columns nearest, one zigzag column farther back). Source 87 does not mention carved patterns on the nave piers.
 - Size line left empty: no verified figure fetched.
 - Artists: source 87 names Bishop William of St Calais as the founder; no builder is named in the sources fetched. The card says "Builders unknown".
-- "Arcade" definition on the card is general knowledge, not sourced above.
-- Source 87 title was taken from the list entry page text; the entry number 1161023 was confirmed as Durham Cathedral by the dates and features returned: [INFERRED], not checked against the page title.
+- Words to Know: Arcade removed (taught on EM-28). The card now cites sources 847, 848 and 849 for the vaults and the building history; see the card's footnotes.
+- Source 87: the list entry describes the building as Grade I; its description of the west towers' upper stages (pointed-arched openings, battlemented parapet with crocketed pinnacles) and of the Nine Altars' corner towers with short spires supports the image note and the Story.
+- The main photo shows the Chapel of the Nine Altars at the left, the crossing (central) tower in the middle and the west towers at the right.
 
 ## LM-05 Framed in Stone: main photo
 - File: public/images/artworks/Conques-Interior.jpg (1,600 x 981 px)
@@ -607,6 +609,12 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Voussoir: the card's word-to-know definition is general knowledge, not sourced above.
 - Size line left empty: no verified figure fetched.
 
+## LM-05 revision (LM card 14), 2026-12-16
+- Location in the image note: the church has one Annunciation relief, which both 90 (§2) and 91 place in the north transept, about six meters above the floor. Since the carved block in the main photo matches the detail photo of that relief, the main photo shows the north transept wall. The note above marked this [INFERRED]; the card now states it.
+- Size: the image note now gives about 2.1 meters, from 90 (§2: 2.1 x 1.35 x 0.35 m), replacing "about 2 meters". The "Size line left empty" note above is superseded: the scale panel now gives the measurements.
+- Voussoir is no longer a Word to Know on this card (EM-21 teaches it), so the note above on its definition no longer applies.
+- Artist line stays "Artist unknown"; the Story gives the one-master attribution as Pentcheva's argument.
+
 ## LM-06 Drawn in Bold Lines: main photo
 - File: public/images/artworks/Tahull-Apse.jpg (1,067 x 1,600 px)
 - Source: https://commons.wikimedia.org/wiki/File:(Barcelona)_Frescos_of_Sant_Climent_de_Ta%C3%BCll.jpg
@@ -623,14 +631,15 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 
 ## LM-06 source notes
 - Replaced image: a first detail photo (STCLTAULL014.JPG, Michel wal, CC BY-SA) was dropped because it photographs a copy of the painting kept in the church, not the original; Rick asked for no photo of a photo. It is kept in _cand/ only.
+- Second detail removed 2026-12-15: the card also carried a second detail (public/images/artworks/Tahull-Apse-Church-Copy-Michel-Wal.jpg, from Commons STCLTAÜLL013.JPG, Michel wal, CC BY-SA 3.0), which likewise photographs the copy in the church. It was taken off the card under the same rule; the image file stays in the repository, unused.
 - Date line "c. 1123": source 92 (museum record) says the paintings "must have been done close to" the 1123 consecration by Bishop Ramon de Roda; source 93 says the church was consecrated in 1123.
 - Artist: "Master of Taüll" is the museum's conventional attribution (source 92); the real name is unknown, which the card says.
-- Technique: source 92 gives "Fresco transferred to canvas". The card calls it a "Wall painting" and avoids the word "fresco", which is reserved for a vocabulary card.
+- Technique: source 92 gives "Fresco transferred to canvas". The card calls it a "Wall painting"; the Story and notes panel call it a fresco, at Rick's request (2026-12-15); the Story says each section had to be painted before its fresh plaster dried (862; 860).
 - Location line: source 92 gives the original location as the church of Sant Climent de Taüll (Vall de Boí, Alta Ribagorça); source 93 says the originals are in the Museu Nacional d'Art de Catalunya (MNAC) and the paintings now in the church are copies. "Barcelona" for the museum's city comes from the Commons record and is general knowledge, not from the museum page fetched.
-- Size line left empty: source 92 gives 770 x 434 x 447 cm for the whole apse assembly, but the Commons main-photo page gives 620 x 360 x 180 cm; the figures conflict and the order of the three numbers is not stated.
+- Size line left empty. The two museum figures do not conflict: 620 x 360 x 180 cm is the apse alone (source 185) and 770 x 434 x 447 cm the whole group of paintings from the church (source 92). The notes panel gives the apse figures in the museum's order.
 - The main photo shows the painted surface as installed in the museum, with white plaster reconstruction around it. The card does not say which areas are original paint.
 - Lamb and hand of God in round frames: identified from the photo (the Commons description lists "Christ in Majesty" and "Hand of God"); the lamb identification is [INFERRED] from the photo.
-- Mandorla: the card's word-to-know definition and the Italian meaning "almond" are general knowledge, not sourced above.
+- Mandorla: no longer a Word to Know on this card (EM-09 teaches it). The lamb and the hand of God are now identified from the museum records (185; 92).
 - Source 93 (Spain.info) is assumed to be the official Spanish tourism site: [ASSUMPTION].
 
 ## LM-07 Outside the Frame: main image
@@ -659,6 +668,7 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Psalter definition: general knowledge, not sourced above.
 - Size line left empty: no size fetched.
 - Feature B revision (v02): Rick asked for one feature to focus on everyday life, not only holy figures. Feature B changed from "People outside the frame" to "People at everyday work" (the servants carrying and serving food), keeping the same click zones; the "outside the panel" position is kept in the definition. The card title "Outside the Frame" is unchanged.
+- 2026-12-15 card review: the card now names the patron and the folio (208r; facing 207v), from the catalogue record (94) and the University of Michigan image record (871), which describes the diners as Sir Geoffrey with his wife, two sons and a daughter-in-law entertaining two Dominican friars. Page size 350 x 245 mm and 309 leaves from 94. Images unchanged.
 
 ## LM-08 Points, Circles and Rows: main photo (west front)
 - File: public/images/artworks/NotreDame-West.jpg (1,236 x 1,600 px)
@@ -673,7 +683,7 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Author: Dietmar Rabich (photographed 8 July 2014)
 - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Share-alike: accepted with visible credit. The Commons page asks for the credit "Dietmar Rabich / Wikimedia Commons / Paris, Notre Dame -- 2014 -- 1482 / CC BY-SA 4.0" and for the file, licence and title not to be altered: the card credit line gives the author, title link and licence; the image is resized only.
 - Changes: Resized from the Commons file (5,043 x 3,332 px).
-- Which doorway: the Commons categories name it the Portail Sainte-Anne. The card says only "one doorway".
+- Which doorway: the Commons categories name it the Portail Sainte-Anne, and its subject (the Virgin and Child between a bishop and a king, with Saint Marcel between the doors) matches source 852. The caption now names it (revised 2026-12-15).
 - Replaces the south-side photo (Uoaei1, CC BY-SA 4.0, Paris_Notre-Dame_South_View_03.JPG), which is parked in _cand and no longer used. Source 97 (flying buttresses) is no longer cited on this card; its number stays reserved.
 
 ## LM-08 source notes
@@ -684,8 +694,8 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Flying buttresses (no longer on the card since v03; notes kept for any later card): source 97 says the initial flying buttresses were incorporated "during the 13th century", were strengthened and expanded in the 14th century, and were added to in the 19th-century restoration; Wikipedia (orientation only) says the first date from the 12th century and the surviving ones from the 14th, and that the dating is debated. The card gives no date for the buttresses and does not distinguish later or restored work.
 - Source 97 (reserved; not cited since v03) is the website of Friends of Notre-Dame de Paris, a fundraising charity (not a scholarly or museum source): [ASSUMPTION] about its reliability; used only to support the caption's description of flying buttresses.
 - Doorway detail caption: rows of tiny carved figures following the arch curve is read from the photo; the figures are not identified or dated on the card.
-- Row of statues: seen in the photo as a long band of standing figures across the front; the sources fetched do not identify or date them, and the card does not name them.
-- Pointed arches and rose window: identified from the photo; the sources fetched give no dates for them (Wikipedia, orientation only, gives about 1225 for the west rose), and the card gives none.
+- Row of statues: the Gallery of Kings. Source 154 identifies the twenty-eight kings, their destruction in the Revolution and their replacement in the 1800s; source 853 dates the originals to the late 1220s; the card names the gallery (revised 2026-12-15).
+- Rose window: source 154 dates it to about 1225 and gives its diameter as 9.60 m; the card now gives both (revised 2026-12-15).
 - Word to know (v04): "facade" replaces "tracery" at Rick's request (tracery and flying buttresses are held for the high school level). The definition is general knowledge, not sourced above; the pronunciation respelling follows the other cards (apse, lunette, voussoir).
 - Size line left empty: no verified figure fetched.
 
@@ -724,6 +734,7 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Size line left empty: no verified figure fetched.
 - Revision (v02): Rick approved v01 and added that a main feature should be buildings stretching to great height with light for walls instead of stone. Feature A relabeled "Glass in place of walls" (def: very tall windows stretching up so glass, not solid stone, forms most of the wall); feature C def now says the columns "stretch upward"; intro and closing question now mention height and light. Zones and clue ids unchanged. The card speaks of "this room", not of cathedrals: Sainte-Chapelle is a chapel. The height claim is visual; no height figure is stated.
 - Revision (v03): feature B changed as described above; zones unchanged except for the key rename glass -> pieces.
+- Revision (2026-12-15, LM card 10 review): the outside photograph (SC-Exterior.jpg) is now on the card as the second detail image, because the new question asks how the vault is held up and the buttresses can be seen only from outside. The card no longer cites sources 98, 99 or 155; its facts now come from 187 and 873-877 (see CARD_CORRECTIONS.md). The detail caption gives the photograph's date and makes no claim about which parts of the outside are medieval.
 - Revision (v04): word to know changed from "relic" to "rib".
 
 ## LM-10 Cloth, Curls and Turns: main photo
@@ -1004,6 +1015,12 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Detail 1 photo shows a Latin inscription carved above the lower band; the card does not translate it.
 - Detail 2 photo has a pigeon on the stone, mentioned in the alt text; the main photo has pigeons as well.
 
+## LM-18 revision (2026-12-15, LM card 11 review)
+- Images unchanged: main photo and detail (figures) as above. The arch photo (detail 2) is not shown on the card.
+- Source notes now come from 879 (Palissy record IM71003311), 880 (Mariaux 2003), 881 (Seidel 1999, publisher's description), 112 and 160. Source 113 (blog) is no longer cited. The plaster date (1766), the rediscovery (1837), the head's return (1948) and the replaced trumeau come from 879.
+- The Gislebertus question is now raised on the card in footnote 3, with both views.
+- Word to Know Mandorla removed (taught at EM-09). The closing question now asks how the eyes were made to stand out (glass paste, 879) and has no review link.
+
 ## LM-19 A Face, a Collar and a Crown: main photo
 - File: public/images/artworks/Uta-Naumburg.jpg (1,067 x 1,600 px)
 - Source: https://commons.wikimedia.org/wiki/File:Naumburg_2013-08-04j.jpg
@@ -1036,6 +1053,11 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - "Polychrome" was not used earlier in the deck. The word "stone" no longer appears in the kind label; the material (sandstone per source 114) is not stated on the card.
 - Supersedes the v01 note on "cloak" as the word to know.
 
+
+## LM-19 revision (2026-12-15, LM card 12 review)
+- Images unchanged.
+- Source notes now come from 114, 162, 163, 189, 882 (Bürger) and 883 (Dresden conservation study). Source 115 is no longer cited.
+- Word to Know Naturalism removed (EM-03 teaches Naturalistic). The closing question now asks how to tell original paint from later paint and no longer links to LM-18.
 ## LM-20 Story Bands, Earth Colors and Long Figures: main photo
 - File: public/images/artworks/SaintSavin-Vault.jpg (1,600 x 1,067 px)
 - Source: https://commons.wikimedia.org/wiki/File:Saint-Savin-120-Mittelschiff-Deckenfresken-2008-gje.jpg
@@ -1064,6 +1086,7 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Closing question links to LM-06 (Taüll, c. 1123) because Rick flagged the closeness to Taüll.
 - Overlap with LM-18 (Autun): "Long figures" is similar to Autun's "Stretched, narrow bodies"; the labels and media differ (paint versus stone). Flagged to Rick.
 - Source 117 is an article from Medieval Histories; source 116 is an unattributed online collection page. Neither is a museum or scholarly record.
+- 2026-12-15 card review: kind changed to "Wall painting" (the vault is mostly painted a secco on limewash, Hugon and Martos 2013, source 869); date line c. 1100 kept; the intro's "44 of 61 scenes survive" corrected (44 is the number of scenes chosen for the 1940s copy, source 870). Images unchanged.
 
 ## Home page and banner (2026-10-26)
 - Banner logo: public/images/case-files-logo.png (1,335 x 1,178 px, opaque PNG with rounded cream tile and navy border; shown directly on the banner, no panel). Source: "Art_History_Game_Logo_New.png" in Rick's Logo_Designs folder, copied unchanged on 2026-10-29. Provenance and licence: supplied by Rick for this project; [ASSUMPTION] it is his own or commissioned design and needs no credit line. Not shown on the page. (public/images/art-history-game-logo.png is an older logo and is no longer used.)
@@ -1165,6 +1188,11 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - NOT USED for the face. Rick's follow-up link, "Bamberg Dom Bamberger Reiter Detail.jpg" by Andreas Praefcke (dual-licensed CC BY 3.0 / GFDL), is a genuine face view but is only **649 \u00d7 793 pixels**, shot from below, grey and low in contrast; the carved hair reads as mush. The Schmitt photograph is roughly fifty times the pixel count and shows the same thing sharply. Swap back on request.
 - **Correction made when the face detail arrived.** The first draft's alt text said the rider's head "is turned to look past the horse's head." At high resolution it is clear that he looks away from the direction the horse is walking, out to one side. The alt text and the detail-2 caption were corrected. This was not visible at the resolution of the first pass.
 - Word to know: equestrian. Checked against EM-01 to EM-30 and LM-01 to LM-26; unused ("horseshoe arch" at EM is a different term).
+
+## LM-27 revision (2026-12-15, LM card 13 review)
+- Images unchanged.
+- Source notes now come from 165 (Fozi, MAVCOR) and 884 (Zerbes, building study of the Younger Workshop sculptures). The earlier notes above on colour particles and the official guide are superseded: the cathedral page consulted on 2026-12-15 names no colours, and Zerbes reports the paint almost entirely lost.
+- Word to Know Attribute removed (EM-05). The closing question now asks how the rider was built and fixed on the pillar.
 
 ## LM-28 Simone Martini and Lippo Memmi, Annunciation
 

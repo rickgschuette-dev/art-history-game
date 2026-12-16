@@ -98,6 +98,24 @@ join two questions with "and" or "or" (for example, "What did they gain, and wha
 "What problems did each solve, and what new problems did each create?"), and do not ask for an
 answer plus a reason ("Which ..., and why?"). Two-part questions are saved for the higher levels.
 
+**The question must not contain the clues that answer it (Rick, 2026-12-15).** Do not build the
+reasons into the wording of the question (for example, "Why might painters working high on
+scaffolding under a long, curved ceiling have switched methods?" hands the student the answer).
+Ask the bare question and leave the reasoning to the student. The Story must not spell out those
+reasons either; if they are needed for the record, they go in a footnote.
+
+**The Story uses a Words to Know term without defining it again (Rick, 2026-12-15).** The Words to
+Know box already gives the definition, so the Story simply uses the term (for example, "the book
+holds more than four hundred bas-de-page scenes," not "bas-de-page scenes, small pictures painted
+along the bottom of the pages"). Do not add a gloss, an "or" phrase or an appositive that repeats
+the box's definition.
+
+**At Novice level the student need not be able to reach the answer (Rick, 2026-12-15).** "We don't
+need the student to actually HAVE the answer. In the Novice level, want them thinking about the
+question." A good Novice question sets the student thinking about a real art-historical problem,
+such as how something was made; the card does not have to supply every fact needed to solve it.
+Keep the Story free of the answer, and put the answer and its sources in a footnote.
+
 Below the card navigation sits the **Footnotes** button — a collapsed `<details>` block. It appears
 only once the three observations are complete. Clicking any superscript marker opens the box and
 jumps to that note; each note carries a back-arrow to its sentence.
