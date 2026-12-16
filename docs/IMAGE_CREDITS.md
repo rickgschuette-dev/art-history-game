@@ -2097,3 +2097,6 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 # MO-30 Les Demoiselles d’Avignon
 - [Main](https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg): Pablo Picasso (painting); reproduction of the painting at the Museum of Modern Art, New York, Public domain in the United States; cropped and resized
 - [Detail 1](https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg): Pablo Picasso (painting); reproduction of the painting at the Museum of Modern Art, New York, Public domain in the United States; cropped from the main image
+
+### Update, 16 Dec 2026: Late Medieval vocabulary cards rebuilt
+- The five Late Medieval vocabulary cards above were replaced: Inscription (LM-02), Naturalism (LM-19), Gilding (LM-12), Boss (LM-21) and Patronage (LM-26). All reuse the existing case images; no new image files. See CARD_CORRECTIONS.md, 16 Dec 2026.

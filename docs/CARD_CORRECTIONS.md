@@ -2138,3 +2138,42 @@ Rick asked (2026-12-16) for the rest of the LM deck, play-order card 16 to the l
 - LM-32 (card 33): no change.
 - LM-33 (card 34): Be An Art Historian asks why Suger described the building time as three years and three months. The Story adds that Suger saw meaning in numbers and that three recalled the Trinity, with a footnote on den Hartog (new source 954), who reports Christopher Wilson's view and cautions that the symbolism cannot be proved without written evidence. "Three days" dropped from the question: Suger's own words give three years and three months; the added three days come only from source 321.
 - LM-34 (card 35): Be An Art Historian is now a review question linking Cimabue's Santa Trinita Maestà (LM-12): why might Siena's cathedral have wanted its altarpiece painted on both sides? New footnote setting out the scholarly answers from Gordon (323, pp. 176 and 178-179); the question remains unresolved.
+
+## Vocabulary, Compare and Contrast, and Case Review pages: footnotes (16 Dec 2026)
+
+Plan approved by Rick on 16 Dec 2026 ("Yes, approved. Finish all the cards without my per-card approval."). Held for his review as a batch; not yet applied.
+
+### App (app.js)
+- Vocabulary pages: footnotes box added, shown once the card is complete, with markers placed in the definition, Look for lines and Think question. The bottom Sources line is hidden when the card is creditsOnly. The footnote markers skip text inside the answer box and buttons.
+- Case Review pages: footnotes box added, shown with the art historian's answer, with markers placed in the lead, traits, the last work's lede, captions, answer and closing. Sources line hidden when creditsOnly.
+- Compare and Contrast: the "Review this card" link now shows for every pair with cards, not only in the Renaissance deck.
+- Compare and Contrast dates now match the main cards: Lindisfarne Gospels "about 700–720 C.E." (EM-06); Monreale "about 1180–1190 C.E." (LM-03).
+
+### Early Medieval vocabulary (VOC-EM-1 to VOC-EM-5)
+- Each card gets a footnote quoting its glossary definition (837 to 841) and footnotes for facts the example card does not show; bottom line is image credits only.
+- Aisle: the plan caption said "begun circa 330 C.E."; Kinney (6) does not give that year and EM-04 says "built in the 300s C.E.". Caption changed to match EM-04; the debate over who began the church is in the footnote (695, 697, 698).
+- Half-dome: the Think question's measurements are footnoted to Diker (711), the same figures as on EM-12.
+- Colophon: footnote on the Aldred colophon in the Lindisfarne Gospels (32). Folio: footnote on the 24 surviving folios of the Vienna Genesis (176, Christa Hofmann).
+
+### Late Medieval vocabulary (rebuilt)
+- Old cards removed: Stylized (VOC-10; word not used on any LM card), Romanesque (VOC-12; Words to Know on LM-01), Naturalism (VOC-07), Gothic (VOC-13; Words to Know on LM-09), Patronage (VOC-08). None followed the 15 Dec 2026 vocabulary rules (glossary definition, Think question, plain Look for lines).
+- New cards, in the same places in play order, each with a glossary definition, three Look for lines, one Think question and footnotes:
+  - VOC-LM-1 Inscription (after case 5; example LM-02, Bayeux): AAT (955). Used on twelve LM cards; not a Words to Know term anywhere.
+  - VOC-LM-2 Naturalism (after case 12; example LM-19, Uta): AAT (956). Used on LM-06 and LM-13. Review-type Think question. Note: EM-03 teaches Naturalistic in Words to Know.
+  - VOC-LM-3 Gilding (after case 18; example LM-12, Cimabue): AAT (957). Used on five LM cards (gilded on twelve).
+  - VOC-LM-4 Boss (after case 24; example LM-21, Chartres): Vadnal, Pitt glossary (958). Used on LM-21 and LM-27.
+  - VOC-LM-5 Patronage (after case 30; example LM-26, Eleanor): AAT (959). Used on LM-11. Note: EM-02 teaches Patron in Words to Know.
+- Transept, Nimbus and Tempera were considered and set aside because each is a Words to Know term in the EM deck. Trumeau, giornata and lintel appear only in footnotes, not in text the student sees.
+
+### Case Review, Early Medieval (Chapel of San Zeno)
+- Lede said "finished about 820 C.E." while the caption said "about 817–824". The sources give no year of completion, only Paschal I's papacy (960, 78). Lede now reads "built by Pope Paschal I between 817 and 824 C.E."
+- Window detail caption now says the arch stands between two of the ancient columns reused at the corners of the chapel (960, p. 14). Doorway spolia footnoted (960; inscription under the lintel, 78).
+- Square nimbus (64) and Theodora (78, 960) footnoted. "The vault above them" becomes "The curved ceiling above them", since Vault is not taught in the EM deck.
+- New source 960 (Mackie's 1984 MA thesis on the Zeno chapel).
+
+### Case Review, Late Medieval (Stefaneschi Triptych)
+- Date, attribution, patron, the two sides and the priest-and-congregation line footnoted to the Vatican record (138), checked on 16 Dec 2026. The record names the kneeling figure on the right of the Saint Peter side as Pope Celestine I.
+- "He kneels again on the other side" now adds "at the foot of Christ's throne" (138; visible in the second detail).
+- "Pulled down in the sixteenth century" replaced: the new church was begun in 1506 and the old one taken down in stages over the next hundred years (696, 701, as on EM-04).
+- Closing: "three hundred years apart" becomes "five hundred years apart" (San Zeno, 817–824; Stefaneschi, about 1320).
+- Traits: the face trait now says "in one of these cases we are still arguing" (only the Bamberg Rider, LM-27, is unidentified); the patron trait's "nineteen locks" (not on LM-30) becomes "more than a hundred painted saints" (LM-30 footnotes); LM-06 removed from the gold trait, since its background is colored bands, not gold.
