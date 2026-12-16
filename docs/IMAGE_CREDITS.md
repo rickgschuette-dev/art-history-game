@@ -1067,11 +1067,13 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Source notes now come from 114, 162, 163, 189, 882 (Bürger) and 883 (Dresden conservation study). Source 115 is no longer cited.
 - Word to Know Naturalism removed (EM-03 teaches Naturalistic). The closing question now asks how to tell original paint from later paint and no longer links to LM-18.
 ## LM-20 Story Bands, Earth Colors and Long Figures: main photo
-- File: public/images/artworks/SaintSavin-Vault.jpg (1,600 x 1,067 px)
-- Source: https://commons.wikimedia.org/wiki/File:Saint-Savin-120-Mittelschiff-Deckenfresken-2008-gje.jpg
-- Author: Gerd Eichmann (12 October 2008; Commons "Own work")
+- File: public/images/artworks/SaintSavin-Vault-Mossot.jpg (3,222 x 2,182 px)
+- Source: https://commons.wikimedia.org/wiki/File:Saint-Savin_-_Abbatiale_-_Fresques_de_nef_-1.JPG
+- Author: MOSSOT (6 May 2010; Commons "Own work")
 - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Credit and licence link shown on the card.
-- Changes: Resized from the Commons file (3,072 x 2,048 px).
+- Changes: Reduced from the Commons file (3,648 x 2,471 px) to 3,222 x 2,182 px; assembled from six browser captures of the full-size file, because direct downloads from Wikimedia were refused, and saved as JPEG. No other changes; the photo is not cropped or retouched.
+- Replaces, from 2026-12-16 (Rick: "Let's use it"), the earlier main photo by Gerd Eichmann (12 October 2008; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Saint-Savin-120-Mittelschiff-Deckenfresken-2008-gje.jpg), which the card showed at 1,600 x 1,067 px. That photo was soft even at full size and blurred under the Magnifier. Its file, public/images/artworks/SaintSavin-Vault.jpg, is left in the repository but no card uses it.
+- What it shows: looking straight up at part of the nave vault. Two bands on the near side (one with Noah's ark, one with a chariot and horses) and, upside down, one full band and part of another on the far side, with a strip of leafy ornament between the two sides and patches of bare plaster. The scene names are [INFERRED] from the photo and are not used on the card.
 
 ## LM-20 Story Bands, Earth Colors and Long Figures: detail photo
 - File: public/images/artworks/SaintSavin-Ark.jpg (1,600 x 1,200 px)
@@ -1085,6 +1087,7 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Date: Rick gave c. 1100. Source 116 gives ca. 1100; source 117 says the paintings were likely made between 1095 and 1115. The card says c. 1100 C.E.
 - Technique: Rick's brief says fresco; the card kind is "Fresco wall painting" per the standing rule. Neither source states the technique (source 116 says only "wall paintings"; source 117 mentions only trompe l'oeil on the columns). [ASSUMPTION] fresco, from Rick's brief; the Commons description of the ark photo calls it a ceiling fresco (Deckenfresko) but that is not a source.
 - Scenes: source 116 says the barrel vault holds an Old Testament cycle covering Genesis and part of Exodus, in two registers on each side of the vault, with scenes including Noah. Source 117 says there were 61 original scenes, of which 44 survive. The card says only that the ceiling is covered in painted stories and names Noah's ark in one caption (the ark identification comes from the Commons description of the file).
+- Bands (2026-12-16): with the Mossot photo the alt text no longer gives a number of bands; it says the scenes run in long horizontal bands and that the far side appears upside down. The note below refers to the earlier Eichmann photo.
 - Bands: Rick's "continuous bands of story". The card says "three horizontal bands" in the alt text, which is what the photo shows (the photo shows part of the vault); source 116 says two registers on each side of the vault. Not a contradiction, but the photo's three bands include the top one on the curve of the vault. [INFERRED] from the photo.
 - Earth colors: Rick's wording. Neither source names pigments; the feature definition is visual (browns, reds, yellows, muted greens). No claim is made about the materials.
 - Long figures: Rick's wording; the card says "tall, slim figures with long bodies, shaped mostly by dark outlines", which is from the photos.

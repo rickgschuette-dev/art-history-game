@@ -1922,3 +1922,14 @@ Rick asked (2026-12-16, "Re-check the top 14", then "Start with Conques") for th
 - LM card 7 (LM-20), Saint-Savin: size line now "Each painted band runs about 42 meters (138 feet) along the vault of the nave"; footnote 9 cites Baschet's 168 meters in four registers (894, p. 167), gives the 42 meters as derived from that total, and marks the 6-meter width as unconfirmed. Approved ("Approve Saint-Savin").
 - CL-09, Augustus of Primaporta: the Story and caption no longer state that the marble copies a bronze; the Story says "many scholars think the marble copies a lost statue in metal." The footnote gives Petit's account of the precious-metal original, the competing dates, Heintze's view, and Petit's argument that the marble is the original, made under Tiberius (895, pp. 237–238, 253); scope note updated. Approved ("Approve Augustus").
 - Card 15 (LM-10 Reims) is not part of this group; it was reviewed separately and approved by Rick on 2026-12-16 ("Approve card 15").
+
+### LM card 7 (LM-20, Saint-Savin nave vault): sharper main photo, 2026-12-16
+Rick found that the Magnifier showed only a blur on the main photo ("Find a sharper photo").
+- Main photo: Gerd Eichmann's 2008 photo (shown at 1,600 x 1,067 px; soft even at full size) replaced by MOSSOT's 2010 photo, CC BY-SA 4.0, file SaintSavin-Vault-Mossot.jpg at 3,222 x 2,182 px (see IMAGE_CREDITS). Other candidates considered: GuyFrancis 2011 (4,081 x 2,499 px, CC BY-SA 3.0, wider view with smaller scenes) and the Eichmann file at full size (3,072 x 2,048 px, still soft).
+- Click zones redrawn for the new photo: Registers and Earth colors each accept the three full bands; Long figures accepts three groups of standing figures in the middle band.
+- Alt text: the medallion strip of the old photo is gone; the text now says the far side of the ceiling appears upside down, and describes the ship, the leafy strip and the bare plaster.
+- Image note: now says the photo looks straight up, so the scenes on the far side appear upside down, and that lost paint leaves bare plaster.
+- Credit line: MOSSOT, CC BY-SA 4.0.
+- The small crop beside the detail photo now centres on the lower band (28%, 88%), because the ark now appears in the main photo. The ark detail photo is kept.
+- Story, question, Words to Know and footnotes unchanged.
+- Approved by Rick, 2026-12-16 ("Let's use it, commit and push it live").

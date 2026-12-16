@@ -1862,10 +1862,10 @@ var LM20={id:"LM-20",kind:"Wall painting",wide:true,title:"Story Bands, Earth Co
  crumb:"Late Medieval Period, circa 900 C.E. \u2013 1400 C.E.",
  work:"Nave vault paintings",date:"c. 1100 C.E.",location:"Abbey Church of Saint-Savin-sur-Gartempe, France",artist:"Artist unknown",
  headline:"Look closely at the ceiling",
- alt:"A view looking up at part of a long, curved church ceiling covered in painted scenes. The scenes run in three horizontal bands, with many tall, slim figures in robes standing, walking and gesturing. The colors are reds, yellow-browns and soft greens on a pale background. A painted strip with round medallions runs down the middle, parts of the paint have flaked away, and pale arches show along the bottom edge.",
+ alt:"A view looking straight up at part of a long, curved church ceiling covered in painted scenes. The scenes run in long horizontal bands, one above another. The bands in the upper half are on the far side of the ceiling, so their figures appear upside down. Many tall, slim figures in robes stand, walk and gesture, and a large red-brown ship with rows of arched windows fills part of the lower middle band. The colors are reds, yellow-browns and soft greens on a pale background. A strip of leafy ornament runs across the middle, and patches of bare gray plaster show where paint has been lost.",
  enlarge:"Enlarge image",
- image:"public/images/artworks/SaintSavin-Vault.jpg",
- imageNote:"The paintings cover the curved ceiling of the nave, the long main space of the church. Some of the paint has been lost.",
+ image:"public/images/artworks/SaintSavin-Vault-Mossot.jpg",
+ imageNote:"The photo looks straight up at the curved ceiling of the nave, the long main space of the church, so the scenes on the far side appear upside down. Some of the paint has been lost, leaving bare plaster.",
  detail:{image:"public/images/artworks/SaintSavin-Ark.jpg",alt:"A close view of a painted wooden ship with a carved animal-head prow, in dark red-brown with many curved planks. Three rows of arched windows rise above the hull, with faces and animals looking out. A person stands at each end of the top row. A bird flies above at the right, and a tall figure in a long robe stands at the right edge. Bands of yellow-brown and green fill the background.",caption:"Detail: Noah\u2019s ark, a ship with an animal-head prow and rows of windows",credit:{"word": "Detail photo", "url": "https://commons.wikimedia.org/wiki/File:Saint-savin_arche_noah1.jpg", "author": "B. Welleschik", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}},
  size:"",
  intro:"Late in the 1000s or early in the 1100s, painters whose names are lost covered the nave ceiling of the abbey church at Saint-Savin-sur-Gartempe, in western France, with stories from the books of Genesis and Exodus. The paintings are still in place, and the church has been a UNESCO World Heritage Site since 1983.",
@@ -1878,11 +1878,11 @@ var LM20={id:"LM-20",kind:"Wall painting",wide:true,title:"Story Bands, Earth Co
  origin:{points:[{"label": "Saint-Savin", "sub": "abbey church, western France", "lat": 46.5647, "lon": 0.8655}],map:"public/maps/LM-20.svg",text:"The vault was painted for the abbey church of Saint-Savin-sur-Gartempe, in western France, where it remains."},
  sourceNums:[116,164,186,869,870,894],
  creditsOnly:true,
- credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Saint-Savin-120-Mittelschiff-Deckenfresken-2008-gje.jpg", "author": "Gerd Eichmann", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
+ credit:{"word": "Photo", "url": "https://commons.wikimedia.org/wiki/File:Saint-Savin_-_Abbatiale_-_Fresques_de_nef_-1.JPG", "author": "MOSSOT", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}};
 LM20.zones={
- bands:[{x0:0,y0:49,x1:100,y1:70},{x0:0,y0:72,x1:100,y1:88},{x0:0,y0:3,x1:100,y1:40}],
- colors:[{x0:0,y0:73,x1:40,y1:88},{x0:44,y0:73,x1:82,y1:88},{x0:0,y0:3,x1:100,y1:40}],
- figures:[{x0:5,y0:51,x1:13,y1:70},{x0:46,y0:51,x1:53,y1:70},{x0:71,y0:51,x1:85,y1:70}]};
+ bands:[{x0:0,y0:51,x1:100,y1:75},{x0:0,y0:77,x1:100,y1:98},{x0:0,y0:15,x1:100,y1:41}],
+ colors:[{x0:0,y0:15,x1:100,y1:41},{x0:0,y0:51,x1:100,y1:75},{x0:0,y0:77,x1:100,y1:98}],
+ figures:[{x0:14,y0:52,x1:28,y1:75},{x0:30,y0:50,x1:56,y1:75},{x0:84,y0:51,x1:97,y1:75}]};
 var LM21={id:"LM-21",kind:"Architecture",title:"Pointed Arches, Stone Ribs and High Windows",object:"Nave of Chartres Cathedral",playable:true,
  crumb:"Late Medieval Period, circa 900 C.E. \u2013 1400 C.E.",
  work:"Nave of Notre-Dame de Chartres",date:"rebuilt c. 1194\u20131220 C.E.",location:"Chartres, France",artist:"Architect unknown",
