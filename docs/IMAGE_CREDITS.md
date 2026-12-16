@@ -757,6 +757,14 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - Word to know "drapery": general definition, not sourced above; findable in the photo.
 - Size line left empty: no verified figure fetched.
 
+## LM-10 revision (LM card 15), 2026-12-16
+- Identity now confirmed. Vanderbilt Divinity Library, Art in the Christian Tradition, record 27164 (source 887, citing Demouy and Sauvageot 2000, p. 44), names the statues on the right jamb of the north portal of the west front, left to right: Saint Florent, an apostle, Saint Eutropia, Saint John, Saint Rigobert (?), the Queen of Sheba, Isaiah (?). The photo matches this row: a young cleric with a book, a bearded apostle, a veiled woman, a beardless young man with a hand at the chest (Saint John, the fourth figure and the detail crop), a mitred bishop and a woman at the corner. Isaiah is outside the frame. The earlier "IDENTITY NOT CONFIRMED" note and the guess about the Smiling Angel's portal are superseded; the Smiling Angel is on the left jamb of the same portal (Art in the Christian Tradition, record 27155), not in this photo.
+- Card wording changed to match: work "Jamb figures, north doorway of the west front"; image note "Statues on the right side of the north doorway of the west front"; detail caption "Detail: the figure identified as Saint John". Alt text unchanged; it describes what the photo shows.
+- Date stays "13th century C.E.": the sources consulted date groups of west-front statues between about 1215 and after 1260 (886, pp. 450-451) but do not date this row by itself.
+- Size: the scale panel now gives the west-front statues as larger than life and up to 3.5 meters tall (190; 884, p. 136), not a measurement of these figures.
+- Replica question: no scholarly source consulted says which statues in this row are medieval and which are replacements. Rick's ruling of 2026-10-25 (replicas acceptable) stands; the card's scope note lists the question as unresolved.
+- The review link to Conques (LM-05) was removed with the old question.
+
 ## LM-11 Crowds in Marble: main photo
 - File: public/images/artworks/Pisano-Pulpit.jpg (1,600 x 1,192 px)
 - Source: https://commons.wikimedia.org/wiki/File:Pisa_Battistero_di_San_Giovanni_Interno_Pulpito_3.jpg
