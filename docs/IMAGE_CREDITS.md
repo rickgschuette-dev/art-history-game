@@ -830,6 +830,14 @@ One entry per photo. A photo is not added to a card until its entry is complete.
 - License: Public domain (Commons label).
 - Changes: shown at its original size.
 
+## LM-13 Leans, Slopes and Tears: interior photo (second detail image)
+- File: public/images/artworks/Giotto-Arena-Chapel-Interior.jpg (960 x 629 px)
+- Source: https://commons.wikimedia.org/wiki/File:View_looking_towards_the_rear_-_Capella_degli_Scrovegni_-_Padua_2016_(2).jpg
+- Author: José Luiz Bernardes Ribeiro (Commons user José Luiz), own work, taken 15 September 2016. Attribution required by the author: "© José Luiz Bernardes Ribeiro".
+- License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The resized copy is shared under the same license.
+- Changes: resized from the 3,021 x 1,980 px original to 960 px wide (the Commons 960 px rendering).
+- Added at Rick's request (16 Dec 2026) to replace the automatic close-up crop of Mary with the body of Christ, which repeated part of the main image.
+
 ## LM-13 source notes
 - Order of Rick's links: 1) whole scene; 2) detail of angels; 3) Giotto_ArenaChapel_Lamentation.jpg, a close-up by Aruark (CC BY-SA 4.0) that is only 314 x 348 px. Link 3 was not used: it would be enlarged to more than the double of its size, and it is smaller than the other two. Replace it with a larger file if Rick wants a third view.
 - Date "c. 1305 C.E.": source 104 gives c. 1305. Commons metadata gives 1304-1306. The chapel itself is not dated on the card; source 104 does not mention its dedication.

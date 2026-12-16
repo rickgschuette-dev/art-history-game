@@ -1953,3 +1953,188 @@ Rick chose four of the changes found in the Group C re-check (2026-12-16, "Appro
 - CL-16, Roman basilica: footnote 7 credited the Latin about Vespasian's Temple of Peace to Paolo de Angeli (1621). The words are Paul V's own inscription on the base of the 1614 column, which de Angeli's book engraves on the plate of the column. The footnote now says so and cites the plate at the Pitts Theology Library (904). Latin and translation unchanged.
 - New sources: 903 (Siwicki 2019), 904 (de Angeli 1621, plate "The Column of the Virgin", Pitts Theology Library).
 - Repair: content/sources.js had been missing the comma after source 890 since the Group A update, so the file did not load and the Sources page had no list. The comma is restored; every file in content/ now loads.
+
+## 2026-12-16 — LM deck, play-order cards 16 to 35 (overnight batch for Rick's review)
+
+Rick asked (2026-12-16) for the rest of the LM deck, play-order card 16 to the last card, skipping the VOC, Compare & Contrast and Case Review cards, to be reviewed overnight without stopping for approval, with each card kept separately approvable. Nothing in this batch is approved until Rick says so.
+
+### LM card 16 (LM-11), Pisa Baptistery pulpit
+- Words to Know: Classical removed (taught at EM-03 and CL-02); Spandrel added. Pulpit and Trefoil arch kept; the pronunciation guide on Trefoil arch removed.
+- Intro: now one sentence. The claim that the pulpit's program draws on a sermon by Archbishop Federico Visconti is removed, because no source on the card supports it.
+- Question: the review link to Reims and its comparison question are replaced by a single question about what the pulpit looked like when new; the answer (Graber on the colored backgrounds, gilding and inlaid eyes) is in the footnote on the material line.
+- Story rewritten from Graber 1911, Vasari (de Vere translation) and Smarthistory; 13 footnotes; scale line now gives the V&A cast's height.
+- Steps changed to the current model; bottom line now credits only.
+- Sources: new 905 (Graber), 906 (V&A cast record), 907 (Vasari, de Vere vol. 1), 908 (Smarthistory). 101 and 157 are no longer linked from this card.
+
+### LM card 17 (LM-12), Cimabue, Santa Trinita Maestà
+- Words to Know: Tempera (taught at EM-09) and Byzantine (taught at EM-12) removed; Prophet removed as a Bible word rather than an art-history term; Altarpiece added (previously first taught at LM-28). Maestà kept.
+- Intro now one sentence. Image note corrected from 385 cm to 384 cm, the Uffizi's figure.
+- Question: the review link to the Pisa pulpit and its comparison question are replaced by a production question on preparing a gold-ground panel; the answer (Cennini's steps) is in the footnote on the material line.
+- Story rewritten from the Uffizi record and online story and from Vasari; 13 footnotes.
+- Sources: new 909 (Cennini, Herringham translation). Source 907 (Vasari, vol. 1) now cites the whole volume, with page numbers in the footnotes.
+- Revision (Rick, 16 Dec 2026): the Story no longer tells the student where the four Old Testament figures are or that they hold scrolls; the names and the meaning of their texts stay. The footnote on the unusual placement now follows the Uffizi record's wording: what the record calls rather unusual is the depiction of Old Testament prophets under the throne.
+- Revision (Rick, 16 Dec 2026): Gold leaf added to Words to Know, moved here from LM-17 so it is taught at the first gold-ground panel. The material line now reads "Tempera and gold leaf on wood." (its footnote anchor moved with it) and Feature A's text says "a flat background of gold leaf".
+- Revision (Rick, 16 Dec 2026): question replaced. It no longer asks how the gold background was made but how gold leaf itself was made, starting from Cennini's 100 leaves from one gold coin. The answer footnote on the material line now opens with Theophilus, book 1, chapter 24 (946), dated by a German copy of 1150-1200 in the British Library (947), and Cennini, chapter 139; the earlier Cennini account of the background follows unchanged. The Gold leaf definition no longer says "hammered", which gave part of the answer.
+
+### LM card 18 (LM-13), Giotto, Lamentation, Arena Chapel
+- Words to Know: Naturalism removed (EM-03 teaches Naturalistic); Modeling removed here so that LM-30 (card 31), which also lists it, is the card that teaches it. Lamentation kept. The word naturalism is still used in the Story, for VOC-07, which follows this card.
+- Intro now one sentence.
+- Question: the review link to Cimabue and its comparison question are replaced by a production question on how a large fresco was divided up; the answer (Cennini on a day's plastering and blue added in secco, and Capanna on the chapel's blue areas) is in the footnote on the material line.
+- Story rewritten from the City of Padua pages, Smarthistory and Capanna (ICR); 11 footnotes.
+- Sources: new 910 and 911 (City of Padua), 912 (Capanna), 913 (Smarthistory part 1). 158 and 159 are no longer linked from this card.
+- Revision (Rick, 16 Dec 2026): a photo of the whole inside of the Arena Chapel (José Luiz Bernardes Ribeiro, CC BY-SA 4.0) is added as a second detail image. It replaces the automatic close-up crop of Mary with the body of Christ, which only repeated part of the main image.
+- Revision (Rick, 16 Dec 2026): the angels detail is shown smaller, beside the chapel interior photo on one row at equal height. app.js gains LM-13 in its list of paired detail images and one line that sets the two column widths for LM-13 only.
+
+### LM card 19 (LM-17), Gero Cross
+- Words to Know: Polychrome removed (taught at LM-19); Ottonian added. Crucifix and Gold leaf kept.
+- Intro now one sentence. The height of 1.88 m in the intro and image note had no source; the image note and scale line now say "more than 6 feet (1.8 m)", from Maclean (110).
+- Question: the review link to Giotto and its comparison question are replaced by a production question on how a large wooden figure was made; the answer (Mercier 2019 on separate arms joined with tenons, hollowed backs and the heart of the trunk) is in the footnote on the material line.
+- Story rewritten from the Archdiocese of Cologne, the Met's essay, Thietmar's chronicle (book 3, chapter 2) and Maclean; 14 footnotes.
+- Sources: new 914 (Archdiocese of Cologne), 915 (Met, Sorabella), 916 (Thietmar, ed. Kurze 1889), 917 (Mercier, Medievalista 2019), 918 (Cologne Cathedral chapter). 111 is no longer linked from this card.
+- Revision (Rick, 16 Dec 2026): Feature B "Closed eyes" removed, because the main image has no close view of the face; replaced by "A Latin dedication", with zones on the inscribed oval plaque above the cross and the inscribed base. Dehio (944, p. 588) and Lauer (945) date the marble frame to 1683 (gift of Canon Heinrich Mering), so the Story, image note and footnote now say 1683. Question replaced, at Rick's request, by a history question (why the clergy kept the old crucifix when it was moved into the new cathedral about 1270); evidence in the footnote on Gero's burial place. Dehio's note that the figure is hollowed moved from the scope note to the material footnote; the INRI plaque's date added to the scope note as unresolved.
+- Revision (Rick, 16 Dec 2026): the Story said Gero placed "a fragment of the cross on which Christ died" in the crack, which read as if it were certainly genuine. It now says "a relic that was believed to be a piece of the cross on which Christ died", and the footnote quotes Thietmar's words, partem unam salutifere crucis (book 3, chapter 2).
+- Revision (Rick, 16 Dec 2026): the Story used "reliquary", which is not taught until LM-31. It now says the figure was a container for sacred objects and that, of all the Ottonian containers made for such objects, statues like this one were the most original. "Relic" stays (explained at EM-06).
+- Revision (Rick, 16 Dec 2026): Words to Know now Crucifix, Reliquary, Ottonian (Gold leaf moved to LM-12; Reliquary moved here from LM-31). The Story now says the figure itself was also a reliquary and that, of all the reliquaries made in Ottonian times, statues like this one were the most original.
+
+### LM card 20 (LM-16), Wilton Diptych
+- Words to Know: Diptych removed (taught at EM-14). Emblem replaced by Livery badge, the term the National Gallery's catalogue uses, with a shorter definition. Ultramarine kept; its unsourced claim that a pound cost more than a laborer's yearly pay is removed.
+- Intro now one sentence; it no longer describes the angels and their badges.
+- Question: the review link to Cimabue and its two-part question are replaced by one production question on how ultramarine was made; the answer (Cennini, chapter 62) is in the footnote on the material line.
+- Story rewritten from the National Gallery's 2024 catalogue entry (Gordon, with Billinge, Howard and Beard) and Cennini; provenance and dating debates moved to footnotes; 15 footnotes. Image note now says the 53 cm height includes the frame.
+- The gold clue no longer redefines gold leaf, which LM-17 teaches.
+- Sources: no new numbers. 142 (Gordon 2015) and 109 are no longer linked from this card; the separate `LM16.sourceNums.push(191)` line is folded into sourceNums.
+- Revision (Rick, 16 Dec 2026): Rick asked for fewer production questions and for a question about pigment grinding in general rather than ultramarine alone, then chose a question on workshop training: "Cennino Cennini wrote that a young painter’s training in a master’s workshop began with grinding colors, years before painting a picture. Why might a workshop have started its newest members with this job?" The material-line footnote now opens with Cennini, chapter 104, p. 87 (the training years), Herringham's note on the twelve-year binding, and chapters 35–36, pp. 29–31 (how colors were ground); the ultramarine account follows. A question on why long grinding helps some colors and harms blues is held for a higher level.
+
+### LM card 21 (LM-14), Ambrogio Lorenzetti, Effects of Good Government in the City
+- Words to Know: Patron removed (taught at EM-02); Civic removed as everyday English rather than an art-history term. Personification kept, with an example that fits this room (Peace or Justice) in place of a winged woman.
+- Intro now one sentence; it no longer describes what the wall shows.
+- Question: the review link to Giotto and its question are replaced by one production question on why some colors went on after the plaster dried; the answer (the 2022 restorers' finding of oil and tempera passages, and Cennini's list of colors that cannot be used in fresco) is in the footnote on the material line.
+- Story rewritten from Smarthistory, the Fondazione Musei Senesi record and Suggi (Finestre sull'Arte, 2022); 14 footnotes. Scale line now gives the room's size.
+- Sources: new 919 (Fondazione Musei Senesi, Google Arts & Culture). 140 (Starn 1994) is no longer linked from this card.
+
+- Revision (Rick, 16 Dec 2026): Crenellation added to Words to Know, because the city scene shows many crenellated walls and towers. No earlier card teaches it, and no later card teaches it either. The towers feature now says many of the buildings are topped with crenellations.
+### LM card 22 (LM-21), Chartres Cathedral, nave
+- Words to Know: Rib vault removed (taught at LM-04) and Clerestory removed (taught at EM-11); both are still used in the Story. Pointed arch kept and taught here, with its unsourced line on how the arch carries weight removed. Triforium added.
+- Intro now one sentence. Vault height given as 121 ft, the conversion of the cathedral's 37 m (it was 120 ft).
+- Question: the review link to Durham and its two-sentence question are replaced by one production question on how masons put up the vault ribs; the answer (Viollet-le-Duc on centering and setting the keystone first) is in the footnote on the material line.
+- Story rewritten from the cathedral's own website and UNESCO; 13 footnotes.
+- Sources: new 920 (Cathédrale de Chartres) and 921 (Viollet-le-Duc, vol. 3). 118, 119 and 143 are no longer linked from this card. The separate `LM21.sourceNums.push(195)` statement is removed (195 is now in sourceNums); the LM23 statements on the same line are unchanged.
+
+### LM card 23 (LM-23), Borgund Stave Church
+- Words to Know: Interlace removed (taught at EM-06). Stave kept. Finial kept, with its unsourced line comparing the dragon heads to Viking ship prows removed; the same comparison is removed from the dragon-head clue.
+- Intro now one sentence. The claims that the carpenters drew on their grandfathers' longship skills, that the posts are pine, and that the carvings use a pre-Christian "decorative language" are removed, because no source on the card supports them.
+- Image note: the unsourced line on tar coatings is replaced by the sourced fact that some dragon heads are later copies.
+- Question: the review link to Durham and Chartres and its three-sentence question are replaced by one production question on how the frame was raised; the answer (the Technical University of Munich study of 2018–2019) is in the footnote on the material line.
+- Story rewritten from Store norske leksikon (Leif Anker), the National Trust of Norway and NTNU's report on the tree-ring dating; 12 footnotes.
+- Sources: new 922 (Store norske leksikon), 923 (Norwegian SciTech News), 924 (National Trust of Norway news, 2021). 122 and 145 are no longer linked from this card. The separate LM23 sourceNums filter-and-push statement is removed (196 is now in sourceNums).
+
+- Revision (Rick, 16 Dec 2026): the Story now defines dendrochronology briefly where it first appears ("the dating of wood by its yearly growth rings"). EM-22 teaches the term in its Words to Know; this is a reminder, worded like the Oseberg card's.
+- Revision (Rick, 16 Dec 2026): the carpenter question is replaced by a history question on the dragon heads: "Many people today think the dragon heads on Norway’s stave churches were left over from the Viking age, before Norway became Christian. Why might art historians doubt that idea?" The answer is in the dragon-head footnote: Anker (922) on Urnes-style traits, the comparison with church-shaped reliquaries and the doubtful pagan-survival view; new source 948 (Norwegian SciTech News, 2019) on the dragon as a Christian image of evil, absent from pre-Christian Scandinavian art. The Munich study stays in the material-line footnote. The scope note now lists the meaning of the dragon heads as unresolved.
+### LM card 24 (LM-26), Tomb effigy of Eleanor of Aquitaine
+- Words to Know: Patron removed (taught at EM-02). Effigy and Gisant kept.
+- Intro now one sentence. The line that Eleanor chose "how she would be seen for the rest of time" and the contrast with Henry's closed eyes are removed from the intro and question; her commission of the effigies is now sourced to the abbey.
+- Question: the review link to Uta of Naumburg and its three-sentence question ("Why a book?") are replaced by one question on telling the oldest layer of paint; the answer (Stothard's 1816 observation of three or four layers of paint and gilding, and Bromilow on the 1846 restoration) is in the footnote on the material line.
+- Story rewritten from English Heritage, the abbey's site, Bromilow (Church Monuments Society) and Stothard and Kempe's Monumental Effigies; 12 footnotes. Scale line now gives the monument's size.
+- Sources: new 925 (English Heritage) and 926 (Stothard and Kempe). 129 now names its author, John K. Bromilow, and its date, August 2010. 147 (Turner 2009) is no longer linked from this card.
+
+### LM card 25 (LM-15), Nicholas of Verdun, Verdun Altar
+- Words to Know: Enamel removed (taught at EM-15) and Register removed (taught at EM-10). Typology kept, with a definition that no longer uses the word "reading".
+- Intro now one sentence. Its count of "forty-five enamel scenes" is removed; the abbey gives 51 plates today, six of them added after the fire of 1330.
+- Question: the review link to the Sainte-Chapelle glass and its question are replaced by one production question on setting glass into metal; the answer (champlevé enamel, from Interguglielmi and the V&A) is in the footnote on the material line.
+- Story rewritten from Klosterneuburg Abbey and Interguglielmi (Finestre sull'Arte); 12 footnotes.
+- Sources: new 927 (V&A, champlevé enamelling). 141 (Gauthier 1972) is no longer linked from this card.
+
+- Revision (Rick, 16 Dec 2026): Rick asked for a history question instead of another production question, and for HOW rather than why. New question: "In the 1170s, long before printed pictures or photographs, how might a goldsmith have come to know the art of ancient Greece and Rome?" The answer is in the footnote on the Story's last line: the Metropolitan Museum's The Year 1200 (new sources 949, Hoffmann, and 950, Deuchler ed., with Greenhill): Nicholas's sources are unknown; ancient and Byzantine art reached the north through portable objects (ivories, metalwork, manuscripts), Byzantine art, ancient monuments in Rome and former Roman lands, and earlier medieval copies. The champlevé account stays in the material-line footnote. Scope note updated.
+### LM card 26 (LM-24), Doge's Palace, lagoon front
+- Question: the two-link closing (Durham, Chartres; how builders wanted people to feel) is replaced by one method question on telling the 1870s copies among the arcade capitals from the originals. Answer in the material-line footnote (Museo dell'Opera 929, Italian guide 930, Ruskin 928). Review links removed.
+- Words to Know: Façade removed (taught LM-08); Doge removed from the box and explained in the Story; Tracery added (not taught elsewhere); Loggia kept.
+- Intro cut to one sentence; the unsourced "three worlds" and "heaviest wall on top" claims removed.
+- Story rewritten from the museum (198, 124, 929), Ruskin's Stones of Venice vol. 2 (928) and the Carpaccio lion page (201): 1340 decree, the hall the arcades were built to carry, plague and 1362 order, Guariento 1365, first meeting 1419, Baseggio and Calendario, fires and the repair debate, the 1875 restoration, the lion.
+- Second detail caption changed from "the doge and lion are a nineteenth-century replacement" to a neutral description: the replacement rests on source 202 (UNT Digital Library), which showed a verification screen this pass and could not be read. Restore if confirmed.
+- Sources: 146 (Howard, not consulted) and 202 dropped from the card; the two extra sourceNums lines (push 201,202; filter 125/push 198) removed. New 928–930.
+- Process fix in the same batch: the Story text of LM-21, LM-26 and LM-15 contained "&rsquo;", which the Story renderer escapes and would show literally; replaced with ’ in those cards' own commits.
+
+### LM card 27 (LM-28), Simone Martini and Lippo Memmi, Annunciation
+- Question: the review-link question (Giotto's Lamentation; "which would a person kneeling ... have found more convincing, and why?", two-part and preference-like) replaced by one production question on raised letters on gold. Answer in the material-line footnote: Uffizi (raised inscription) and Cennini ch. 124 (gesso relief on panels), with a note that no technical study of this panel was found.
+- Words to Know: Annunciation (LM-05) and Altarpiece (LM-12) removed; Gold ground kept with a shorter definition (the unsourced "set holy figures apart" sentence removed); Punchwork added (not taught elsewhere).
+- Intro cut to one sentence; the "Most earlier painters showed Mary quiet" comparison and the description of the figures removed.
+- Story rewritten from the Uffizi (132), the ICCD national catalogue record (932), Finestre sull'Arte (931) and Cennini (909): signature, workshop and shares, the altar and saints, gold and punchwork, the move to Castelvecchio, the 1799 transfer, the nineteenth-century frame, wartime storage and the 2000-2001 restoration.
+- Size added from the ICCD record (265 x 305 cm with frame); the Uffizi's 184 x 168 cm noted as the central panel.
+- Not used: Finestre's statement that the Virgin holds the olive branch (the angel holds it). Sources: 148 (Martindale, not consulted) dropped; the LM28 part of the shared filter line removed. New 931-932.
+
+- Revision (Rick, 16 Dec 2026): Gold ground removed from Words to Know, because earlier altarpieces, including Cimabue's (LM-12, which teaches Gold leaf), already cover the idea. Punchwork remains. The Story now says the workshop covered the background with gold leaf. No earlier card teaches Gold ground; RE-17 and RE-30 still list it.
+- Revision (Rick, 16 Dec 2026): Rick asked for a Story sentence on specialists who travelled with their punches to work for several studios. No source consulted describes such specialists. The Story now says, as far as the sources go, that a painter's handbook of about 1400 counts stamping among every painter's skills, that punches changed hands (lent, sold, passed down), and that scholars use matching punch marks to trace workshops. New footnotes cite Cennini (909, ch. 4 and 140), Polzer's caa.reviews review of Frinta (951) and Kanter and Palladino, Yale catalogue no. 54 (952). Scope note adds the outside-craftsman question as unresolved. Searched: Polzer review; Yale Sienese catalogue; National Gallery Technical Bulletin (Fungai); the Florence punch-mark archive (omeka.sagas.unifi.it). Not used: erudit.org RACAR 1985 and the Heidelberg Mitteilungen article (verification pages); caareviews.org could not be reopened this time (blocked), so the Polzer wording rests on the earlier reading.
+### LM card 28 (LM-22), Beauvais Cathedral, choir
+- Question: the review-link question (Chartres; "what did they gain, and what did they give up?", two-part, answered by the "doubled supports" clue) replaced by one method question: how historians and engineers might work out why the vault fell. Answer in the material-line footnote: Viollet-le-Duc's analysis (933) and Como's structural analysis (121, abstract).
+- Words to Know: Choir, Pier and Flying buttress kept (first taught here); Choir definition shortened.
+- Vault height corrected from about 47 m (155 ft) to 48.2 m (158 ft), as given by the cathedral (120), in the intro, image note and scale line.
+- Intro cut to one sentence; the "tallest church in the world" aim and the list of Gothic ideas removed as unsourced.
+- Story rewritten from the cathedral's site (120): Milon de Nanteuil, choir about 1240-1260, the 1284 fall, rebuilding to about 1340-1347 with intermediate piers, the transept from 1500, the tower of 1569 and its fall, the unbuilt nave and the Basse-Oeuvre, later repairs.
+- Sources: 144 (Murray, not consulted) dropped; new 933 (Viollet-le-Duc vol. 4). The full Como paper (University of Genoa host) was refused; only its abstract was read.
+
+### LM card 29 (LM-29), Apocalypse Tapestry, Angers
+- Question: the review-link question (Bayeux Tapestry; "which method ... harder to correct", a preference-like "which") replaced by one production question on turning a painter's designs into woven pictures. Answer in the material-line footnote: Met essay by Thomas P. Campbell (936) on cartoons, looms and weaving from the back, plus the Angers press kit (935) on Robert Poisson translating the painted models.
+- Words to Know: Register removed (EM-10); Apocalypse removed from the box (a religious subject, now explained in the Story); Tapestry kept.
+- Date changed from 1377-1382 to 1375-1382 (château 199: commissioned 1375, seven years; press kit 935: 1375-1382); intro, origin text and date line updated.
+- Image note corrected: "about seventy of its ninety woven scenes" became 67 of 84 (935), and "about 140 m" became "more than 140 m".
+- Story rewritten from the château (199), the Ministry of Culture (134), Clémentine Mathurin of the DRAC (934) and the press kit (935): the patron, the six pieces and their readers, the designer, workshop and organizer, the 1474 bequest, the failed sale of 1782, cutting up after the Revolution, Angebault and Joubert, state ownership, the 1954 gallery and the 2023 UNESCO listing.
+- Sources: the shared filter/push line for LM29 removed; new 934-936.
+
+### LM card 30 (LM-25), Virgin and Child from the Sainte-Chapelle
+- Question: the two-link closing (Gero Cross, Reims; "which came first", preference-like) replaced by one production question on carving a figure from a tusk. Answer in the material-line footnote, from the Louvre teaching file (126, p. 5): sawn blocks from the solid upper tusk, rasps, gouges, chisels, scrapers and drill.
+- Words to Know: S-curve removed (CL-05); Gilding removed (close to Gold leaf, LM-17); Hanchement kept.
+- Intro cut to one sentence; "cut ... from a single elephant tusk" kept in the Story. Origin text no longer says the ivory was carved in Paris for the treasury (not stated in the source).
+- Story rewritten from the Louvre file (126): the Sainte-Chapelle and the relics explained, the 1265-1279 inventory, the tusk's curve, the Paris ivory trade, the lost crown and Charles V's base, the Revolution, Lenoir, Debruge-Duménil, Soltykoff and the 1861 purchase. Width (12.4 cm) added.
+- Sources: the LM25 part of the shared filter line removed. No new sources.
+
+### LM card 31 (LM-30), Master Theodoric, Saint Jerome
+- Question: the review-link question (Christ at Taüll; "This is the last case in the file. What has changed between the first case and this one?") replaced by one method question: how an art historian might work out which panels Theodoric painted with his own hand. The old closing also called this the last case, though four LM cards follow in play order. The material-line footnote sets out how the sources credit the panels (Theodoric and his workshop in 939; Theodoric alone in 200, 937 and 938). No source reached explains how the hands are told apart, so the footnote gives no method.
+- Guide line no longer says these are "the last features in the Late Medieval file".
+- Words to Know: Attribute removed (EM-05); Modeling removed, because no source reached describes Theodoric's style, so the Story cannot use the term on history alone (NR-26 now teaches Modeling first); Panel painting kept.
+- Intro cut to one sentence; "one of 129" moved to a footnote with the other counts (129, 130, 134, "more than 100"); the description of the face built from shadow removed (visible, and unsourced).
+- Story rewritten from the castle (200), Malý (938), Uličný (939) and the Met (937): Charles IV and the founding of Karlštejn, the chapel and its consecration in 1365, the stone facing and the panels, the army of Christ, Jerome as a church father.
+- Sources: 150 (Belting, not consulted) dropped; the shared filter/push line for LM30 removed; new 937-939. The National Gallery Prague collection site and the Met's PDF of the 2005 catalogue (cdn.sanity.io) were refused, so the panel size and the panel's date were not checked.
+
+### LM card 32 (LM-31), Reliquary statue of Sainte-Foy, Conques
+- Card format: LM-31 was in the short format, with no steps, no observations box, no intro, guide, headline or clue definitions. It is now in the full format used by the other cards (steps, observations box, one-sentence intro, guide, headline, clue definitions, image note, creditsOnly), with the same images, zones and map.
+- Question: the review-link question (Annunciation relief at Conques; "What choices ... might have made it a memorable object for pilgrims", preference-like) replaced by one production question: how goldsmiths around the year 1000 might have covered a carved wooden figure in gold. Answer in the material-line footnote: Garland (941: wooden core roughly shaped, gold sheet with repoussé motifs, bands of filigree, gems and carved stones added about 1000) and the Palissy record (940: materials and techniques).
+- Words to Know: Relic removed (explained at EM-06); Spolia removed (CL-13, EM-27) but used in the Story without a definition; Reliquary kept; Cameo added (not taught elsewhere).
+- Date line changed from "9th–11th centuries" to "Late 9th century to about 1000 C.E., with later additions" (Garland 941; Palissy 940).
+- Story rewritten from Toussaint-Jackson (318), the Palissy record (940) and Garland (941): Foy of Agen, the theft of the relics around 866, Bernard of Angers, the stages of the statue, the late-antique head, the later additions, the 1954 restoration, listing in 1895.
+- Removed: the claim that this statue contains part of the saint's skull. Toussaint-Jackson (318, p. 38) reports the 1878 examination of skull bones in a different reliquary; moved to the scope note as a related topic.
+- Sources: 318 citation completed (author, full title, PhD thesis, 2022); new 940-941. The thesis's chapters on the making of the statue (pp. 65-88) could not be read (the reader stops near p. 41; the direct download host was refused). The Taralon study of the statue (Bulletin monumental 1997) on Persée could not be fetched.
+- Flag: the detail2 credit reads "close-up supplied for review" and points to the same cropped Commons file as the detail image; not changed.
+- Revision (Rick, 16 Dec 2026): Reliquary removed from Words to Know, because LM-17 now teaches it; Cameo remains. No replacement term.
+
+### LM card 33 (LM-32), Bernward Doors, Hildesheim
+- Card format: rebuilt from the short format into the full card format (steps, observations box, intro, guide, headline, clue definitions, image note, creditsOnly), with the same images and zones.
+- Question: the review-link question (Gero Cross; "How do the figures and their gestures help tell a story", answerable from the picture) replaced by one production question: how metalworkers around 1015 might have cast a door more than 15 feet tall in one piece. Answer in the material-line footnote: the Met catalogue essay (320, pp. 11-14): lost-wax casting, one piece per leaf, a technological breakthrough, metal from the Rammelsberg.
+- Words to Know: Relief removed (CL-10, CL-13, CL-15); Typology removed (LM-15), and the Story no longer teaches it; Bronze kept (first taught here; RE-15 repeats it).
+- Date line "1015 C.E." changed to "About 1015 C.E." (the cathedral says commissioned in 1015, the Met says completed about 1015).
+- Origin text: the unsourced statement that scholars have proposed both the cathedral and Saint Michael's as the first setting removed; the doors are placed at the cathedral's west entrance (319). Where they first hung is listed as unresolved.
+- Story rewritten from the Met catalogue essay (320) and the cathedral (319): Bernward, Willigis's door, the sixteen scenes and their pairing, the Tours Bible model and Old Saint Peter's, the unsigned doors with only "B . Ep.", the present setting.
+- Size: 4.72 x 2.26 m (320, 319).
+- Sources: 320 citation completed (editors, 2013). No new sources. The full paper in the International Journal of Metalcasting (2025) on the doors could not be fetched.
+
+### LM card 34 (LM-33), Saint-Denis, ambulatory and chevet
+- Card format: rebuilt from the short format into the full card format (steps, observations box, intro, guide, headline, clue definitions, image note, creditsOnly), with the same images and zones.
+- Question: the review-link question (Durham; "What do the large windows and slender stone supports do to the walls", answerable from the picture) replaced by one production question: Suger claimed the chevet was finished in three years, three months and three days; how might the builders have worked so fast? Answer in the material-line footnote: Crosby (942): Suger's management and funding, skilled workmen from many regions, the crypt with the same plan as a foundation, his search for roof beams; the basilica (321): the best workers of the day.
+- Words to Know: Ambulatory removed (EM-24), now used in the Story without a definition; Chevet and Radiating chapels kept (first taught here), with definitions that use Choir (LM-22) and Ambulatory.
+- Story rewritten from the basilica (321) and Crosby's essay in the Met's 1981 catalogue (942): the royal abbey and its burials, Suger, the crowded old church, the legend that stopped him pulling it down, the west front and the chevet, the 1144 consecration, the spread of the new style and the name Gothic, the 1200s nave.
+- Sources: 322 (Smarthistory) dropped from the card, since the new Story does not use it; new 942.
+
+### LM card 35 (LM-34), Duccio, Maestà
+- Rebuilt from the short card format into the full format (steps, observations box, bonus, intro, guide, headline, image note, clue descriptions), as for LM-31 to LM-33.
+- Words to Know: removed Maestà (taught at LM-12) and Pinnacle (taught at LM-04); kept Predella panel; added Gesso, which the Story uses.
+- Be An Art Historian: replaced the review-link question (Cimabue, LM-12) with a production question on how the workshop built one wooden altarpiece painted on both sides. Answer in the footnote on the material line (Gordon 2011, p. 178; Boskovits, NGA).
+- Story rewritten from the National Gallery catalogue (Gordon 2011): the 1308 agreement and its terms, the workshop, the two painted sides and the payment for the back scenes, the procession of June 9, 1311, and the later sawing apart and dispersal (details in footnotes). Material line changed to "Egg tempera and gold on wood."
+- Source 323 cite completed (Dillian Gordon, The Italian Paintings before 1400, 2011); new source 943 (Boskovits, NGA online catalogue, Nativity predella panel).
+
+### LM cards 29 to 35, follow-up revisions after review (Rick, 16 Dec 2026)
+- LM-29 (card 29): the Story names the Book of Revelation, the last book of the Christian Bible, as the source of the tapestry's scenes. Be An Art Historian: the weaving question, which assumed knowledge of the weaving process, is replaced by a history question on the 1782 sale.
+- LM-25 (card 30): Be An Art Historian is now a review question that links the Reims statues (LM-10); new source 953 (Gaborit-Chopin, Encyclopaedia Universalis).
+- LM-30 (card 31): Words to Know adds Diaper and Pastiglia, which describe the patterned background.
+- LM-31 (card 32): Be An Art Historian asks how an art historian might work out when each part of the statue was added. Words to Know adds Furta sacra (the Story no longer repeats its definition) and Repoussé (the material line now names the technique). Reliquary stays at LM-17 (card 19). Words to Know: Cameo, Furta sacra, Repoussé.
+- LM-32 (card 33): no change.
+- LM-33 (card 34): Be An Art Historian asks why Suger described the building time as three years and three months. The Story adds that Suger saw meaning in numbers and that three recalled the Trinity, with a footnote on den Hartog (new source 954), who reports Christopher Wilson's view and cautions that the symbolism cannot be proved without written evidence. "Three days" dropped from the question: Suger's own words give three years and three months; the added three days come only from source 321.
+- LM-34 (card 35): Be An Art Historian is now a review question linking Cimabue's Santa Trinita Maestà (LM-12): why might Siena's cathedral have wanted its altarpiece painted on both sides? New footnote setting out the scholarly answers from Gordon (323, pp. 176 and 178-179); the question remains unresolved.
