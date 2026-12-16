@@ -13,7 +13,7 @@ window.CLASSICAL_INDEX=[
  ['Villa of the Mysteries wall paintings','Artists unknown','circa 80–70 B.C.E.','CL-11-villa-of-mysteries-revision.html'],
  ['Alexander Mosaic','Artist unknown','Floor mosaic, circa 100 B.C.E.','CL-12-alexander-mosaic-revision.html'],
  ['Arch of Titus','Artist unknown','after 81 C.E.; restored 1817–1824','CL-13-arch-of-titus.html'],
- ['Pantheon','Artist unknown','circa 112–125 C.E.','CL-14-pantheon.html'],
+ ['Pantheon','Artist unknown','circa 112–126 C.E.','CL-14-pantheon.html'],
  ['Column of Trajan','Artist unknown','113 C.E.','CL-15-column-of-trajan-revision-2.html'],
  ['Basilica of Maxentius and Constantine','Architect unknown','built from 308 C.E.; completed by Constantine','CL-16-roman-basilica-codes-revision.html'],
  ['Portonaccio Sarcophagus','Artist unknown','circa 180–190 C.E.','CL-17-portonaccio-sarcophagus.html'],
