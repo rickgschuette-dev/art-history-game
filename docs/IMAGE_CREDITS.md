@@ -1567,11 +1567,11 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - Changes: Shown without changes.
 
 ## RE-15 David by Donatello: main photo
-- File: public/images/artworks/Donatello-David-WaistUp.jpg (1451 x 2022 px)
+- File: public/images/artworks/Donatello-David-Full.jpg (840 x 860 px)
 - Source: https://commons.wikimedia.org/wiki/File:David_Donatello_01.JPG
 - Author: Miguel Hermoso Cuesta
 - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Share-alike: flagged for Rick's decision.
-- Changes: Cropped from the original to show the figure from the waist up.
+- Changes: Rotated upright and cropped to the upper part of the statue. Cropped above the genitals per Rick's image rule.
 
 ## RE-15 David by Donatello: detail photo
 - File: public/images/artworks/Donatello-David-Head.jpg (1062 x 1347 px)
