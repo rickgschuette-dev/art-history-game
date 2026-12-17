@@ -2100,3 +2100,10 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 
 ### Update, 16 Dec 2026: Late Medieval vocabulary cards rebuilt
 - The five Late Medieval vocabulary cards above were replaced: Inscription (LM-02), Naturalism (LM-19), Gilding (LM-12), Boss (LM-21) and Patronage (LM-26). All reuse the existing case images; no new image files. See CARD_CORRECTIONS.md, 16 Dec 2026.
+
+## RE-23 David by Michelangelo: detail photo (head)
+- File: public/images/artworks/Michelangelo-David-Head.jpg
+- Source: not yet recorded (crop of public/images/artworks/Michelangelo-David.jpg, whose source link is also not yet recorded)
+- Author: not yet verified
+- License: card states public domain; not yet verified
+- Changes: Close crop of the head from the main image.

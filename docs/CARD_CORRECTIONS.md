@@ -2262,3 +2262,13 @@ Plan approved by Rick on 16 Dec 2026 ("Yes, approved. Finish all the cards witho
 - Checked: no other card, VOC card or review page uses "Classical balance" or "entasis."
 - Flag: source 597 names the authors as "Stathopoulos, and others"; the arXiv preprint and Smithsonian (Sept 18, 2026) name the author as Alain Goriely (University of Oxford). Fixed Dec 17 at Rick's request: source 597 now reads "Goriely, Alain", Royal Society Open Science 13, no. 9 (September 2026), as Scientific American's citation of the paper gives it.
 - Dec 17: Rick approved this change (CL-04: Entasis added, Classical balance removed, four Words to Know kept) and asked to correct source 597 to Alain Goriely.
+
+## RE-23 David by Michelangelo (play-order card 8), Dec 17, 2026
+- Features replaced: the old ones pointed to a right hand and sling not shown in the waist-up photo. Now Furrowed brow, Sling in the raised hand, Tensed neck, with new zones.
+- Words to Know: Colossal (taught CL-18), High Renaissance (RE-07) and Tension (not an art term) removed; Canon (CL-03) removed; Terribilità added (988).
+- Story, intro and closing question rewritten; review link removed. Head detail replaced with a true crop of the main image.
+- Footnotes rebuilt to the standard (10 notes and a scope note). Sources 987 to 993 added; 249 removed from the card.
+- Note 6 quotes the 1504 minutes from Gotti (993), read in a Wikisource transcription of the printed book.
+- To check: page numbers for Holroyd (989) and Hirst (990) against page images; publisher and date for Holroyd.
+- Open: all three photo credits name Michelangelo as photographer. Source links for the photos are needed.
+- Dec 17: Rick approved this card.
