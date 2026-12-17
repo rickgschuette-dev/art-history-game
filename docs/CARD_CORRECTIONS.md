@@ -2177,3 +2177,88 @@ Plan approved by Rick on 16 Dec 2026 ("Yes, approved. Finish all the cards witho
 - "Pulled down in the sixteenth century" replaced: the new church was begun in 1506 and the old one taken down in stages over the next hundred years (696, 701, as on EM-04).
 - Closing: "three hundred years apart" becomes "five hundred years apart" (San Zeno, 817–824; Stefaneschi, about 1320).
 - Traits: the face trait now says "in one of these cases we are still arguing" (only the Bamberg Rider, LM-27, is unidentified); the patron trait's "nineteen locks" (not on LM-30) becomes "more than a hundred painted saints" (LM-30 footnotes); LM-06 removed from the gold trait, since its background is colored bands, not gold.
+
+## 2026-12-16 — RE deck, play-order card 1 (RE-03), Ospedale degli Innocenti: full Novice rebuild for Rick's review
+
+- Card was in the old format (no footnotes; Story of two general sentences plus a pushed line on negative space). Rebuilt to the card standard, with `creditsOnly:true`.
+- Words to Know: Arcade (taught EM-28), Classical (EM-03) and the pushed Negative space removed. Now Proportion (kept; first use in play order), Pietra serena (new; used in the material line) and Glazed terracotta (new; MO-06 later teaches Terra cotta, a flag for the MO deck). Pron guide only on Pietra serena.
+- Features: "The spacing across the front" (a question, not a feature) replaced by "Roundels between the arches", with a new zone along the roundel band.
+- Intro: removed the unsourced claim that medieval arches "were intended to lift the eye to heaven" and the description of what the student can see.
+- Story: guild of Por Santa Maria and Datini's gift (961, 962); Brunelleschi in charge 1419–1427 (203, 962); the anonymous early life on the drawing without a model and the changes made in his absence (963, pp. 335–336); Vasari's Francesco della Luna anecdote (964, p. 223); opening and first child, 1445 (961, 962); Andrea della Robbia roundels, 1487 (203, 962, 964 p. 126).
+- Be An Art Historian: old question ("Why might a builder want a place for abandoned children to feel calm and orderly…") asked about feeling, close to preference. New history question on how a parent could leave a baby at the hospital; answer (the pila under the loggia, the barred window, closure in 1875) in the footnote on "the saint of the day" (961, 203).
+- New sources 961–964. Removed stale lines: `RE03.context.push(Negative space)`, `RE03.backward.synthesis.text.push(...)`, and the RE03 parts of the shared sourceNums lines (203 and 238 are kept in the card's `sourceNums`).
+- Accounts differ: opening date January 25, 1445 (ICCD 962) or February 5, 1445 with the first child (museum 961); model or drawing only (963 against 964).
+- Research route: the ICCD record was read through a stored copy (the cloud network refuses sigecweb.beniculturali.it, and Rick's Chrome showed an error page for the print view). Not used: Gavitt, *Charity and Children in Renaissance Florence* (1990), and Saalman, *Filippo Brunelleschi: The Buildings* (1993), both lending-only on Internet Archive; JSTOR opened in Rick's Chrome but full texts need a library sign-in; Smarthistory showed a human check in Rick's Chrome (left for him).
+
+- Dec 16: Rick approved this card (RE-03, play-order card 1).
+
+## 2026-12-16 — RE deck, play-order card 2 (RE-07), Bramante's Tempietto: full Novice rebuild for Rick's review
+- Words to Know: Doric order removed (taught at CL-04) and High Renaissance removed (period label; RE-23 now teaches it first). New: Centrally planned (kept, new definition), Peristyle, Travertine. Martyrium is used in the Story without a definition because EM-24 teaches Martyria.
+- Features: replaced the made-up "levels" and "ringed form" features with Ring of Doric columns, Carved panels in the frieze and Round steps; zones placed so the three markers sit apart.
+- Story rebuilt from Vasari (de Vere vol. 4, 967), Serlio's Third Book (1540, 966) and Arciniega 2014 (965), with Smarthistory (204). The dating debate (1498–1502 or later) moved to the footnotes.
+- Be An Art Historian: new history "how" question on how an architect around 1500 learned what ancient Roman buildings looked like; answer in footnote 1 (Vasari on Bramante measuring the ruins; Vitruvius).
+- Removed stale lines: RE07.sourceNums=[204] in the shared line, RE07.backward.synthesis.text.push, and the RE-07 quick-definition override.
+- Research route: Smarthistory still showed a security check in Rick's Chrome; its text was read from a stored copy. The Frommel 2017 PDF (Heidelberg) was not opened; the Freiberg 2014 excerpt (Cambridge) and the Complutense journal article could not be reached.
+- Flag: RE-28 later teaches "Central plan," close to Centrally planned.
+- Dec 16: Rick approved this card (RE-07, play-order card 2).
+
+## RE-12 Dome of Florence Cathedral (RE card 3), Dec 16, 2026
+- Full Novice rebuild. Words to Know now Drum, Centering, Double-shell dome. Oculus removed (taught CL-14); Herringbone brickwork removed because it is the answer to the question.
+- Features now White ribs, Marble lantern, Eight-sided drum, each with a small first zone so the markers sit apart (rib on the right side of the dome, lantern on top, drum on its left round window). The old "bricks" feature was dropped: the herringbone courses cannot be seen in the main image.
+- Size field cleared: the old figures (114 m high, 42 m inner diameter) did not match the Opera di Santa Maria del Fiore's figures (45.5 m inside, 55 m outside), which now sit in the scale line.
+- Story rewritten from the Opera's own pages (968-970) and Vasari (964); Vasari's egg story is marked as a tale he says was told.
+- Question changed to how the builders kept the brick rings from sliding inward without centering; answer in footnote 4 (Opera 968, Princeton 971); the 2020 engineering study (972) is cited in the scope note for what is still unproven.
+- Cleared the old sourceNums [205] line, the synthesis push line, and the quick-definition override ('RE-12':{}).
+- Detail 2 caption and alt no longer point to the brick pattern (it would give away the answer) or claim life size.
+- Flags: NR-01 repeats Drum (now taught RE-12). The Opera's dome page meta description gives 1418-1434, its text and Opera Magazine give 1420-1436; the card follows the text.
+- Dec 17: Rick kept the production-technique question and approved this card (RE-12, play-order card 3).
+
+## RE-02 Donatello, Saint George (RE card 4), Dec 17, 2026
+- Full Novice rebuild. Words to Know now Guild and Tabernacle. Contrapposto (taught CL-03) and Niche (taught EM-09) removed.
+- Features now Tall shield, Clenched hand, Armor, with small first zones so the markers sit apart. The old Contrapposto feature was dropped (Smarthistory notes the weight rests on both legs, "not quite" contrapposto); the old face feature was dropped because the face is small in the main image.
+- Story rewritten: Orsanmichele as grain market turned church, the guild statues, the armorers' commission, the relief, the lost metal parts, Vasari's and Bocchi's praise, the 1892 move. Sources 973-976 added (Zeri catalogue, V&A cast record, Balcarres 1903, Bocchi via Memofonte); 206 and 964 kept.
+- Question changed to a history question on how carving for a niche a few feet above the street differs from carving for a high cathedral position; answer in footnote 2 (Balcarres p. 36; Vasari's Saint Mark story, pp. 242-243).
+- Detail alt no longer says the curls were carved separately (unsupported).
+- Cleared the old sourceNums [206] line, the synthesis push line, and the quick-definition override ('RE-02':{}).
+- Dec 17: Rick approved this card (RE-02, play-order card 4).
+
+## RE-01 Ghiberti, Sacrifice of Isaac (RE card 5), Dec 17, 2026
+- Full Novice rebuild. Words to Know now Quatrefoil and Renaissance. Classical revival removed (not an authentic field term in this form; Classical counts as taken). Renaissance is already used freely in the Classical deck (CL-03 Story); Rick asked to define it on this card (Dec 17). Baptistery not added because LM-11 already uses and explains it.
+- Title changed from "A Contest That Opened a New Age" to "A Contest for the Baptistery Doors": the old title made an interpretive claim, and Shapley (979) argues the panel shows the Renaissance already mature, not its beginning. Date now 1401-02 (Smarthistory 207).
+- Alt text corrected: the angel is at upper right, the ram on the rocks at upper left, Abraham in the center, Isaac on the altar at right, two servants and the donkey at lower left. The old alt placed the knife man upper right and added a stream that is not there.
+- Features now Quatrefoil frame, Ram in the rocks, Isaac on the altar, with small first zones spread across the panel (bottom point of the frame, upper left, right). The old "Figures in the Classical style" feature claimed Isaac copies an ancient athlete pose; Shapley (979, p. 33) finds no direct ancient model.
+- Size field cleared; the old 45 x 38 cm did not match the backward line. Scale line now 53 x 43 cm (Smarthistory 207, 53.3 x 43.2 cm).
+- North Doors caption corrected: the doors do not hold twenty-eight Life of Christ scenes (twenty scenes of the life of Jesus plus eight evangelists and Fathers, per Wills 978).
+- Story rewritten from Vasari (964, pp. 144-147), Smarthistory (207), the V&A electrotype record (977), Wills (978) and Shapley (979). Ghiberti's age given as early twenties (Wills: 23; Vasari: not more than 20, in the footnote).
+- Question changed to a history question on what else the judges might want to learn from a trial panel, for a job lasting many years; answer in footnote 5 (Vasari's verdicts on each entry, the choice of subject, Smarthistory on one-piece casting and less bronze, Shapley on finished works).
+- Image credit filled in: Wikimedia Commons file from the Web Gallery of Art (PD-Art), same 873 x 981 file.
+- Cleared the old sourceNums [207] line and the quick-definition override ('RE-01':{}).
+- Research route: Ghiberti's Commentarii and Manetti's life of Brunelleschi were not found in a readable public-domain edition; Krautheimer's monograph was not reachable.
+- Dec 17: Rick approved this card (RE-01, play-order card 5).
+
+## RE-15 Donatello, bronze David (RE card 6), Dec 17, 2026
+- Full Novice rebuild in the long card format; title now "A Bronze Hero for the Medici Courtyard"; date "1430s–early 1450s C.E." (sources disagree: Smarthistory 208, V&A 980).
+- Words to Know: all three old terms were already taught (Contrapposto CL-03, In the round EM-18, Bronze LM-32), so they were removed. New: Lost-wax casting (not taught anywhere else in the decks). Contrapposto is now used in the Story without a definition, which also keeps VOC-RE-2 (Contrapposto) out of a Words to Know box.
+- Main image: the full statue (Commons File:David_Donatello_01.JPG, Miguel Hermoso Cuesta, CC BY-SA 4.0), rotated upright and cropped, saved as Donatello-David-Full.jpg; the old waist-up crop could not show the sword, contrapposto or Goliath's head. Features now Leaf-crowned hat, Goliath's sword, Goliath's head.
+- Question changed to a history question: why the new government of Florence wanted the statue for its town hall after 1494. Answer in the footnote on the town hall (lost inscription, Judith as tyrant slayer, marble David at the Palazzo dei Priori).
+- Removed unsupported claims: "unthinkable" for a church or square, and that the statue "declared that Florence had equaled" ancient sculpture.
+- Sources added 980 (V&A article), 981 (Siano and Agresti 2015), 982 (Stone, Met 2007), 983 (1 Samuel 17, NABRE). Cleared the shared sourceNums [208] line and the quick-definition override for RE-15.
+- Vasari (964, p. 244) says the statue moved to the government palace on Cosimo's exile; the V&A (980) gives 1494. The Story follows the V&A; the disagreement is in the scope note.
+- Dec 17: Rick approved this card (RE-15, play-order card 6): "Yes, card 6 is approved."
+
+## RE-05 Michelangelo, Pietà (RE card 7), Dec 17, 2026
+- Full Novice rebuild in the long card format; title now "A Name Carved Across a Sash"; date "1498–1500 C.E." (Vatican Museums 984 gives 1498–1499, Smarthistory 209 gives 1498–1500); location now St. Peter's Basilica, Vatican City.
+- Words to Know: Composition was already taught (LM-06) and Marble is everyday English, so both were removed. Pietà stays (not taught earlier). Pyramidal composition (taught NR-11) was left out.
+- Features now Signed sash, Mary's open left hand, Deep drapery folds (Drapery is taught LM-10, used here only as a label). The old "outline of the group" feature covered the whole image.
+- Question changed from the review link to Giotto's Lamentation (LM-13), whose answer the Story spelled out, to a history question: why it mattered to a young sculptor that people knew who made the statue. Answer in the footnote on the signature (Vasari 986 pp. 15, 21; Symonds 985 p. 70).
+- Removed unchecked claims from the intro: "a single block", "Her figure is carved larger than his".
+- Sources added 984 (Vatican Museums, The Three Pietàs), 985 (Symonds, Life of Michelangelo, vol. 1, 1893), 986 (Vasari, de Vere vol. 9). Cleared the shared sourceNums [209] line, the Carrara push line and the quick-definition override for RE-05.
+- The chapel where the statue first stood differs by source: Santa Petronilla (984) or the Madonna della Febbre (985, 986). The cardinal's name also differs (984, 985, 986). Both are in the scope note.
+- Dec 17: Rick approved this card (RE-05, play-order card 7): "Approve card 7".
+
+## CL-04 Parthenon: Words to Know, Dec 17, 2026
+- Rick (Dec 17) asked to add Entasis and to remove "Classical balance," which is not an authentic field term.
+- Entasis defined only as what it is (a slight outward swelling partway up a column); the existing scope note on the disputed optical-correction explanation is unchanged. "What to notice" now says the columns taper "with a very slight entasis," so the term is used on the card.
+- Checked: no other card, VOC card or review page uses "Classical balance" or "entasis."
+- Flag: source 597 names the authors as "Stathopoulos, and others"; the arXiv preprint and Smithsonian (Sept 18, 2026) name the author as Alain Goriely (University of Oxford). Fixed Dec 17 at Rick's request: source 597 now reads "Goriely, Alain", Royal Society Open Science 13, no. 9 (September 2026), as Scientific American's citation of the paper gives it.
+- Dec 17: Rick approved this change (CL-04: Entasis added, Classical balance removed, four Words to Know kept) and asked to correct source 597 to Alain Goriely.
