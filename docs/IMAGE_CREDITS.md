@@ -2107,3 +2107,12 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - Author: not yet verified
 - License: card states public domain; not yet verified
 - Changes: Close crop of the head from the main image.
+
+## RE-21 The Dead Christ by Mantegna: detail photos
+- Files: public/images/artworks/Mantegna-Mourners-Crop.jpg and Mantegna-Feet-Crop.jpg
+- Source: crops of public/images/artworks/Mantegna-Christ.jpg, whose source link is not yet recorded
+- License: card states public domain; not yet verified
+- Changes: Close crops from the main image.
+
+## RE-14 detail crops, Dec 17, 2026
+- Tribute-Money-Payment-Crop.jpg and Tribute-Money-Group-Crop.jpg: cropped and enlarged from Tribute-Money.jpg (credit: Web Gallery of Art, public domain, no source link recorded).

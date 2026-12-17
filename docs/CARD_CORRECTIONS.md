@@ -2272,3 +2272,31 @@ Plan approved by Rick on 16 Dec 2026 ("Yes, approved. Finish all the cards witho
 - To check: page numbers for Holroyd (989) and Hirst (990) against page images; publisher and date for Holroyd.
 - Open: all three photo credits name Michelangelo as photographer. Source links for the photos are needed.
 - Dec 17: Rick approved this card.
+
+## RE-21 The Dead Christ by Mantegna (play-order card 9), Dec 17, 2026
+- Date changed from about 1480 to about 1483 (Brera, 211); the dispute is set out in footnote 2.
+- Features replaced with Wounded feet, Ointment jar and White handkerchief, with new zones.
+- Words to Know: Lamentation and Tempera (already taught) removed; Stone of Unction added. Pronunciation guide removed from Foreshortening.
+- Story, intro, image note, alt text, origin note and closing question rewritten. Rick approved the closing question as an exception for this card only.
+- Footnotes rebuilt (11 notes). Sources 994 to 1000 added.
+- Detail images replaced with true crops of the main image.
+- Open: the photo credit names Mantegna as photographer and has no source link.
+- Dec 17: Rick approved this card with the crops.
+
+## RE-13 Gates of Paradise by Ghiberti (play-order card 10), Dec 17, 2026
+- Features replaced with Hunting dogs, Kneeling son and Hunter on the hillside, with new zones.
+- Words to Know: Continuous narrative added; Schiacciato pronunciation corrected; Gilt bronze kept, without a pronunciation guide.
+- Story, intro, image note, alt text, detail caption and closing question rewritten. Review link to RE-01 added.
+- Footnotes rebuilt (12 notes). Sources 1001 to 1006 added.
+- Open: not confirmed that the main panel photo shows the original rather than the replica; the photo credit has no source link.
+- Dec 17: Rick approved this card with the question about the arches.
+
+## RE-14 The Tribute Money by Masaccio (play-order card 11), Dec 17, 2026
+- Corrected "Roman tax" to the temple tax (Matthew 17:24-27).
+- Features replaced with Man at the water's edge, Man seen from behind and Meeting hands, with new zones.
+- Words to Know are now Atmospheric perspective and Giornata. Rick removed Cast shadow as unnecessary for a high school student.
+- Closing question: Rick's wording on the golden halos and the Medieval nimbus. He rejected questions that only send the student back to another card.
+- Story, intro, image note and alt text rewritten. Footnotes rebuilt (12 notes). Sources 1007 to 1012 added.
+- Detail images are now crops of the main image.
+- Open: main image is small, so the crops look soft. Source 1012 passage was read in a different online copy.
+- Dec 17: Rick approved.
