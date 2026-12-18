@@ -14899,3 +14899,19 @@ ps("RE-24","sourceNums",[473, 1104, 1134, 1135]);
 ps("RE-24","creditsOnly",true);
 ps("RE-24","detail2",{"image": "public/images/artworks/Michelangelo-Sistine-Ceiling.jpg", "alt": "The painted ceiling of the Sistine Chapel seen from the floor below, with the Creation of Adam near the centre, surrounded by other scenes, seated figures and painted architecture.", "caption": "Detail: the ceiling seen from the chapel floor. This panel is one of nine scenes from Genesis running down the middle.", "credit": {"word": "Detail photo", "url": "", "author": "Gary Todd", "license": "public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}});
 })();
+
+/* Cross-deck corrections, December 2026. Indexes every deck, so it can patch any card. */
+(function(){
+var C={};window.DECKS.forEach(function(d){(d.cards||[]).forEach(function(c){C[c.id]=c})});
+function ps(id,path,v){var o=C[id];if(!o)return;var k=path.split(".");for(var i=0;i<k.length-1;i++){if(!o[k[i]])o[k[i]]={};o=o[k[i]];}o[k[k.length-1]]=v;}
+/* LM-13, Giotto Lamentation: the first fresco card in play order, so Fresco is defined here. */
+ps("LM-13","context",[{"term": "Lamentation", "pron": "", "def": "A Christian subject showing the mourning over the body of Christ after he was taken down from the cross."}, {"term": "Fresco", "pron": "", "def": "Painting done on fresh, wet plaster, so that the colour dries into the wall and becomes part of it."}]);
+})();
+
+/* RE-24, Card 17: Fresco is now defined on LM Card 18, so this card carries terms of its own. */
+(function(){
+var C={};window.DECKS.forEach(function(d){(d.cards||[]).forEach(function(c){C[c.id]=c})});
+function ps(id,path,v){var o=C[id];if(!o)return;var k=path.split(".");for(var i=0;i<k.length-1;i++){if(!o[k[i]])o[k[i]]={};o=o[k[i]];}o[k[k.length-1]]=v;}
+ps("RE-24","context",[{"term": "Ignudo", "pron": "ee-NYOO-doh", "def": "A seated male nude of the kind Michelangelo painted in pairs beside the Genesis scenes. The Italian word means simply “naked.”"}, {"term": "Cartoon", "pron": "", "def": "A full-size drawing used to transfer a design onto a wall."}, {"term": "Sibyl", "pron": "SIB-ul", "def": "A prophetess of the ancient Greek and Roman world, shown in Christian art as having foretold the coming of Christ."}]);
+ps("RE-24","detail2.caption","Detail: the ceiling seen from the chapel floor. This panel is one of nine scenes from Genesis running down the middle, with the ignudi seated at their corners and the prophets and sibyls on thrones below them.");
+})();
