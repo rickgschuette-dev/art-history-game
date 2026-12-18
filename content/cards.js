@@ -271,7 +271,7 @@ var BA01={id:'BA-01',kind:'Oil painting',title:'A Quiet Moment in a Dutch Kitche
  detail:{image:'public/images/artworks/Vermeer-Milkmaid-Detail1.jpg',alt:'A close view of the stream of milk, bread, basket and vessels. Fine cracks cross the painted surface.',caption:'Technique detail: bread, vessels and the fine stream of milk.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Milkmaid_(detail)_-_WGA24629.jpg',author:'Johannes Vermeer, via Web Gallery of Art',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}},
  detail2:{image:'public/images/artworks/Vermeer-Milkmaid-Detail2.jpg',alt:'A close view of the hanging bread bin and bucket beside the window.',caption:'Technique detail: the bread bin and bucket.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Vermeer_La_Laitere_detail_huche_et_seau.JPG',author:'Johannes Vermeer',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}},
  size:'Height: 45.5 cm / 17.9 in. Width: 41 cm / 16.1 in.',intro:'Around 1660, Johannes Vermeer painted a working woman pouring milk in a bright room.',
- context:[{term:'Genre painting',def:'A picture of ordinary people and activities from everyday life.'},{term:'Still life',def:'A work of art showing arranged objects, such as flowers, food or vessels.'},{term:'Craquelure',pron:'krak-uh-LOOR',def:'A network of fine cracks that forms in the surface of a painting as the paint ages and dries.'}],
+ context:[{term:'Genre painting',def:'A picture of ordinary people and activities from everyday life.'},{term:'Craquelure',pron:'krak-uh-LOOR',def:'A network of fine cracks that forms in the surface of a painting as the paint ages and dries.'}],
  clues:[{id:"milk",label:"The stream of milk",def:"The thin white stream falling from the jug into the bowl at the center."},{id:"bread",label:"Bread on the table",def:"The loaves and broken crusts in and beside the basket, part of the table’s still life."},{id:"window",label:"Light from the window",def:"The window at the upper left, where daylight enters and falls across the woman and wall."}],
  zones:{milk:[{x0:31,y0:56,x1:37,y1:64}],bread:[{x0:10,y0:64,x1:51,y1:75}],window:[{x0:0,y0:0,x1:10,y1:39}]},
  backward:{scale:{measurement:'Height: 45.5 cm / 17.9 in. Width: 41 cm / 16.1 in.',setting:'The painting is in the Rijksmuseum in Amsterdam.'},material:{text:'Vermeer painted the scene in oil on canvas.'},detailCaption:'Technique detail: bread, vessels and the fine stream of milk.',detail2Caption:'Technique detail: the bread bin and bucket.',synthesis:{subhead:'A quiet moment',title:'Everyday Life, Carefully Seen',text:['Around 1660, Johannes Vermeer painted a working woman pouring milk in a bright room. He made an ordinary task the center of the picture, inviting us to notice the thin stream, the rough bread, and the light falling across the room.','Look closely at the detail images. The fine network of cracks is called craquelure. These cracks are part of the painting’s surface and can develop as paint layers age; they are not a pattern Vermeer painted on the bread.']}},
@@ -315,7 +315,7 @@ var BA04={id:'BA-04',kind:'Oil painting',title:'The Artist at Work',object:'Self
  crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Self-Portrait',date:'about 1630 C.E.',location:'National Gallery of Art, Washington, D.C.',artist:'Judith Leyster',headline:'Look closely at the painting',
  alt:'Judith Leyster turns toward the viewer with a brush in her hand, beside a painting of a violin player.',image:'public/images/artworks/Leyster-Self-Portrait.jpg',
  detail:{image:'public/images/artworks/Leyster-Self-Portrait-Detail.jpg',alt:'Close view of the laughing violin player’s face.',caption:'Technique detail: the laughing musician.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Self-portrait_by_Judith_Leyster_(detail).jpg',author:'Judith Leyster',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized to 1600 pixels wide.'}},
- size:'Height: 74.6 cm / 29.4 in. Width: 65 cm / 25.6 in.',intro:'Around 1630, Judith Leyster painted herself turning toward us with a brush in her hand.',context:[{term:'Self-portrait',def:'A portrait an artist makes of themselves.'},{term:'Palette',def:'A surface on which a painter arranges and mixes colors; also, the range of colors an artist uses or favors.'},{term:'Genre painting',def:'A picture of ordinary people and activities from everyday life.'}],
+ size:'Height: 74.6 cm / 29.4 in. Width: 65 cm / 25.6 in.',intro:'Around 1630, Judith Leyster painted herself turning toward us with a brush in her hand.',context:[{term:'Self-portrait',def:'A portrait an artist makes of themselves.'},{term:'Palette',def:'A surface on which a painter arranges and mixes colors; also, the range of colors an artist uses or favors.'}],
  clues:[{id:"gaze",label:"The artist’s gaze",def:"Leyster turns her head and shoulders away from her work to look straight out at us."},{id:"tools",label:"The painter’s tools",def:"The palette and the bundle of brushes held in her hand at the lower right."},{id:"musician",label:"The musician on the easel",def:"The laughing violin player in the painting on the easel beside her."}],zones:{gaze:[{x0:20,y0:19,x1:48,y1:45}],tools:[{x0:63,y0:78,x1:99,y1:99}],musician:[{x0:74,y0:25,x1:99,y1:75}]},
  backward:{scale:{measurement:'Height: 74.6 cm / 29.4 in. Width: 65 cm / 25.6 in.',setting:'The painting is in the National Gallery of Art in Washington, D.C.'},material:{text:'Leyster painted the self-portrait in oil on canvas.'},detailCaption:'Technique detail: the laughing musician.',synthesis:{subhead:'The artist at work',title:'A Painter Introduces Herself',text:['Around 1630, Judith Leyster painted herself turning toward us with a brush in her hand. She presents herself at work, smiling beside a painting of a violin player.','Leyster was a professional artist in the Dutch Republic, where relatively few women worked as professional painters. The musician displays her skill at depicting lively expression, while the palette and brushes show the tools of her trade.']}},
  imageNote:"A woman painter turns from her easel to look at us, brush in hand, beside her painting of a laughing violinist.",
@@ -381,7 +381,7 @@ var BA09={id:'BA-09',kind:'Marble sculpture',title:'A Quiet Image of a Martyr',o
 window.DECKS[3].cards[8]=BA09;
 var BA10={id:'BA-10',kind:'Oil painting',title:'A King in the Countryside',object:'Charles I at the Hunt',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Charles I at the Hunt',date:'about 1635 C.E.',location:'Musée du Louvre, Paris',artist:'Anthony van Dyck',headline:'Look closely at the portrait',
  alt:'King Charles I stands outdoors beside a horse and two attendants, with a distant landscape behind him.',image:'public/images/artworks/VanDyck-Charles-BA0.jpg',detail:{image:'public/images/artworks/VanDyck-Charles-BA1.jpg',alt:'Two attendants beside the horse.',caption:'Detail: the attendants, whose identities are not securely known.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Charles_I_at_the_hunt_-_detail_02.jpg',author:'Anthony van Dyck',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}},detail2:{image:'public/images/artworks/VanDyck-Charles-BA2.jpg',alt:'A distant pale landscape beyond darker trees.',caption:'Detail: the softly rendered distant landscape.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Charles_I_at_the_hunt_-_detail_03.jpg',author:'Anthony van Dyck',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/'}},
- size:'Height: 266 cm / 104.7 in. Width: 207 cm / 81.5 in.',intro:'Anthony van Dyck painted King Charles I outdoors in riding clothes, accompanied by a horse and two attendants.',context:[{term:'Portrait',def:'A work of art representing a particular person.'},{term:'Atmospheric perspective',def:'A way to suggest distance by making faraway forms lighter, softer and less distinct.'},{term:'Repoussoir',pron:'ruh-poo-SWAHR',def:'A foreground element placed near the edge of a composition to frame the scene and draw the eye into it.'}],
+ size:'Height: 266 cm / 104.7 in. Width: 207 cm / 81.5 in.',intro:'Anthony van Dyck painted King Charles I outdoors in riding clothes, accompanied by a horse and two attendants.',context:[{term:'Atmospheric perspective',def:'A way to suggest distance by making faraway forms lighter, softer and less distinct.'},{term:'Repoussoir',pron:'ruh-poo-SWAHR',def:'A foreground element placed near the edge of a composition to frame the scene and draw the eye into it.'}],
  clues:[{id:"pose",label:"The king’s pose",def:"Charles standing in the foreground, one hand on his hip and the other on a cane."},{id:"horse",label:"The horse and attendants",def:"The horse with its lowered head and the two attendants standing behind the king."},{id:"landscape",label:"The view beyond the king",def:"How do the far hills and sky change in color and sharpness compared with the foreground?"}],zones:{pose:[{x0:12,y0:19,x1:51,y1:91}],horse:[{x0:52,y0:28,x1:99,y1:87}],landscape:[{x0:0,y0:41,x1:12,y1:70}]},
  backward:{scale:{measurement:'Height: 266 cm / 104.7 in. Width: 207 cm / 81.5 in.',setting:'The portrait is in the Musée du Louvre, Paris.'},material:{text:'Van Dyck painted this portrait in oil on canvas.'},detailCaption:'Detail: the attendants, whose identities are not securely known.',detail2Caption:'Detail: the softly rendered distant landscape.',synthesis:{subhead:'A royal portrait',title:'A King at Ease?',text:['Anthony van Dyck painted King Charles I outdoors in riding clothes, accompanied by a horse and two attendants. The dark tree and foliage frame the scene as a repoussoir. Although he wears no crown, the king’s confident stance and fine clothing present him as a person of rank. The attendants have not been securely identified.','The distant landscape becomes paler and softer than the foreground. This effect, called atmospheric perspective, suggests distance and recalls the hazy landscapes Leonardo da Vinci painted.']}},
  imageNote:"King Charles I of England stands outdoors in riding clothes, with his horse and two attendants behind him.",
@@ -465,7 +465,7 @@ var BA17={id:'BA-17',kind:'Architecture',title:'A Cathedral Rebuilt',object:'St.
 window.DECKS[3].cards[16]=BA17;
 var BA18={id:'BA-18',kind:'Oil painting',title:'Painting Takes a Human Form',object:'Self-Portrait as the Allegory of Painting (La Pittura)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Self-Portrait as the Allegory of Painting (La Pittura)',date:'about 1638–1639 C.E.',location:'Royal Collection',artist:'Artemisia Gentileschi',headline:'Look closely at the painting',
  alt:'Artemisia Gentileschi reaches upward with a brush, wearing a green dress and gold chain.',image:'public/images/artworks/Gentileschi-La-Pittura.jpg',detail:{image:'public/images/artworks/Gentileschi-La-Pittura-Detail.png',alt:'Close view of the angular folds of the green sleeve.',caption:'Detail: the green sleeve and its sharply defined folds.',credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_(Rome_1593-Naples_1652)_-_Self-Portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_RCIN_405551_-_Royal_Collection.jpg',author:'Artemisia Gentileschi',license:'public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'User-provided cropped detail.'}},
- intro:'Artemisia Gentileschi painted herself at work as La Pittura, the personification of Painting.',context:[{term:'Iconography',def:'The symbols and objects an artist uses to show who or what a figure is, and the study of them.'},{term:'Personification',def:'A human figure in art that stands for an idea or a force of nature, such as a winged woman representing Peace.'},{term:'Palette',def:'A surface on which a painter arranges and mixes colors; also, the range of colors an artist uses or favors.'}],
+ intro:'Artemisia Gentileschi painted herself at work as La Pittura, the personification of Painting.',context:[{term:'Iconography',def:'The symbols and objects an artist uses to show who or what a figure is, and the study of them.'},{term:'Personification',def:'A human figure in art that stands for an idea or a force of nature, such as a winged woman representing Peace.'}],
  clues:[{id:"brush",label:"The raised brush",def:"The brush held up in her right hand, ready to touch the canvas."},{id:"sleeve",label:"The green sleeve",def:"What do the folds of the green sleeve look like where the light catches them?"},{id:"chain",label:"The gold chain and pendant",def:"The gold chain hanging at her chest, with a pendant at its end."}],zones:{brush:[{x0:3,y0:8,x1:34,y1:19}],sleeve:[{x0:56,y0:49,x1:88,y1:75}],chain:[{x0:42,y0:50,x1:56,y1:72}]},
  backward:{scale:{measurement:'An oil painting in the Royal Collection.',setting:'The painting belongs to the Royal Collection.'},material:{text:'Gentileschi painted the self-portrait in oil on canvas.'},detailCaption:'Detail: the green sleeve and its sharply defined folds.',synthesis:{subhead:'The artist at work',title:'An Artist Becomes Painting',text:['Artemisia Gentileschi painted herself at work as La Pittura, the personification of Painting. Her brush, palette and gold chain connect the living artist with an idea often represented as a woman. Artemisia followed the iconography of a famous handbook for artists, which described Painting as a woman with untidy black hair and a gold chain from which hangs a mask, the symbol of imitation.','In the detail, the green sleeve catches light along sharp, angular folds, giving the fabric a crisp, almost stiff appearance. Compare it with the softer, flowing drapery in some Renaissance works you have studied: artists in both periods made varied choices about how cloth could shape a figure.']}},
  imageNote:"The artist Artemisia Gentileschi leans toward her canvas, brush raised, painting herself as the figure of Painting.",
@@ -495,8 +495,8 @@ imageNote:"A company of Amsterdam city guards gathers to march out, led by their
 window.DECKS[3].cards[19]=BA20;
 var BA21={id:'BA-21',kind:'Architecture',title:'A Baroque Abbey',object:'Melk Abbey',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'Melk Abbey',date:'begun 1702 C.E.',location:'Melk, Austria',artist:'Jakob Prandtauer and collaborators',headline:'Look closely at the abbey',
 alt:'A yellow and white courtyard façade at Melk Abbey, with a central entrance, pilasters and rooftop balustrades.',image:'public/images/artworks/Prandtauer-Melk-Abbey.jpg',detail:{image:'public/images/artworks/Prandtauer-Melk-Abbey.jpg',alt:'The Melk Abbey courtyard façade.',caption:'Detail 1: the supplied photograph of the abbey façade.',credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:20231227.Stift_Melk.-027.jpg',author:'Bybbisch94',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',changes:'Resized.'}},detail2:{image:'public/images/artworks/Prandtauer-Melk-Abbey.jpg',alt:'The Melk Abbey courtyard façade.',caption:'Detail 2: the supplied photograph of the abbey façade.',credit:{word:'Photo',url:'https://commons.wikimedia.org/wiki/File:20231227.Stift_Melk.-027.jpg',author:'Bybbisch94',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',changes:'Resized.'}},
-intro:'Melk Abbey is a Benedictine monastery overlooking the Danube in Austria.',context:[{term:'Façade',pron:'fuh-SAHD',def:'The front of a building, usually the side most carefully designed to impress the viewer.'},{term:'Pilaster',pron:'pih-LAS-ter',def:'A shallow, flat, column-like feature attached to a wall and projecting slightly from it.'},{term:'Balustrade',pron:'BAL-uh-strayd',def:'A railing made of a row of small supports topped by a horizontal rail.'}],
-clues:[{id:"entrance",label:"The central entrance",def:"The arched doorway at the center of the façade, larger and richer than the windows around it."},{id:"pilasters",label:"The pilasters",def:"The flat column shapes on the wall that divide the façade into tall sections."},{id:"balustrade",label:"The rooftop balustrade",def:"The row of short posts and railing running along the top of the façade."}],zones:{entrance:[{x0:36,y0:68,x1:46,y1:87}],pilasters:[{x0:31,y0:42,x1:38,y1:68},{x0:44,y0:42,x1:52,y1:68}],balustrade:[{x0:0,y0:38,x1:30,y1:46},{x0:54,y0:38,x1:99,y1:46}]},
+intro:'Melk Abbey is a Benedictine monastery overlooking the Danube in Austria.',context:[{term:'Pilaster',pron:'pih-LAS-ter',def:'A shallow, flat, column-like feature attached to a wall and projecting slightly from it.'},{term:'Balustrade',pron:'BAL-uh-strayd',def:'A railing made of a row of small supports topped by a horizontal rail.'}],
+clues:[{id:"entrance",label:"The central entrance",def:"The arched doorway at the center of the church front, larger and richer than the windows around it."},{id:"pilasters",label:"The pilasters",def:"The flat column shapes on the wall that divide the front into tall sections."},{id:"balustrade",label:"The rooftop balustrade",def:"The row of short posts and railing running along the top of the church front."}],zones:{entrance:[{x0:36,y0:68,x1:46,y1:87}],pilasters:[{x0:31,y0:42,x1:38,y1:68},{x0:44,y0:42,x1:52,y1:68}],balustrade:[{x0:0,y0:38,x1:30,y1:46},{x0:54,y0:38,x1:99,y1:46}]},
 backward:{scale:{measurement:'A monumental monastery complex.',setting:'Melk, Austria.'},material:{text:'A Baroque monastery complex.'},detailCaption:'Detail 1: the supplied photograph of the abbey façade.',detail2Caption:'Detail 2: the supplied photograph of the abbey façade.',synthesis:{subhead:'A monastery rebuilt',title:'A Grand Baroque Abbey',text:['Melk Abbey is a Benedictine monastery overlooking the Danube in Austria. In 1702 Abbot Berthold Dietmayr began a major rebuilding of the abbey and its church to plans by architect Jakob Prandtauer. Other artists and builders contributed to the grand Baroque complex.','In this courtyard façade, the central entrance is framed by tall pilasters and crowned by a triangular pediment. Repeated windows and a balustrade organize the long exterior, while sculpture and decorative details enrich its appearance.']}},
 imageNote:"A courtyard front of Melk Abbey, a monastery high above the Danube River in Austria.",
  closing:"Review the plain, even front of Brunelleschi’s hospital. How does Melk’s façade use repeated parts to feel grander?",
@@ -538,7 +538,7 @@ imageNote:"Elegantly dressed couples gather on a hillside by the water, on a jou
 window.DECKS[3].cards[23]=BA24;
 var BA25={id:'BA-25',kind:'Oil painting',title:'A Moment at Breakfast',object:'The Breakfast (Le Déjeuner)',playable:true,crumb:'Baroque Period, circa 1600 C.E. – 1750 C.E.',work:'The Breakfast (Le Déjeuner)',date:'1739 C.E.',location:'Musée du Louvre, Paris',artist:'François Boucher',headline:'Look closely at the painting',
 alt:'A cropped view of a household at breakfast, with a coffee pot and a child holding a doll.',image:'public/images/artworks/Boucher-Breakfast.jpg',detail:{image:'public/images/artworks/Boucher-Breakfast-Detail.jpg',alt:'A close view of figures gathered around the breakfast table and coffee pot.',caption:'Detail: the breakfast table and figures.',credit:{word:'Detail image',url:'https://commons.wikimedia.org/wiki/File:Boucher_-_Das_Fr%C3%BChst%C3%BCck_-_1739.jpeg',author:'François Boucher',license:'Public domain',licenseUrl:'https://creativecommons.org/publicdomain/mark/1.0/',changes:'Resized.'}},
-intro:'François Boucher painted this scene of a household taking breakfast in 1739.',context:[{term:'Genre painting',def:'A picture of ordinary people and activities from everyday life.'},{term:'Decorative arts',def:'Objects designed for use and beauty, such as furniture, ceramics, and textiles.'},{term:'Chinoiserie',pron:'sheen-wah-zuh-REE',def:'A European decorative style inspired by interpretations of Chinese art and design.'}],
+intro:'François Boucher painted this scene of a household taking breakfast in 1739.',context:[{term:'Decorative arts',def:'Objects designed for use and beauty, such as furniture, ceramics, and textiles.'},{term:'Chinoiserie',pron:'sheen-wah-zuh-REE',def:'A European decorative style inspired by interpretations of Chinese art and design.'}],
 clues:[{id:"pot",label:"The coffee pot",def:"The shiny metal pot held up by the standing figure as the drink is served."},{id:"doll",label:"The child and doll",def:"The small child holding a doll, part of the family scene but busy playing."},{id:"furniture",label:"The curved furniture",def:"Chairs, shelves and objects shaped with curving lines rather than straight edges."}],zones:{pot:[{x0:49,y0:23,x1:56,y1:41}],doll:[{x0:76,y0:60,x1:94,y1:99}],furniture:[{x0:0,y0:65,x1:16,y1:99}]},
 backward:{scale:{measurement:'An oil painting in the Louvre.',setting:'Musée du Louvre, Paris.'},material:{text:'Boucher painted the work in oil on canvas.'},detailCaption:'Detail: the breakfast table and figures.',synthesis:{subhead:'A private moment',title:'Breakfast in a Rococo Interior',text:['François Boucher painted this scene of a household taking breakfast in 1739. The people gather in a richly furnished room, while a child plays nearby. Art historians have interpreted the painting as a genre scene rather than a certain portrait of Boucher’s own family.','The curved furniture and delicate details evoke the fashionable Rococo interior. Small decorative objects also reflect the period’s interest in Asian art and design. Coffee, served from the pot, was a fashionable imported drink in eighteenth-century France.']}},
 imageNote:"A household shares breakfast in a fashionable room, where a standing figure serves coffee and a child plays with a doll.",
@@ -3615,11 +3615,7 @@ var NR01={id:'NR-01',kind:'Architecture',title:'A Temple Front in Paris',object:
  detail2:{image:'public/images/artworks/Soufflot-Pantheon-NR2.jpg',alt:'A close view of the carved triangle over the porch, crowded with figures around a central standing woman, with a line of large carved letters beneath it and the leafy tops of columns below.',caption:'Detail: the carved triangle over the porch and the words cut beneath it. The carving was added in the 1830s.',
   credit:{word:'Detail photo',url:'https://commons.wikimedia.org/wiki/File:Paris,_Panth%C3%A9on_--_2014_--_1676.jpg',author:'Dietmar Rabich',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',changes:'Resized to 1600 pixels wide.'}},
  intro:'King Louis XV vowed to rebuild the church of Sainte-Geneviève, patron saint of Paris, and chose Jacques-Germain Soufflot as its architect.',
- context:[
-  {term:'Neoclassical',pron:'',def:'A style of art and architecture, beginning in the mid-1700s, that revived the clear forms and calm order of ancient Greek and Roman art.'},
-  {term:'Portico',pron:'',def:'A roofed entrance porch supported by columns.'},
-  {term:'Drum',pron:'',def:'A round or many-sided wall that supports a dome.'}
- ],
+ context:[{term:'Neoclassical',pron:'',def:'A style of art and architecture, beginning in the mid-1700s, that revived the clear forms and calm order of ancient Greek and Roman art.'},{term:'Drum',pron:'',def:'A round or many-sided wall that supports a dome.'}],
  clues:[
   {id:'portico',label:'The portico',def:'The deep porch across the front, where rows of tall columns carry a carved triangle.'},
   {id:'drum',label:'Columns around the drum',def:'The ring of columns wrapped around the drum, echoing the columns of the porch far below.'},
@@ -3887,21 +3883,14 @@ var BA31={
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
-  "context": [
-    {
-      "term": "Self-portrait",
-      "def": "A portrait an artist makes of themselves."
-    },
-    {
+  "context": [{
       "term": "Infanta",
       "pron": "in-FAN-tah",
       "def": "A title for a daughter of the Spanish royal family."
-    },
-    {
+    },{
       "term": "Viewpoint",
       "def": "The position from which a scene is seen."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "painter",
@@ -4017,21 +4006,14 @@ var BA32={
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
-  "context": [
-    {
+  "context": [{
       "term": "Quadro riportato",
       "pron": "KWAH-droh ree-por-TAH-toh",
       "def": "A scene painted on a ceiling or wall to look like a separate framed picture."
-    },
-    {
+    },{
       "term": "Dynamism",
       "def": "A sense of energy and movement in a work of art."
-    },
-    {
-      "term": "Illusionism",
-      "def": "The use of artistic techniques to create the appearance of real space, depth, or objects."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "center",
@@ -4179,20 +4161,13 @@ var BA33={
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
-  "context": [
-    {
-      "term": "Rococo",
-      "def": "An eighteenth-century style known for light, delicate colors, graceful forms, playful subjects and elaborate decoration."
-    },
-    {
+  "context": [{
       "term": "Pastel colors",
       "def": "Soft, pale colors made by mixing a color with white."
-    },
-    {
+    },{
       "term": "Cupid",
       "def": "In Roman mythology, the god of love, often shown as a winged child."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "shoe",
@@ -5823,23 +5798,15 @@ var NR12={
     }
   },
   "intro": "Jacques-Louis David painted this canvas in Rome in 1784 as his first commission for King Louis XVI and showed it at the Paris Salon of 1785.",
-  "context": [
-    {
+  "context": [{
       "term": "History painting",
       "pron": "",
       "def": "A painting that tells a story from history, the Bible, myth or literature, often on a large scale."
-    },
-    {
+    },{
       "term": "Crest",
       "pron": "",
       "def": "A ridge or plume of feathers or horsehair along the top of a helmet."
-    },
-    {
-      "term": "Arcade",
-      "pron": "",
-      "def": "A row of arches carried on columns or piers, often running along the front or side of a building."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "oath",
@@ -6305,23 +6272,15 @@ var NR15={
     }
   },
   "intro": "Thomas Jefferson designed Monticello as his own home and kept rebuilding it for more than forty years, from 1768 to 1809.",
-  "context": [
-    {
+  "context": [{
       "term": "Palladian",
       "pron": "puh-LAY-dee-un",
       "def": "In the style of the Italian architect Andrea Palladio, who based his buildings on the columns, temple fronts and balanced plans of ancient Rome."
-    },
-    {
-      "term": "Portico",
-      "pron": "",
-      "def": "A roofed entrance porch supported by columns."
-    },
-    {
+    },{
       "term": "Balustrade",
       "pron": "BAL-uh-strayd",
       "def": "A railing made of a row of small supports topped by a horizontal rail."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "dome",
@@ -6330,7 +6289,7 @@ var NR15={
     },
     {
       "id": "portico",
-      "label": "The portico",
+      "label": "The columned porch",
       "def": "The white columns and triangular pediment at the center of the front."
     },
     {
@@ -6468,23 +6427,15 @@ var NR16={
     }
   },
   "intro": "Sir John Soane was architect to the Bank of England from 1788 to 1833. In 1830 his painter, Joseph Gandy, pictured the whole Bank from above as if it were an ancient ruin.",
-  "context": [
-    {
-      "term": "Lantern",
-      "pron": "",
-      "def": "A small windowed structure on top of a dome or tower that lets light into the space below."
-    },
-    {
+  "context": [{
       "term": "Cutaway",
       "pron": "",
       "def": "A drawing or painting with parts removed so that you can see inside."
-    },
-    {
+    },{
       "term": "Capriccio",
       "pron": "kuh-PREE-chee-oh",
       "def": "A painting or drawing that shows real or imagined buildings in an invented scene, such as a building pictured as a ruin."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "lanterns",
@@ -8575,23 +8526,15 @@ var NR29={
     }
   },
   "intro": "Jean-Auguste-Dominique Ingres painted this portrait of Louis-François Bertin in Paris in 1832, when Bertin was 66. Bertin ran the Journal des débats, one of the most powerful newspapers in France. Ingres showed the portrait at the Paris Salon of 1833, where it won praise from critics and the public alike.",
-  "context": [
-    {
+  "context": [{
       "term": "Bourgeoisie",
       "pron": "boor-zhwah-ZEE",
       "def": "The middle class of business owners, bankers, lawyers and merchants, who gained wealth and power in Europe in the 1800s."
-    },
-    {
-      "term": "Preparatory study",
-      "pron": "",
-      "def": "A drawing or painting an artist makes to work out ideas, poses or details before starting the finished work."
-    },
-    {
+    },{
       "term": "Linear",
       "pron": "",
       "def": "An approach to art that emphasizes clear outlines and defined forms."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "stare",
@@ -8711,23 +8654,15 @@ var NR30={
     }
   },
   "intro": "Rosa Bonheur was born in France in 1822 and became one of the most celebrated painters of her time. She painted The Horse Fair in Paris between 1852 and 1855 and first showed it at the Paris Salon of 1853, where it was widely praised.",
-  "context": [
-    {
-      "term": "Animalier",
-      "pron": "ah-nee-mah-LYAY",
-      "def": "An artist who specializes in depicting animals."
-    },
-    {
+  "context": [{
       "term": "Dynamism",
       "pron": "",
       "def": "A sense of energy and movement in a work of art."
-    },
-    {
+    },{
       "term": "Study from life",
       "pron": "",
       "def": "A drawing or painting made by looking directly at a real person, animal or place, rather than working from memory or imagination."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "rearing",
@@ -8846,23 +8781,15 @@ var NR31={
     }
   },
   "intro": "François Rude carved this huge stone sculpture for the Arc de Triomphe in Paris between 1833 and 1836. It honors the volunteers who rushed to defend France in 1792. People soon called it La Marseillaise, after the marching song of 1792 that became France’s national anthem.",
-  "context": [
-    {
+  "context": [{
       "term": "High relief",
       "pron": "",
       "def": "Sculpture carved so deeply that the figures stand far out from the background, almost like freestanding statues."
-    },
-    {
-      "term": "Personification",
-      "pron": "",
-      "def": "A human figure in art that stands for an idea or a force of nature, such as a winged woman representing Peace."
-    },
-    {
+    },{
       "term": "Triumphal arch",
       "pron": "",
       "def": "A freestanding arch built to honor a ruler or celebrate a military victory, often decorated with carved scenes."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "liberty",
@@ -9987,23 +9914,11 @@ var MO07={
   },
   "size": "Height: 73.7 cm / 29 in. Width: 92.1 cm / 36.3 in.",
   "intro": "Vincent van Gogh painted The Starry Night in June 1889 in Saint-Rémy-de-Provence, in southern France, where he was living at the asylum of Saint-Paul-de-Mausole. That September he sent it to his brother Theo, an art dealer in Paris. The Museum of Modern Art in New York acquired it in 1941.",
-  "context": [
-    {
+  "context": [{
       "term": "Post-Impressionism",
       "pron": "",
       "def": "The work of several painters of the 1880s and 1890s, including van Gogh, who built on Impressionism but used color and brushwork more freely to express feeling and structure."
-    },
-    {
-      "term": "Repoussoir",
-      "pron": "ruh-poo-SWAHR",
-      "def": "A foreground element placed near the edge of a composition to frame the scene and draw the eye into it."
-    },
-    {
-      "term": "Impasto",
-      "pron": "im-PAH-stoh",
-      "def": "Paint applied thickly enough to create a textured surface."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "cypress",
@@ -10233,23 +10148,15 @@ var MO09={
   },
   "size": "Height: 91 cm / 35.8 in. Width: 73.5 cm / 28.9 in.",
   "intro": "Edvard Munch made this picture in 1893 with tempera paint and wax crayon on cardboard. It is the first of four colorful versions of The Scream. It belongs to the National Museum in Oslo, Norway, where the lights are kept dim because the old cardboard is so fragile.",
-  "context": [
-    {
+  "context": [{
       "term": "Expressionism",
       "pron": "",
       "def": "A style of art in which artists bend shapes and colors to show strong feelings, rather than showing things as they look."
-    },
-    {
-      "term": "Tempera",
-      "pron": "",
-      "def": "Paint made by mixing colored powder, called pigment, with a binder, usually egg yolk. It was widely used on wooden panels before oil paint."
-    },
-    {
+    },{
       "term": "Orthogonals",
       "pron": "",
       "def": "Lines that appear to recede toward a vanishing point."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "orthogonals",
@@ -10370,23 +10277,15 @@ var MO10={
   },
   "size": "Height: 73 cm / 28.7 in. Width: 91.9 cm / 36.2 in.",
   "intro": "Paul Cézanne painted this view between 1902 and 1904. Mont Sainte-Victoire rises near Aix-en-Provence, the town in southern France where he was born. He painted it from a hill near the new studio he had built there in 1902. The painting is now in the Philadelphia Museum of Art.",
-  "context": [
-    {
+  "context": [{
       "term": "Motif",
       "pron": "moh-TEEF",
       "def": "In general, a shape or subject that repeats within a work or across many works. Cézanne used the French word motif for the scene he painted directly in front of him, often again and again."
-    },
-    {
+    },{
       "term": "Color plane",
       "pron": "",
       "def": "A flat patch of color that an artist uses like a building block to show form and space."
-    },
-    {
-      "term": "Atmospheric perspective",
-      "pron": "",
-      "def": "A way to suggest distance by making faraway forms lighter, softer and less distinct."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "peak",
@@ -12456,23 +12355,15 @@ var MO24={
   },
   "size": "About 121 cm tall (47¾ in), about as high as a ten-year-old child, and about 89 cm (35 in) wide.",
   "intro": "Umberto Boccioni was a painter and sculptor in Milan, Italy, and a leading member of the Futurist movement. In 1913 he modeled this striding figure in plaster. He died in 1916, at age 33, after falling from a horse during cavalry training in the First World War. The bronze casts that museums show today were all made after his death.",
-  "context": [
-    {
+  "context": [{
       "term": "Futurism",
       "pron": "",
       "def": "An Italian art movement of the early 1900s that celebrated speed, machines and modern city life."
-    },
-    {
-      "term": "Dynamism",
-      "pron": "",
-      "def": "A sense of energy and movement in a work of art."
-    },
-    {
+    },{
       "term": "Posthumous cast",
       "pron": "",
       "def": "A metal copy of a sculpture made after the artist has died."
-    }
-  ],
+    }],
   "clues": [
     {
       "id": "head",
@@ -14589,7 +14480,7 @@ ps("RE-09","footnotes",[{"anchor": "series of six paintings", "note": "Smarthist
 ps("RE-10","sourceNums",[219]);
 ps("RE-10","creditsOnly",true);
 ps("RE-10","intro","Raphael painted this fresco in the Vatican for Pope Julius II, between 1509 and 1511.");
-ps("RE-10","context",[{"term": "Humanism", "pron": "", "def": "An approach to learning that studies ancient Greek and Roman writing."}, {"term": "Vanishing point", "pron": "", "def": "The point where lines running back appear to meet."}]);
+ps("RE-10","context",[{"term": "Humanism", "pron": "", "def": "An approach to learning that studies ancient Greek and Roman writing."}]);
 ps("RE-10","clues",[{"id": "globes", "label": "The two globes", "def": "The balls held up at the right."}, {"id": "block", "label": "Marble block", "def": "The stone block a seated man leans on."}, {"id": "slate", "label": "Slate on the floor", "def": "The dark board that a man bends over with a compass."}]);
 ps("RE-10","zones",{"globes": [{"x0": 81, "y0": 61, "x1": 86, "y1": 67}, {"x0": 79, "y0": 57, "x1": 82, "y1": 62}], "block": [{"x0": 33, "y0": 79, "x1": 41, "y1": 91}], "slate": [{"x0": 75, "y0": 90, "x1": 83, "y1": 94}]});
 ps("RE-10","closing","Choose one group of people on the steps. How can you tell what they are busy doing?");
@@ -14777,7 +14668,7 @@ ps("RE-29","footnotes",[{"anchor": "from his own likeness", "note": "The inscrip
 ps("RE-30","sourceNums",[235, 1106]);
 ps("RE-30","creditsOnly",true);
 ps("RE-30","intro","Hans Holbein the Younger painted this double portrait in London in 1533.");
-ps("RE-30","context",[{"term": "Anamorphosis", "pron": "an-uh-MOR-fuh-sis", "def": "A stretched image that looks right only from a certain angle."}, {"term": "Memento mori", "pron": "muh-MEN-toh MOR-ee", "def": "A reminder that life will end."}, {"term": "Vanitas", "pron": "VAH-nee-tahs", "def": "A theme about how quickly life and its prizes pass."}]);
+ps("RE-30","context",[{"term": "Anamorphosis", "pron": "an-uh-MOR-fuh-sis", "def": "A stretched image that looks right only from a certain angle."}, {"term": "Vanitas", "pron": "VAH-nee-tahs", "def": "A theme about how quickly life and its prizes pass."}]);
 ps("RE-30","clues",[{"id": "crucifix", "label": "Hidden crucifix", "def": "The small figure at the upper left edge."}, {"id": "lute", "label": "Lute", "def": "The stringed instrument on the lower shelf."}, {"id": "shape", "label": "Stretched shape", "def": "The long pale form across the floor."}]);
 ps("RE-30","zones",{"crucifix": [{"x0": 0, "y0": 1, "x1": 2, "y1": 9}], "lute": [{"x0": 58, "y0": 55, "x1": 75, "y1": 64}], "shape": [{"x0": 30, "y0": 77, "x1": 72, "y1": 99}]});
 ps("RE-30","closing","Compare the things on the top shelf with those on the lower one. What kinds of activity does each shelf suggest?");
@@ -14813,7 +14704,7 @@ ps("RE-32","footnotes",[{"anchor": "Chapel of the Passion of Christ", "note": "T
 ps("RE-33","sourceNums",[253]);
 ps("RE-33","creditsOnly",true);
 ps("RE-33","intro","Veronese painted this banquet for a Venetian monastery dining hall in 1573.");
-ps("RE-33","context",[{"term": "Inquisition", "pron": "", "def": "A church tribunal that investigated suspected religious offenses."}, {"term": "Decorum", "pron": "", "def": "Behavior or presentation considered proper for a subject or setting."}, {"term": "Refectory", "pron": "", "def": "A dining hall in a monastery or convent."}]);
+ps("RE-33","context",[{"term": "Inquisition", "pron": "", "def": "A church tribunal that investigated suspected religious offenses."}, {"term": "Decorum", "pron": "", "def": "Behavior or presentation considered proper for a subject or setting."}]);
 ps("RE-33","clues",[{"id": "tower", "label": "Tall tower", "def": "The slender tower seen through the central arch."}, {"id": "dog", "label": "Small dog", "def": "The dog crouching beneath the table."}, {"id": "green", "label": "Man in green", "def": "The man in the green cloak at left of center."}]);
 ps("RE-33","zones",{"tower": [{"x0": 40, "y0": 32, "x1": 47, "y1": 62}], "dog": [{"x0": 53, "y0": 86, "x1": 59, "y1": 98}], "green": [{"x0": 31, "y0": 62, "x1": 40, "y1": 95}]});
 ps("RE-33","closing","Look at the figures crowded along the front steps. What are they doing?");
@@ -14849,7 +14740,7 @@ ps("RE-35","footnotes",[{"anchor": "right wall", "note": "Smarthistory dates the
 ps("RE-36","sourceNums",[325]);
 ps("RE-36","creditsOnly",true);
 ps("RE-36","intro","The Ghent Altarpiece was first set up in a Ghent chapel in 1432.");
-ps("RE-36","context",[{"term": "Polyptych", "pron": "POL-ip-tik", "def": "A work of art made of several joined panels."}, {"term": "Grisaille", "pron": "grih-ZYE", "def": "Painting in shades of gray, often made to look like sculpture."}]);
+ps("RE-36","context",[{"term": "Polyptych", "pron": "POL-ip-tik", "def": "A work of art made of several joined panels."}]);
 ps("RE-36","clues",[{"id": "throne", "label": "Figure in red", "def": "The enthroned figure in the red robe, upper center."}, {"id": "fountain", "label": "Fountain", "def": "The fountain in the lower center."}, {"id": "statue", "label": "Gray statues", "def": "The sculpture-like figures on the lower outer panels."}]);
 ps("RE-36","zones",{"throne": [{"x0": 45, "y0": 14, "x1": 55, "y1": 58}], "fountain": [{"x0": 47, "y0": 77, "x1": 54, "y1": 93}], "statue": [{"x0": 10, "y0": 60, "x1": 17, "y1": 94}, {"x0": 85, "y0": 60, "x1": 92, "y1": 94}]});
 ps("RE-36","closing","Look at the lower central panel from edge to edge. What do you notice about how the crowd is arranged?");
@@ -14883,4 +14774,84 @@ ps("RE-38","guide","Evidence filed. An angel with a soul, two saints and a boy a
 ps("RE-38","backward.synthesis",{"subhead": "Who is the boy?", "title": "The Burial of the Count of Orgaz", "text": ["El Greco painted this between 1586 and 1588 for the burial chapel of the Count in the church of Santo Tomé in Toledo. The contract, dated 1586, required portraits.", "It tells a local story. Don Gonzalo Ruiz, later called the Count of Orgaz, died in 1323, and Saints Stephen and Augustine are said to have appeared to lower his body into the tomb.", "El Greco placed the fourteenth-century burial among mourners in the clothing of his own time. This is an anachronism. The boy at the lower left is described as El Greco’s young son.", "Born in Crete, El Greco worked in Venice and Rome before settling in Toledo. His art is often discussed in connection with Mannerism. He typically painted the human form long and slender, or attenuated."]});
 ps("RE-38","footnoteNote","Numbers in parentheses are entries on the Sources page.");
 ps("RE-38","footnotes",[{"anchor": "dated 1586", "note": "Smarthistory gives the dates and says a 1586 contract required portraits (<a href=\"#/sources/329\">329</a>)."}, {"anchor": "died in 1323", "note": "Smarthistory names Don Gonzalo Ruiz and gives his death date (<a href=\"#/sources/329\">329</a>)."}, {"anchor": "young son", "note": "Smarthistory describes the boy as El Greco&rsquo;s young son (<a href=\"#/sources/329\">329</a>)."}, {"anchor": "in Crete", "note": "The Metropolitan Museum&rsquo;s essay says El Greco was born in Crete and trained as an icon painter, moved to Venice in 1567, worked in Rome from 1570 to 1576, and settled in Toledo. It describes his elongated, twisting forms and places his work in the world of Mannerism (<a href=\"#/sources/330\">330</a>)."}, {"note": "Unresolved: the identities of individual mourners. Related topics: Mannerism; Counter-Reformation piety; Spanish portraiture."}]);
+
+/* Renaissance deck academic review, December 2026. Cards 09, 14, 19, 25, 26, 37. */
+/* RE-21 */
+ps("RE-21","credit",{"word": "Image", "url": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_The_Lamentation_over_the_Dead_Christ_-_WGA13981.jpg", "author": "Andrea Mantegna (via Wikimedia Commons)", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"});
+ps("RE-21","detail.credit",{"word": "Detail image", "url": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_The_Lamentation_over_the_Dead_Christ_-_WGA13981.jpg", "author": "Andrea Mantegna (via Wikimedia Commons)", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/", "changes": "Close crop of the upper-left figures from the main image."});
+ps("RE-21","detail2.credit",{"word": "Detail image", "url": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_The_Lamentation_over_the_Dead_Christ_-_WGA13981.jpg", "author": "Andrea Mantegna (via Wikimedia Commons)", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/", "changes": "Close crop of the feet from the main image."});
+ps("RE-21","backward.synthesis",{"subhead": "How does a viewpoint change a story?", "title": "Mantegna’s Lamentation", "text": ["Andrea Mantegna served the Gonzaga family, rulers of Mantua, as court painter for more than forty years. He probably made this small picture for his own private devotion.", "The slab beneath the body is the Stone of Unction. Mantegna was already known for daring foreshortening: in the Gonzaga palace he had painted a ceiling that seems to open to the sky. Writers have long disagreed about when he painted it: a biographer of 1901 thought it probably one of his last works, while recent catalogues place it anywhere from the early 1470s to about 1500.", "A painting of a foreshortened Christ was still in his studio when he died in 1506, and it is usually identified with this one. His son Ludovico sold it to Cardinal Sigismondo Gonzaga. The Gonzaga property still included it in 1627, but it later became difficult to trace. In 1806 Giuseppe Bossi, secretary of the Brera Academy in Milan, obtained it with the help of the sculptor Antonio Canova, and it entered the Brera gallery in 1824."]});
+ps("RE-21","footnotes",[{"anchor": "for more than forty years", "note": "Mantegna (1431–1506) was born near Padua, worked there for the painter Squarcione, and moved in 1460 to Mantua, where he was court artist to the Gonzaga for the rest of his life (<a href=\"#/sources/1000\">1000</a>, <a href=\"#/sources/994\">994</a>)."}, {"anchor": "one of his last works", "note": "Maud Cruttwell, writing in 1901, called it <em>probably one of his latest works</em> and counted it among the pictures found in the studio at his death (<a href=\"#/sources/1108\">1108</a>, pp. 97–98). Her argument is a judgment of style as well as of record; later catalogues keep the question open, as the note on the date above shows (<a href=\"#/sources/211\">211</a>, <a href=\"#/sources/997\">997</a>, <a href=\"#/sources/998\">998</a>)."}, {"anchor": "his own private devotion", "note": "The museum calls a private devotional purpose probable (<a href=\"#/sources/994\">994</a>); it is an inference rather than a documented fact. The date is disputed. The Brera gives about 1483, linking the picture to the arrival in Mantua of a fragment of the stone of anointing (<a href=\"#/sources/211\">211</a>, <a href=\"#/sources/995\">995</a>); the Lombardy heritage register gives about 1470–1474 (<a href=\"#/sources/997\">997</a>); Smarthistory gives the broad range of about 1480–1500 (<a href=\"#/sources/998\">998</a>)."}, {"anchor": "is the Stone of Unction", "note": "The museum describes a relic revered as the stone of anointing, said to have reached Mantua from Turkey (<a href=\"#/sources/994\">994</a>). The Gospel of John reports that the body was wrapped in linen with a mixture of myrrh and aloes (John 19:39–40) but mentions no stone; the stone belongs to later devotion. Here the body has been anointed, and the jar beside the pillow holds the oils (<a href=\"#/sources/996\">996</a>, <a href=\"#/sources/211\">211</a>). The wounds recall the nail marks of John 20:25."}, {"anchor": "daring foreshortening", "note": "In 1506 the artist’s son used the phrase <em>Cristo in scurto</em>, “Christ in foreshortening” (<a href=\"#/sources/997\">997</a>). The effect here is not a mechanical application of perspective: Mantegna altered the relative sizes of parts of the body so that the unusual view remains convincing (<a href=\"#/sources/994\">994</a>)."}, {"anchor": "seems to open to the sky", "note": "This is the painted opening, or oculus, in the ceiling of the Camera Picta (“Painted Chamber”), also called the Camera degli Sposi, decorated from 1465 to 1474 (<a href=\"#/sources/999\">999</a>). There figures lean over the painted edge as though seen from below; here the body is viewed from its feet."}, {"anchor": "identified with this one", "note": "On 2 October 1506 Ludovico Mantegna wrote to Marquis Francesco Gonzaga about two paintings left in the studio: this subject and an <em>Introduction of the Cult of Cybele</em>, now in the National Gallery, London (<a href=\"#/sources/997\">997</a>). Because several versions of the subject are known, the identification is the most convincing hypothesis rather than a certainty (<a href=\"#/sources/211\">211</a>); the heritage register also notes a possible second version (<a href=\"#/sources/997\">997</a>)."}, {"anchor": "Cardinal Sigismondo Gonzaga", "note": "The heritage register reports, on the evidence of a letter to Marchioness Isabella d’Este, that he did not complete payment (<a href=\"#/sources/997\">997</a>)."}, {"anchor": "became difficult to trace", "note": "The later path is reconstructed only in part. A sale with the Gonzaga collections to Charles I of England in 1628 is possible but unconfirmed, and a later passage through the collection of Cardinal Mazarin has been proposed (<a href=\"#/sources/211\">211</a>, <a href=\"#/sources/997\">997</a>). K. Christiansen, in the 1992 London and New York exhibition catalogue, proposed a different route through the Aldobrandini collection, cited in the heritage register (<a href=\"#/sources/997\">997</a>). A catalogue entry of 1901 said that the picture appears to have belonged to Charles I and to have been sold in Rome in 1630 (<a href=\"#/sources/1108\">1108</a>); later catalogues treat the English link as unconfirmed (<a href=\"#/sources/211\">211</a>, <a href=\"#/sources/997\">997</a>)."}, {"anchor": "sculptor Antonio Canova", "note": "Canova acted as go-between for Bossi (<a href=\"#/sources/211\">211</a>, <a href=\"#/sources/997\">997</a>). The painting is Brera inventory number 352 (<a href=\"#/sources/211\">211</a>). The 1901 catalogue entry likewise records that the Brera Academy’s secretary left the painting to the gallery in 1824 (<a href=\"#/sources/1108\">1108</a>)."}, {"note": "On the question: feet drawn at their full projected size would have loomed over the picture and competed with the face. By reducing them, Mantegna kept the whole body, and above all the head, readable while preserving the sensation of standing at the foot of the slab (<a href=\"#/sources/994\">994</a>). This is an interpretation of the choice, not a statement left by the painter."}, {"note": "Unresolved: the date; whether this is the picture named in 1506; its ownership between 1627 and 1806. Older scholarship, such as the 1901 monograph cited here, often states as fact what later catalogues treat as conjecture, so claims from that literature are marked as such. Related topics: the ceiling of the Camera Picta; the other painting named in the letter of 1506."}]);
+ps("RE-21","sourceNums",[211, 994, 995, 996, 997, 998, 999, 1000, 1108]);
+/* RE-22 */
+ps("RE-22","sourceNums",[217, 224, 1102, 1109]);
+ps("RE-22","creditsOnly",true);
+ps("RE-22","intro","Leonardo painted this scene on the end wall of a dining room in Milan between about 1495 and 1498.");
+ps("RE-22","context",[{"term": "One-point perspective", "pron": "", "def": "A way to show depth in which lines running back meet at a single point."}, {"term": "Refectory", "pron": "", "def": "A dining hall in a monastery or convent."}]);
+ps("RE-22","clues",[{"id": "christ", "label": "Window behind Christ", "def": "The bright opening that frames his head."}, {"id": "finger", "label": "Raised finger", "def": "A single finger pointing upward, to the right of Christ."}, {"id": "door", "label": "Arched patch", "def": "The plain arched shape below the middle of the table."}]);
+ps("RE-22","zones",{"christ": [{"x0": 46, "y0": 37, "x1": 54, "y1": 51}], "finger": [{"x0": 56, "y0": 45, "x1": 59, "y1": 53}], "door": [{"x0": 37, "y0": 73, "x1": 65, "y1": 99}]});
+ps("RE-22","closing","Look at the hands of the men around Christ. What do they suggest is happening at this table?");
+ps("RE-22","closingRefs",[]);
+ps("RE-22","guide","Evidence filed. A bright window, a raised finger and an arched patch are features a detective can carry to the next case.");
+ps("RE-22","backward.synthesis",{"subhead": "Why has this painting been so hard to save?", "title": "Leonardo’s Last Supper", "text": ["Duke Ludovico Sforza of Milan had Leonardo paint this wall in a friary dining room, where the friars ate beneath it. It shows the moment after Jesus says that one of the twelve will betray him. Matteo Bandello, a writer who watched him work, recalled that Leonardo sometimes painted from sunrise to sunset without stopping to eat, and at other times stayed away from the wall for days.", "The duke pressed him to finish, writing to an agent in June 1497 to urge him on, and by the end of that year a friend of the painter described the picture as complete.", "Fresco painters work quickly on wet plaster. Leonardo wanted time to think and change his mind, so he painted on a dry wall instead.", "The choice cost him dearly, because the paint did not hold well and was already being lost in the early 1500s. In 1652 a doorway was cut through the wall below the table, removing the legs of some of the figures.", "In 1943 bombs brought down the roof and another wall of the room, yet the painting survived. Its latest restoration took about twenty years and ended in 1999."]});
+ps("RE-22","footnoteNote","Numbers in parentheses are entries on the Sources page.");
+ps("RE-22","footnotes",[{"anchor": "Duke Ludovico Sforza of Milan", "note": "Sforza, known as <i>&ldquo;Il Moro&rdquo;</i>, brought leading artists to work on the church and friary. Leonardo painted between about 1494 and 1498 (<a href=\"#/sources/224\">224</a>)."}, {"anchor": "Matteo Bandello", "note": "Bandello, whom Müntz describes as a diplomat and later a bishop, reports that he saw Leonardo work on the scaffold &ldquo;from sunrise to sunset&rdquo; without eating or drinking, and also leave the painting for three or four days while still spending an hour or two before it each day (Müntz's English translation, <a href=\"#/sources/1109\">1109</a>, vol. 1, pp. 183&ndash;184). The same passage has Leonardo telling a visiting cardinal that the duke paid him 2,000 ducats a year (p. 185). Bandello wrote his stories later and says he made a note of what he heard, so the account is a recollection rather than a record made at the time. The Italian text of the <i>Novelle</i> was not consulted; wording follows Müntz's translation."}, {"anchor": "one of the twelve will betray him", "note": "The museum identifies the subject as the announcement <i>&ldquo;one of you will betray me&rdquo;</i> and the alarm it causes among the apostles (<a href=\"#/sources/224\">224</a>). The apostles form four groups of three (<a href=\"#/sources/1102\">1102</a>)."}, {"anchor": "painted on a dry wall", "note": "He applied pigment to a white preparatory layer (<a href=\"#/sources/217\">217</a>), a method chosen so that he could proceed slowly and thoughtfully (<a href=\"#/sources/224\">224</a>). Writing in 1898, Eugène Müntz said Leonardo disliked fresco because it demands speed, and described his medium as oil colour on the wall (<a href=\"#/sources/1109\">1109</a>, vol. 1, p. 179). That description is older than modern technical study, and the museum speaks only of pigment on a preparatory layer, so the exact binding medium is not stated on this card. Analyses of the paint itself were not consulted for this note."}, {"anchor": "in the early 1500s", "note": "Loss of paint was witnessed from the early sixteenth century (<a href=\"#/sources/224\">224</a>, <a href=\"#/sources/217\">217</a>). Müntz, relying on Vasari and Lomazzo, judged that most of the work had been ruined by the middle of the sixteenth century, and reported that Vasari, who saw it in 1566, lamented its state (<a href=\"#/sources/1109\">1109</a>, vol. 1, p. 199, note 1). Those two authors were not read directly for this note. Müntz also described the refectory in the 1890s as damp, with plaster scaling from the walls (<a href=\"#/sources/1109\">1109</a>, vol. 1, p. 178), a condition that may bear on the paint loss; he does not say so himself."}, {"anchor": "the painting survived", "note": "The bombing of August 1943 destroyed the roof vault and the painted decoration of the east wall (<a href=\"#/sources/224\">224</a>)."}, {"anchor": "ended in 1999", "note": "Pinin Brambilla Barcilon led the work from 1977 to 1999. The museum now filters the air and admits only small groups (<a href=\"#/sources/217\">217</a>)."}, {"anchor": "writing to an agent in June 1497", "note": "Müntz reports that in June 1497 the duke told one of his agents to urge Leonardo to finish his work in the refectory of Santa Maria delle Grazie, and then to take up the opposite wall (<a href=\"#/sources/1109\">1109</a>, vol. 1, p. 178, note 1, citing <i>Archivio storico lombardo</i>, 1874, p. 484). Müntz gives the date as &ldquo;early June&rdquo; there and as June 30 on p. 186, so the exact day is not settled in this source. The same note says that Leonardo's friend Luca Pacioli speaks of the painting as completely finished in his <i>Divina proportione</i>, which Müntz says was concluded in December 1497. Pacioli's text was not consulted. Müntz himself concluded that Leonardo finished the work in 1497, whereas the museum's pamphlet gives work from about 1494 to 1498 (<a href=\"#/sources/224\">224</a>); the card's dates follow the museum. A well-known story told by Vasari, that the prior complained to the duke and Leonardo joked that he might use the prior's head for Judas, is relayed by Müntz as tradition (p. 186); Vasari wrote decades after the event."}, {"anchor": "a doorway was cut through the wall", "note": "Müntz states that in 1652 the legs of the figures were cut away to make a door, and that the work was repainted in 1726 and again in 1770 (<a href=\"#/sources/1109\">1109</a>, vol. 1, p. 199, note 1). He does not give the doorway's position, so linking it to the arched patch below the table in the image rests on the position of that shape and is not stated by the source. His account of later restorations is older scholarship; the museum's own history of the painting should be consulted for the modern record (<a href=\"#/sources/217\">217</a>)."}, {"note": "Perspective lines draw the eye to Christ, whose head is framed by the window and the arch above it, which reads somewhat like a halo (<a href=\"#/sources/1102\">1102</a>). Judas clutches a purse, and Peter holds a knife (<a href=\"#/sources/1102\">1102</a>)."}, {"note": "Unresolved: how much of the surface seen today is from Leonardo’s own brush, after centuries of loss and repainting; the exact binding medium; and the exact month of completion. Statements here taken from Müntz (1898) are older scholarship and are marked as such. Related topics: fresco and dry painting; one-point perspective; conservation."}]);
+/* RE-06 */
+ps("RE-06","sourceNums",[222, 1110, 1111]);
+ps("RE-06","creditsOnly",true);
+ps("RE-06","intro","Botticelli painted this large panel in Florence around 1480.");
+ps("RE-06","context",[{"term": "Tempera", "pron": "", "def": "Paint made from colored powder mixed with a binder, usually egg yolk."}]);
+ps("RE-06","clues",[{"id": "wand", "label": "Raised stick", "def": "The staff held up at the far left."}, {"id": "cupid", "label": "Archer overhead", "def": "The small winged child with a bow."}, {"id": "hands", "label": "Joined fingers", "def": "The hands linked above the three dancers."}]);
+ps("RE-06","zones",{"wand": [{"x0": 2, "y0": 11, "x1": 10, "y1": 23}], "cupid": [{"x0": 43, "y0": 3, "x1": 60, "y1": 15}], "hands": [{"x0": 26, "y0": 24, "x1": 30, "y1": 31}]});
+ps("RE-06","closing","Follow the three dancing women with your eyes. How are they connected to one another?");
+ps("RE-06","closingRefs",[]);
+ps("RE-06","guide","Evidence filed. A raised staff, a winged archer and linked fingers are features a detective can carry to the next case.");
+ps("RE-06","backward.synthesis",{"subhead": "How many kinds of plants can one painting hold?", "title": "Botticelli’s Spring", "text": ["This painting is called the Primavera, Italian for spring. Its nine figures come from the old Greek and Roman stories. The name is not Botticelli’s own: it comes from a description Giorgio Vasari printed in 1550, about seventy years after the panel was made.", "Botticelli filled the grove with real plants. The museum that owns it has counted at least 42 kinds.", "Writers of the 1540s and 1550s saw the painting at a country villa at Castello, outside Florence, and for a long time scholars believed it had been painted for that villa. Household inventories found in the 1970s place it earlier, above a daybed in a town house on the Via Larga in Florence.", "That house belonged to Lorenzo di Pierfrancesco de’ Medici, a young cousin and ward of Lorenzo the Magnificent. Scholars still disagree about when the picture was made and for what occasion. One widely held view connects it with his marriage in July 1482.", "No one has settled exactly what it means. The museum reads it as a celebration of love, peace and plenty."]});
+ps("RE-06","footnoteNote","Numbers in parentheses are entries on the Sources page.");
+ps("RE-06","footnotes",[{"anchor": "Italian for spring", "note": "The Uffizi catalogues the work as <i>&ldquo;Spring&rdquo;</i>, about 1480, inventory 1890 n. 8360 (<a href=\"#/sources/222\">222</a>)."}, {"anchor": "Greek and Roman stories", "note": "Venus stands at the center, the three Graces dance, and the west wind and spring appear at the right. There are nine mythological figures in all (<a href=\"#/sources/222\">222</a>)."}, {"anchor": "at least 42 kinds", "note": "Of these, 14 are green plants and 28 are flowering plants (<a href=\"#/sources/222\">222</a>)."}, {"anchor": "love, peace and plenty", "note": "The Uffizi states that the full meaning remains unclear (<a href=\"#/sources/222\">222</a>)."}, {"anchor": "Giorgio Vasari printed in 1550", "note": "In the first edition of the <i>Lives</i> (1550) Vasari listed two pictures by Botticelli then at Castello, a seat of Duke Cosimo of Florence: the birth of Venus, and &ldquo;a Venus, whom the Graces trick with flowers, signifying the Spring&rdquo; (Herbert Horne's translation, <a href=\"#/sources/1110\">1110</a>, p. 49; Horne prints the Italian in his appendix). The English word <i>trick</i> here carries its old sense of to dress or adorn. Vasari did not title the painting, and the single word <i>Primavera</i> came into use as its name later."}, {"anchor": "Writers of the 1540s and 1550s", "note": "The earliest known notice is by the Anonimo Gaddiano, writing between 1542 and 1548 and, Horne believed, quoting an earlier writer; he records that Botticelli painted several pictures at Castello in the house of Giovanni de' Medici, that is Giovanni delle Bande Nere, who died in 1526 (<a href=\"#/sources/1110\">1110</a>, p. 49). Horne used these two notices to dismiss the then-current claim that the picture was painted for Lorenzo the Magnificent, pointing out that it does not appear in the detailed inventory of that Lorenzo's houses taken at his death in 1492, and that the villa at Castello had never belonged to him (<a href=\"#/sources/1110\">1110</a>, pp. 48&ndash;49). The Anonimo's text and the 1492 inventory were not consulted directly for this note."}, {"anchor": "painted for that villa", "note": "That was Horne's own conclusion in 1908 (<a href=\"#/sources/1110\">1110</a>, p. 49), and it is now superseded. Max Marmor, writing in 2003, reports that inventories of Medici family property discovered and published in the 1970s show the painting hanging first in the town house, not at the country estate (<a href=\"#/sources/1111\">1111</a>, pp. 7&ndash;8 of the author's electronic version, whose pagination differs from the printed article). Horne's monograph of 1908 remains a standard work and Marmor calls it magisterial, but on this point later documents have overtaken it."}, {"anchor": "above a daybed in a town house on the Via Larga", "note": "Marmor describes the painting as hanging above a <i>lettuccio</i>, which he renders as a sofa bed, on the first floor of Lorenzo di Pierfrancesco's town house on the Via Larga, now Via Cavour (<a href=\"#/sources/1111\">1111</a>). He cites J. Shearman in the <i>Burlington Magazine</i> 117 (January 1975), pp. 12&ndash;25, and W. Smith in the <i>Art Bulletin</i> 57 (March 1975), pp. 31&ndash;40, for the inventories themselves. Neither of those articles, nor the inventories, were consulted directly for this note. The Uffizi describes the house as belonging to the heirs of Lorenzo di Pierfrancesco (<a href=\"#/sources/222\">222</a>), while Marmor describes it as his own residence; the two statements may refer to inventories of different dates, and this card does not settle the point. Marmor writes <i>first floor</i> in the British sense, one flight up from the street."}, {"anchor": "a young cousin and ward", "note": "Lorenzo di Pierfrancesco de' Medici (1464&ndash;1503) belonged to the younger branch of the family and was a cousin and ward of Lorenzo the Magnificent (<a href=\"#/sources/1111\">1111</a>)."}, {"anchor": "his marriage in July 1482", "note": "Marmor reports that Michael Rohlmann has argued that the picture was commissioned in connection with Lorenzo di Pierfrancesco's marriage to Semiramide Appiani in July 1482, and that Frank Z&ouml;llner has supported that view; Horst Bredekamp, by contrast, places the painting in the mid-1480s on grounds of style and of antiquities Botticelli could have studied only in Rome (<a href=\"#/sources/1111\">1111</a>, and Marmor's notes 21 and 22). Rohlmann, Z&ouml;llner and Bredekamp were not read directly. The date of about 1480 given on this card follows the Uffizi (<a href=\"#/sources/222\">222</a>), and should be read as one position among several."}, {"note": "Unresolved: who commissioned the painting, for what occasion and in what year; and how the inventory evidence of the 1970s squares with the museum's account of the house. Statements taken from Horne (1908) are older scholarship and are marked as such. Related topics: tempera on panel; classical myth; Medici patronage."}]);
+ps("RE-06","date","about 1480 C.E.");
+/* RE-17 */
+ps("RE-17","sourceNums",[230, 1112, 1113, 1114]);
+ps("RE-17","creditsOnly",true);
+ps("RE-17","intro","Rogier van der Weyden painted this large altarpiece around 1435.");
+ps("RE-17","context",[{"term": "Deposition", "pron": "", "def": "The taking down of Christ’s body from the cross, and the name often given to pictures of that moment."}, {"term": "Tracery", "pron": "", "def": "Lacy carved or painted patterns, often seen in Gothic windows."}]);
+ps("RE-17","clues",[{"id": "skull", "label": "Skull", "def": "The bone on the ground at the lower left."}, {"id": "ladder", "label": "Ladder", "def": "The wooden rungs behind the cross."}, {"id": "corners", "label": "Lacy corners", "def": "The fine patterns at the top corners."}]);
+ps("RE-17","zones",{"skull": [{"x0": 20, "y0": 88, "x1": 25, "y1": 95}], "ladder": [{"x0": 47, "y0": 10, "x1": 55, "y1": 26}], "corners": [{"x0": 4, "y0": 28, "x1": 11, "y1": 39}, {"x0": 90, "y0": 28, "x1": 97, "y1": 39}]});
+ps("RE-17","closing","Look at Mary in blue and at her son above her. What do you notice about the shapes of their bodies?");
+ps("RE-17","closingRefs",[]);
+ps("RE-17","guide","Evidence filed. A skull, a ladder and lacy corners are features a detective can carry to the next case.");
+ps("RE-17","backward.synthesis",{"subhead": "Who paid for this?", "title": "The Descent from the Cross", "text": ["A company of crossbowmen ordered this painting for their chapel in a church in Leuven, in today’s Belgium. A commission on this scale usually came from a bishop or a nobleman, so the order itself shows how rich the guild had become.", "The men who paid left their mark in the picture. Small crossbows are worked into the painted stonework in the upper corners.", "The figures are about life size. Rogier packed them into a very shallow space, like a box, so that nothing distracts from them.", "Curves answer one another across the picture. Mary’s fainting body repeats the line of her son’s.", "About a hundred years later Mary of Hungary, an aunt of King Philip the Second of Spain, bought the painting. She gave it to him, and he had it hung in the monastery of El Escorial. The Leuven chapel it was made for was sold in 1798 and pulled down soon afterward. The painting now hangs in the Prado in Madrid."]});
+ps("RE-17","footnoteNote","Numbers in parentheses are entries on the Sources page.");
+ps("RE-17","footnotes",[{"anchor": "company of crossbowmen", "note": "Smarthistory names the confraternity of crossbowmen, which had its own chapel in the Church of Our Lady (<a href=\"#/sources/230\">230</a>). The Getty's record for the painting is more exact: it was made for the Chapel of Our Lady Outside the Walls at Leuven, founded in the fourteenth century by the Great Crossbowmen's Guild (<a href=\"#/sources/1113\">1113</a>). Margaret Douglas, in a Durham doctoral thesis of 2016, notes that a commission of this size would normally have come from senior clergy or from the aristocracy, and treats the guild's ability to pay for it as a measure of the rising wealth of the towns (<a href=\"#/sources/1114\">1114</a>, ch. 1)."}, {"anchor": "about life size", "note": "The figures include the three Marys, Saint John, Nicodemus, Joseph of Arimathea and a man on a ladder (<a href=\"#/sources/230\">230</a>). The panel measures 204.5 by 261.5 centimetres, about 6 feet 9 inches by 8 feet 7 inches, and carries the Prado inventory number P002825 (<a href=\"#/sources/1113\">1113</a>, <a href=\"#/sources/230\">230</a>). An exhibition page on the Prado's own website gives the size instead as 220 by 262 centimetres; the two figures have not been reconciled here, and this card uses the catalogue measurement throughout."}, {"anchor": "like a box", "note": "The background is described as very shallow (<a href=\"#/sources/230\">230</a>)."}, {"anchor": "line of her son’s", "note": "Mary’s arm echoes the position of Christ’s arm, and the Magdalene’s body forms an arc leaning toward him (<a href=\"#/sources/230\">230</a>). The Prado describes the Virgin as lying unconscious in a posture like that of Jesus, supported by Saint John the Evangelist and by her sister Mary Salome, with Mary Cleophas weeping behind Saint John (<a href=\"#/sources/1112\">1112</a>)."}, {"anchor": "hangs in the Prado", "note": "The Getty records the painting's present location as the Museo del Prado, Madrid, inventory P002825 (<a href=\"#/sources/1113\">1113</a>)."}, {"anchor": "Small crossbows are worked into the painted stonework", "note": "The Prado states that small crossbows in the corner ornaments, the traceries, signal that the crossbowmen paid for the work (<a href=\"#/sources/1112\">1112</a>). Douglas places one of them specifically in the top right corner of the painted tracery (<a href=\"#/sources/1114\">1114</a>, ch. 1, n. 59). The card does not say how many there are, because the two sources do not agree on that point and the detail photographs on this card do not show the corners."}, {"anchor": "Mary of Hungary", "note": "The Prado states that Mary of Hungary bought the painting about a hundred years after it was made, that she was an aunt of King Philip the Second, and that she later gave it to him, after which he ordered it hung in the monastery of El Escorial (<a href=\"#/sources/1112\">1112</a>). The Prado's page for general readers gives no year for the purchase, and none is given here. Douglas's thesis names Mary of Burgundy, who died in 1482, as the buyer (<a href=\"#/sources/1114\">1114</a>, ch. 3); that cannot be reconciled with a purchase made about a century after the painting was finished, and this card follows the museum."}, {"anchor": "sold in 1798 and pulled down", "note": "The Getty records that the chapel was sold in 1798 and demolished soon afterward (<a href=\"#/sources/1113\">1113</a>)."}, {"note": "Unresolved: the year the painting was finished. This card dates it to about 1435, which agrees with the Prado's page for general readers (<a href=\"#/sources/1112\">1112</a>), but the Prado's own catalogue entry and the Getty record both give <i>before 1443</i> (<a href=\"#/sources/1113\">1113</a>), and so does Smarthistory (<a href=\"#/sources/230\">230</a>). Also unresolved: the exact date of Mary of Hungary's purchase. Related topics: confraternities; Netherlandish altarpieces; the Lamentation."}]);
+ps("RE-17","imageNote","Friends lower the dead Christ from the cross as Mary, his mother, faints in grief. An oil painting on oak panel, about 6 feet 9 inches tall by 8 feet 7 inches wide (204.5 × 261.5 cm) — roughly the size of a doorway laid on its side. The painted frame with its Gothic tracery is part of the panel itself.");
+ps("RE-17","detail.caption","Detail: Mary Magdalene at the right edge of the panel — her white headdress, the orange damask of her sleeve, a single tear on her cheek, her wrung hands");
+ps("RE-17","detail.credit.changes","Close view of Mary Magdalene from the same painting.");
+ps("RE-17","detail2.credit.changes","Close view of a female mourner from the same painting.");
+/* RE-09 */
+ps("RE-09","sourceNums",[231, 242, 1115, 1116, 1117, 1118, 1119, 1120]);
+ps("RE-09","creditsOnly",true);
+ps("RE-09","intro","Pieter Bruegel the Elder painted this winter scene in 1565.");
+ps("RE-09","context",[{"term": "Labors of the months", "pron": "", "def": "A traditional set of pictures showing the work people do in each part of the year, one scene for each month or season."}, {"term": "Repoussoir", "pron": "ruh-poo-SWAHR", "def": "Something large and near that pushes the eye into the distance."}]);
+ps("RE-09","clues",[{"id": "fox", "label": "Fox on a pole", "def": "The small catch carried on a hunter’s spear."}, {"id": "sign", "label": "Hanging sign", "def": "The board hanging crooked from the house at the left."}, {"id": "bird", "label": "Flying bird", "def": "The dark shape gliding over the valley."}]);
+ps("RE-09","zones",{"fox": [{"x0": 24, "y0": 57, "x1": 28, "y1": 68}], "sign": [{"x0": 8, "y0": 34, "x1": 12, "y1": 42}], "bird": [{"x0": 68, "y0": 22, "x1": 73, "y1": 30}]});
+ps("RE-09","closing","This was painted about 1565. What do you see in it that still looks familiar today, more than four hundred and fifty years later?");
+ps("RE-09","closingRefs",[]);
+ps("RE-09","guide","Evidence filed. A fox, a hanging sign and a gliding bird are features a detective can carry to the next case.");
+ps("RE-09","backward.synthesis",{"subhead": "What did the hunters bring home?", "title": "Hunters in the Snow", "text": ["Bruegel made this panel in 1565 and signed and dated it along the bottom. It belonged to a series of paintings on the times of the year, painted for Niclaes Jonghelinck, an Antwerp banker, for his country house outside the city, called Ter Beke. Five of them survive: three in Vienna, one in Prague and one in New York. Scholars still argue over how many there were to begin with.", "In February 1565 Jonghelinck pledged his whole art collection to the city of Antwerp to cover a debt owed by his business partner. The list drawn up for that pledge names sixteen paintings by Bruegel, among them this series. It does not say which room they hung in, though scholars have argued that it was the dining hall.", "The hunt has gone poorly. Just one fox hangs from a pole over a hunter’s shoulder, and the dogs come home worn out. At the left, villagers are singeing a pig over an open fire.", "In 1594 the city of Antwerp gave the picture to Archduke Ernst of Austria, the governor of the Netherlands. He died the following year and it passed with his estate. It is now in Vienna.", "The museum that owns it calls this the first winter landscape in European painting, and the most important one."]});
+ps("RE-09","footnoteNote","Numbers in parentheses are entries on the Sources page.");
+ps("RE-09","footnotes",[{"anchor": "series of paintings", "note": "Smarthistory says six panels were commissioned and five survive, and that the cycle divides the year into six seasons rather than twelve months (<a href=\"#/sources/242\">242</a>). The Getty records a commission by the Antwerp merchant Niclaes Jongelinck for his suburban house, originally six paintings of the times of the year (<a href=\"#/sources/1115\">1115</a>), and the Metropolitan Museum, which owns one panel, describes a six-part cycle (<a href=\"#/sources/1116\">1116</a>). The surviving panels are not of one size, which is worth knowing before treating the set as a tidy series: the Vienna catalogue lists <i>The Gloomy Day</i> at 117.6 by 162.2 cm, <i>The Return of the Herd</i> at 117 by 159.7, <i>Hunters in the Snow</i> at 116.3 by 162.5, <i>Haymaking</i> at 114 by 158, and <i>The Harvesters</i> at 119 by 162 (<a href=\"#/sources/1119\">1119</a>, list of works)."}, {"anchor": "Just one fox", "note": "The museum notes that <i>&ldquo;only a single fox&rdquo;</i> hangs on one of the spears (<a href=\"#/sources/231\">231</a>). The same page describes the hunters returning with an exhausted pack of dogs, and a pig being singed over an open fire at the left (<a href=\"#/sources/231\">231</a>)."}, {"anchor": "Niclaes Jonghelinck", "note": "The museum lists him in the picture’s provenance (<a href=\"#/sources/231\">231</a>)."}, {"anchor": "Archduke Ernst", "note": "The gift was made by the city of Antwerp in 1594. The museum's provenance then records the estate of Archduke Ernst in 1595 (<a href=\"#/sources/231\">231</a>)."}, {"anchor": "now in Vienna", "note": "It is held by the Kunsthistorisches Museum, inventory Gem&auml;ldegalerie 1838 (<a href=\"#/sources/231\">231</a>)."}, {"anchor": "signed and dated it along the bottom", "note": "The museum records the inscription <i>BRVEGEL. M.D.LXV</i> at the bottom centre of the panel (<a href=\"#/sources/231\">231</a>). Two measurements are in circulation for the oak panel. The museum's own web page gives 116.5 by 162 centimetres (<a href=\"#/sources/231\">231</a>); the Vienna scholarly catalogue of 2018&ndash;19 gives 116.3 by 162.5 (<a href=\"#/sources/1119\">1119</a>, list of works). Either way it is roughly 3 feet 10 inches by 5 feet 4 inches. The painting carries Picture Gallery inventory number 1838."}, {"anchor": "three in Vienna, one in Prague and one in New York", "note": "The three Vienna panels are in the Kunsthistorisches Museum Picture Gallery. <i>Haymaking</i> is in the Lobkowicz Collections at the Lobkowicz Palace, Prague Castle, and <i>The Harvesters</i> at the Metropolitan Museum of Art, New York, Rogers Fund 1919, inventory 19.164 (<a href=\"#/sources/1119\">1119</a>, list of works; <a href=\"#/sources/1116\">1116</a>). The Metropolitan identifies its panel with July and August (<a href=\"#/sources/1116\">1116</a>). Which months the other panels stand for is not settled by the sources read here."}, {"anchor": "the first winter landscape in European painting", "note": "This is the museum's own judgment, not a neutral fact: its page calls the picture the first and most prominent winter landscape of European painting (<a href=\"#/sources/231\">231</a>). Earlier winter scenes exist in manuscript calendars, and the museum does not say how it is counting. The claim is recorded here as the museum's."}, {"anchor": "called Ter Beke", "note": "Kaminska records that Jonghelinck bought the property, <i>'t Goed ter Beke</i>, from his older brother Thomas in 1554, and that he also kept a town house in Antwerp called <i>Sphera Mundi</i>, in the Kipdorp (<a href=\"#/sources/1117\">1117</a>). She describes him as a member of the financial and social elite: his father Pieter was Mint Master of Brabant, and Niclaes was appointed collector of taxes in Zeeland and Brabant in 1551. The family name is spelled Jonghelinck in the journal literature and Jongelinck or Nicolaas Jongelinck by the museums (<a href=\"#/sources/231\">231</a>, <a href=\"#/sources/1115\">1115</a>); the spellings refer to the same man."}, {"anchor": "how many there were to begin with", "note": "The number is a long-standing problem in the literature, not a settled fact. The 1565 inventory names the set only as the <i>Months</i> (<a href=\"#/sources/1117\">1117</a>), and scholars have argued the case both ways: Hans van Miegroet, &lsquo;The Twelve Months Reconsidered: How a Drawing by Peeter Steevens Clarifies a Bruegel Enigma&rsquo;, <i>Simiolus</i> 16 (1986), pp. 29&ndash;35, and Deborah Povey, &lsquo;Twelve Months and Four Seasons: Towards the Clarification of a Bruegel Dilemma&rsquo;, <i>Um&#283;n&iacute;</i> (2003), pp. 484&ndash;94. The standard account of the commission remains Iain Buchanan, &lsquo;The Collection of Niclaes Jongelinck: II. The &ldquo;Months&rdquo; by Pieter Bruegel the Elder&rsquo;, <i>Burlington Magazine</i> 132 (August 1990), pp. 541&ndash;50. These three articles are named from the bibliography of the Vienna catalogue (<a href=\"#/sources/1119\">1119</a>) and were not read directly; the museums cited above all give six."}, {"anchor": "pledged his whole art collection", "note": "Kaminska dates the pledge to 21 February 1565, made to the city on behalf of his business partner Daniel de Bruyne, and cites the document in the Antwerp city archive, Stadsarchief Antwerpen, Tresorij 1711, no. 1551 (<a href=\"#/sources/1117\">1117</a>). She notes that the transaction required a detailed inventory of the paintings, one of the few of the period that names the artists, and that it listed Bruegel's <i>Procession to Calvary</i>, his series the <i>Months</i>, and the <i>Tower of Babel</i>. Amy Orrock, writing separately, says a document of 1565 lists sixteen paintings by Bruegel in the collection (<a href=\"#/sources/1118\">1118</a>). The archive document itself was not consulted for this note. Kaminska adds that after Jonghelinck's death in 1570 several of his paintings passed to Philip the Second of Spain, who was one of his principal creditors (<a href=\"#/sources/1117\">1117</a>)."}, {"anchor": "scholars have argued that it was the dining hall", "note": "This is an argument, not a record. Kaminska states plainly that the inventory did not specify where the panels hung and that the layout of the residence is unknown, and she describes the dining-hall identification as something scholars have argued persuasively rather than as documented fact (<a href=\"#/sources/1117\">1117</a>). Orrock calls it a plausible suggestion, and reaches it partly by analogy with the 1572 inventory of Jean Noirot, a former master of the Antwerp Mint, which records four of his Bruegels in a small back dining room (<a href=\"#/sources/1118\">1118</a>). Both authors rest the argument on Iain Buchanan, “The Collection of Niclaes Jongelinck: II. The ‘Months’ by Pieter Bruegel the Elder,” <i>Burlington Magazine</i> 132 (1990), pp. 541&ndash;50, and on Claudia Goldstein's Columbia doctoral dissertation of 2003 and her book <i>Pieter Bruegel and the Culture of the Early Modern Dinner Party</i> (2013). Neither Buchanan nor Goldstein was read directly. The Metropolitan Museum states the dining room as fact (<a href=\"#/sources/1116\">1116</a>); this card follows the journal articles and presents it as an argument."}, {"note": "Unresolved: how many panels the cycle first held; where in Ter Beke they hung; the ownership history before Jonghelinck; and which months the individual panels represent. Related topics: atmospheric perspective; Netherlandish landscape; the calendar pages of medieval books of hours."}]);
+/* RE-37 */
+ps("RE-37","sourceNums",[327, 328, 1121, 1122, 1123]);
+ps("RE-37","creditsOnly",true);
+ps("RE-37","intro","Hieronymus Bosch painted this triptych around 1500.");
+ps("RE-37","context",[{"term": "Triptych", "pron": "TRIP-tik", "def": "A work of art made of three panels, often with wings that fold over the center."}, {"term": "Grisaille", "pron": "grih-ZY", "def": "Painting done entirely in shades of gray. The outsides of folding altarpieces were often painted this way, so that the color within came as a surprise when the wings were opened."}]);
+ps("RE-37","clues",[{"id": "spire", "label": "Pink spire", "def": "The tall pink tower rising from the pond at the left."}, {"id": "sphere", "label": "Blue sphere", "def": "The large blue sphere in the central lake."}, {"id": "instruments", "label": "Musical instruments", "def": "The oversized harp and other instruments at the right."}]);
+ps("RE-37","zones",{"spire": [{"x0": 8, "y0": 17, "x1": 17, "y1": 50}], "sphere": [{"x0": 46, "y0": 21, "x1": 56, "y1": 36}], "instruments": [{"x0": 77, "y0": 47, "x1": 91, "y1": 77}]});
+ps("RE-37","closing","Move across the three panels from left to right. What changes as you go?");
+ps("RE-37","closingRefs",[]);
+ps("RE-37","guide","Evidence filed. A pink spire, a blue sphere and oversized instruments are features a detective can carry to the next case.");
+ps("RE-37","backward.synthesis",{"subhead": "What does it mean?", "title": "The Garden of Earthly Delights", "text": ["The title is modern. Bosch did not name the work, and no document from his lifetime records who ordered it. The earliest notice comes a year after his death: on 30 July 1517 the Italian traveller Antonio de Beatis saw it in the palace of the counts of Nassau in Brussels, which is why it is usually taken to have been painted for that family.", "Closed, the two outer panels form a single scene in grisaille, the third day of Creation, when the waters were divided from the land. A small figure of God sits at the upper left with an open book, and an inscription runs across the top.", "Open, the three panels move from Eden on the left, through the crowded garden that gives the work its modern name, to a burning hell on the right. The Prado reads the three as one idea carried through: sin, from its beginning to its punishment.", "The Spanish Habsburgs called it La Lujuria, meaning lust.", "Scholars have read it as a warning against lust, as a story of the Flood and creation, as a world in which Adam and Eve never fell, and as a meditation on free will and judgment. There is still no agreement."]});
+ps("RE-37","footnoteNote","Numbers in parentheses are entries on the Sources page.");
+ps("RE-37","footnotes",[{"anchor": "on 30 July 1517", "note": "The traveller was Antonio de Beatis, secretary to Cardinal Luigi d'Aragona, whose journal records the party's visit to the Nassau palace in Brussels on that date. The identification of his passage with this triptych was made by E. H. Gombrich, &lsquo;The Earliest Description of Bosch's <i>Garden of Delight</i>&rsquo;, <i>Journal of the Warburg and Courtauld Institutes</i> 30 (1967), and revisited by him in &lsquo;Bosch's <i>Garden of Earthly Delights</i>: A Progress Report&rsquo;, <i>Journal of the Warburg and Courtauld Institutes</i> 32 (1969). Neither article was read directly; both are named here so that the identification can be traced to its source rather than to a teaching site. Smarthistory also reports the 1517 description (<a href=\"#/sources/328\">328</a>)."}, {"anchor": "painted for that family", "note": "The inference runs from the painting's presence in the Nassau palace, not from a contract: no commission document is known. Which member of the family ordered it is disputed in the literature, and the sources read for this card do not settle it."}, {"anchor": "the third day of Creation", "note": "The Prado identifies the grisaille on the outer faces as the third day of the Creation of the World, when the waters were separated from the earth and earthly Paradise was made (<a href=\"#/sources/327\">327</a>)."}, {"anchor": "an inscription runs across the top", "note": "Smarthistory gives the source of the inscription as Psalm 33 (<a href=\"#/sources/328\">328</a>). The card does not give the wording, which the sources read here quote only in part."}, {"anchor": "sin, from its beginning to its punishment", "note": "The Prado states that the three inner scenes share the single common denominator of sin, beginning in Eden on the left panel, and that the centre panel, which gives the triptych its name, is filled with naked figures apart from the pair at the lower right usually identified as Adam and Eve after the Expulsion (<a href=\"#/sources/327\">327</a>). The Prado also reports Reindert Falkenburg's reading, that the overall theme is the fate of humanity (<a href=\"#/sources/327\">327</a>). This is one museum's position, not a settled reading; see the note on interpretations below."}, {"anchor": "La Lujuria", "note": "The name is recorded by Smarthistory (<a href=\"#/sources/328\">328</a>)."}, {"anchor": "There is still no agreement", "note": "Smarthistory lists these readings (<a href=\"#/sources/328\">328</a>). The disagreement is long-standing and unresolved in the scholarly literature as well as on museum labels."}, {"note": "On the date. This card follows the Prado, which gives 1490 to 1500, and the Getty's record agrees, listing the work as 1490/1500 with Prado inventory number P002823 (<a href=\"#/sources/1121\">1121</a>, <a href=\"#/sources/327\">327</a>). The Dutch Bosch Research and Conservation Project, which examined most of Bosch's surviving paintings between 2010 and 2015 using dendrochronology and infrared imaging, dates it slightly later, about 1495 to 1505 (<a href=\"#/sources/1123\">1123</a>, <a href=\"#/sources/1122\">1122</a>). The project's findings are published in Matthijs Ilsink and others, <i>Hieronymus Bosch, Painter and Draughtsman: Catalogue Raisonn&eacute;</i> (2016), where this triptych occupies pages 356&ndash;79; that volume was not read directly and is named from the Rijksmuseum's catalogue entry (<a href=\"#/sources/1122\">1122</a>)."}, {"note": "Unresolved: the meaning of the work; which member of the Nassau family commissioned it; and the exact date, on which the Prado and the Bosch Research and Conservation Project differ by about five years. Related topics: the triptych as a form; grisaille; Netherlandish painting before the Reformation."}]);
+ps("RE-37","date","1490–1500 C.E.");
 })();
