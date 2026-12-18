@@ -330,3 +330,37 @@ in the tombstone, the map pin and the map caption.
   work, say so.
 - **A checker rule stricter than the content requires trains you to ignore it.** Fix the rule, not the
   data, when the rule is wrong — but only when you can show the rule is wrong.
+
+## 14. Writing to the repository — the stale-baseline rule
+
+Card data is patched by appending to `content/cards.js`. Every patch is built on a *copy* of that file.
+If the copy is older than the file on disk, writing it silently reverts everything applied since the
+copy was taken — approved cards, sources and all. This has happened once and was caught only by the
+write guard.
+
+The rule, in order, every time:
+
+1. **Stage the file immediately before building the patch.** Never patch a copy staged earlier in the
+   session, however recent it feels.
+2. **Assert the baseline is current.** Before writing, confirm the copy already contains the marker
+   comment of the most recently applied patch block. Abort if it does not.
+3. **Pass that stage's `mtimeMs` as `expectedMtimeMs` when committing the file back.** The write is
+   then refused if the file changed underneath.
+4. **Never pass `force` on `content/cards.js` or `content/sources.js`.** Force exists for files
+   nobody else touches. On these two it disables the only protection against a silent revert. If a
+   write is refused, that is the guard working: re-stage, rebuild the patch, write again.
+
+A refused write costs a minute. A forced stale write costs however many cards were applied since the
+copy was taken, and leaves no error behind.
+
+### Patching a card outside the Renaissance deck
+
+The original `ps()` helper indexes `window.DECKS[2]` only, so it can reach Renaissance cards and
+nothing else; calling it with another deck's id throws. Later patch blocks build their index from
+every deck and skip unknown ids, and new cross-deck patches should follow that pattern.
+
+### The preview renderer holds its own copy
+
+`tool.py` regenerates the preview from the staged copy, so a mock-up can show superseded content even
+when the patch is correct. If a rendered card disagrees with what was just written, refresh the
+preview copy before concluding anything is wrong with the data.
