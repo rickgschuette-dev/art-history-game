@@ -1588,25 +1588,33 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 - Changes: Resized from the Commons file.
 
 ## RE-16 Fra Angelico Annunciation: main photo
-- File: public/images/artworks/FraAngelico-Annunciation.jpg (1040 x 720 px)
-- Source: https://commons.wikimedia.org/wiki/File:Fra_Angelico_043.jpg
+- File: public/images/artworks/FraAngelico-Annunciation.jpg (2600 x 1800 px)
+- Source: https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg
 - Author: Fra Angelico
-- License: public domain (https://creativecommons.org/publicdomain/mark/1.0/)
-- Changes: Shown without changes.
+- License: public domain, PD-Art (https://creativecommons.org/publicdomain/mark/1.0/)
+- Photographer: Gleb Simonov (self-photographed; PD-Art, so no attribution required, recorded here for the record)
+- Changes: Replaced 2026-12-18. The previous file (File:Fra_Angelico_043.jpg) was only 1,040 x 720, its full
+  Commons original. This photograph is 8,646 x 6,273. It was aligned to the previous framing by SIFT feature
+  matching and homography (406 RANSAC inliers) so that every existing click zone stays valid, then resized.
 
 ## RE-16 Fra Angelico Annunciation: detail photo
-- File: public/images/artworks/FraAngelico-Garden-Angel.jpg (499 x 684 px)
-- Source: https://commons.wikimedia.org/wiki/File:Fra_Angelico_043.jpg
+- File: public/images/artworks/FraAngelico-Garden-Angel.jpg (1100 x 1531 px)
+- Source: https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg
 - Author: Fra Angelico
-- License: public domain (https://creativecommons.org/publicdomain/mark/1.0/)
-- Changes: Cropped from the main image to show the hortus conclusus and the kneeling angel Gabriel.
+- License: public domain, PD-Art (https://creativecommons.org/publicdomain/mark/1.0/)
+- Changes: Cropped from the same photograph at full resolution, showing the hortus conclusus and the kneeling Gabriel.
 
 ## RE-16 Fra Angelico Annunciation: second detail photo
-- File: public/images/artworks/FraAngelico-Mary.jpg (786 x 958 px)
-- Source: https://commons.wikimedia.org/wiki/File:ANGELICO,_Fra_The_Annunciation_(detail)_1450.jpg
-- Author: carulmare
-- License: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
-- Changes: Shown without changes.
+- File: public/images/artworks/FraAngelico-Mary.jpg (1000 x 1220 px)
+- Source: https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg
+- Author: Fra Angelico
+- License: public domain, PD-Art (https://creativecommons.org/publicdomain/mark/1.0/)
+- Changes: Cropped from the same photograph at full resolution. REPLACES the earlier file by carulmare
+  (File:ANGELICO,_Fra_The_Annunciation_(detail)_1450.jpg, CC BY 2.0), whose required attribution was not
+  reaching the card. All three images on this card now come from one public-domain photograph.
+- Note: the base inscription reads VIRGINIS INTACTE CVM VENERIS ANTE FIGVRAM PRETEREVNDO CAVE NE SILEATVR AVE,
+  legible in this photograph; the step above reads Salve Mater pietatis et totius Trinitatis nobile triclinium.
+
 # Classical Primer
 
 ## CL-13 Arch of Titus
