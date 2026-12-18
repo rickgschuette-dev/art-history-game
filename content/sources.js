@@ -997,4 +997,7 @@ window.SOURCES=[{"n":1,"type":"Art history education","cite":"Zucker, Steven, an
 {"n":1131,"type":"Heritage register","cite":"&ldquo;Scuola di Atene, Sanzio, Raffaello.&rdquo; Catalogue record L0130-00007, Lombardia Beni Culturali, Regione Lombardia.","url":"https://www.lombardiabeniculturali.it/opere-arte/schede/L0130-00007/"},
 {"n":1132,"type":"Journal article","cite":"Kutbay, Bonnie L. &ldquo;Early Christian Iconography in Raphael&rsquo;s <i>Disput&agrave;</i>.&rdquo; <i>Journal of Literature and Art Studies</i> 9, no. 2 (February 2019): 245&ndash;260.","url":"https://pdfs.semanticscholar.org/4d33/51be632ab9b04d34ff48f873e9140905211c.pdf"},
 {"n":1133,"type":"Authority record","cite":"&ldquo;Stanza della Segnatura Cycle.&rdquo; Cultural Objects Name Authority, record 700009094, Getty Research Institute.","url":"https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700009094"}
+,
+{"n":1134,"type":"Journal article","cite":"Meshberger, Frank Lynn. &ldquo;An Interpretation of Michelangelo&rsquo;s <i>Creation of Adam</i> Based on Neuroanatomy.&rdquo; <i>JAMA: The Journal of the American Medical Association</i> 264, no. 14 (1990): 1837&ndash;1841.","url":"https://doi.org/10.1001/jama.1990.03450140059034"},
+{"n":1135,"type":"Journal article","cite":"Ashford, J. Wesson, and Sue Binkley Tate. &ldquo;Michelangelo&rsquo;s Sistine Chapel Frescoes: Communications about the Brain.&rdquo; <i>Neurocase</i> (2020).","url":"https://doi.org/10.1080/13554794.2020.1813477"}
 ];
