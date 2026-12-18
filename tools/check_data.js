@@ -4,7 +4,7 @@ global.window={DECKS:[]};
 require('../content/cards.js');
 const fs=require('fs');
 const srcTxt=fs.readFileSync(__dirname+'/../content/sources.js','utf8');
-const srcNums=new Set((srcTxt.match(/"n":(\d+)/g)||[]).map(x=>+x.split(':')[1]));
+const srcNums=new Set((srcTxt.match(/"n":\s*(\d+)/g)||[]).map(x=>+x.split(':')[1].trim()));
 let bad=0; const fail=(...a)=>{console.log('FAIL',...a);bad++};
 
 window.DECKS.forEach(d=>{
