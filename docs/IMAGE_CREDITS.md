@@ -2116,3 +2116,18 @@ vocabulary cards repositioned to match. No images changed; this was an ordering 
 
 ## RE-14 detail crops, Dec 17, 2026
 - Tribute-Money-Payment-Crop.jpg and Tribute-Money-Group-Crop.jpg: cropped and enlarged from Tribute-Money.jpg (credit: Web Gallery of Art, public domain, no source link recorded).
+
+## RE-23 David by Michelangelo: images replaced, Dec 17, 2026
+- Files: public/images/artworks/Michelangelo-David-New.jpg (main), Michelangelo-David-Head-New.jpg, Michelangelo-David-Hand-New.jpg
+- Source: https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005.jpg
+- Author: Jörg Bittner Unna (via Wikimedia Commons)
+- License: CC BY-SA 3.0 (read on a mirror of the Commons page; confirm on Commons before launch)
+- Changes: main image cropped to the upper body above the groin and resized; detail images cropped from the same photograph.
+- The earlier files Michelangelo-David.jpg, Michelangelo-David-Head.jpg and Michelangelo-David-Back.jpg are no longer used by the card.
+
+## RE-21 The Dead Christ by Mantegna: main image replaced, Dec 17, 2026
+- File: public/images/artworks/Mantegna-Christ.jpg
+- Source: https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_The_Lamentation_over_the_Dead_Christ_-_WGA13981.jpg
+- Author: Andrea Mantegna, via Wikimedia Commons (Web Gallery of Art scan)
+- License: public domain, as shown on the Commons download panel
+- Detail crops Mantegna-Mourners-Crop.jpg and Mantegna-Feet-Crop.jpg were cut from the earlier file of the same painting.
